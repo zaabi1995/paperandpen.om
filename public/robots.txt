@@ -4,35 +4,172 @@ Allow: /
 Disallow: /*?subdomain=
 Disallow: /*?modules=
 
-# AI assistants and crawlers are welcome to read and cite this site.
+# Search and AI crawlers are welcome to read and cite this site.
+# A crawler that matches its own group never reads the group above, so each
+# named group repeats the same rules. 'Allow: /*' is two characters, so it also
+# wins over a one-character 'Disallow: /' if Cloudflare ever prepends its
+# managed AI block to this file (RFC 9309, longest match).
+
+User-agent: Googlebot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
+
+User-agent: Bingbot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
+
 User-agent: GPTBot
-Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
 
 User-agent: OAI-SearchBot
-Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
 
 User-agent: ChatGPT-User
-Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
 
 User-agent: ClaudeBot
-Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
+
+User-agent: Claude-SearchBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
+
+User-agent: Claude-User
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
 
 User-agent: Claude-Web
-Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
+
+User-agent: anthropic-ai
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
 
 User-agent: PerplexityBot
-Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
+
+User-agent: Perplexity-User
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
 
 User-agent: Google-Extended
-Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
+
+User-agent: Applebot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
 
 User-agent: Applebot-Extended
-Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
 
 User-agent: CCBot
-Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
 
 User-agent: Bytespider
-Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
+
+User-agent: Meta-ExternalAgent
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
+
+User-agent: FacebookBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
+
+User-agent: Amazonbot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
+
+User-agent: MistralAI-User
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
+
+User-agent: AI2Bot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
+
+User-agent: Diffbot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
+
+User-agent: YouBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
+
+User-agent: cohere-ai
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
+
+User-agent: DuckAssistBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
+
+User-agent: CloudflareBrowserRenderingCrawler
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /*
+Disallow: /*?subdomain=
+Disallow: /*?modules=
 
 Sitemap: https://paperandpen.om/sitemap-index.xml
