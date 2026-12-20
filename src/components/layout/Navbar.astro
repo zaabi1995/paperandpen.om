@@ -6,6 +6,7 @@ interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = useTranslations(locale);
 const lp = (p: string) => localizePath(p, locale);
+const demoUrl = `https://demo.paperandpen.om/?l=${locale === 'ar' ? 'ar' : 'en'}`; // the demo speaks English and Arabic
 
 const featureLinks = [
   { href: '/features', label: t('featuresIndex.title') },
@@ -119,7 +120,7 @@ const sections = {
         "বিনামূল্যে শুরু করুন" is the widest CTA of the five locales, so lg runs
         tighter and `Compare` (which also lives in the mobile menu and the
         footer) only joins the bar at xl. */}
-    <div class="hidden lg:flex self-stretch items-stretch gap-4 xl:gap-8">
+    <div class="nv-desk hidden lg:flex self-stretch items-stretch gap-4 xl:gap-8">
       <div class="relative flex items-center" data-nv-item>
         <button class="nv-trigger" type="button" aria-expanded="false" aria-controls="nv-mega-features" data-nv-trigger>
           <span class:list={[sections.features && 'is-current']}>{t('nav.features')}</span>
@@ -181,18 +182,19 @@ const sections = {
       </div>
 
       <a href={lp('/pricing')} class:list={['nv-link', sections.pricing && 'is-current']} aria-current={sections.pricing ? 'page' : undefined}>{t('nav.pricing')}</a>
-      <a href={lp('/compare')} class:list={['nv-link', 'nv-link-xl', sections.compare && 'is-current']} aria-current={sections.compare ? 'page' : undefined}>{t('nav.compare')}</a>
+      {/* Compare left the bar for Live demo (21 Dec 2026); it stays in the mobile menu and the footer. */}
     </div>
 
     {/* Right actions — language, plain-text log in, one solid pill. No divider. */}
-    <div class="hidden lg:flex items-center gap-3 xl:gap-6">
+    <div class="nv-desk hidden lg:flex items-center gap-3 xl:gap-6">
       <LangSwitcher client:idle {...switcher} />
+      <a href={demoUrl} class="nv-link nv-link-xl nv-demo" target="_blank" rel="noopener">{t('demo.nav')}</a>
       <a href={lp('/login')} class="nv-link">{t('nav.login')}</a>
       <a href={lp('/signup')} class="nv-cta">{t('nav.startFree')}</a>
     </div>
 
     {/* Mobile — the pill rides in the bar next to the toggle, as on the bar. */}
-    <div class="flex items-center gap-2 lg:hidden">
+    <div class="nv-mob flex items-center gap-2 lg:hidden">
       <a href={lp('/signup')} class="nv-cta nv-cta-sm">{t('nav.startFree')}</a>
       <button
         id="mobile-toggle"
@@ -236,6 +238,7 @@ const sections = {
 
     <a href={lp('/pricing')} class="nv-m-row" aria-current={sections.pricing ? 'page' : undefined}>{t('nav.pricing')}</a>
     <a href={lp('/compare')} class="nv-m-row" aria-current={sections.compare ? 'page' : undefined}>{t('nav.compare')}</a>
+    <a href={demoUrl} class="nv-m-row" target="_blank" rel="noopener">{t('demo.nav')}</a>
     <a href={lp('/login')} class="nv-m-row">{t('nav.login')}</a>
 
     {/* No rule of its own — the `Log in` row above already draws one, and a
@@ -248,7 +251,32 @@ const sections = {
   </div>
 </header>
 
+<script is:inline>
+  /* Long translations (fr, ru, ml and more) do not fit the desktop bar. When any link would leave the
+     screen, the header uses the menu button, as on a phone. Runs before first paint and on resize. */
+  (() => {
+    const h = document.getElementById('site-header');
+    if (!h) return;
+    const fit = () => {
+      h.removeAttribute('data-compact');
+      if (innerWidth < 1024) return;
+      const out = [...h.querySelectorAll('.nv-desk a, .nv-desk button')].some((e) => {
+        const b = e.getBoundingClientRect();
+        return b.width && (b.right > innerWidth || b.left < 0);
+      });
+      if (out) h.setAttribute('data-compact', '');
+    };
+    fit();
+    addEventListener('resize', fit);
+    document.fonts?.ready.then(fit);
+  })();
+</script>
+
 <style>
+  :global(#site-header[data-compact]) .nv-desk { display: none; }
+  :global(#site-header[data-compact]) .nv-mob { display: flex; }
+  :global(#site-header[data-compact] #mobile-menu:not(.hidden)) { display: block; }
+
   /* ---------------------------------------------------------------------
    * Class names are deliberately `nv-*`, not `nav-link` / `nav-trigger` /
    * `mega-link` / `m-link`. global.css carries a repair block that pins those

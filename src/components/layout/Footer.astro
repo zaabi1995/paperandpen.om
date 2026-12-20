@@ -5,6 +5,7 @@ interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = useTranslations(locale);
 const lp = (p: string) => localizePath(p, locale);
+const demoUrl = `https://demo.paperandpen.om/?l=${locale === 'ar' ? 'ar' : 'en'}`; // the demo speaks English and Arabic
 const year = 2026;
 
 const cols = [
@@ -17,6 +18,7 @@ const cols = [
       { href: '/features/accounting', label: t('mega.accounting') },
       { href: '/features/inventory', label: t('mega.inventory') },
       { href: '/features/hr-payroll', label: t('mega.hr') },
+      { href: demoUrl, label: t('demo.nav') },
       { href: '/pricing', label: t('nav.pricing') },
       { href: '/compare', label: t('nav.compare') },
     ],
@@ -145,7 +147,7 @@ const cols = [
           <ul class="mt-5 space-y-3.5">
             {col.links.map((l) => (
               <li>
-                <a href={lp(l.href)} class="footer-link">{l.label}</a>
+                <a href={l.href.startsWith('https:') ? l.href : lp(l.href)} class="footer-link" {...(l.href.startsWith('https:') ? { target: '_blank', rel: 'noopener' } : {})}>{l.label}</a>
               </li>
             ))}
           </ul>

@@ -234,6 +234,7 @@ const homePageNode = {
   hasPart: [{ '@id': faqId }],
 };
 const jsonld = [graph(homePageNode, softwareApplication(), homeFaqNode)];
+const demoUrl = `https://demo.paperandpen.om/?l=${locale === 'ar' ? 'ar' : 'en'}`; // the demo speaks English and Arabic
 const keywords = 'free ERP, cloud ERP, free invoicing software, online invoicing, accounting software, Arabic ERP, multi-currency invoicing, ERP Oman, ERP GCC, Paper and Pen ERP, Paymob';
 ---
 
@@ -288,7 +289,7 @@ const keywords = 'free ERP, cloud ERP, free invoicing software, online invoicing
         <div class="hero-signup max-w-xl">
           <SubdomainChecker client:load strings={checkerStrings} signupBase={lp('/signup')} rtl={rtl} />
         </div>
-        <p class="microcopy mt-3 sm:mt-1">{t('hero.trialNote')}</p>
+        <p class="microcopy mt-3 sm:mt-1">{t('hero.trialNote')} <a href={demoUrl} target="_blank" rel="noopener" class="font-semibold underline underline-offset-2">{t('demo.cta')}</a></p>
       </div>
 
       {/* Product window — tilted, bleeding off the inline-end edge. Decorative:
@@ -542,6 +543,23 @@ const keywords = 'free ERP, cloud ERP, free invoicing software, online invoicing
           <p class="text-sm mt-2 max-w-[22ch]">{s.l}</p>
         </div>
       ))}
+    </div>
+  </section>
+
+  {/* LIVE DEMO. The 3D demo at demo.paperandpen.om: a visitor runs one order through a sample company in
+      five minutes, with no sign-up. Picture: the demo's own 3D company, no interface text, so it fits every locale. */}
+  <section class="band band-surface" aria-labelledby="demo-title">
+    <div class="mx-auto max-w-6xl grid items-center gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14">
+      <div class="min-w-0">
+        <p class="eyebrow-ink mb-3">{t('demo.nav')}</p>
+        <h2 id="demo-title" class="display-3 mb-4">{t('demo.title')}</h2>
+        <p class="lede mb-8">{t('demo.lead')}</p>
+        <a href={demoUrl} class="btn-base btn-lg btn-primary" target="_blank" rel="noopener">{t('demo.cta')}</a>
+        <p class="microcopy mt-3">{t('demo.note')}</p>
+      </div>
+      <a href={demoUrl} target="_blank" rel="noopener" class="block overflow-hidden rounded-[1.5rem] border border-paper-300" aria-label={t('demo.cta')}>
+        <img src="/product/demo-3d-1000.webp" srcset="/product/demo-3d-640.webp 640w, /product/demo-3d-1000.webp 1000w, /product/demo-3d-1600.webp 1600w" sizes="(min-width: 1024px) 600px, 100vw" width="1000" height="650" alt="" loading="lazy" decoding="async" class="block h-auto w-full" />
+      </a>
     </div>
   </section>
 
