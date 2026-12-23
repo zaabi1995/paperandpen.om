@@ -14,7 +14,7 @@
     "ci": "npm test && npm run build && npm run verify",
     "preview": "astro preview --port 4321",
     "astro": "astro",
-    "test": "node --test tests/"
+    "test": "node --test \"tests/*.test.ts\""
   },
   "dependencies": {
     "@astrojs/mdx": "^4.3.0",

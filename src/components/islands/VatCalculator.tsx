@@ -6,6 +6,7 @@ interface Strings {
   addVat: string;
   removeVat: string;
   rate: string;
+  currency: string;
   net: string;
   vat: string;
   gross: string;
@@ -32,7 +33,7 @@ export default function VatCalculator({ strings }: { strings: Strings }) {
   return (
     <div className="bg-white rounded-2xl border border-cream-200 shadow-lg p-6 max-w-md mx-auto">
       <label className="block mb-4">
-        <span className="lbl">{strings.amount} (OMR)</span>
+        <span className="lbl">{strings.amount} ({strings.currency})</span>
         <input type="number" min="0" step="0.001" className="fld text-lg font-semibold" value={amount} onChange={(e) => setAmount(parseFloat(e.target.value) || 0)} />
       </label>
 
@@ -47,9 +48,9 @@ export default function VatCalculator({ strings }: { strings: Strings }) {
       </div>
 
       <div className="space-y-2.5 text-sm">
-        <div className="flex justify-between py-2 border-b border-cream-100"><span className="text-ink-400">{strings.net}</span><span className="font-semibold text-ink-500">{fmt(net)}</span></div>
-        <div className="flex justify-between py-2 border-b border-cream-100"><span className="text-ink-400">{strings.vat} ({ratePct}%)</span><span className="font-semibold text-copper-500">{fmt(vat)}</span></div>
-        <div className="flex justify-between py-3 bg-cream-50 rounded-lg px-3"><span className="font-semibold text-ink-500">{strings.gross}</span><span className="font-bold text-ink-500 text-base">{fmt(gross)}</span></div>
+        <div className="flex justify-between py-2 border-b border-cream-100"><span className="text-ink-400">{strings.net}</span><span className="font-semibold text-ink-500">{fmt(net)} {strings.currency}</span></div>
+        <div className="flex justify-between py-2 border-b border-cream-100"><span className="text-ink-400">{strings.vat} ({ratePct}%)</span><span className="font-semibold text-copper-500">{fmt(vat)} {strings.currency}</span></div>
+        <div className="flex justify-between py-3 bg-cream-50 rounded-lg px-3"><span className="font-semibold text-ink-500">{strings.gross}</span><span className="font-bold text-ink-500 text-base">{fmt(gross)} {strings.currency}</span></div>
       </div>
     </div>
   );
