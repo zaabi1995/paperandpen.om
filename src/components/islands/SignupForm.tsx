@@ -1,15 +1,16 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import {
   checkSubdomainAvailability,
   fetchSignupModules,
   initiateSignup,
   isTrustedRedirectUrl,
-  normalizeSubdomainCandidate,
 } from '@/lib/api';
-import { useTranslations, type Locale } from '@/i18n';
+import { useTranslations, localizePath, type Locale } from '@/i18n';
 import { firstTouchPayload } from '@/lib/firstTouch';
 import { PHONE_PREFIX, normalizePhone, phoneProblem } from '@/lib/phone';
 import { SIGNUP_MODULES, parseTemplate, withLivePrices } from '@/lib/signupModules';
+import { ADDRESS_MAX, addressFromName, cleanAddress, isValidAddress } from '@/lib/workspaceAddress';
+import { signupAttemptKey, signupProblem } from '@/lib/signupAttempt';
 
 /*
  * The rail's standing facts, and they are now DECISIONS rather than trivia.
@@ -52,7 +53,6 @@ const FIELD =
   'placeholder:text-ink-300 outline-none transition-colors duration-150 ' +
   'focus:ring-4 focus:ring-electric-100';
 const FIELD_OK = `${FIELD} border-ink-200 focus:border-electric-500`;
-const FIELD_BAD = `${FIELD} border-red-600 focus:border-red-600 focus:ring-red-100`;
 const LABEL = 'mb-2 block text-sm font-semibold text-ink-500';
 
 /*
@@ -81,11 +81,16 @@ const CTA_BUSY = 'disabled:bg-ink-100 disabled:text-ink-300';
  */
 const CTA_HUG = 'w-full sm:w-auto';
 
-function sanitizeInitial(value: string) {
+type AddressStatus = null | 'checking' | 'available' | 'taken' | 'unknown';
+
+/** Free, taken, or 'unknown' when the server cannot be asked. The server looks
+    again when the workspace is made, so 'unknown' never stops a person. */
+async function lookUpAddress(address: string): Promise<AddressStatus> {
   try {
-    return normalizeSubdomainCandidate(value || '');
+    const { available } = await checkSubdomainAvailability(address);
+    return available ? 'available' : 'taken';
   } catch {
-    return '';
+    return 'unknown';
   }
 }
 function parseModules(value: string | null) {
@@ -104,12 +109,29 @@ export default function SignupForm({ locale }: { locale: Locale }) {
      is; the backend rejects an id it does not know. */
   const [template, setTemplate] = useState('');
   const [loading, setLoading] = useState(false);
-  const [error, setError] = useState('');
-  const [subStatus, setSubStatus] = useState<null | 'checking' | 'available' | 'taken' | 'unknown'>(null);
+  const [error, setErrorText] = useState('');
+  /* The message says this email already has a workspace: show the way in. */
+  const [offerSignIn, setOfferSignIn] = useState(false);
+  const [subStatus, setSubStatus] = useState<AddressStatus>(null);
+  /* The company name fills the address until the person writes their own. */
+  const [addressEdited, setAddressEdited] = useState(false);
+  const [checkingNow, setCheckingNow] = useState(false);
+  const addressBox = useRef<HTMLInputElement>(null);
+
+  const setError = (text: string) => {
+    setErrorText(text);
+    setOfferSignIn(false);
+  };
 
   useEffect(() => {
     const p = new URLSearchParams(window.location.search);
-    setForm((f) => ({ ...f, subdomain: sanitizeInitial(p.get('subdomain') || '') }));
+    /* The address chosen on the home page stays: typing the company name must
+       not replace it. */
+    const chosen = cleanAddress(p.get('subdomain') || '');
+    if (chosen) {
+      setForm((f) => ({ ...f, subdomain: chosen }));
+      setAddressEdited(true);
+    }
     setSelected(parseModules(p.get('modules')));
     setTemplate(parseTemplate(p.get('template')));
     fetchSignupModules().then((live) => {
@@ -118,29 +140,36 @@ export default function SignupForm({ locale }: { locale: Locale }) {
   }, []);
 
   useEffect(() => {
-    if (!form.subdomain || form.subdomain.length < 3) {
+    if (!isValidAddress(form.subdomain)) {
       setSubStatus(null);
       return;
     }
     setSubStatus('checking');
+    /* An answer for an address the person has typed past is not used. */
+    let old = false;
     const timer = setTimeout(async () => {
-      try {
-        const { available } = await checkSubdomainAvailability(form.subdomain);
-        setSubStatus(available ? 'available' : 'taken');
-      } catch {
-        setSubStatus('unknown');
-      }
+      const status = await lookUpAddress(form.subdomain);
+      if (!old) setSubStatus(status);
     }, 600);
-    return () => clearTimeout(timer);
+    return () => {
+      old = true;
+      clearTimeout(timer);
+    };
   }, [form.subdomain]);
 
-  const update = (field: string, value: string) => {
+  const update = (field: 'companyName' | 'subdomain' | 'email' | 'phone', value: string) => {
     /* Typing is the user answering the message, so the message goes away as
        soon as they start. It never sits there contradicting a fixed field. */
     setError('');
+    if (field === 'subdomain') {
+      const address = cleanAddress(value);
+      setAddressEdited(address !== '');
+      setForm((f) => ({ ...f, subdomain: address }));
+      return;
+    }
     setForm((f) => {
       const next = { ...f, [field]: value };
-      if (field === 'companyName' || field === 'subdomain') next.subdomain = sanitizeInitial(field === 'companyName' ? value : value);
+      if (field === 'companyName' && !addressEdited) next.subdomain = addressFromName(value);
       return next;
     });
   };
@@ -157,11 +186,25 @@ export default function SignupForm({ locale }: { locale: Locale }) {
   /* Validation happens on the press, not on every keystroke, so nothing is
      marked wrong before the user has finished saying it. Each branch names the
      specific problem and the specific next move. */
-  function goToAccount() {
+  function refuseAddress(text: string) {
+    setError(text);
+    addressBox.current?.focus();
+  }
+
+  async function goToAccount() {
+    if (checkingNow) return;
     if (!form.companyName.trim()) return setError(t('signup.errors.companyRequired'));
-    if (!form.subdomain) return setError(t('signup.errors.companyLetters'));
-    if (subStatus === 'taken') return setError(t('signup.errors.subdomainTaken'));
-    if (subStatus === 'checking') return setError(t('signup.errors.subdomainChecking'));
+    if (!isValidAddress(form.subdomain)) return refuseAddress(t('signup.errors.addressRule'));
+    let status = subStatus;
+    if (status === null || status === 'checking') {
+      /* Pressed before the answer came: wait for it here, never send the
+         person away to press again. */
+      setCheckingNow(true);
+      status = await lookUpAddress(form.subdomain);
+      setCheckingNow(false);
+      setSubStatus(status);
+    }
+    if (status === 'taken') return refuseAddress(t('signup.errors.subdomainTaken'));
     setError('');
     setStep(2);
   }
@@ -181,10 +224,11 @@ export default function SignupForm({ locale }: { locale: Locale }) {
   }
 
   async function handlePayment() {
+    if (loading) return;
     setLoading(true);
     setError('');
     try {
-      const safe = normalizeSubdomainCandidate(form.subdomain);
+      const safe = form.subdomain;
       const data = await initiateSignup({
         tenantId: safe,
         companyName: form.companyName.trim(),
@@ -196,9 +240,9 @@ export default function SignupForm({ locale }: { locale: Locale }) {
         ...(template ? { template } : {}),
         // Where this visitor first came from (BHD-664). Absent when unknown.
         firstTouch: firstTouchPayload(),
-      });
+      }, signupAttemptKey());
       if (!data?.success) {
-        setError(data.message || t('signup.errors.generic'));
+        showServerAnswer(data);
         setLoading(false);
         return;
       }
@@ -220,9 +264,33 @@ export default function SignupForm({ locale }: { locale: Locale }) {
       }
       window.location.href = data.paymentUrl;
     } catch (err) {
-      setError(err instanceof Error ? err.message : t('signup.errors.network'));
+      showServerAnswer(err);
       setLoading(false);
     }
+  }
+
+  /* The server's refusals, on the step where the person can answer them and in
+     their language. Its own words are English, so only the English page may
+     print one we do not know. */
+  function showServerAnswer(answer: unknown) {
+    const problem = signupProblem(answer);
+    if (problem === 'address') {
+      setSubStatus('taken');
+      setStep(1);
+      return setError(t('signup.errors.subdomainTaken'));
+    }
+    if (problem === 'email') {
+      setStep(2);
+      setError(t('signup.errors.emailExists'));
+      return setOfferSignIn(true);
+    }
+    if (problem === 'phone') {
+      setStep(2);
+      return setError(t('signup.errors.phoneInvalid'));
+    }
+    if (problem === 'network') return setError(t('signup.errors.network'));
+    const message = (answer as { message?: unknown } | null)?.message;
+    return setError(locale === 'en' && typeof message === 'string' && message ? message : t('signup.errors.generic'));
   }
 
   /* The error surface. A tinted panel does wash out on the cream ground, so it
@@ -250,7 +318,20 @@ export default function SignupForm({ locale }: { locale: Locale }) {
           clipRule="evenodd"
         />
       </svg>
-      <p className="text-sm font-semibold leading-relaxed text-red-800">{error}</p>
+      <p className="text-sm font-semibold leading-relaxed text-red-800">
+        {error}
+        {offerSignIn && (
+          <>
+            {' '}
+            <a
+              className="link inline-block py-1 font-semibold"
+              href={`${localizePath('/login', locale)}?email=${encodeURIComponent(form.email.trim())}`}
+            >
+              {t('nav.login')}
+            </a>
+          </>
+        )}
+      </p>
     </div>
   ) : null;
 
@@ -319,7 +400,7 @@ export default function SignupForm({ locale }: { locale: Locale }) {
 
           {/* ---------------- STEP 1 — workspace ---------------- */}
           {step === 1 && (
-            <div>
+            <form noValidate onSubmit={(e) => { e.preventDefault(); goToAccount(); }}>
               <h1 className="display-3">{t('signup.step1.title')}</h1>
               <p className="lede mt-3">{t('signup.step1.subtitle')}</p>
 
@@ -331,9 +412,7 @@ export default function SignupForm({ locale }: { locale: Locale }) {
                   id="pnp-company"
                   name="company"
                   autoComplete="organization"
-                  className={subStatus === 'taken' ? FIELD_BAD : FIELD_OK}
-                  aria-invalid={subStatus === 'taken' || undefined}
-                  aria-describedby={form.subdomain ? 'pnp-workspace-url' : undefined}
+                  className={FIELD_OK}
                   value={form.companyName}
                   onChange={(e) => update('companyName', e.target.value)}
                   placeholder={t('signup.step1.placeholder')}
@@ -341,48 +420,77 @@ export default function SignupForm({ locale }: { locale: Locale }) {
                 />
               </div>
 
-              {form.subdomain && (
+              {/* The address is its own box. The company name fills it while it
+                  can; a name in Arabic, a long name or a name that is taken gives
+                  an address only the person can choose. LTR in every language,
+                  because an address reads left to right (same as the login page). */}
+              <div className="mt-6">
+                <label className={LABEL} htmlFor="pnp-address">
+                  {t('hero.subdomainLabel')}
+                </label>
                 <div
-                  id="pnp-workspace-url"
-                  className="mt-4 rounded-xl border border-paper-300 bg-white px-5 py-4"
+                  dir="ltr"
+                  className={`flex h-14 items-stretch overflow-hidden rounded-xl border bg-white transition-colors duration-150 ${
+                    subStatus === 'taken'
+                      ? 'border-red-600 focus-within:ring-4 focus-within:ring-red-100'
+                      : 'border-ink-200 focus-within:border-electric-500 focus-within:ring-4 focus-within:ring-electric-100'
+                  }`}
                 >
-                  <p className="text-xs font-semibold uppercase tracking-[0.12em] text-ink-500">
-                    {t('signup.step1.subdomainLabel')}
-                  </p>
-                  <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-2">
-                    <span className="break-all font-mono text-base font-semibold text-ink-500" dir="ltr">
-                      {form.subdomain}
-                      {t('hero.subdomainSuffix')}
-                    </span>
-                    {subStatus === 'checking' && (
-                      <span className="text-xs font-semibold text-ink-500">{t('signup.step1.checking')}</span>
-                    )}
-                    {subStatus === 'available' && (
-                      <span className="rounded-pill bg-mint-100 px-3 py-1 text-xs font-bold text-mint-900">
-                        {t('signup.step1.available')}
-                      </span>
-                    )}
-                    {subStatus === 'taken' && (
-                      <span className="rounded-pill bg-red-100 px-3 py-1 text-xs font-bold text-red-800">
-                        {t('signup.step1.taken')}
-                      </span>
-                    )}
-                  </div>
+                  <input
+                    id="pnp-address"
+                    ref={addressBox}
+                    name="address"
+                    value={form.subdomain}
+                    onChange={(e) => update('subdomain', e.target.value)}
+                    placeholder="alnoor"
+                    className="min-w-0 flex-1 bg-transparent px-5 text-base text-ink-500 outline-none placeholder:text-ink-300"
+                    autoComplete="off"
+                    autoCapitalize="none"
+                    autoCorrect="off"
+                    spellCheck={false}
+                    maxLength={ADDRESS_MAX + 40}
+                    aria-invalid={subStatus === 'taken' || undefined}
+                    aria-describedby="pnp-address-state"
+                  />
+                  <span className="flex shrink-0 select-none items-center border-s border-paper-300 bg-paper-200 px-4 text-sm font-medium text-ink-500">
+                    {t('hero.subdomainSuffix')}
+                  </span>
                 </div>
-              )}
+                <p id="pnp-address-state" aria-live="polite" className="mt-2.5 text-sm text-ink-500">
+                  {subStatus === 'checking' ? (
+                    t('signup.step1.checking')
+                  ) : subStatus === 'available' ? (
+                    <span className="inline-block rounded-pill bg-mint-100 px-3 py-1 text-xs font-bold text-mint-900">
+                      {t('signup.step1.available')}
+                    </span>
+                  ) : subStatus === 'taken' ? (
+                    <span className="inline-block rounded-pill bg-red-100 px-3 py-1 text-xs font-bold text-red-800">
+                      {t('signup.step1.taken')}
+                    </span>
+                  ) : subStatus === 'unknown' ? (
+                    t('hero.subdomainError')
+                  ) : (
+                    t('signup.errors.addressRule')
+                  )}
+                </p>
+              </div>
 
               {errorBox}
 
-              <button type="button" onClick={goToAccount} className={`${CTA} ${CTA_HUG} ${error ? 'mt-4' : 'mt-8'}`}>
-                {t('signup.step1.next')}
+              <button
+                type="submit"
+                disabled={checkingNow}
+                className={`${CTA} ${CTA_BUSY} ${CTA_HUG} ${error ? 'mt-4' : 'mt-8'}`}
+              >
+                {checkingNow ? t('signup.step1.checking') : t('signup.step1.next')}
                 <Arrow />
               </button>
-            </div>
+            </form>
           )}
 
           {/* ---------------- STEP 2 — account ---------------- */}
           {step === 2 && (
-            <div>
+            <form noValidate onSubmit={(e) => { e.preventDefault(); goToModules(); }}>
               <h1 className="display-3">{t('signup.step2.title')}</h1>
               <p className="lede mt-3">{t('signup.step2.subtitle')}</p>
 
@@ -442,7 +550,7 @@ export default function SignupForm({ locale }: { locale: Locale }) {
                   error ? 'mt-4' : 'mt-8'
                 }`}
               >
-                <button type="button" onClick={goToModules} className={CTA}>
+                <button type="submit" className={CTA}>
                   {t('signup.step2.next')}
                   <Arrow />
                 </button>
@@ -450,7 +558,7 @@ export default function SignupForm({ locale }: { locale: Locale }) {
                   {t('signup.step2.back')}
                 </button>
               </div>
-            </div>
+            </form>
           )}
 
           {/* ---------------- STEP 3 — modules & payment ---------------- */}

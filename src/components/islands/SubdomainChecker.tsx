@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { checkSubdomainAvailability } from '@/lib/api';
-import { MAX_SUBDOMAIN_LENGTH, sanitizeSubdomainInput } from '@/lib/utils';
+import { cleanAddress, isValidAddress } from '@/lib/workspaceAddress';
 
 interface Strings {
   label: string;
@@ -10,6 +10,8 @@ interface Strings {
   available: string;
   taken: string;
   error: string;
+  /* What the box takes: English letters and numbers. */
+  rule: string;
   cta: string;
 }
 
@@ -24,13 +26,17 @@ export default function SubdomainChecker({ strings, signupBase, rtl = false }: P
   const [subdomain, setSubdomain] = useState('');
   const [status, setStatus] = useState<'idle' | 'checking' | 'available' | 'taken'>('idle');
   const [err, setErr] = useState('');
-  const timer = useRef<ReturnType<typeof setTimeout>>();
+  /* The person typed something, but it gives no usable address: an Arabic name,
+     or one or two letters. The box must say why nothing appears in it. */
+  const [unusable, setUnusable] = useState(false);
+  const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
 
   useEffect(() => {
-    const slug = sanitizeSubdomainInput(input);
+    const slug = cleanAddress(input);
     setSubdomain(slug);
     setErr('');
-    if (!slug) {
+    /* Too short to be an address: nothing to ask yet, and "taken" would be wrong. */
+    if (!isValidAddress(slug)) {
       setStatus('idle');
       return;
     }
@@ -74,14 +80,22 @@ export default function SubdomainChecker({ strings, signupBase, rtl = false }: P
         <input
           type="text"
           value={input}
-          onChange={(e) => setInput(sanitizeSubdomainInput(e.target.value, MAX_SUBDOMAIN_LENGTH))}
+          onChange={(e) => {
+            const typed = e.target.value;
+            const address = cleanAddress(typed);
+            setInput(address);
+            setUnusable(typed.trim() !== '' && !isValidAddress(address));
+          }}
           placeholder={strings.placeholder}
           /* min-w-0 is load-bearing: a flex item defaults to min-width:auto and
              will not shrink below its placeholder's min-content, so without it
              this input plus the 160px suffix overflowed a 390px phone and the
              field was clipped off the right edge. */
           className="min-w-0 flex-1 px-4 py-3.5 text-ink-500 placeholder-ink-200 text-sm outline-none bg-transparent font-medium"
-          maxLength={50}
+          maxLength={100}
+          autoCapitalize="none"
+          autoCorrect="off"
+          spellCheck={false}
           aria-label={strings.label}
         />
         {/* Tighter type and padding on a phone so the suffix cannot crowd the
@@ -90,7 +104,8 @@ export default function SubdomainChecker({ strings, signupBase, rtl = false }: P
           {strings.suffix}
         </span>
       </div>
-      <div className="h-5 mt-1.5">
+      <div className="min-h-5 mt-1.5">
+        {unusable && <p className="text-xs text-ink-400">{strings.rule}</p>}
         {status === 'checking' && <p className="text-xs text-ink-400">{strings.checking}</p>}
         {status === 'available' && <p className="text-xs text-emerald-600 font-medium">✓ {subdomain}{strings.suffix} {strings.available}</p>}
         {status === 'taken' && <p className="text-xs text-red-500">{subdomain}{strings.suffix} {strings.taken}</p>}

@@ -1,5 +1,3 @@
-import { isValidSubdomainCandidate, sanitizeSubdomainInput } from '@/lib/utils';
-
 const DEFAULT_API_BASE = 'https://erp.paperandpen.om/api';
 // Astro hands the browser only PUBLIC_ variables, so VITE_API_URL never reached
 // it and every build talked to production. PUBLIC_API_URL points a build at
@@ -19,23 +17,29 @@ function buildUrl(path, params) {
   return url.toString();
 }
 
-async function request(method, path, { body, params } = {}) {
+/* An error keeps the server's code, so a form can answer it in its own words. */
+function apiError(message, code, status) {
+  return Object.assign(new Error(message), { code: code || null, status: status || 0 });
+}
+
+async function request(method, path, { body, params, headers, timeoutMs } = {}) {
   let res;
 
   try {
     res = await fetch(buildUrl(path, params), {
       method,
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'application/json', ...headers },
       body: body ? JSON.stringify(body) : undefined,
+      signal: timeoutMs && typeof AbortSignal.timeout === 'function' ? AbortSignal.timeout(timeoutMs) : undefined,
     });
   } catch {
-    throw new Error('Unable to reach the server. Please try again.');
+    throw apiError('Unable to reach the server. Please try again.', 'network');
   }
 
   const data = await res.json().catch(() => ({}));
 
   if (!res.ok) {
-    throw new Error(data.message || 'Request failed');
+    throw apiError(data.message || 'Request failed', data.code || data.error, res.status);
   }
 
   return data;
@@ -49,24 +53,20 @@ export function parseSubdomainAvailabilityResponse(data) {
   return { available: data.available };
 }
 
-export function normalizeSubdomainCandidate(value) {
-  const normalized = sanitizeSubdomainInput(value);
-
-  if (!isValidSubdomainCandidate(normalized)) {
-    throw new Error('Please enter a valid subdomain.');
-  }
-
-  return normalized;
-}
-
-async function checkSubdomainAvailability(subdomain) {
-  const normalized = normalizeSubdomainCandidate(subdomain);
-  const data = await request('GET', '/pnp-billing/check-subdomain', { params: { id: normalized } });
+async function checkSubdomainAvailability(address) {
+  /* No answer in 6 seconds counts as "cannot say": the person goes on, and the
+     server looks again when it makes the workspace. */
+  const data = await request('GET', '/pnp-billing/check-subdomain', { params: { id: address }, timeoutMs: 6000 });
   return parseSubdomainAvailabilityResponse(data);
 }
 
-async function initiateSignup(payload) {
-  return request('POST', '/pnp-billing/signup/initiate', { body: payload });
+/* The key names this attempt (lib/signupAttempt.ts): pressing again after a
+   failure takes up the same workspace. */
+async function initiateSignup(payload, attemptKey) {
+  return request('POST', '/pnp-billing/signup/initiate', {
+    body: payload,
+    headers: attemptKey ? { 'Idempotency-Key': attemptKey } : undefined,
+  });
 }
 
 /*

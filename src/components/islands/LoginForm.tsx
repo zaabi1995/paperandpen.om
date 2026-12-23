@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { normalizeSubdomainCandidate } from '@/lib/api';
+import { cleanAddress, isValidAddress } from '@/lib/workspaceAddress';
 import { useTranslations, localizePath, type Locale } from '@/i18n';
 
 /* Same field language as SignupForm: tall, white, soft hairline, electric
@@ -29,13 +29,9 @@ export default function LoginForm({ locale }: { locale: Locale }) {
   function submit(e: React.FormEvent) {
     e.preventDefault();
     setError('');
-    let ws = '';
-    try {
-      ws = normalizeSubdomainCandidate(workspace);
-    } catch {
-      ws = '';
-    }
-    if (!ws || ws.length < 3) {
+    /* A whole address pasted from the welcome email gives its workspace name. */
+    const ws = cleanAddress(workspace);
+    if (!isValidAddress(ws)) {
       setError(t('login.workspaceError'));
       return;
     }

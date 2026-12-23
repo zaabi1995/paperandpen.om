@@ -30,3 +30,15 @@ test('a good number has no problem', () => {
   assert.equal(phoneProblem('+968 9123 4567'), null);
   assert.equal(phoneProblem('+44 7700 900123'), null);
 });
+
+test('digits typed on an Arabic, Persian or Urdu keyboard count', () => {
+  assert.equal(normalizePhone('+968 ٩١٢٣ ٤٥٦٧'), '+96891234567');
+  assert.equal(normalizePhone('۹۱۲۳۴۵۶۷'), '+96891234567');
+  assert.equal(phoneProblem('+968 ٩١٢٣٤٥٦٧'), null);
+});
+
+test('a whole number pasted after the "+968 " is read from its own code', () => {
+  assert.equal(normalizePhone('+968 +968 9123 4567'), '+96891234567');
+  assert.equal(normalizePhone('+968 0096891234567'), '+96891234567');
+  assert.equal(normalizePhone('+968 +44 7700 900123'), '+447700900123');
+});
