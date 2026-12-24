@@ -175,7 +175,7 @@ export function stripLocale(pathname: string): string {
  * A static page exists in every live locale. A content page exists in every
  * live CORE locale (English fallback, the launch contract) and in a live
  * non-core locale only when that locale's own translated source file exists.
- * Two commercial-intent pages are written in English and Arabic only.
+ * Three commercial-intent pages are written in English and Arabic only.
  *
  * The page routes (src/lib/paths.ts, glossary/[slug].astro), the hreflang set
  * (getAlternates), the language switcher and every internal link (localizePath)
@@ -185,6 +185,7 @@ export function stripLocale(pathname: string): string {
 /** Pages whose copy exists in a fixed, smaller locale set. */
 export const PAGE_LOCALE_LIMITS: Record<string, readonly Locale[]> = {
   '/erp-software-oman': ['en', 'ar'],
+  '/accounting-software-oman': ['en', 'ar'],
   '/stationery-supplies-oman': ['en', 'ar'],
   /* src/pages/404.astro is English only and outside the [...locale] tree. */
   '/404': ['en'],

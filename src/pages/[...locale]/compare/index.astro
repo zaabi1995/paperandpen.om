@@ -29,6 +29,9 @@ const list = hubEntries(all, locale)
   items={list}
   onward={[
     { href: '/alternatives', label: t('nav.alternatives') },
+    /* Written in English and Arabic only (PAGE_LOCALE_LIMITS). */
+    ...(locale === 'en' ? [{ href: '/accounting-software-oman', label: 'Accounting software in Oman' }] : []),
+    ...(locale === 'ar' ? [{ href: '/accounting-software-oman', label: 'برنامج محاسبة في عُمان' }] : []),
     { href: '/pricing', label: t('nav.pricing') },
     { href: '/free-invoicing-software', label: t('mega.allFeatures') },
   ]}

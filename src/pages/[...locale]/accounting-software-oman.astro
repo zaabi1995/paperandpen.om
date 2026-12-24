@@ -1,0 +1,333 @@
+---
+/* The owner page for "accounting software in Oman" and "VAT invoicing software in Oman" (PP4).
+   Every price is read from the site's own two sources, so this page cannot differ from /pricing or the sign-up form. */
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/blocks/Breadcrumbs.astro';
+import PageHero from '@/components/blocks/PageHero.astro';
+import FaqAccordion from '@/components/blocks/FaqAccordion.astro';
+import RelatedLinks from '@/components/blocks/RelatedLinks.astro';
+import CtaBand from '@/components/blocks/CtaBand.astro';
+import { localizePath, tRaw, type Locale, HREFLANG } from '@/i18n';
+import { englishArabicStaticPaths } from '@/lib/paths';
+import { SIGNUP_MODULES } from '@/lib/signupModules';
+import { graph, softwareApplication, faqPage, breadcrumbList } from '@/lib/schema';
+
+export const getStaticPaths = englishArabicStaticPaths;
+const { locale } = Astro.props as { locale: Locale };
+const lp = (path: string) => localizePath(path, locale);
+const isAr = locale === 'ar';
+
+const omr = (n: number) => n.toFixed(3);
+const mod = (key: string) => {
+  const found = SIGNUP_MODULES.find((m) => m.key === key);
+  if (!found) throw new Error(`accounting-software-oman: no price for the ${key} module`);
+  return omr(found.price);
+};
+const plan = (key: string, cycle: 'monthly' | 'annual') => omr(Number(tRaw(locale, `pricing.${key}.price_${cycle}`)));
+const P = {
+  accounting: mod('accounting'),
+  banking: mod('banking'),
+  growth: plan('growth', 'monthly'),
+  growthYear: plan('growth', 'annual'),
+  enterprise: plan('enterprise', 'monthly'),
+  enterpriseYear: plan('enterprise', 'annual'),
+};
+const PRICE_DATE = '2026-12-25';
+const demoUrl = `https://demo.paperandpen.om/?l=${isAr ? 'ar' : 'en'}`;
+
+const COPY = {
+  en: {
+    title: 'Accounting & VAT Invoicing Software in Oman | Paper & Pen',
+    description: `VAT invoices in OMR, in Arabic and English, free for up to 3 users. Accounting with the VAT return costs OMR ${P.accounting} a month. Built in Oman.`,
+    keywords: 'accounting software Oman, VAT invoicing software Oman, VAT software for small business Oman, Arabic accounting software, tax invoice software Oman, Fawtara software',
+    crumb: 'Accounting software in Oman',
+    eyebrow: 'For small businesses in Oman',
+    h1: 'Accounting and VAT invoicing software in Oman',
+    lede: `Send VAT invoices in Omani rial for free, with up to 3 users. Add accounting for OMR ${P.accounting} a month when you want your books and your VAT return in the same place. It works in Arabic and English. You open your workspace online, and the free plan needs no card.`,
+    primaryCta: 'Start free',
+    secondaryCta: 'Compare the plans',
+    shotsTitle: 'The invoice, the books and the profit',
+    shotsIntro: 'These screens come from our live demo, with sample numbers. Open the demo and click through them yourself.',
+    shots: [
+      ['invoice', 'Tax invoice in OMR', 'The amount before VAT, the 5% VAT and the total, with 3 decimals.', 'Tax invoice in Omani rial with 5% VAT in Paper & Pen'],
+      ['ledger', 'Books that write themselves', 'Each invoice, payment and supplier bill makes its own entry, with input and output VAT.', 'Trial balance with input VAT and output VAT in Paper & Pen'],
+      ['profit', 'Profit and the VAT to pay', 'Sales, costs and net profit, with the VAT you owe under them.', 'Profit and loss with the VAT to pay in Paper & Pen'],
+    ],
+    demoLink: 'Open the live demo',
+    priceTitle: 'How much does accounting software cost in Oman?',
+    priceCols: ['What you get', 'Users', 'Price a month'],
+    priceRows: [
+      ['Quotations, VAT invoices and payments', 'Up to 3', 'Free'],
+      ['Accounting module: expenses, supplier bills, ledger, VAT return, profit and loss, balance sheet', 'Same users', `+ OMR ${P.accounting}`],
+      ['Banking module: bank statement and matching, on top of accounting', 'Same users', `+ OMR ${P.banking}`],
+      ['Growth plan: stock, HR and payroll, more currencies', 'Up to 20', `OMR ${P.growth}`],
+      ['Enterprise plan: everything above, with accounting, bank and manufacturing', 'No limit', `OMR ${P.enterprise}`],
+    ],
+    priceNote: `We add no VAT to these prices: the amount in the table is the amount you pay. For a full year, Growth costs OMR ${P.growthYear} and Enterprise OMR ${P.enterpriseYear}. A paid module or plan starts with a free trial of 30 days. The trial needs a card, and the check of the card takes OMR 0.100.`,
+    priceDate: 'Prices of 25 December 2026.',
+    chooseTitle: 'Which one do you need?',
+    choose: [
+      ['You only send quotations and invoices', 'Take the free plan. It has no end date.'],
+      ['You want to know your profit and your VAT', 'Add the accounting module to the free plan.'],
+      ['You want to match your bank statement too', 'Add the banking module to accounting.'],
+      ['You have more than 3 users, stock or staff', 'Compare Growth and Enterprise on the price page.'],
+    ],
+    vatTitle: 'VAT rules in Oman, and what the software does',
+    vatCols: ['The rule', 'In Paper & Pen'],
+    vatRows: [
+      ['VAT is 5% of the taxable value.', 'Set 5% once. Each invoice then shows the VAT and the total in OMR with 3 decimals.'],
+      ['You must register from OMR 38,500 of supplies a year. You may register from OMR 19,250.', 'Before you register, the document is called Invoice and has no VAT. With your VAT number saved, it is called Tax Invoice and shows the number.'],
+      ['An invoice is in Arabic. English is allowed if you can give an Arabic translation on request.', 'The document has its title in both languages. The screens work in Arabic, from right to left, and in English.'],
+      ['Fawtara e-invoicing starts on 1 April 2027 above OMR 5 million of supplies a year, and on 1 October 2027 for all other registered businesses.', 'The software builds the e-invoice in the official PINT OM format and checks it against the Oman rules. An accredited service provider that you choose delivers it. Paper & Pen is not an accredited provider.'],
+    ],
+    vatSource: 'The official texts behind these rules:',
+    vatLinks: [['/vat/oman', 'VAT in Oman, with sources'], ['/e-invoicing/oman', 'Fawtara dates and rules, with sources']],
+    stepsTitle: 'How to start',
+    steps: [
+      ['Open your workspace', 'Choose its name and confirm your email.'],
+      ['Enter your company', 'Add the logo, the address and the VAT number. The software checks that the number is OM and 10 digits.'],
+      ['Send the first invoice', 'Choose the customer, add the lines and download the PDF.'],
+      ['Add accounting', 'Turn the module on when you want the books and the VAT return.'],
+    ],
+    compareTitle: 'Compare before you choose',
+    compareBody: 'If your accountant already works in another program, ask them first: that program can be the better choice for you. These pages put Paper & Pen next to four others.',
+    compare: [['/compare/paperandpen-vs-zoho', 'Zoho Books'], ['/compare/paperandpen-vs-wafeq', 'Wafeq'], ['/compare/paperandpen-vs-quickbooks', 'QuickBooks'], ['/compare/paperandpen-vs-odoo', 'Odoo']],
+    faqTitle: 'Questions from business owners',
+    faqEyebrow: 'Before you start',
+    faqs: [
+      ['Does it prepare my VAT return?', 'Yes, with the accounting module. It adds up the VAT on your sales and the VAT on your purchases for the period. You or your accountant check the figures and file the return on the Tax Authority portal.'],
+      ['Is it ready for Fawtara?', 'It builds the e-invoice in the PINT OM format and checks it against the official Oman rules. You also need an accredited service provider, who sends the e-invoice to your buyer and to the Tax Authority.'],
+      ['Can I bring my data from another program?', 'Yes. The accounting module imports files from QuickBooks Online, Xero, Zoho Books and Tally.'],
+      ['Do I need to know accounting?', 'No. The entries come from your invoices, payments and supplier bills. Let an accountant check the books before you file a return.'],
+      ['What happens if I stop paying for a module?', 'Your workspace stays open on the free plan, with your records where you left them. There is no contract to end.'],
+    ],
+    relatedTitle: 'Go on from here',
+    related: [
+      ['/free-invoicing-software', 'Free invoicing software', 'What the free plan does, in detail.'],
+      ['/features/accounting', 'The accounting module', 'Ledger, reports and tax settings for any country.'],
+      ['/tools/oman-vat-calculator', 'Oman VAT calculator', 'Add or remove 5% VAT, without an account.'],
+      ['/tools/free-invoice-generator', 'Free invoice maker', 'Make one invoice now and download it.'],
+      ['/erp-software-oman', 'ERP software for Oman', 'Stock, HR and manufacturing in the same workspace.'],
+      ['/contact', 'Contact us', 'Ask about your business before you start.'],
+    ],
+    features: 'VAT invoices in OMR; quotations; payments; expenses; supplier bills; general ledger; VAT return; profit and loss; balance sheet; bank matching; Arabic and English',
+    offers: ['Quotations, VAT invoices and payments for up to 3 users', 'Accounting module', 'Enterprise plan with accounting and bank'],
+  },
+  ar: {
+    title: 'برنامج محاسبة وفواتير ضريبية في عُمان | Paper & Pen',
+    description: `فواتير ضريبية بالريال العُماني، بالعربية والإنجليزية، مجانية حتى 3 مستخدمين. المحاسبة مع الإقرار الضريبي بسعر ${P.accounting} ر.ع. في الشهر. مبني في عُمان.`,
+    keywords: 'برنامج محاسبة عمان, برنامج محاسبة وفواتير ضريبية, برنامج فواتير ضريبة القيمة المضافة عمان, برنامج محاسبة للشركات الصغيرة, فاتورة ضريبية عمان, برنامج فوترة',
+    crumb: 'برنامج محاسبة في عُمان',
+    eyebrow: 'للشركات الصغيرة في سلطنة عُمان',
+    h1: 'برنامج محاسبة وفواتير ضريبية في عُمان',
+    lede: `أصدر الفواتير الضريبية بالريال العُماني مجاناً، حتى 3 مستخدمين. وأضف المحاسبة بسعر ${P.accounting} ر.ع. في الشهر عندما تريد دفاترك وإقرارك الضريبي في مكان واحد. يعمل البرنامج بالعربية والإنجليزية. تفتح مساحة عملك عبر الإنترنت، والخطة المجانية لا تحتاج إلى بطاقة.`,
+    primaryCta: 'ابدأ مجاناً',
+    secondaryCta: 'قارن الخطط',
+    shotsTitle: 'الفاتورة والدفاتر والأرباح',
+    shotsIntro: 'هذه الشاشات من عرضنا التجريبي المباشر، بأرقام تجريبية. افتح العرض وجرّبها بنفسك.',
+    shots: [
+      ['invoice', 'فاتورة ضريبية بالريال العُماني', 'المبلغ قبل الضريبة، وضريبة 5%، والإجمالي، بثلاث خانات عشرية.', 'فاتورة ضريبية بالريال العُماني مع ضريبة 5% في Paper & Pen'],
+      ['ledger', 'دفاتر تُكتب تلقائياً', 'كل فاتورة ودفعة وفاتورة مورد تسجّل قيدها، مع ضريبة المدخلات والمخرجات.', 'ميزان المراجعة مع ضريبة المدخلات وضريبة المخرجات في Paper & Pen'],
+      ['profit', 'الربح والضريبة المستحقة', 'المبيعات والتكاليف وصافي الربح، وتحتها الضريبة المستحقة عليك.', 'الأرباح والخسائر مع الضريبة المستحقة في Paper & Pen'],
+    ],
+    demoLink: 'افتح العرض التجريبي المباشر',
+    priceTitle: 'كم يكلف برنامج المحاسبة في عُمان؟',
+    priceCols: ['ما تحصل عليه', 'المستخدمون', 'السعر في الشهر'],
+    priceRows: [
+      ['عروض الأسعار والفواتير الضريبية والمدفوعات', 'حتى 3', 'مجاناً'],
+      ['وحدة المحاسبة: المصروفات وفواتير الموردين ودفتر الأستاذ والإقرار الضريبي والأرباح والخسائر والميزانية', 'المستخدمون أنفسهم', `+ ${P.accounting} ر.ع.`],
+      ['وحدة البنك: كشف الحساب ومطابقته، إضافة إلى المحاسبة', 'المستخدمون أنفسهم', `+ ${P.banking} ر.ع.`],
+      ['خطة Growth: المخزون والموارد البشرية والرواتب وعملات أكثر', 'حتى 20', `${P.growth} ر.ع.`],
+      ['خطة Enterprise: كل ما سبق، مع المحاسبة والبنك والتصنيع', 'بلا حد', `${P.enterprise} ر.ع.`],
+    ],
+    priceNote: `لا نضيف ضريبة إلى هذه الأسعار، فالمبلغ في الجدول هو المبلغ الذي تدفعه. لسنة كاملة، سعر خطة Growth ${P.growthYear} ر.ع. وسعر خطة Enterprise ${P.enterpriseYear} ر.ع. تبدأ كل وحدة أو خطة مدفوعة بتجربة مجانية مدتها 30 يوماً. تحتاج التجربة إلى بطاقة، ويخصم التحقق من البطاقة 0.100 ر.ع.`,
+    priceDate: 'الأسعار بتاريخ 25 ديسمبر 2026.',
+    chooseTitle: 'أي خيار يناسبك؟',
+    choose: [
+      ['ترسل عروض الأسعار والفواتير فقط', 'خذ الخطة المجانية. ليس لها تاريخ انتهاء.'],
+      ['تريد أن تعرف ربحك وضريبتك', 'أضف وحدة المحاسبة إلى الخطة المجانية.'],
+      ['تريد مطابقة كشف حسابك البنكي أيضاً', 'أضف وحدة البنك إلى المحاسبة.'],
+      ['لديك أكثر من 3 مستخدمين أو مخزون أو موظفون', 'قارن خطة Growth وخطة Enterprise في صفحة الأسعار.'],
+    ],
+    vatTitle: 'قواعد ضريبة القيمة المضافة في عُمان، وما يفعله البرنامج',
+    vatCols: ['القاعدة', 'في Paper & Pen'],
+    vatRows: [
+      ['نسبة الضريبة 5% من القيمة الخاضعة للضريبة.', 'تضبط نسبة 5% مرة واحدة، ثم تعرض كل فاتورة الضريبة والإجمالي بالريال العُماني بثلاث خانات عشرية.'],
+      ['التسجيل إلزامي إذا بلغت توريداتك السنوية 38,500 ر.ع.، واختياري ابتداءً من 19,250 ر.ع.', 'قبل التسجيل يكون اسم المستند «فاتورة» ومن دون ضريبة. وبعد حفظ رقمك الضريبي يصبح اسمه «فاتورة ضريبية» ويظهر الرقم عليه.'],
+      ['تصدر الفاتورة بالعربية، ويجوز إصدارها بالإنجليزية إذا أمكنك تقديم ترجمة عربية عند الطلب.', 'عنوان المستند مكتوب باللغتين. وتعمل الشاشات بالعربية من اليمين إلى اليسار، وبالإنجليزية.'],
+      ['تبدأ الفوترة الإلكترونية (فوترة) في 1 أبريل 2027 لمن تتجاوز توريداته السنوية 5 ملايين ر.ع.، وفي 1 أكتوبر 2027 لبقية المسجلين.', 'ينشئ البرنامج الفاتورة الإلكترونية بالصيغة الرسمية PINT OM ويتحقق منها وفق القواعد العُمانية. ويرسلها مزود خدمة معتمد تختاره أنت. وPaper & Pen ليس مزود خدمة معتمداً.'],
+    ],
+    vatSource: 'النصوص الرسمية لهذه القواعد:',
+    vatLinks: [['/vat/oman', 'ضريبة القيمة المضافة في عُمان، مع المصادر'], ['/e-invoicing/oman', 'مواعيد فوترة وقواعدها، مع المصادر']],
+    stepsTitle: 'كيف تبدأ؟',
+    steps: [
+      ['افتح مساحة عملك', 'اختر اسمها وأكّد بريدك الإلكتروني.'],
+      ['أدخل بيانات شركتك', 'أضف الشعار والعنوان والرقم الضريبي. يتحقق البرنامج من أن الرقم يبدأ بـ OM وبعده 10 أرقام.'],
+      ['أرسل أول فاتورة', 'اختر العميل وأضف البنود ونزّل ملف PDF.'],
+      ['أضف المحاسبة', 'فعّل الوحدة عندما تريد الدفاتر والإقرار الضريبي.'],
+    ],
+    compareTitle: 'قارن قبل أن تختار',
+    compareBody: 'إذا كان محاسبك يعمل على برنامج آخر، فاسأله أولاً، فقد يكون ذلك البرنامج أنسب لك. تضع هذه الصفحات Paper & Pen بجانب أربعة برامج أخرى.',
+    compare: [['/compare/paperandpen-vs-zoho', 'Zoho Books'], ['/compare/paperandpen-vs-wafeq', 'وافق (Wafeq)'], ['/compare/paperandpen-vs-quickbooks', 'QuickBooks'], ['/compare/paperandpen-vs-odoo', 'Odoo']],
+    faqTitle: 'أسئلة أصحاب الأعمال',
+    faqEyebrow: 'قبل أن تبدأ',
+    faqs: [
+      ['هل يجهّز الإقرار الضريبي؟', 'نعم، مع وحدة المحاسبة. يجمع البرنامج الضريبة على مبيعاتك والضريبة على مشترياتك في الفترة. وتراجع أنت أو محاسبك الأرقام وتقدّم الإقرار في بوابة جهاز الضرائب.'],
+      ['هل هو جاهز لنظام فوترة؟', 'ينشئ البرنامج الفاتورة الإلكترونية بصيغة PINT OM ويتحقق منها وفق القواعد العُمانية الرسمية. وتحتاج أيضاً إلى مزود خدمة معتمد يرسل الفاتورة إلى المشتري وإلى جهاز الضرائب.'],
+      ['هل يمكنني نقل بياناتي من برنامج آخر؟', 'نعم. تستورد وحدة المحاسبة الملفات من QuickBooks Online وXero وZoho Books وTally.'],
+      ['هل أحتاج إلى معرفة بالمحاسبة؟', 'لا. تأتي القيود من فواتيرك ومدفوعاتك وفواتير مورديك. واطلب من محاسب أن يراجع الدفاتر قبل تقديم الإقرار.'],
+      ['ماذا يحدث إذا توقفت عن دفع اشتراك وحدة؟', 'تبقى مساحة عملك مفتوحة على الخطة المجانية، وتبقى سجلاتك كما تركتها. ولا يوجد عقد ملزم.'],
+    ],
+    relatedTitle: 'تابع من هنا',
+    related: [
+      ['/free-invoicing-software', 'برنامج فواتير مجاني', 'ما تقدمه الخطة المجانية بالتفصيل.'],
+      ['/features/accounting', 'وحدة المحاسبة', 'دفتر الأستاذ والتقارير وإعدادات الضريبة لأي دولة.'],
+      ['/tools/oman-vat-calculator', 'حاسبة ضريبة القيمة المضافة في عُمان', 'أضف ضريبة 5% أو أزلها من دون حساب.'],
+      ['/tools/free-invoice-generator', 'أداة إنشاء الفواتير المجانية', 'أنشئ فاتورة الآن ونزّلها.'],
+      ['/erp-software-oman', 'برنامج ERP لعُمان', 'المخزون والموارد البشرية والتصنيع في مساحة العمل نفسها.'],
+      ['/contact', 'تواصل معنا', 'اسأل عن نشاطك قبل أن تبدأ.'],
+    ],
+    features: 'فواتير ضريبية بالريال العُماني؛ عروض أسعار؛ مدفوعات؛ مصروفات؛ فواتير الموردين؛ دفتر الأستاذ؛ الإقرار الضريبي؛ الأرباح والخسائر؛ الميزانية؛ المطابقة البنكية؛ العربية والإنجليزية',
+    offers: ['عروض الأسعار والفواتير الضريبية والمدفوعات حتى 3 مستخدمين', 'وحدة المحاسبة', 'خطة Enterprise مع المحاسبة والبنك'],
+  },
+};
+
+const c = COPY[isAr ? 'ar' : 'en'];
+const faqs = c.faqs.map(([q, a]) => ({ q, a }));
+const pagePath = '/accounting-software-oman';
+const pageUrl = `https://paperandpen.om${lp(pagePath)}`;
+const home = isAr ? 'الرئيسية' : 'Home';
+const shot = (key: string) => `/screens/accounting-${key}-${isAr ? 'ar' : 'en'}.webp`;
+const monthly = (name: string, price: string) => ({
+  '@type': 'Offer',
+  name,
+  price,
+  priceCurrency: 'OMR',
+  priceSpecification: { '@type': 'UnitPriceSpecification', price, priceCurrency: 'OMR', referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitCode: 'MON' } },
+});
+const appNode = softwareApplication({
+  '@id': `${pageUrl}#software`,
+  description: c.description,
+  url: pageUrl,
+  inLanguage: HREFLANG[locale],
+  featureList: c.features,
+  screenshot: c.shots.map(([key]) => `https://paperandpen.om${shot(key)}`),
+  offers: [{ '@type': 'Offer', name: c.offers[0], price: '0', priceCurrency: 'OMR' }, monthly(c.offers[1], P.accounting), monthly(c.offers[2], P.enterprise)],
+  mainEntityOfPage: pageUrl,
+});
+const jsonld = [graph(appNode, faqPage(faqs), breadcrumbList([{ name: home, url: '/' }, { name: c.crumb, url: pagePath }], locale))];
+---
+
+<BaseLayout {locale} path={pagePath} title={c.title} description={c.description} keywords={c.keywords} alternateLocales={['en', 'ar']} {jsonld}>
+  <Breadcrumbs {locale} crumbs={[{ name: home, href: '/' }, { name: c.crumb }]} />
+  <PageHero
+    {locale}
+    eyebrow={c.eyebrow}
+    title={c.h1}
+    subtitle={c.lede}
+    primaryCta={{ href: '/signup', label: c.primaryCta }}
+    secondaryCta={{ href: '/pricing', label: c.secondaryCta }}
+  />
+
+  <section class="band band-tint band-tight">
+    <div class="container-wide">
+      <div class="max-w-3xl">
+        <h2 class="font-display text-display-sm text-ink-500">{c.shotsTitle}</h2>
+        <p class="mt-5 text-lg leading-relaxed text-ink-500">{c.shotsIntro}</p>
+      </div>
+      <div class="mt-10 grid gap-8 md:grid-cols-3">
+        {c.shots.map(([key, title, body, alt]) => (
+          <figure>
+            <img src={shot(key)} alt={alt} width="1200" height="900" loading="lazy" decoding="async" class="block h-auto w-full rounded-2xl border border-ink-200" />
+            <figcaption class="mt-4">
+              <span class="block font-display text-xl text-ink-500">{title}</span>
+              <span class="mt-2 block text-base leading-relaxed text-ink-500">{body}</span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+      <a href={demoUrl} target="_blank" rel="noopener" class="mt-8 inline-flex font-bold text-ink-500 underline decoration-2 underline-offset-4 hover:text-electric-600">{c.demoLink}</a>
+    </div>
+  </section>
+
+  <section class="band band-surface" id="price">
+    <div class="container-wide">
+      <h2 class="max-w-3xl font-display text-display-sm text-ink-500">{c.priceTitle}</h2>
+      <p data-search-answer class="mt-5 max-w-3xl text-lg leading-relaxed text-ink-500">{c.description}</p>
+      <table class="mt-10 w-full border-collapse text-start text-ink-500">
+        <thead>
+          <tr class="border-b-2 border-ink-500">
+            {c.priceCols.map((col, i) => <th scope="col" class:list={['py-3 text-start align-bottom text-sm font-bold', i < 2 && 'pe-4']}>{col}</th>)}
+          </tr>
+        </thead>
+        <tbody>
+          {c.priceRows.map(([what, users, price]) => (
+            <tr class="border-b border-ink-200">
+              <th scope="row" class="py-4 pe-4 text-start align-top text-base font-normal leading-relaxed">{what}</th>
+              <td class="py-4 pe-4 align-top text-base leading-relaxed">{users}</td>
+              <td class="py-4 align-top text-base font-bold leading-relaxed sm:whitespace-nowrap">{price}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p class="mt-6 max-w-3xl text-base leading-relaxed text-ink-500">{c.priceNote}</p>
+      <p class="mt-3 text-base text-ink-500"><time datetime={PRICE_DATE}>{c.priceDate}</time></p>
+      <h3 class="mt-14 font-display text-2xl text-ink-500">{c.chooseTitle}</h3>
+      <dl class="mt-6 grid gap-x-10 gap-y-6 sm:grid-cols-2">
+        {c.choose.map(([need, answer]) => (
+          <div class="border-t border-ink-200 pt-4">
+            <dt class="text-base font-bold text-ink-500">{need}</dt>
+            <dd class="mt-2 text-base leading-relaxed text-ink-500">{answer}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </section>
+
+  <section class="band band-peri">
+    <div class="container-wide">
+      <h2 class="max-w-3xl font-display text-display-sm text-ink-500">{c.vatTitle}</h2>
+      <div class="mt-10 hidden gap-10 border-b-2 border-ink-500 pb-3 text-sm font-bold text-ink-500 md:grid md:grid-cols-2" aria-hidden="true">
+        {c.vatCols.map((col) => <span>{col}</span>)}
+      </div>
+      <dl class="mt-8 md:mt-0">
+        {c.vatRows.map(([rule, does]) => (
+          <div class="grid gap-3 border-b border-ink-300 py-6 md:grid-cols-2 md:gap-10">
+            <dt class="text-base font-bold leading-relaxed text-ink-500">{rule}</dt>
+            <dd class="text-base leading-relaxed text-ink-500">{does}</dd>
+          </div>
+        ))}
+      </dl>
+      <p class="mt-8 text-base leading-relaxed text-ink-500">
+        {c.vatSource}{' '}
+        {c.vatLinks.map(([href, label], i) => <>{i > 0 && (isAr ? '، ' : ', ')}<a href={lp(href)} class="font-bold underline decoration-2 underline-offset-4 hover:text-electric-600">{label}</a></>)}
+      </p>
+    </div>
+  </section>
+
+  <section class="band band-sky">
+    <div class="container-narrow">
+      <h2 class="font-display text-display-sm text-ink-500">{c.stepsTitle}</h2>
+      <ol class="mt-10 space-y-6">
+        {c.steps.map(([title, body], index) => (
+          <li class="flex gap-4 border-t border-ink-300 pt-6">
+            <span class="shrink-0 font-display text-3xl text-ink-500" aria-hidden="true">{index + 1}</span>
+            <div class="min-w-0">
+              <h3 class="font-display text-xl text-ink-500">{title}</h3>
+              <p class="mt-2 text-base leading-relaxed text-ink-500">{body}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+      <h2 class="mt-16 font-display text-display-sm text-ink-500">{c.compareTitle}</h2>
+      <p class="lede mt-6 text-ink-500">{c.compareBody}</p>
+      <ul class="mt-6 flex flex-wrap gap-x-8 gap-y-3">
+        {c.compare.map(([href, label]) => <li><a href={lp(href)} class="font-bold text-ink-500 underline decoration-2 underline-offset-4 hover:text-electric-600">{label}</a></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <FaqAccordion title={c.faqTitle} eyebrow={c.faqEyebrow} faqs={faqs} bg="white" />
+  <RelatedLinks {locale} title={c.relatedTitle} links={c.related.map(([href, title, desc]) => ({ href, title, desc }))} />
+  <CtaBand {locale} />
+</BaseLayout>

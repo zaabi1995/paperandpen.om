@@ -16,6 +16,9 @@ const cols = [
       { href: '/free-invoicing-software', label: t('footer.freeInvoicing') },
       { href: '/features/invoicing', label: t('mega.invoicing') },
       { href: '/features/accounting', label: t('mega.accounting') },
+      /* Written in English and Arabic only (PAGE_LOCALE_LIMITS). */
+      ...(locale === 'en' ? [{ href: '/accounting-software-oman', label: 'Accounting software in Oman' }] : []),
+      ...(locale === 'ar' ? [{ href: '/accounting-software-oman', label: 'برنامج محاسبة في عُمان' }] : []),
       { href: '/features/inventory', label: t('mega.inventory') },
       { href: '/features/hr-payroll', label: t('mega.hr') },
       { href: demoUrl, label: t('demo.nav') },

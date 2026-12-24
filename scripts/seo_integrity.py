@@ -44,6 +44,10 @@ INTENT_PAGE_PAIRS = {
         "/erp-software-oman/",
         "/ar/erp-software-oman/",
     ),
+    "accounting": (
+        "/accounting-software-oman/",
+        "/ar/accounting-software-oman/",
+    ),
 }
 
 failures: list[str] = []
@@ -249,7 +253,7 @@ def check_intent_page(kind: str, path: str, document: str, documents: list[dict]
             fail(f"{path}: quote-based stationery page must not publish Product schema")
         if len([node for node in walk_json(documents) if json_type(node, "HowTo")]) != 1:
             fail(f"{path}: stationery quote flow must have one HowTo")
-    elif kind == "erp":
+    elif kind in ("erp", "accounting"):
         applications = [
             node for node in walk_json(documents) if json_type(node, "SoftwareApplication")
         ]

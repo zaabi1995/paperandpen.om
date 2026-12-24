@@ -57,6 +57,7 @@ const INTENT_RESOLVER = {
     erpTitle: 'Cloud ERP for Oman and the GCC',
     erpBody: 'Invoicing, inventory, accounting, HR, manufacturing and reporting in one browser-based workspace.',
     erpLink: 'Explore Paper & Pen ERP',
+    accountingLink: 'Accounting and VAT invoicing software in Oman',
     stationeryTitle: 'Stationery supplies in Oman',
     stationeryBody: 'Writing tools, notepads, folders, organisers and branded stationery supplied to businesses by quote.',
     stationeryLink: 'Request corporate stationery',
@@ -68,6 +69,7 @@ const INTENT_RESOLVER = {
     erpTitle: 'نظام ERP سحابي لعُمان والخليج',
     erpBody: 'الفوترة والمخزون والمحاسبة والموارد البشرية والتصنيع والتقارير في مساحة عمل واحدة عبر المتصفح.',
     erpLink: 'استكشف نظام Paper & Pen ERP',
+    accountingLink: 'برنامج محاسبة وفواتير ضريبية في عُمان',
     stationeryTitle: 'قرطاسية ولوازم مكتبية في عُمان',
     stationeryBody: 'أدوات كتابة ودفاتر وملفات ومنظمات وقرطاسية تحمل هوية الشركات، حسب عرض سعر.',
     stationeryLink: 'اطلب قرطاسية الشركات',
@@ -744,6 +746,7 @@ const keywords = 'free ERP, cloud ERP, free invoicing software, online invoicing
             <h3 class="font-display text-2xl text-ink-500">{intentResolver.erpTitle}</h3>
             <p class="mt-3 max-w-[62ch] text-base leading-relaxed text-ink-500">{intentResolver.erpBody}</p>
             <a href={lp('/erp-software-oman')} class="mt-5 inline-flex font-bold text-ink-500 underline decoration-2 underline-offset-4 hover:text-electric-500">{intentResolver.erpLink}</a>
+            <a href={lp('/accounting-software-oman')} class="mt-3 block w-fit font-bold text-ink-500 underline decoration-2 underline-offset-4 hover:text-electric-500">{intentResolver.accountingLink}</a>
           </article>
           <article class="border-t border-ink-200 pt-6">
             <h3 class="font-display text-2xl text-ink-500">{intentResolver.stationeryTitle}</h3>
