@@ -36,12 +36,13 @@ const docLabels = tRaw(locale, 'tool.labels') as Record<string, string>;
 
 const builderStrings = {
   docLabel: docLabels?.[data.toolType] ?? t('tool.labels.invoice'),
-  from: t('tool.from'), billTo: t('tool.billTo'), docNo: t('tool.docNo'), date: t('tool.date'),
+  from: t('tool.from'), billTo: t(data.toolType === 'receipt' ? 'tool.receivedFrom' : 'tool.billTo'), docNo: t('tool.docNo'), date: t('tool.date'),
   item: t('tool.item'), qty: t('tool.qty'), rate: t('tool.rate'), amount: t('tool.amount'),
   addLine: t('tool.addLine'), subtotal: t('tool.subtotal'), vat: t('tool.vat'), total: t('tool.total'),
   notes: t('tool.notes'), currency: t('tool.currency'), applyVat: t('tool.applyVat'), print: t('tool.print'), yourCompany: t('tool.yourCompany'),
   clientName: t('tool.clientName'), signupCta: t('tool.signupCta'), signupHref: lp('/signup'),
   showVat: data.toolType !== 'delivery-note' && data.toolType !== 'purchase-order' ? true : false,
+  ...(data.toolType === 'receipt' && { payMethod: t('tool.payMethod'), payMethods: tRaw(locale, 'tool.payMethods') }),
 };
 const calcStrings = {
   amount: t('tool.vatCalc.amount'), mode: t('tool.vatCalc.mode'), addVat: t('tool.vatCalc.addVat'),

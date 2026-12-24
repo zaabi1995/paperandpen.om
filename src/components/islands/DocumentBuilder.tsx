@@ -25,6 +25,8 @@ interface Strings {
   signupCta: string;
   signupHref: string;
   showVat: boolean;
+  payMethod?: string; // receipt only
+  payMethods?: string[];
 }
 
 interface Line { desc: string; qty: number; rate: number }
@@ -49,6 +51,7 @@ export default function DocumentBuilder({ strings, docType }: { strings: Strings
   const [docNo, setDocNo] = useState('001');
   const [date, setDate] = useState('');
   const [notes, setNotes] = useState('');
+  const [paidBy, setPaidBy] = useState('');
   const [currency, setCurrency] = useState('OMR');
   const [vatEnabled, setVatEnabled] = useState(strings.showVat);
   const [vatRate, setVatRate] = useState(5);
@@ -93,6 +96,15 @@ export default function DocumentBuilder({ strings, docType }: { strings: Strings
             <span className="lbl">{strings.date}</span>
             <input type="date" className="fld" value={date} onChange={(e) => setDate(e.target.value)} />
           </label>
+          {strings.payMethods && (
+            <label className="block col-span-2">
+              <span className="lbl">{strings.payMethod}</span>
+              <select className="fld" value={paidBy} onChange={(e) => setPaidBy(e.target.value)}>
+                <option value="">–</option>
+                {strings.payMethods.map((m) => <option key={m} value={m}>{m}</option>)}
+              </select>
+            </label>
+          )}
         </div>
 
         <div className="rounded-xl border border-cream-200 overflow-hidden">
@@ -157,6 +169,7 @@ export default function DocumentBuilder({ strings, docType }: { strings: Strings
         <div className="mb-6">
           <div className="text-xs font-semibold uppercase tracking-wide text-ink-400 mb-1">{strings.billTo}</div>
           <div className="font-medium text-ink-500">{client || strings.clientName}</div>
+          {paidBy && <div className="text-sm text-ink-500 mt-2">{strings.payMethod}: <span className="font-medium">{paidBy}</span></div>}
         </div>
 
         <table className="w-full text-sm mb-6">
@@ -189,7 +202,6 @@ export default function DocumentBuilder({ strings, docType }: { strings: Strings
         </div>
 
         {notes && <div className="mt-8 pt-4 border-t border-cream-100 text-xs text-ink-400"><span className="font-semibold">{strings.notes}: </span>{notes}</div>}
-        <div className="mt-8 text-center text-[10px] text-ink-400">Generated free with Paper &amp; Pen · paperandpen.om</div>
       </div>
     </div>
   );
