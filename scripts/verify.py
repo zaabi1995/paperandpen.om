@@ -106,7 +106,7 @@ if lang_mismatch: fails.append(f'{len(lang_mismatch)} html lang mismatches: {lan
 # The language menu is a script. A search robot that runs none finds the English and the Arabic twin through a plain link only.
 no_twin = []
 for f, h in DOC.items():
-    if 'og:type' not in h or '<footer' not in h: continue
+    if 'class="footer-link"' not in h: continue  # sign-in and sign-up show no footer
     for lang, href in re.findall(r'<link rel="alternate" hreflang="(en|ar)" href="https://paperandpen\.om([^"]*)"', h):
         if href != REL[f] and f'<a class="footer-link" href="{href}"' not in h: no_twin.append((REL[f], lang))
 if no_twin: fails.append(f'{len(no_twin)} pages without a plain link to their English or Arabic version: {no_twin[:5]}')
