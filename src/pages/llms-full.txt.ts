@@ -143,7 +143,7 @@ ${faqs('en')}
 ## Company and contact
 
 - Company: Paper and Pen Company LLC, Muscat, Oman.
-- WhatsApp and phone: +968 9116 1761 (https://api.whatsapp.com/send?phone=96891161761)
+- WhatsApp and phone: +968 9111 7795 (https://api.whatsapp.com/send?phone=96891117795)
 - Email: info@paperandpen.om
 - Hours: ${en('pages.contact.hours')}
 - Sign up: ${abs('/signup')}  Contact: ${abs('/contact')}  About: ${abs('/about')}
@@ -204,7 +204,7 @@ ${faqs('ar')}
 
 ## التواصل
 
-- واتساب وهاتف: +968 9116 1761
+- واتساب وهاتف: +968 9111 7795
 - البريد الإلكتروني: info@paperandpen.om
 - ساعات العمل: ${ar('pages.contact.hours')}
 - التسجيل: ${abs('/signup', 'ar')}
