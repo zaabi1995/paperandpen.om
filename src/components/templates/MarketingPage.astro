@@ -195,5 +195,5 @@ if (faqs.length) jsonld.push(graph(faqPage(faqs)));
 
   <RelatedLinks {locale} title={t('related.title')} links={related} band="tint" />
 
-  <CtaBand {locale} title={data.ctaTitle} sub={data.ctaSub} signupQuery={signupQ} />
+  <CtaBand {locale} title={data.ctaTitle} sub={data.ctaSub} signupQuery={signupQ} freeNote={!paid} />
 </BaseLayout>

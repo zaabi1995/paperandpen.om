@@ -21,8 +21,10 @@ interface Props {
   sub?: string;
   /* Query appended to the /signup button (industry pages, FU-4127). */
   signupQuery?: string;
+  /* The "free forever" line. Off on the page of a paid module. */
+  freeNote?: boolean;
 }
-const { locale, title, sub, signupQuery = '' } = Astro.props;
+const { locale, title, sub, signupQuery = '', freeNote = true } = Astro.props;
 const t = useTranslations(locale);
 const lp = (p: string) => localizePath(p, locale);
 ---
@@ -60,7 +62,7 @@ const lp = (p: string) => localizePath(p, locale);
       <a href={lp('/pricing')} class="font-semibold">{t('nav.pricing')}</a>
     </div>
 
-    <p class="mt-6 text-sm text-white">{t('hero.trialNote')}</p>
+    {freeNote && <p class="mt-6 text-sm text-white">{t('hero.trialNote')}</p>}
   </div>
 </section>
 

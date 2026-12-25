@@ -34,7 +34,7 @@ const { locale } = Astro.props;
 const t = useTranslations(locale);
 const lp = (p: string) => localizePath(p, locale);
 
-const CURRENCY = 'OMR';
+const CURRENCY = locale === 'ar' ? 'ر.ع.' : 'OMR';
 
 const planKeys = ['free', 'growth', 'enterprise'] as const;
 type PlanKey = (typeof planKeys)[number];
