@@ -9,7 +9,7 @@
   "heroEyebrow": "Add-on module",
   "heroTitle": "Decisions backed by <em class=\"text-copper-400 not-italic\">live numbers</em>",
   "heroSubtitle": "Every sale, payment and movement rolls up into clear dashboards and reports, in real time. See what's selling, who owes you and where your profit is, then export it anywhere.",
-  "heroBullets": ["Real-time dashboards", "Drill to the source document", "Export to Excel or PDF"],
+  "heroBullets": ["{{price:reports}}", "Drill to the source document", "Export to Excel or PDF"],
   "features": [
     { "icon": "reports", "title": "Sales analytics", "desc": "See top products, best clients and trends over any period." },
     { "icon": "chart", "title": "Financial reports", "desc": "Profit and loss, balance sheet, cash flow and aged receivables." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Share and dig deeper", "title": "Reports your accountant and board will trust", "body": "Drill from any report straight to the source document, then export to Excel or PDF for your accountant, bank or board. Report in any currency, and switch the interface to Arabic, English, Hindi, Bengali or Urdu so everyone reads the same numbers in their own language.", "items": ["Drill-down to every transaction", "Export to Excel and PDF", "Multi-currency and multi-language"] }
   ],
   "faqs": [
-    { "q": "Are reports free?", "a": "Reports is an optional paid add-on. The free-forever core includes invoicing dashboards, and the full reporting suite is available when you need deeper analytics." },
+    { "q": "Are reports free?", "a": "Reports is an optional paid add-on. The free-forever core includes invoicing dashboards, and the full reporting suite is available when you need deeper analytics. {{price:reports}}." },
     { "q": "Are the reports real time?", "a": "Yes. Every transaction posts live, so dashboards and reports always reflect the current state of your business." },
     { "q": "Can I export reports?", "a": "Yes. Export to Excel or PDF to share with your accountant, bank or board." },
     { "q": "Can I trace a number to its source?", "a": "Yes. Click any figure to drill down to the exact invoice, payment or journal entry behind it." },

@@ -9,7 +9,7 @@
   "heroEyebrow": "Modulo aggiuntivo",
   "heroTitle": "Conti che <em class=\"text-copper-400 not-italic\">quadrano da soli</em>",
   "heroSubtitle": "Ogni fattura, pagamento e acquisto viene registrato in automatico in un vero libro mastro in partita doppia. Vedi in tempo reale utile, stato patrimoniale e posizione fiscale senza toccare un foglio di calcolo.",
-  "heroBullets": ["Partita doppia automatica, nessuna scrittura manuale", "Conto economico e stato patrimoniale in tempo reale", "Dichiarazioni IVA in un clic"],
+  "heroBullets": ["{{price:accounting}}", "Conto economico e stato patrimoniale in tempo reale", "Dichiarazioni IVA in un clic"],
   "features": [
     { "icon": "accounting", "title": "Contabilità automatica", "desc": "Vendite, pagamenti e spese finiscono nel libro mastro nel momento in cui avvengono." },
     { "icon": "chart", "title": "Bilanci sempre aggiornati", "desc": "Conto economico, stato patrimoniale e flusso di cassa, sempre aggiornati." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Servono conoscenze di contabilità per usarlo?", "a": "No. Le registrazioni partono in automatico da fatture, pagamenti e acquisti, così ottieni una contabilità in partita doppia corretta senza scrivere a mano le scritture." },
-    { "q": "La contabilità è gratuita?", "a": "La Contabilità è un modulo aggiuntivo a pagamento e facoltativo. Vendite e Fatturazione è gratis per sempre, e attivi la Contabilità quando vuoi bilanci completi." },
+    { "q": "La contabilità è gratuita?", "a": "La Contabilità è un modulo aggiuntivo a pagamento e facoltativo. Vendite e Fatturazione è gratis per sempre, e attivi la Contabilità quando vuoi bilanci completi. {{price:accounting}}." },
     { "q": "Può preparare le dichiarazioni IVA?", "a": "Sì. Tiene traccia dell'IVA a credito e a debito (per esempio l'IVA configurabile del GCC, o qualsiasi aliquota tu imposti) e genera una dichiarazione pronta da presentare." },
     { "q": "Gestisce più valute?", "a": "Sì. Registra e produci report in qualsiasi valuta, con utili e perdite su cambi calcolati in automatico." },
     { "q": "Posso riconciliare la banca?", "a": "Sì. Importa o abbina i movimenti bancari a fatture e pagamenti per mantenere il libro mastro riconciliato." }

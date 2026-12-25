@@ -9,7 +9,7 @@
   "heroEyebrow": "Extra module",
   "heroTitle": "Beslissingen op basis van <em class=\"text-copper-400 not-italic\">actuele cijfers</em>",
   "heroSubtitle": "Elke verkoop, betaling en mutatie komt in realtime samen in heldere dashboards en rapporten. Zie wat verkoopt, wie je geld schuldig is en waar je winst zit, en exporteer het waar je maar wilt.",
-  "heroBullets": ["Dashboards in realtime", "Doorklikken naar het brondocument", "Exporteren naar Excel of PDF"],
+  "heroBullets": ["{{price:reports}}", "Doorklikken naar het brondocument", "Exporteren naar Excel of PDF"],
   "features": [
     { "icon": "reports", "title": "Verkoopanalyse", "desc": "Zie je beste producten, beste klanten en trends over elke periode." },
     { "icon": "chart", "title": "Financiële rapporten", "desc": "Winst-en-verliesrekening, balans, kasstroom en ouderdom debiteuren." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Delen en verder graven", "title": "Rapporten die je accountant en directie vertrouwen", "body": "Klik vanuit elk rapport direct door naar het brondocument en exporteer daarna naar Excel of PDF voor je accountant, bank of directie. Rapporteer in elke valuta en zet de interface op Arabisch, Engels, Hindi, Bengaals of Urdu, zodat iedereen dezelfde cijfers in de eigen taal leest.", "items": ["Doorklikken tot elke transactie", "Exporteren naar Excel en PDF", "Meerdere valuta en meerdere talen"] }
   ],
   "faqs": [
-    { "q": "Zijn rapportages gratis?", "a": "Rapportages is een optionele betaalde add-on. De kern die voor altijd gratis is, bevat dashboards voor facturatie, en het volledige rapportagepakket is beschikbaar wanneer je diepere analyses nodig hebt." },
+    { "q": "Zijn rapportages gratis?", "a": "Rapportages is een optionele betaalde add-on. De kern die voor altijd gratis is, bevat dashboards voor facturatie, en het volledige rapportagepakket is beschikbaar wanneer je diepere analyses nodig hebt. {{price:reports}}." },
     { "q": "Zijn de rapporten realtime?", "a": "Ja. Elke transactie wordt live geboekt, dus dashboards en rapporten tonen altijd de actuele stand van je bedrijf." },
     { "q": "Kan ik rapporten exporteren?", "a": "Ja. Exporteer naar Excel of PDF om te delen met je accountant, bank of directie." },
     { "q": "Kan ik een cijfer terugvolgen naar de bron?", "a": "Ja. Klik op een cijfer om door te klikken naar de factuur, betaling of journaalpost erachter." },

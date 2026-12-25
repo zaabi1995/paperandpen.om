@@ -61,10 +61,10 @@ const META_INDEX = 1;
  * Index parity across en/ar/hi/bn/ur is guaranteed by the dictionaries, so
  * every row label below is already translated.
  *   free[0] / growth[0] / enterprise[0]  = the seat counts -> one text row
- *   free[1..3]                           = in every plan
+ *   free[1..4]                           = in every plan
  *   growth[2..]                          = added in Growth
  *   enterprise[2..]                      = added in Enterprise
- * free[4] ("No credit card needed") is a plan trait, not a feature, and is
+ * free[5] ("No credit card needed") is a plan trait, not a feature, and is
  * already said in the note under the cards.
  * ------------------------------------------------------------------------ */
 const [free, growth, enterprise] = plans;
@@ -85,7 +85,7 @@ const groups: { label: string; rows: Row[] }[] = [
         label: t('pricing.compareUsers'),
         values: plans.map((p) => p.features[0] ?? ''),
       },
-      ...pick(free.features, [1, 2, 3]).map(
+      ...pick(free.features, [1, 2, 3, 4]).map(
         (label): Row => ({ kind: 'tick', label, on: [true, true, true] })
       ),
     ],
@@ -491,6 +491,7 @@ const colEdge = (i: number) =>
   <div class="container-wide">
     <h2 class="text-center text-display-sm">{t('pricing.addons.title')}</h2>
     <p class="mx-auto mt-5 max-w-[60ch] text-center text-lg text-ink-500">{t('pricing.addons.subtitle')}</p>
+    <p class="microcopy mx-auto mt-4 text-center">{t('signup.step3.trialNote')} · {t('signup.step3.footerPaid')}</p>
     <dl class="mx-auto mt-10 max-w-4xl">
       {
         SIGNUP_MODULES.map((m) => (

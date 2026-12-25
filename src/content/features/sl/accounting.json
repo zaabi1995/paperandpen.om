@@ -9,7 +9,7 @@
   "heroEyebrow": "Dodatni modul",
   "heroTitle": "Knjige, ki se <em class=\"text-copper-400 not-italic\">uskladijo same</em>",
   "heroSubtitle": "Vsak račun, plačilo in nakup se samodejno knjiži v pravo dvostavno glavno knjigo. Dobiček, bilanco stanja in davčni položaj vidite v realnem času, brez ene same preglednice.",
-  "heroBullets": ["Samodejno dvostavno knjiženje brez ročnih temeljnic", "Izkaz poslovnega izida in bilanca stanja v realnem času", "Obračun DDV z enim klikom"],
+  "heroBullets": ["{{price:accounting}}", "Izkaz poslovnega izida in bilanca stanja v realnem času", "Obračun DDV z enim klikom"],
   "features": [
     { "icon": "accounting", "title": "Samodejno knjigovodstvo", "desc": "Prodaja, plačila in stroški se knjižijo v glavno knjigo takoj, ko nastanejo." },
     { "icon": "chart", "title": "Sprotni izkazi", "desc": "Izkaz poslovnega izida, bilanca stanja in denarni tok, vedno ažurni." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Ali potrebujem znanje računovodstva?", "a": "Ne. Vknjižbe nastanejo samodejno iz vaših računov, plačil in nakupov, zato dobite pravilne dvostavne knjige brez pisanja temeljnic." },
-    { "q": "Ali je računovodstvo brezplačno?", "a": "Računovodstvo je izbirni plačljivi dodatek. Prodaja in računi so brezplačni za vedno, Računovodstvo pa vklopite, ko želite celotne računovodske izkaze." },
+    { "q": "Ali je računovodstvo brezplačno?", "a": "Računovodstvo je izbirni plačljivi dodatek. Prodaja in računi so brezplačni za vedno, Računovodstvo pa vklopite, ko želite celotne računovodske izkaze. {{price:accounting}}." },
     { "q": "Ali lahko pripravi obračune DDV?", "a": "Da. Spremlja vstopni in izstopni davek (na primer nastavljiv DDV v državah Zaliva ali katero koli stopnjo, ki jo nastavite) in pripravi obračun za oddajo." },
     { "q": "Ali podpira več valut?", "a": "Da. Knjižite in poročajte v kateri koli valuti, s samodejnimi tečajnimi dobički in izgubami." },
     { "q": "Ali lahko uskladim banko?", "a": "Da. Uvozite bančne postavke ali jih povežite z računi in plačili, da bo glavna knjiga usklajena." }

@@ -9,7 +9,7 @@
   "heroEyebrow": "Moduł dodatkowy",
   "heroTitle": "Produkuj na zamówienie, <em class=\"text-copper-400 not-italic\">licz koszt co do riala</em>",
   "heroSubtitle": "Zamieniaj surowce w wyroby gotowe dzięki zestawieniom materiałów i zleceniom produkcyjnym, a Paper & Pen śledzi koszt każdego składnika, więc zawsze znasz prawdziwą marżę.",
-  "heroBullets": ["Zestawienia materiałów i zlecenia produkcyjne", "Automatyczne zużycie zapasów", "Prawdziwa kalkulacja kosztów produkcji"],
+  "heroBullets": ["{{price:manufacturing}}", "Automatyczne zużycie zapasów", "Prawdziwa kalkulacja kosztów produkcji"],
   "features": [
     { "icon": "manufacturing", "title": "Zestawienia materiałów", "desc": "Określ, z czego składa się każdy produkt, z ilościami i podzespołami." },
     { "icon": "doc", "title": "Zlecenia produkcyjne", "desc": "Planuj i śledź serie produkcyjne od surowców do gotowego towaru." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Znaj prawdziwą marżę", "title": "Kalkulacja kosztów, która mówi prawdę", "body": "Zgadywanie kosztu to zgadywanie zysku. Paper & Pen sumuje materiały i narzuty w prawdziwy koszt wyrobu gotowego, księguje go i pokazuje marżę przy każdej sprzedaży. Działa w dowolnej walucie, więc możesz kupować i sprzedawać ponad granicami.", "items": ["Koszt materiałów i narzutów", "Automatyczne księgowanie", "Marża na produkt i na zamówienie"] }
   ],
   "faqs": [
-    { "q": "Czy produkcja jest darmowa?", "a": "Produkcja to opcjonalny, płatny moduł dodatkowy. Podstawowy moduł Sprzedaż i faktury jest bezpłatny na zawsze, a Produkcję dodajesz, gdy wytwarzasz towary." },
+    { "q": "Czy produkcja jest darmowa?", "a": "Produkcja to opcjonalny, płatny moduł dodatkowy. Podstawowy moduł Sprzedaż i faktury jest bezpłatny na zawsze, a Produkcję dodajesz, gdy wytwarzasz towary. {{price:manufacturing}}." },
     { "q": "Czy mogę definiować zestawienia materiałów?", "a": "Tak. Utwórz BOM dla każdego produktu, z podzespołami, i używaj go w każdej serii produkcyjnej." },
     { "q": "Czy zapasy zużywają się automatycznie?", "a": "Tak. Gdy realizujesz zlecenie produkcyjne, surowce są zużywane, a wyroby gotowe automatycznie trafiają do magazynu." },
     { "q": "Jak liczony jest koszt produkcji?", "a": "Koszty materiałów i narzutów składają się na wartość wyrobów gotowych, która trafia do księgowości, więc marże są dokładne." },

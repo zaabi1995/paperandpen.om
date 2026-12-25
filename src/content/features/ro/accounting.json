@@ -9,7 +9,7 @@
   "heroEyebrow": "Modul suplimentar",
   "heroTitle": "Conturi care <em class=\"text-copper-400 not-italic\">se echilibrează singure</em>",
   "heroSubtitle": "Fiecare factură, plată și achiziție se înregistrează automat într-un registru corect în partidă dublă. Vezi în timp real profitul, bilanțul și situația taxelor fără să atingi o foaie de calcul.",
-  "heroBullets": ["Partidă dublă automată, fără note contabile manuale", "Profit și pierdere și bilanț în timp real", "Deconturi de TVA cu un clic"],
+  "heroBullets": ["{{price:accounting}}", "Profit și pierdere și bilanț în timp real", "Deconturi de TVA cu un clic"],
   "features": [
     { "icon": "accounting", "title": "Evidență contabilă automată", "desc": "Vânzările, plățile și cheltuielile se înregistrează în registru pe măsură ce au loc." },
     { "icon": "chart", "title": "Situații financiare live", "desc": "Profit și pierdere, bilanț și flux de numerar, mereu la zi." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Am nevoie de cunoștințe de contabilitate?", "a": "Nu. Înregistrările se fac automat din facturi, plăți și achiziții, așa că ai o contabilitate corectă în partidă dublă fără să scrii note contabile." },
-    { "q": "Contabilitatea este gratuită?", "a": "Contabilitatea este un modul suplimentar opțional, cu plată. Vânzări și Facturare sunt gratuite pentru totdeauna, iar Contabilitatea o activezi când vrei situații financiare complete." },
+    { "q": "Contabilitatea este gratuită?", "a": "Contabilitatea este un modul suplimentar opțional, cu plată. Vânzări și Facturare sunt gratuite pentru totdeauna, iar Contabilitatea o activezi când vrei situații financiare complete. {{price:accounting}}." },
     { "q": "Poate genera deconturi de TVA?", "a": "Da. Urmărește TVA-ul deductibil și colectat (de exemplu TVA configurabil pentru Golf sau orice cotă setezi) și generează un decont gata de depus." },
     { "q": "Lucrează cu mai multe monede?", "a": "Da. Înregistrezi și raportezi în orice monedă, cu diferențe de curs valutar calculate automat." },
     { "q": "Pot reconcilia contul bancar?", "a": "Da. Importă sau potrivește liniile din extras cu facturile și plățile, ca registrul să rămână reconciliat." }

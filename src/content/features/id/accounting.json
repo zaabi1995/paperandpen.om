@@ -9,7 +9,7 @@
   "heroEyebrow": "Modul tambahan",
   "heroTitle": "Pembukuan yang <em class=\"text-copper-400 not-italic\">seimbang dengan sendirinya</em>",
   "heroSubtitle": "Setiap faktur, pembayaran dan pembelian tercatat otomatis ke buku besar berpasangan yang benar. Lihat laba, neraca dan posisi pajak Anda secara real-time tanpa menyentuh spreadsheet.",
-  "heroBullets": ["Pencatatan berpasangan otomatis, tanpa jurnal manual", "Laba rugi dan neraca real-time", "SPT PPN dalam satu klik"],
+  "heroBullets": ["{{price:accounting}}", "Laba rugi dan neraca real-time", "SPT PPN dalam satu klik"],
   "features": [
     { "icon": "accounting", "title": "Pembukuan otomatis", "desc": "Penjualan, pembayaran dan biaya tercatat ke buku besar saat terjadi." },
     { "icon": "chart", "title": "Laporan keuangan langsung", "desc": "Laba rugi, neraca dan arus kas, selalu terbaru." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Apakah saya perlu paham akuntansi untuk memakainya?", "a": "Tidak. Entri tercatat otomatis dari faktur, pembayaran dan pembelian Anda, sehingga Anda mendapat pembukuan berpasangan yang benar tanpa menulis jurnal." },
-    { "q": "Apakah modul Akuntansi gratis?", "a": "Akuntansi adalah modul tambahan berbayar yang opsional. Penjualan & Faktur gratis selamanya, dan Anda mengaktifkan Akuntansi saat membutuhkan laporan keuangan lengkap." },
+    { "q": "Apakah modul Akuntansi gratis?", "a": "Akuntansi adalah modul tambahan berbayar yang opsional. Penjualan & Faktur gratis selamanya, dan Anda mengaktifkan Akuntansi saat membutuhkan laporan keuangan lengkap. {{price:accounting}}." },
     { "q": "Bisakah membuat SPT PPN?", "a": "Bisa. Sistem memantau pajak masukan dan keluaran (misalnya PPN GCC yang bisa diatur, atau tarif apa pun yang Anda tetapkan) dan membuat SPT yang siap dilaporkan." },
     { "q": "Apakah mendukung banyak mata uang?", "a": "Ya. Catat dan buat laporan dalam mata uang apa pun, dengan laba dan rugi selisih kurs otomatis." },
     { "q": "Bisakah saya merekonsiliasi rekening bank?", "a": "Bisa. Impor atau cocokkan baris mutasi bank dengan faktur dan pembayaran agar buku besar Anda tetap terekonsiliasi." }

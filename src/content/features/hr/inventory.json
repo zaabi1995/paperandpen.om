@@ -9,7 +9,7 @@
   "heroEyebrow": "Dodatni modul",
   "heroTitle": "Zalihe kojima možete <em class=\"text-copper-400 not-italic\">vjerovati</em>, uživo",
   "heroSubtitle": "Znajte točno što imate, gdje se nalazi i koliko vrijedi. Zalihe se ažuriraju u trenutku kad izdate račun ili zaprimite robu, pa su vaši brojevi uvijek aktualni.",
-  "heroBullets": ["Stanje uživo u svim skladištima", "Upozorenja o niskom stanju i ponovnoj narudžbi", "Vrednovanje se knjiži u vaše knjige"],
+  "heroBullets": ["{{price:inventory}}", "Upozorenja o niskom stanju i ponovnoj narudžbi", "Vrednovanje se knjiži u vaše knjige"],
   "features": [
     { "icon": "inventory", "title": "Zalihe uživo", "desc": "Količine se ažuriraju čim prodate, nabavite ili premjestite robu." },
     { "icon": "truck", "title": "Više skladišta", "desc": "Pratite i premještajte zalihe između lokacija i poslovnica uz potpun pregled." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Zalihe u knjigama", "title": "Od police do bilance", "body": "Zalihe nisu samo brojanje kutija, to je pravi novac u vašoj bilanci. Paper & Pen vrednuje zalihe metodom prosječnog troška ili FIFO i automatski knjiži kretanja u računovodstvo, pa su trošak prodane robe i vrijednost zaliha uvijek usklađeni. Radi u bilo kojoj valuti, na bilo kojem tržištu.", "items": ["Prosječni trošak ili FIFO", "Automatsko knjiženje u računovodstvo", "Nabava u više valuta"] }
   ],
   "faqs": [
-    { "q": "Jesu li zalihe uključene besplatno?", "a": "Zalihe su neobavezan, plaćeni dodatni modul. Osnovni modul Prodaja i fakturiranje zauvijek je besplatan, a Zalihe dodajete kad vam zatreba kontrola zaliha uživo." },
+    { "q": "Jesu li zalihe uključene besplatno?", "a": "Zalihe su neobavezan, plaćeni dodatni modul. Osnovni modul Prodaja i fakturiranje zauvijek je besplatan, a Zalihe dodajete kad vam zatreba kontrola zaliha uživo. {{price:inventory}}." },
     { "q": "Mogu li upravljati s više skladišta?", "a": "Da. Pratite zalihe po lokaciji, premještajte ih između lokacija i posvuda vidite količine uživo." },
     { "q": "Podržava li barkodove?", "a": "Da. Skenirajte dobavljačev barkod, šifru artikla ili ispisanu QR naljepnicu kako biste brže brojali i premještali zalihe, uz podršku za serije i mjerne jedinice." },
     { "q": "Kako se vrednuju zalihe?", "a": "Odaberite prosječni trošak ili FIFO. Vrednovanje se ažurira pri svakom kretanju i automatski knjiži u vaše računovodstvo." },

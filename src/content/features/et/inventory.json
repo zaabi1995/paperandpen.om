@@ -9,7 +9,7 @@
   "heroEyebrow": "Lisamoodul",
   "heroTitle": "Laoseis, mida saad <em class=\"text-copper-400 not-italic\">usaldada</em>, reaalajas",
   "heroSubtitle": "Tea täpselt, mis sul on, kus see asub ja palju see väärt on. Laoseis uueneb kohe, kui esitad arve või võtad kauba vastu, nii et su numbrid on alati ajakohased.",
-  "heroBullets": ["Laoseis kõigis ladudes reaalajas", "Madala laoseisu ja tellimise hoiatused", "Väärtus kirjendub raamatutesse"],
+  "heroBullets": ["{{price:inventory}}", "Madala laoseisu ja tellimise hoiatused", "Väärtus kirjendub raamatutesse"],
   "features": [
     { "icon": "inventory", "title": "Laoseis reaalajas", "desc": "Kogused uuenevad kohe, kui müüd, ostad või liigutad kaupa." },
     { "icon": "truck", "title": "Mitu ladu", "desc": "Jälgi ja liiguta kaupa asukohtade ja filiaalide vahel täieliku ülevaatega." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Ladu kohtub raamatutega", "title": "Riiulilt bilanssi", "body": "Laohaldus ei ole lihtsalt kastide lugemine, see on päris raha sinu bilansis. Paper & Pen hindab laoseisu keskmise hinna või FIFO meetodiga ja kirjendab liikumised automaatselt raamatupidamisse, nii et müüdud kauba kulu ja laoseisu väärtus on alati kooskõlas. Töötab mis tahes valuutas ja igal turul.", "items": ["Keskmise hinna või FIFO meetod", "Kirjendub automaatselt raamatupidamisse", "Ostud mitmes valuutas"] }
   ],
   "faqs": [
-    { "q": "Kas laohaldus on tasuta?", "a": "Laohaldus on valikuline tasuline lisamoodul. Põhimoodul müük ja arveldamine on igavesti tasuta ning laohalduse lisad siis, kui vajad laoseisu kontrolli reaalajas." },
+    { "q": "Kas laohaldus on tasuta?", "a": "Laohaldus on valikuline tasuline lisamoodul. Põhimoodul müük ja arveldamine on igavesti tasuta ning laohalduse lisad siis, kui vajad laoseisu kontrolli reaalajas. {{price:inventory}}." },
     { "q": "Kas saan hallata mitut ladu?", "a": "Jah. Jälgi laoseisu asukohtade kaupa, liiguta kaupa nende vahel ja näe koguseid kõikjal reaalajas." },
     { "q": "Kas see toetab vöötkoode?", "a": "Jah. Skaneeri tarnija vöötkoodi, SKU-d või prinditud QR-silti, et ladu kiiremini inventeerida ja liigutada, koos partiide ja mõõtühikute toega." },
     { "q": "Kuidas laoseisu hinnatakse?", "a": "Vali keskmine hind või FIFO. Väärtus uueneb iga liikumisega ja kirjendub automaatselt raamatupidamisse." },

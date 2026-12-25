@@ -9,7 +9,7 @@
   "heroEyebrow": "Zusatzmodul",
   "heroTitle": "Auf Auftrag fertigen, <em class=\"text-copper-400 not-italic\">auf den Rial genau kalkulieren</em>",
   "heroSubtitle": "Machen Sie mit Stücklisten und Arbeitsaufträgen aus Rohstoffen Fertigwaren, während Paper & Pen die Kosten jeder Komponente verfolgt. So kennen Sie immer Ihre echte Marge.",
-  "heroBullets": ["Stücklisten und Arbeitsaufträge", "Automatischer Lagerverbrauch", "Echte Produktionskalkulation"],
+  "heroBullets": ["{{price:manufacturing}}", "Automatischer Lagerverbrauch", "Echte Produktionskalkulation"],
   "features": [
     { "icon": "manufacturing", "title": "Stücklisten", "desc": "Festlegen, was in jedes Produkt gehört, mit Mengen und Baugruppen." },
     { "icon": "doc", "title": "Arbeitsaufträge", "desc": "Produktionsläufe planen und verfolgen, vom Rohstoff bis zum Fertigbestand." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Kennen Sie Ihre echte Marge", "title": "Eine Kalkulation, die die Wahrheit sagt", "body": "Wer seine Kosten schätzt, schätzt seinen Gewinn. Paper & Pen führt Material- und Gemeinkosten zu echten Herstellkosten zusammen, bucht sie in Ihre Bücher und zeigt die Marge bei jedem Verkauf. Funktioniert in jeder Währung, damit Sie grenzüberschreitend einkaufen und verkaufen können.", "items": ["Kalkulation aus Material plus Gemeinkosten", "Automatische Buchung in die Buchhaltung", "Marge je Produkt und je Auftrag"] }
   ],
   "faqs": [
-    { "q": "Ist die Fertigung kostenlos?", "a": "Die Fertigung ist ein optionales, kostenpflichtiges Zusatzmodul. Das Kernmodul Vertrieb & Rechnungen ist für immer kostenlos, und Sie fügen die Fertigung hinzu, wenn Sie Waren herstellen." },
+    { "q": "Ist die Fertigung kostenlos?", "a": "Die Fertigung ist ein optionales, kostenpflichtiges Zusatzmodul. Das Kernmodul Vertrieb & Rechnungen ist für immer kostenlos, und Sie fügen die Fertigung hinzu, wenn Sie Waren herstellen. {{price:manufacturing}}." },
     { "q": "Kann ich Stücklisten anlegen?", "a": "Ja. Erstellen Sie für jedes Produkt eine Stückliste (BOM), einschließlich Baugruppen, und verwenden Sie sie bei jedem Produktionslauf wieder." },
     { "q": "Wird der Bestand automatisch verbraucht?", "a": "Ja. Wenn Sie einen Arbeitsauftrag abwickeln, werden Rohstoffe verbraucht und Fertigwaren automatisch ins Lager gebucht." },
     { "q": "Wie werden die Produktionskosten berechnet?", "a": "Material- und Gemeinkosten fließen in den Wert der Fertigwaren ein, der in die Buchhaltung gebucht wird. So stimmen Ihre Margen." },

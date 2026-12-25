@@ -9,7 +9,7 @@
   "heroEyebrow": "Modul suplimentar",
   "heroTitle": "Stocuri în care <em class=\"text-copper-400 not-italic\">poți avea încredere</em>, în timp real",
   "heroSubtitle": "Știi exact ce ai, unde se află și cât valorează. Stocurile se actualizează în clipa în care facturezi sau primești marfă, așa că cifrele tale sunt mereu la zi.",
-  "heroBullets": ["Stocuri live în toate depozitele", "Alerte de stoc redus și reaprovizionare", "Evaluarea se înregistrează în contabilitate"],
+  "heroBullets": ["{{price:inventory}}", "Alerte de stoc redus și reaprovizionare", "Evaluarea se înregistrează în contabilitate"],
   "features": [
     { "icon": "inventory", "title": "Stoc în timp real", "desc": "Cantitățile se actualizează în momentul în care vinzi, cumperi sau transferi marfă." },
     { "icon": "truck", "title": "Mai multe depozite", "desc": "Urmărește și transferă stocuri între locații și filiale, cu vizibilitate completă." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Stocurile întâlnesc contabilitatea", "title": "De la raft la bilanț", "body": "Stocurile nu înseamnă doar numărat cutii, ci bani reali în bilanț. Paper & Pen evaluează stocul la cost mediu sau FIFO și înregistrează automat mișcările în contabilitate, așa că costul mărfurilor vândute și valoarea stocului sunt mereu reconciliate. Funcționează în orice monedă, pe orice piață.", "items": ["Cost mediu sau FIFO", "Înregistrare automată în contabilitate", "Achiziții în mai multe monede"] }
   ],
   "faqs": [
-    { "q": "Stocurile sunt incluse gratuit?", "a": "Stocurile sunt un modul suplimentar opțional, cu plată. Modulul de bază Vânzări și Facturare este gratuit pentru totdeauna, iar Stocurile le adaugi când ai nevoie de control al stocului în timp real." },
+    { "q": "Stocurile sunt incluse gratuit?", "a": "Stocurile sunt un modul suplimentar opțional, cu plată. Modulul de bază Vânzări și Facturare este gratuit pentru totdeauna, iar Stocurile le adaugi când ai nevoie de control al stocului în timp real. {{price:inventory}}." },
     { "q": "Pot gestiona mai multe depozite?", "a": "Da. Urmărești stocul pe fiecare locație, faci transferuri între ele și vezi cantitățile live peste tot." },
     { "q": "Suportă coduri de bare?", "a": "Da. Scanează un cod de bare al furnizorului, un SKU sau o etichetă QR tipărită ca să inventariezi și să muți stocul mai repede, cu suport pentru loturi și unități de măsură." },
     { "q": "Cum se evaluează stocul?", "a": "Alegi costul mediu sau FIFO. Evaluarea se actualizează la fiecare mișcare și se înregistrează automat în contabilitate." },

@@ -9,7 +9,7 @@
   "heroEyebrow": "Modulo aggiuntivo",
   "heroTitle": "Scorte <em class=\"text-copper-400 not-italic\">affidabili</em>, in tempo reale",
   "heroSubtitle": "Sai esattamente cosa hai, dove si trova e quanto vale. Il magazzino si aggiorna nell'istante in cui fatturi o ricevi la merce, così i tuoi numeri sono sempre aggiornati.",
-  "heroBullets": ["Scorte live in tutti i magazzini", "Avvisi di sottoscorta e riordino", "Valorizzazione registrata in contabilità"],
+  "heroBullets": ["{{price:inventory}}", "Avvisi di sottoscorta e riordino", "Valorizzazione registrata in contabilità"],
   "features": [
     { "icon": "inventory", "title": "Scorte in tempo reale", "desc": "Le quantità si aggiornano nel momento in cui vendi, acquisti o trasferisci merce." },
     { "icon": "truck", "title": "Più magazzini", "desc": "Segui e trasferisci le scorte tra sedi e filiali con piena visibilità." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Il magazzino incontra la contabilità", "title": "Dallo scaffale allo stato patrimoniale", "body": "Il magazzino non è solo contare scatole, è denaro vero nel tuo stato patrimoniale. Paper & Pen valorizza le scorte con il costo medio o FIFO e registra i movimenti in contabilità in automatico, così costo del venduto e valore delle scorte sono sempre riconciliati. Funziona in qualsiasi valuta e per qualsiasi mercato.", "items": ["Costo medio o FIFO", "Registrazione automatica in contabilità", "Acquisti multivaluta"] }
   ],
   "faqs": [
-    { "q": "Il magazzino è incluso gratis?", "a": "Il Magazzino è un modulo aggiuntivo a pagamento e facoltativo. Il modulo base Vendite e Fatturazione è gratis per sempre, e aggiungi il Magazzino quando ti serve il controllo delle scorte in tempo reale." },
+    { "q": "Il magazzino è incluso gratis?", "a": "Il Magazzino è un modulo aggiuntivo a pagamento e facoltativo. Il modulo base Vendite e Fatturazione è gratis per sempre, e aggiungi il Magazzino quando ti serve il controllo delle scorte in tempo reale. {{price:inventory}}." },
     { "q": "Posso gestire più magazzini?", "a": "Sì. Segui le scorte per sede, trasferiscile tra una sede e l'altra e vedi le quantità aggiornate ovunque." },
     { "q": "Supporta i codici a barre?", "a": "Sì. Scansiona il codice a barre del fornitore, lo SKU o un'etichetta QR stampata per contare e movimentare le scorte più in fretta, con gestione di lotti e unità di misura." },
     { "q": "Come vengono valorizzate le scorte?", "a": "Scegli tra costo medio e FIFO. La valorizzazione si aggiorna a ogni movimento e viene registrata in contabilità in automatico." },

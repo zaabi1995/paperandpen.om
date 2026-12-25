@@ -9,7 +9,7 @@
   "heroEyebrow": "Mô-đun bổ sung",
   "heroTitle": "Sản xuất theo đơn, <em class=\"text-copper-400 not-italic\">tính giá đến từng rial</em>",
   "heroSubtitle": "Biến nguyên vật liệu thành thành phẩm bằng định mức nguyên vật liệu và lệnh sản xuất, trong khi Paper & Pen theo dõi chi phí từng thành phần để bạn luôn biết biên lợi nhuận thực.",
-  "heroBullets": ["Định mức nguyên vật liệu và lệnh sản xuất", "Tự động xuất kho nguyên liệu", "Giá thành sản xuất thực"],
+  "heroBullets": ["{{price:manufacturing}}", "Tự động xuất kho nguyên liệu", "Giá thành sản xuất thực"],
   "features": [
     { "icon": "manufacturing", "title": "Định mức nguyên vật liệu", "desc": "Xác định những gì cấu thành mỗi sản phẩm, với số lượng và bán thành phẩm." },
     { "icon": "doc", "title": "Lệnh sản xuất", "desc": "Lập kế hoạch và theo dõi các đợt sản xuất từ nguyên vật liệu đến thành phẩm." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Biết biên lợi nhuận thực", "title": "Giá thành nói lên sự thật", "body": "Đoán giá thành tức là đoán lợi nhuận. Paper & Pen cộng dồn nguyên vật liệu và chi phí chung thành giá thành thành phẩm thực, ghi vào sổ sách và hiển thị biên lợi nhuận trên mỗi đơn bán. Dùng được với mọi loại tiền tệ, để bạn mua nguyên liệu và bán hàng xuyên biên giới.", "items": ["Giá thành gồm nguyên vật liệu và chi phí chung", "Tự động ghi vào kế toán", "Biên lợi nhuận theo sản phẩm, theo đơn hàng"] }
   ],
   "faqs": [
-    { "q": "Mô-đun sản xuất có miễn phí không?", "a": "Sản xuất là mô-đun bổ sung trả phí, tùy chọn. Mô-đun lõi Bán hàng và hóa đơn miễn phí mãi mãi, và bạn thêm Sản xuất khi bạn sản xuất hàng hóa." },
+    { "q": "Mô-đun sản xuất có miễn phí không?", "a": "Sản xuất là mô-đun bổ sung trả phí, tùy chọn. Mô-đun lõi Bán hàng và hóa đơn miễn phí mãi mãi, và bạn thêm Sản xuất khi bạn sản xuất hàng hóa. {{price:manufacturing}}." },
     { "q": "Tôi có thể xác định định mức nguyên vật liệu không?", "a": "Có. Lập BOM cho từng sản phẩm, kể cả bán thành phẩm, và dùng lại cho mọi đợt sản xuất." },
     { "q": "Hệ thống có tự động xuất kho không?", "a": "Có. Khi bạn xử lý lệnh sản xuất, nguyên vật liệu được xuất dùng và thành phẩm được nhập kho tự động." },
     { "q": "Giá thành sản xuất được tính như thế nào?", "a": "Chi phí nguyên vật liệu và chi phí chung được cộng dồn vào giá trị thành phẩm, ghi vào kế toán để biên lợi nhuận của bạn chính xác." },

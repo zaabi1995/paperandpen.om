@@ -9,7 +9,7 @@
   "heroEyebrow": "Papildmodulis",
   "heroTitle": "Lēmumi, kuru pamatā ir <em class=\"text-copper-400 not-italic\">aktuāli skaitļi</em>",
   "heroSubtitle": "Katrs pārdevums, maksājums un kustība reāllaikā apkopojas skaidros paneļos un atskaitēs. Redzi, kas pārdodas, kas tev ir parādā un kur ir tava peļņa, un eksportē to jebkur.",
-  "heroBullets": ["Paneļi reāllaikā", "Nonāc līdz attaisnojuma dokumentam", "Eksports uz Excel vai PDF"],
+  "heroBullets": ["{{price:reports}}", "Nonāc līdz attaisnojuma dokumentam", "Eksports uz Excel vai PDF"],
   "features": [
     { "icon": "reports", "title": "Pārdošanas analītika", "desc": "Redzi populārākos produktus, labākos klientus un tendences jebkurā periodā." },
     { "icon": "chart", "title": "Finanšu atskaites", "desc": "Peļņas vai zaudējumu aprēķins, bilance, naudas plūsma un debitoru novecošana." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Kopīgo un iedziļinies", "title": "Atskaites, kurām uzticēsies grāmatvedis un valde", "body": "No jebkuras atskaites nonāc tieši līdz attaisnojuma dokumentam, pēc tam eksportē uz Excel vai PDF savam grāmatvedim, bankai vai valdei. Veido atskaites jebkurā valūtā un pārslēdz saskarni uz arābu, angļu, hindi, bengāļu vai urdu valodu, lai visi lasītu tos pašus skaitļus savā valodā.", "items": ["Detalizācija līdz katram darījumam", "Eksports uz Excel un PDF", "Vairākas valūtas un valodas"] }
   ],
   "faqs": [
-    { "q": "Vai atskaites ir bez maksas?", "a": "Atskaites ir izvēles maksas papildmodulis. Bezmaksas pamatā uz visiem laikiem ietilpst rēķinu paneļi, bet pilns atskaišu komplekts ir pieejams, kad vajag dziļāku analītiku." },
+    { "q": "Vai atskaites ir bez maksas?", "a": "Atskaites ir izvēles maksas papildmodulis. Bezmaksas pamatā uz visiem laikiem ietilpst rēķinu paneļi, bet pilns atskaišu komplekts ir pieejams, kad vajag dziļāku analītiku. {{price:reports}}." },
     { "q": "Vai atskaites ir reāllaikā?", "a": "Jā. Katrs darījums tiek grāmatots uzreiz, tāpēc paneļi un atskaites vienmēr atspoguļo tava uzņēmuma pašreizējo stāvokli." },
     { "q": "Vai varu eksportēt atskaites?", "a": "Jā. Eksportē uz Excel vai PDF, lai kopīgotu ar grāmatvedi, banku vai valdi." },
     { "q": "Vai varu izsekot skaitli līdz tā avotam?", "a": "Jā. Noklikšķini uz jebkura skaitļa, lai nonāktu līdz konkrētajam rēķinam, maksājumam vai kontējumam aiz tā." },

@@ -9,7 +9,7 @@
   "heroEyebrow": "Kiegészítő modul",
   "heroTitle": "Készlet, amelyben <em class=\"text-copper-400 not-italic\">megbízhat</em>, valós időben",
   "heroSubtitle": "Tudja pontosan, mi van raktáron, hol van és mennyit ér. A készlet abban a pillanatban frissül, amikor számlát állít ki vagy árut vesz át, így a számai mindig élők.",
-  "heroBullets": ["Élő készlet raktárak között", "Alacsony készlet és újrarendelési riasztások", "Az értékelés a könyvelésbe kerül"],
+  "heroBullets": ["{{price:inventory}}", "Alacsony készlet és újrarendelési riasztások", "Az értékelés a könyvelésbe kerül"],
   "features": [
     { "icon": "inventory", "title": "Valós idejű készlet", "desc": "A mennyiségek abban a pillanatban frissülnek, amikor elad, beszerez vagy áthelyez árut." },
     { "icon": "truck", "title": "Több raktár", "desc": "Kövesse és helyezze át a készletet telephelyek és fióktelepek között, teljes rálátással." },
@@ -23,7 +23,7 @@
     { "eyebrow": "A készlet és a könyvek egyben", "title": "A polctól a mérlegig", "body": "A készletkezelés nem csupán dobozok számolása, hanem valódi pénz a mérlegében. A Paper & Pen átlagáras vagy FIFO módszerrel értékeli a készletet, és a mozgásokat automatikusan a könyvelésbe könyveli, így az eladott áruk beszerzési értéke és a készletérték mindig egyeztetett. Bármilyen pénznemben, bármely piacon működik.", "items": ["Átlagáras vagy FIFO értékelés", "Automatikus könyvelés", "Beszerzés több pénznemben"] }
   ],
   "faqs": [
-    { "q": "Ingyenesen benne van a készletkezelés?", "a": "A Készlet választható, fizetős kiegészítő modul. Az alap Értékesítés és Számlázás modul örökre ingyenes, a Készletet pedig akkor adja hozzá, amikor valós idejű készletkezelésre van szüksége." },
+    { "q": "Ingyenesen benne van a készletkezelés?", "a": "A Készlet választható, fizetős kiegészítő modul. Az alap Értékesítés és Számlázás modul örökre ingyenes, a Készletet pedig akkor adja hozzá, amikor valós idejű készletkezelésre van szüksége. {{price:inventory}}." },
     { "q": "Kezelhetek több raktárt?", "a": "Igen. Kövesse a készletet telephelyenként, helyezzen át közöttük, és lássa mindenhol az élő mennyiségeket." },
     { "q": "Támogatja a vonalkódokat?", "a": "Igen. Szkennelje be a beszállítói vonalkódot, a cikkszámot vagy a nyomtatott QR-címkét a gyorsabb leltározáshoz és készletmozgatáshoz, tétel- és mértékegység-támogatással." },
     { "q": "Hogyan értékeli a készletet?", "a": "Válasszon átlagár vagy FIFO között. Az értékelés minden mozgással frissül, és automatikusan a könyvelésbe kerül." },

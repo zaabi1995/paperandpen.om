@@ -9,7 +9,7 @@
   "heroEyebrow": "Mô-đun bổ sung",
   "heroTitle": "Quyết định dựa trên <em class=\"text-copper-400 not-italic\">số liệu trực tiếp</em>",
   "heroSubtitle": "Mọi giao dịch bán hàng, thanh toán và biến động kho đều được tổng hợp thành bảng điều khiển và báo cáo rõ ràng, theo thời gian thực. Xem mặt hàng nào bán chạy, ai đang nợ bạn và lợi nhuận nằm ở đâu, rồi xuất ra bất cứ đâu.",
-  "heroBullets": ["Bảng điều khiển theo thời gian thực", "Truy về chứng từ gốc", "Xuất ra Excel hoặc PDF"],
+  "heroBullets": ["{{price:reports}}", "Truy về chứng từ gốc", "Xuất ra Excel hoặc PDF"],
   "features": [
     { "icon": "reports", "title": "Phân tích bán hàng", "desc": "Xem sản phẩm bán chạy, khách hàng tốt nhất và xu hướng trong bất kỳ khoảng thời gian nào." },
     { "icon": "chart", "title": "Báo cáo tài chính", "desc": "Báo cáo lãi lỗ, bảng cân đối kế toán, dòng tiền và tuổi nợ phải thu." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Chia sẻ và đào sâu", "title": "Báo cáo mà kế toán và hội đồng quản trị tin tưởng", "body": "Đi sâu từ bất kỳ báo cáo nào thẳng tới chứng từ gốc, rồi xuất ra Excel hoặc PDF cho kế toán, ngân hàng hoặc hội đồng quản trị. Báo cáo bằng mọi loại tiền tệ và chuyển giao diện sang tiếng Ả Rập, tiếng Anh, tiếng Hindi, tiếng Bengal hoặc tiếng Urdu để mọi người đọc cùng con số bằng ngôn ngữ của mình.", "items": ["Đi sâu tới từng giao dịch", "Xuất ra Excel và PDF", "Đa tiền tệ và đa ngôn ngữ"] }
   ],
   "faqs": [
-    { "q": "Báo cáo có miễn phí không?", "a": "Báo cáo là mô-đun bổ sung trả phí, tùy chọn. Phần lõi miễn phí mãi mãi có bảng điều khiển hóa đơn, và bộ báo cáo đầy đủ sẵn sàng khi bạn cần phân tích sâu hơn." },
+    { "q": "Báo cáo có miễn phí không?", "a": "Báo cáo là mô-đun bổ sung trả phí, tùy chọn. Phần lõi miễn phí mãi mãi có bảng điều khiển hóa đơn, và bộ báo cáo đầy đủ sẵn sàng khi bạn cần phân tích sâu hơn. {{price:reports}}." },
     { "q": "Báo cáo có theo thời gian thực không?", "a": "Có. Mọi giao dịch được ghi nhận trực tiếp, nên bảng điều khiển và báo cáo luôn phản ánh tình hình hiện tại của doanh nghiệp." },
     { "q": "Tôi có thể xuất báo cáo không?", "a": "Có. Xuất ra Excel hoặc PDF để chia sẻ với kế toán, ngân hàng hoặc hội đồng quản trị." },
     { "q": "Tôi có thể truy một con số về nguồn gốc của nó không?", "a": "Có. Bấm vào bất kỳ con số nào để đi sâu tới đúng hóa đơn, khoản thanh toán hoặc bút toán đứng sau nó." },

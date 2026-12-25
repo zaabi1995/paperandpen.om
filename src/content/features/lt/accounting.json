@@ -9,7 +9,7 @@
   "heroEyebrow": "Papildomas modulis",
   "heroTitle": "Knygos, kurios <em class=\"text-copper-400 not-italic\">subalansuoja save pačios</em>",
   "heroSubtitle": "Kiekviena sąskaita, mokėjimas ir pirkimas automatiškai įrašomi į tikrą dvejybinio įrašo didžiąją knygą. Matykite pelną, balansą ir mokesčių padėtį realiuoju laiku, neliesdami skaičiuoklės.",
-  "heroBullets": ["Automatinis dvejybinis įrašas be rankinių žurnalų", "Pelno (nuostolių) ataskaita ir balansas realiuoju laiku", "PVM deklaracijos vienu paspaudimu"],
+  "heroBullets": ["{{price:accounting}}", "Pelno (nuostolių) ataskaita ir balansas realiuoju laiku", "PVM deklaracijos vienu paspaudimu"],
   "features": [
     { "icon": "accounting", "title": "Automatinė buhalterija", "desc": "Pardavimai, mokėjimai ir išlaidos įrašomi į didžiąją knygą tą pačią akimirką." },
     { "icon": "chart", "title": "Finansai realiuoju laiku", "desc": "Pelno (nuostolių) ataskaita, balansas ir pinigų srautai visada atnaujinti." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Ar reikia apskaitos žinių?", "a": "Ne. Įrašai sukuriami automatiškai iš jūsų sąskaitų, mokėjimų ir pirkimų, todėl turite teisingas dvejybinio įrašo knygas nerašydami žurnalų." },
-    { "q": "Ar buhalterinė apskaita nemokama?", "a": "Buhalterinė apskaita yra pasirenkamas mokamas priedas. Pardavimai ir sąskaitos nemokami visam laikui, o Buhalterinę apskaitą įjungiate, kai prireikia pilnų finansinių ataskaitų." },
+    { "q": "Ar buhalterinė apskaita nemokama?", "a": "Buhalterinė apskaita yra pasirenkamas mokamas priedas. Pardavimai ir sąskaitos nemokami visam laikui, o Buhalterinę apskaitą įjungiate, kai prireikia pilnų finansinių ataskaitų. {{price:accounting}}." },
     { "q": "Ar ji rengia PVM deklaracijas?", "a": "Taip. Ji seka pirkimo ir pardavimo PVM (pavyzdžiui, reguliuojamą Įlankos šalių PVM ar bet kokį jūsų nustatytą tarifą) ir sukuria pateikti paruoštą deklaraciją." },
     { "q": "Ar ji palaiko kelias valiutas?", "a": "Taip. Įrašykite ir teikite ataskaitas bet kokia valiuta su automatiniu valiutų kurso pelnu ir nuostoliu." },
     { "q": "Ar galiu suderinti banko sąskaitą?", "a": "Taip. Importuokite arba susiekite banko eilutes su sąskaitomis ir mokėjimais, kad didžioji knyga visada būtų suderinta." }

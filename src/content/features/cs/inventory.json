@@ -9,7 +9,7 @@
   "heroEyebrow": "Doplňkový modul",
   "heroTitle": "Zásoby, kterým můžete <em class=\"text-copper-400 not-italic\">věřit</em>, v reálném čase",
   "heroSubtitle": "Vězte přesně, co máte, kde to je a kolik to stojí. Sklad se aktualizuje ve chvíli, kdy fakturujete nebo přijmete zboží, takže čísla jsou vždy aktuální.",
-  "heroBullets": ["Aktuální zásoby ve všech skladech", "Upozornění na nízký stav a doobjednání", "Ocenění se účtuje do účetnictví"],
+  "heroBullets": ["{{price:inventory}}", "Upozornění na nízký stav a doobjednání", "Ocenění se účtuje do účetnictví"],
   "features": [
     { "icon": "inventory", "title": "Zásoby v reálném čase", "desc": "Množství se aktualizuje ve chvíli, kdy zboží prodáte, nakoupíte nebo převedete." },
     { "icon": "truck", "title": "Více skladů", "desc": "Sledujte a převádějte zásoby mezi místy a pobočkami s úplným přehledem." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Sklad se potkává s účetnictvím", "title": "Z regálu až do rozvahy", "body": "Sklad není jen počítání krabic, jsou to skutečné peníze ve vaší rozvaze. Paper & Pen oceňuje zásoby průměrnou cenou nebo metodou FIFO a pohyby automaticky účtuje, takže náklady na prodané zboží i hodnota zásob jsou vždy odsouhlasené. Funguje v jakékoli měně a na jakémkoli trhu.", "items": ["Průměrná cena nebo FIFO", "Automatické zaúčtování", "Nákupy ve více měnách"] }
   ],
   "faqs": [
-    { "q": "Je sklad zahrnutý zdarma?", "a": "Sklad je volitelný placený doplněk. Základní modul Prodej a fakturace je navždy zdarma a Sklad přidáte, až budete potřebovat řízení zásob v reálném čase." },
+    { "q": "Je sklad zahrnutý zdarma?", "a": "Sklad je volitelný placený doplněk. Základní modul Prodej a fakturace je navždy zdarma a Sklad přidáte, až budete potřebovat řízení zásob v reálném čase. {{price:inventory}}." },
     { "q": "Mohu spravovat více skladů?", "a": "Ano. Sledujte zásoby podle místa, převádějte je mezi sklady a všude vidíte aktuální množství." },
     { "q": "Podporuje čárové kódy?", "a": "Ano. Naskenujte čárový kód dodavatele, SKU nebo vytištěný QR štítek a počítejte i přesouvejte zásoby rychleji, s podporou šarží a měrných jednotek." },
     { "q": "Jak se zásoby oceňují?", "a": "Zvolte průměrnou cenu nebo FIFO. Ocenění se aktualizuje s každým pohybem a automaticky se účtuje do účetnictví." },

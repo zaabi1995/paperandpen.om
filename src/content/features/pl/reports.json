@@ -9,7 +9,7 @@
   "heroEyebrow": "Moduł dodatkowy",
   "heroTitle": "Decyzje oparte na <em class=\"text-copper-400 not-italic\">liczbach na żywo</em>",
   "heroSubtitle": "Każda sprzedaż, płatność i ruch magazynowy składają się na czytelne pulpity i raporty na żywo. Zobacz, co się sprzedaje, kto Ci zalega i gdzie jest zysk, a potem eksportuj dane, dokąd chcesz.",
-  "heroBullets": ["Pulpity na żywo", "Przejście do dokumentu źródłowego", "Eksport do Excel lub PDF"],
+  "heroBullets": ["{{price:reports}}", "Przejście do dokumentu źródłowego", "Eksport do Excel lub PDF"],
   "features": [
     { "icon": "reports", "title": "Analiza sprzedaży", "desc": "Najlepsze produkty, najlepsi klienci i trendy w dowolnym okresie." },
     { "icon": "chart", "title": "Raporty finansowe", "desc": "Rachunek zysków i strat, bilans, przepływy pieniężne i wiekowanie należności." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Udostępniaj i analizuj głębiej", "title": "Raporty, którym zaufa księgowy i zarząd", "body": "Przejdź z dowolnego raportu prosto do dokumentu źródłowego, a potem eksportuj do Excel lub PDF dla księgowego, banku lub zarządu. Raportuj w dowolnej walucie i przełączaj interfejs na arabski, angielski, hindi, bengalski lub urdu, by każdy czytał te same liczby we własnym języku.", "items": ["Przejście do każdej transakcji", "Eksport do Excel i PDF", "Wiele walut i wiele języków"] }
   ],
   "faqs": [
-    { "q": "Czy raporty są darmowe?", "a": "Raporty to opcjonalny, płatny moduł dodatkowy. Darmowy na zawsze rdzeń zawiera pulpity faktur, a pełny zestaw raportów jest dostępny, gdy potrzebujesz głębszych analiz." },
+    { "q": "Czy raporty są darmowe?", "a": "Raporty to opcjonalny, płatny moduł dodatkowy. Darmowy na zawsze rdzeń zawiera pulpity faktur, a pełny zestaw raportów jest dostępny, gdy potrzebujesz głębszych analiz. {{price:reports}}." },
     { "q": "Czy raporty są na żywo?", "a": "Tak. Każda transakcja księguje się na żywo, więc pulpity i raporty zawsze pokazują bieżący stan firmy." },
     { "q": "Czy mogę eksportować raporty?", "a": "Tak. Eksportuj do Excel lub PDF, by udostępnić je księgowemu, bankowi lub zarządowi." },
     { "q": "Czy mogę prześledzić liczbę do źródła?", "a": "Tak. Kliknij dowolną liczbę, by dotrzeć do konkretnej faktury, płatności lub zapisu księgowego." },

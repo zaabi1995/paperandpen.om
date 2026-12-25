@@ -9,7 +9,7 @@
   "heroEyebrow": "Kiegészítő modul",
   "heroTitle": "Könyvek, amelyek <em class=\"text-copper-400 not-italic\">maguktól egyeznek</em>",
   "heroSubtitle": "Minden számla, fizetés és beszerzés automatikusan egy szabályos, kettős könyvvitelű főkönyvbe kerül. Lássa valós időben a nyereségét, a mérlegét és az adópozícióját, táblázatkezelő nélkül.",
-  "heroBullets": ["Automatikus kettős könyvvitel, kézi vegyes napló nélkül", "Valós idejű eredménykimutatás és mérleg", "ÁFA-bevallás egy kattintással"],
+  "heroBullets": ["{{price:accounting}}", "Valós idejű eredménykimutatás és mérleg", "ÁFA-bevallás egy kattintással"],
   "features": [
     { "icon": "accounting", "title": "Automatikus könyvelés", "desc": "Az értékesítések, fizetések és kiadások abban a pillanatban a főkönyvbe kerülnek, amikor megtörténnek." },
     { "icon": "chart", "title": "Élő pénzügyi kimutatások", "desc": "Eredménykimutatás, mérleg és cash flow, mindig naprakészen." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Kell könyvelési tudás a használatához?", "a": "Nem. A tételek automatikusan keletkeznek a számláiból, fizetéseiből és beszerzéseiből, így helyes kettős könyvvitelt kap anélkül, hogy vegyes naplót kellene írnia." },
-    { "q": "Ingyenes a könyvelés?", "a": "A Könyvelés választható, fizetős kiegészítő modul. Az Értékesítés és Számlázás örökre ingyenes, a Könyvelést pedig akkor kapcsolja be, amikor teljes pénzügyi kimutatásokra van szüksége." },
+    { "q": "Ingyenes a könyvelés?", "a": "A Könyvelés választható, fizetős kiegészítő modul. Az Értékesítés és Számlázás örökre ingyenes, a Könyvelést pedig akkor kapcsolja be, amikor teljes pénzügyi kimutatásokra van szüksége. {{price:accounting}}." },
     { "q": "Tud ÁFA-bevallást készíteni?", "a": "Igen. Követi az előzetesen felszámított és a fizetendő adót (például az Öböl menti országok beállítható ÁFA-ját vagy bármely Ön által megadott kulcsot), és beadásra kész bevallást készít." },
     { "q": "Kezel több pénznemet?", "a": "Igen. Könyveljen és készítsen jelentést bármilyen pénznemben, automatikus árfolyamnyereséggel és -veszteséggel." },
     { "q": "Egyeztethetem a bankszámlámat?", "a": "Igen. Importálja a banki tételeket, vagy párosítsa őket a számlákkal és fizetésekkel, hogy a főkönyve egyeztetett maradjon." }

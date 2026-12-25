@@ -9,7 +9,7 @@
   "heroEyebrow": "Defterler",
   "heroTitle": "Her işlem tek ve net bir <em class=\"text-copper-400 not-italic\">defterde</em>",
   "heroSubtitle": "Her müşteri ve tedarikçi için her faturanın, ödemenin, alacak dekontunun ve düzeltmenin güncel ekstresini her para biriminde görün. Ekstreyi tek dokunuşla paylaşın.",
-  "heroBullets": ["Satış ve Faturalama sonsuza kadar ücretsiz", "Güncel bakiyeler", "Ekstreleri anında paylaşın"],
+  "heroBullets": ["{{price:accounting}}", "Güncel bakiyeler", "Ekstreleri anında paylaşın"],
   "features": [
     { "icon": "chart", "title": "Müşteri defterleri", "desc": "Müşteri başına güncel bir ekstre: canlı bakiyeyle faturalar, ödemeler ve alacak dekontları." },
     { "icon": "accounting", "title": "Tedarikçi defterleri", "desc": "Tedarikçi başına faturaları, ödemeleri ve borç dekontlarını takip edin, ne kadar borçlu olduğunuzu her zaman bilin." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Müşteri defteri nedir?", "a": "Bir müşteri için her faturanın, ödemenin ve alacak dekontunun güncel ekstresidir ve müşterinin şu anda size borçlu olduğu bakiyeyle sona erer." },
-    { "q": "Defterler ücretsiz mi?", "a": "Faturaları, teklifleri ve makbuzları filigran veya sınır olmadan sonsuza kadar ücretsiz gönderin. Ücretsiz faturalama ile başlayın, stok, bordro ve muhasebeyi yalnızca ihtiyaç duyduğunuzda ekleyin." },
+    { "q": "Defterler ücretsiz mi?", "a": "İsteğe bağlı ücretli bir eklentidir. {{price:accounting}}. Ücretsiz faturalama ile başlayın, stok, bordro ve muhasebeyi yalnızca ihtiyaç duyduğunuzda ekleyin." },
     { "q": "Hesap ekstresi gönderebilir miyim?", "a": "Evet. Herhangi bir tarih aralığı için ekstre oluşturun ve tek dokunuşla WhatsApp veya e-posta ile gönderin, müşteri borcunu kapatsın." },
     { "q": "Defterler mutabık kalıyor mu?", "a": "Evet. Defterler faturalarınız ve ödemelerinizle aynı kayıtlardan oluşur, bu yüzden bakiyeler her zaman hesaplarınızla tutarlıdır." },
     { "q": "Tedarikçilere ne kadar borçlu olduğumu görebilir miyim?", "a": "Evet. Tedarikçi defterleri faturaları, ödemeleri ve borç dekontlarını takip eder, her tedarikçiye tam olarak ne kadar açık borcunuz olduğunu her zaman bilirsiniz." }

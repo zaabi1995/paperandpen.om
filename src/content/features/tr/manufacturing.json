@@ -9,7 +9,7 @@
   "heroEyebrow": "Eklenti modül",
   "heroTitle": "Siparişe göre üretin, <em class=\"text-copper-400 not-italic\">maliyeti kuruşu kuruşuna</em> bilin",
   "heroSubtitle": "Ürün ağaçları ve iş emirleriyle hammaddeyi mamule dönüştürün; Paper & Pen her bileşenin maliyetini takip etsin, gerçek kâr marjınızı her zaman bilin.",
-  "heroBullets": ["Ürün ağaçları ve iş emirleri", "Otomatik stok tüketimi", "Gerçek üretim maliyeti"],
+  "heroBullets": ["{{price:manufacturing}}", "Otomatik stok tüketimi", "Gerçek üretim maliyeti"],
   "features": [
     { "icon": "manufacturing", "title": "Ürün ağaçları", "desc": "Her ürüne neyin girdiğini miktarlar ve alt montajlarla tanımlayın." },
     { "icon": "doc", "title": "İş emirleri", "desc": "Hammaddeden mamul stoka kadar üretim partilerini planlayın ve takip edin." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Gerçek marjınızı bilin", "title": "Doğruyu söyleyen maliyetlendirme", "body": "Maliyetinizi tahmin etmek, kârınızı tahmin etmektir. Paper & Pen malzeme ve genel giderleri gerçek bir mamul maliyetinde toplar, defterlerinize işler ve her satıştaki marjı gösterir. Her para biriminde çalışır, böylece sınırların ötesinden tedarik edip satabilirsiniz.", "items": ["Malzeme artı genel gider maliyeti", "Muhasebeye otomatik işlenir", "Ürün ve sipariş başına marj"] }
   ],
   "faqs": [
-    { "q": "Üretim ücretsiz mi?", "a": "Üretim isteğe bağlı ücretli bir eklentidir. Çekirdek Satış ve Faturalama modülü sonsuza kadar ücretsizdir; mal ürettiğinizde Üretim'i eklersiniz." },
+    { "q": "Üretim ücretsiz mi?", "a": "Üretim isteğe bağlı ücretli bir eklentidir. Çekirdek Satış ve Faturalama modülü sonsuza kadar ücretsizdir; mal ürettiğinizde Üretim'i eklersiniz. {{price:manufacturing}}." },
     { "q": "Ürün ağaçları tanımlayabilir miyim?", "a": "Evet. Alt montajlar dahil her ürün için bir BOM oluşturun ve tüm üretim partilerinde yeniden kullanın." },
     { "q": "Stoku otomatik tüketiyor mu?", "a": "Evet. Bir iş emrini işlediğinizde hammaddeler tüketilir ve mamuller stoka otomatik eklenir." },
     { "q": "Üretim maliyeti nasıl hesaplanıyor?", "a": "Malzeme ve genel gider maliyetleri mamul değerinde toplanır ve muhasebeye işlenir, böylece marjlarınız doğru olur." },

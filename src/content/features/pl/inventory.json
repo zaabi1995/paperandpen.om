@@ -9,7 +9,7 @@
   "heroEyebrow": "Moduł dodatkowy",
   "heroTitle": "Stany, którym możesz <em class=\"text-copper-400 not-italic\">ufać</em>, na żywo",
   "heroSubtitle": "Wiesz dokładnie, co masz, gdzie to jest i ile jest warte. Magazyn aktualizuje się w chwili wystawienia faktury lub przyjęcia towaru, więc liczby są zawsze aktualne.",
-  "heroBullets": ["Stany na żywo we wszystkich magazynach", "Alerty o niskim stanie i zamówieniach", "Wycena księgowana w księgach"],
+  "heroBullets": ["{{price:inventory}}", "Alerty o niskim stanie i zamówieniach", "Wycena księgowana w księgach"],
   "features": [
     { "icon": "inventory", "title": "Stany na żywo", "desc": "Ilości zmieniają się w chwili sprzedaży, zakupu lub przesunięcia towaru." },
     { "icon": "truck", "title": "Wiele magazynów", "desc": "Śledź i przesuwaj towar między lokalizacjami i oddziałami z pełnym podglądem." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Magazyn spotyka księgi", "title": "Od półki do bilansu", "body": "Magazyn to nie tylko liczenie kartonów, to prawdziwe pieniądze w bilansie. Paper & Pen wycenia zapasy metodą średniej ceny lub FIFO i automatycznie księguje ruchy w księgowości, więc koszt sprzedanych towarów i wartość zapasów są zawsze uzgodnione. Działa w dowolnej walucie na każdym rynku.", "items": ["Średnia cena lub FIFO", "Automatyczne księgowanie", "Zakupy w wielu walutach"] }
   ],
   "faqs": [
-    { "q": "Czy magazyn jest w cenie za darmo?", "a": "Magazyn to opcjonalny, płatny moduł dodatkowy. Podstawowy moduł Sprzedaż i faktury jest bezpłatny na zawsze, a Magazyn dodajesz, gdy potrzebujesz kontroli stanów na żywo." },
+    { "q": "Czy magazyn jest w cenie za darmo?", "a": "Magazyn to opcjonalny, płatny moduł dodatkowy. Podstawowy moduł Sprzedaż i faktury jest bezpłatny na zawsze, a Magazyn dodajesz, gdy potrzebujesz kontroli stanów na żywo. {{price:inventory}}." },
     { "q": "Czy mogę zarządzać wieloma magazynami?", "a": "Tak. Śledź stany w każdej lokalizacji, przesuwaj towar między nimi i widź aktualne ilości wszędzie." },
     { "q": "Czy obsługuje kody kreskowe?", "a": "Tak. Skanuj kod kreskowy dostawcy, SKU lub wydrukowaną etykietę QR, by szybciej liczyć i przesuwać towar, z obsługą partii i jednostek miary." },
     { "q": "Jak wyceniane są zapasy?", "a": "Wybierz średnią cenę lub FIFO. Wycena zmienia się przy każdym ruchu i automatycznie trafia do księgowości." },

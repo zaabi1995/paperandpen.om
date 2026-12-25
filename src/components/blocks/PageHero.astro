@@ -34,6 +34,8 @@ interface Props {
   accent?: Accent;
   /* Query appended to the default /signup CTA (industry pages, FU-4127). */
   signupQuery?: string;
+  /* The "free forever" line. Off on the page of a paid module. */
+  freeNote?: boolean;
 }
 const {
   locale,
@@ -46,6 +48,7 @@ const {
   as = 'h1',
   accent = 'electric',
   signupQuery = '',
+  freeNote = true,
 } = Astro.props;
 const t = useTranslations(locale);
 const lp = (p: string) => localizePath(p, locale);
@@ -135,7 +138,7 @@ const Heading = as === 'h2' ? 'h2' : 'h1';
       </ul>
     )}
 
-    <p class="microcopy mt-6">{t('hero.trialNote')}</p>
+    {freeNote && <p class="microcopy mt-6">{t('hero.trialNote')}</p>}
   </div>
 </section>
 

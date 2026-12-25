@@ -17,7 +17,7 @@
     { "icon": "globe", "title": "Arabic and English", "desc": "Full right-to-left Arabic interface and documents, with English, Hindi, Bengali and Urdu for mixed teams." }
   ],
   "sections": [
-    { "eyebrow": "How to choose", "title": "Which one fits a small business in Oman?", "body": "Start with one question: do you only send invoices, or do you also want your books and your VAT return in the program? Sending VAT invoices is free in Paper & Pen. With a VAT return, the three programs cost between OMR 6.920 and OMR 12.000 a month.", "items": ["Paper & Pen: two or three people send VAT invoices, and you want no monthly bill", "Zoho Books: one person keeps the books, or you already use other Zoho programs", "Wafeq: your accountant already works in it, or you scan many Arabic receipts"] },
+    { "eyebrow": "How to choose", "title": "Which one fits a small business in Oman?", "body": "Start with one question: do you only send invoices, or do you also want your books and your VAT return in the program? Sending VAT invoices is free in Paper & Pen. With a VAT return, the three programs cost between OMR 6.920 and OMR 15.000 a month.", "items": ["Paper & Pen: two or three people send VAT invoices, and you want no monthly bill", "Zoho Books: one person keeps the books, or you already use other Zoho programs", "Wafeq: your accountant already works in it, or you scan many Arabic receipts"] },
     { "eyebrow": "The rules in Oman", "title": "What your VAT invoice needs, now and in 2027", "body": "You must register for VAT from OMR 38,500 of supplies a year, and you may register from OMR 19,250. After that, each tax invoice shows your VAT number, the amount before VAT, the 5% VAT and the total. The invoice is in Arabic. English is allowed if you can give an Arabic translation on request. Fawtara e-invoices become mandatory on 1 April 2027 above OMR 5 million of supplies a year, and on 1 October 2027 for all other registered businesses.", "items": ["Ask each maker in writing which accredited service provider sends its e-invoices", "Paper & Pen builds the e-invoice in the official PINT OM format and checks it", "An accredited provider still has to deliver it to your buyer and to the Tax Authority"] }
   ],
   "matrixCols": ["Paper & Pen", "Zoho Books", "Wafeq"],
@@ -26,13 +26,13 @@
     { "feature": "Users in the free plan", "values": ["3", "1, plus an accountant", "No free plan"] },
     { "feature": "Invoices in the free plan", "values": ["No limit", "1,000 a year", "No free plan"] },
     { "feature": "5% VAT in the free plan", "values": [true, false, "No free plan"] },
-    { "feature": "First plan with a VAT return", "values": ["OMR 8.000 a month", "$18 a month, about OMR 6.920", "OMR 12.000 a month"] },
-    { "feature": "Users in that plan", "values": ["3", "3", "2"] },
+    { "feature": "First plan with a VAT return", "values": ["OMR 8.000 a month", "$18 a month, about OMR 6.920", "OMR 15.000 a month"] },
+    { "feature": "Users in that plan", "values": ["3", "3", "5"] },
     { "feature": "First plan with stock", "values": ["OMR 5.000 a month", "$30 a month, about OMR 11.540", "OMR 25.000 a month"] },
     { "feature": "Online card payments", "values": ["Paymob", "PayTabs", "Stripe"] },
     { "feature": "Arabic screens", "values": [true, true, true] }
   ],
-  "note": "Read on 25 December 2026 on the price page of each maker. These are the prices when you pay month by month. One US dollar is about OMR 0.385, and Zoho Books adds local tax to its prices. Wafeq says that its plan of OMR 12.000 is for businesses without VAT registration; its next plan costs OMR 15.000.",
+  "note": "Read on 25 December 2026 on the price page of each maker. These are the prices when you pay month by month. One US dollar is about OMR 0.385, and Zoho Books adds local tax to its prices. Wafeq also has a plan for OMR 12.000, and says that it is for businesses without VAT registration.",
   "sources": [
     { "label": "Zoho Books prices in Oman", "url": "https://www.zoho.com/om/books/pricing/" },
     { "label": "Zoho Books plans, line by line", "url": "https://www.zoho.com/om/books/pricing/pricing-comparison.html" },
@@ -41,7 +41,7 @@
   ],
   "faqs": [
     { "q": "What is the best free VAT invoicing software in Oman?", "a": "Of the three programs on this page, only Paper & Pen puts 5% VAT on the invoice in its free plan, and it gives you 3 users. Zoho Books has a free plan for one user and an accountant, but VAT starts in its Standard plan. Wafeq has a free trial and no free plan." },
-    { "q": "How much does VAT software cost in Oman?", "a": "With a VAT return, Zoho Books costs $18 a month (about OMR 6.920), Paper & Pen OMR 8.000 and Wafeq OMR 12.000. These are the monthly prices of 25 December 2026. Zoho Books and Wafeq cost less when you pay for a full year." },
+    { "q": "How much does VAT software cost in Oman?", "a": "With a VAT return, Zoho Books costs $18 a month (about OMR 6.920), Paper & Pen OMR 8.000 and Wafeq OMR 15.000. These are the monthly prices of 25 December 2026. Zoho Books and Wafeq cost less when you pay for a full year." },
     { "q": "Which program is ready for Fawtara e-invoicing?", "a": "Ask each maker in writing which accredited service provider it works with, and from which date. Paper & Pen builds the e-invoice in the official PINT OM format and checks it against the Oman rules. An accredited service provider still has to deliver it." },
     { "q": "Do I need VAT software if I am not registered for VAT?", "a": "No. Below OMR 19,250 of supplies a year you cannot register, so send a plain invoice without VAT. The free plan of Paper & Pen does that too, and you add the VAT number later." },
     { "q": "Can I work in Arabic?", "a": "Yes. All three programs have Arabic screens. In Paper & Pen, the title of the invoice stands in Arabic and in English." }

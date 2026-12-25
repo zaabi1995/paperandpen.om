@@ -9,7 +9,7 @@
   "heroEyebrow": "Extra module",
   "heroTitle": "Voorraad die je <em class=\"text-copper-400 not-italic\">kunt vertrouwen</em>, in realtime",
   "heroSubtitle": "Weet precies wat je hebt, waar het ligt en wat het waard is. De voorraad wordt bijgewerkt zodra je factureert of goederen ontvangt, dus je cijfers zijn altijd actueel.",
-  "heroBullets": ["Actuele voorraad over alle magazijnen", "Meldingen bij lage voorraad en bestelpunten", "Waardering wordt geboekt in je administratie"],
+  "heroBullets": ["{{price:inventory}}", "Meldingen bij lage voorraad en bestelpunten", "Waardering wordt geboekt in je administratie"],
   "features": [
     { "icon": "inventory", "title": "Voorraad in realtime", "desc": "Aantallen worden bijgewerkt zodra je goederen verkoopt, inkoopt of verplaatst." },
     { "icon": "truck", "title": "Meerdere magazijnen", "desc": "Volg en verplaats voorraad tussen locaties en vestigingen met volledig overzicht." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Voorraad en boekhouding samen", "title": "Van schap tot balans", "body": "Voorraad is niet alleen dozen tellen, het is echt geld op je balans. Paper & Pen waardeert voorraad tegen gemiddelde kostprijs of FIFO en boekt mutaties automatisch in de boekhouding, zodat je kostprijs van de omzet en je voorraadwaarde altijd zijn afgestemd. Werkt in elke valuta, voor elke markt.", "items": ["Gemiddelde kostprijs of FIFO", "Boekt automatisch in de boekhouding", "Inkopen in meerdere valuta"] }
   ],
   "faqs": [
-    { "q": "Is voorraad gratis inbegrepen?", "a": "Voorraad is een optionele betaalde add-on. De kernmodule Verkoop en Facturatie is voor altijd gratis, en je voegt Voorraad toe wanneer je voorraadbeheer in realtime nodig hebt." },
+    { "q": "Is voorraad gratis inbegrepen?", "a": "Voorraad is een optionele betaalde add-on. De kernmodule Verkoop en Facturatie is voor altijd gratis, en je voegt Voorraad toe wanneer je voorraadbeheer in realtime nodig hebt. {{price:inventory}}." },
     { "q": "Kan ik meerdere magazijnen beheren?", "a": "Ja. Volg voorraad per locatie, verplaats tussen locaties en zie overal de actuele aantallen." },
     { "q": "Ondersteunt het barcodes?", "a": "Ja. Scan een leveranciersbarcode, een SKU of een afgedrukt QR-label om sneller voorraad te tellen en te verplaatsen, met ondersteuning voor batches en eenheden." },
     { "q": "Hoe wordt voorraad gewaardeerd?", "a": "Kies gemiddelde kostprijs of FIFO. De waardering wordt bij elke mutatie bijgewerkt en automatisch in je boekhouding geboekt." },

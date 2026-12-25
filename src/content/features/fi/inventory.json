@@ -9,7 +9,7 @@
   "heroEyebrow": "Lisämoduuli",
   "heroTitle": "Varasto, johon voit <em class=\"text-copper-400 not-italic\">luottaa</em>, reaaliajassa",
   "heroSubtitle": "Tiedä tarkalleen, mitä sinulla on, missä se on ja mitä se on arvoltaan. Varasto päivittyy heti, kun laskutat tai vastaanotat tavaraa, joten lukusi ovat aina ajan tasalla.",
-  "heroBullets": ["Ajantasaiset saldot kaikissa varastoissa", "Hälytykset vähäisestä saldosta ja tilausrajoista", "Arvostus kirjautuu kirjanpitoon"],
+  "heroBullets": ["{{price:inventory}}", "Hälytykset vähäisestä saldosta ja tilausrajoista", "Arvostus kirjautuu kirjanpitoon"],
   "features": [
     { "icon": "inventory", "title": "Saldot reaaliajassa", "desc": "Määrät päivittyvät heti, kun myyt, ostat tai siirrät tavaraa." },
     { "icon": "truck", "title": "Useita varastoja", "desc": "Seuraa ja siirrä tavaraa toimipaikkojen ja sivuliikkeiden välillä täydellä näkyvyydellä." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Varasto kohtaa kirjanpidon", "title": "Hyllystä taseeseen", "body": "Varasto ei ole pelkkää laatikoiden laskemista, vaan oikeaa rahaa taseessasi. Paper & Pen arvostaa varaston keskihinta- tai FIFO-menetelmällä ja kirjaa liikkeet kirjanpitoon automaattisesti, joten myytyjen tavaroiden hankintameno ja varaston arvo ovat aina täsmäytettyinä. Toimii millä tahansa valuutalla kaikilla markkinoilla.", "items": ["Keskihinta- tai FIFO-laskenta", "Kirjautuu automaattisesti kirjanpitoon", "Ostot useilla valuutoilla"] }
   ],
   "faqs": [
-    { "q": "Sisältyykö varastonhallinta ilmaiseksi?", "a": "Varastonhallinta on valinnainen maksullinen lisäosa. Myynnin ja laskutuksen ydinmoduuli on ilmainen ikuisesti, ja lisäät Varastonhallinnan, kun tarvitset reaaliaikaista saldojen hallintaa." },
+    { "q": "Sisältyykö varastonhallinta ilmaiseksi?", "a": "Varastonhallinta on valinnainen maksullinen lisäosa. Myynnin ja laskutuksen ydinmoduuli on ilmainen ikuisesti, ja lisäät Varastonhallinnan, kun tarvitset reaaliaikaista saldojen hallintaa. {{price:inventory}}." },
     { "q": "Voinko hallita useita varastoja?", "a": "Kyllä. Seuraa saldoja toimipaikoittain, siirrä tavaraa niiden välillä ja näe ajantasaiset määrät kaikkialla." },
     { "q": "Tukeeko se viivakoodeja?", "a": "Kyllä. Skannaa toimittajan viivakoodi, SKU tai tulostettu QR-tarra, niin varaston laskenta ja siirrot sujuvat nopeammin, erä- ja yksikkötuen kanssa." },
     { "q": "Miten varasto arvostetaan?", "a": "Valitse keskihinta tai FIFO. Arvostus päivittyy jokaisesta liikkeestä ja kirjautuu kirjanpitoosi automaattisesti." },

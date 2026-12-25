@@ -9,7 +9,7 @@
   "heroEyebrow": "Módulo complementar",
   "heroTitle": "Decisões apoiadas em <em class=\"text-copper-400 not-italic\">números ao vivo</em>",
   "heroSubtitle": "Cada venda, pagamento e movimentação vira painéis e relatórios claros, em tempo real. Veja o que está vendendo, quem deve a você e onde está seu lucro, e depois exporte para onde quiser.",
-  "heroBullets": ["Painéis em tempo real", "Vá até o documento de origem", "Exporte para Excel ou PDF"],
+  "heroBullets": ["{{price:reports}}", "Vá até o documento de origem", "Exporte para Excel ou PDF"],
   "features": [
     { "icon": "reports", "title": "Análise de vendas", "desc": "Veja os produtos mais vendidos, os melhores clientes e as tendências de qualquer período." },
     { "icon": "chart", "title": "Relatórios financeiros", "desc": "DRE, balanço, fluxo de caixa e contas a receber por vencimento." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Compartilhe e aprofunde", "title": "Relatórios em que seu contador e seu conselho confiam", "body": "Vá de qualquer relatório direto ao documento de origem e depois exporte para Excel ou PDF para seu contador, banco ou conselho. Gere relatórios em qualquer moeda e mude a interface para árabe, inglês, hindi, bengali ou urdu para que todos leiam os mesmos números no próprio idioma.", "items": ["Detalhamento até cada transação", "Exportação para Excel e PDF", "Multimoeda e multilíngue"] }
   ],
   "faqs": [
-    { "q": "Os relatórios são grátis?", "a": "Relatórios é um complemento pago opcional. O núcleo grátis para sempre inclui painéis de faturamento, e o pacote completo de relatórios fica disponível quando você precisar de análises mais profundas." },
+    { "q": "Os relatórios são grátis?", "a": "Relatórios é um complemento pago opcional. O núcleo grátis para sempre inclui painéis de faturamento, e o pacote completo de relatórios fica disponível quando você precisar de análises mais profundas. {{price:reports}}." },
     { "q": "Os relatórios são em tempo real?", "a": "Sim. Cada transação é lançada ao vivo, então painéis e relatórios sempre mostram a situação atual do seu negócio." },
     { "q": "Posso exportar relatórios?", "a": "Sim. Exporte para Excel ou PDF e compartilhe com seu contador, banco ou conselho." },
     { "q": "Posso rastrear um número até a origem?", "a": "Sim. Clique em qualquer número para chegar à fatura, ao pagamento ou ao lançamento contábil exato por trás dele." },

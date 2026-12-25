@@ -9,7 +9,7 @@
   "heroEyebrow": "Add-on module",
   "heroTitle": "Stock you can <em class=\"text-copper-400 not-italic\">trust</em>, in real time",
   "heroSubtitle": "Know exactly what you have, where it is and what it's worth. Inventory updates the instant you invoice or receive goods, so your numbers are always live.",
-  "heroBullets": ["Live stock across warehouses", "Low-stock and reorder alerts", "Valuation posts to your books"],
+  "heroBullets": ["{{price:inventory}}", "Low-stock and reorder alerts", "Valuation posts to your books"],
   "features": [
     { "icon": "inventory", "title": "Real-time stock", "desc": "Quantities update the moment you sell, purchase or transfer goods." },
     { "icon": "truck", "title": "Multi-warehouse", "desc": "Track and transfer stock across locations and branches with full visibility." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Stock meets the books", "title": "From shelf to balance sheet", "body": "Inventory is not just counting boxes, it is real money on your balance sheet. Paper & Pen values stock with average or FIFO costing and posts movements to accounting automatically, so your cost of goods sold and stock value are always reconciled. Works in any currency for any market.", "items": ["Average or FIFO costing", "Auto-posts to accounting", "Multi-currency purchasing"] }
   ],
   "faqs": [
-    { "q": "Is inventory included free?", "a": "Inventory is an optional paid add-on. The core Sales & Invoicing module is free forever, and you add Inventory when you need real-time stock control." },
+    { "q": "Is inventory included free?", "a": "Inventory is an optional paid add-on. The core Sales & Invoicing module is free forever, and you add Inventory when you need real-time stock control. {{price:inventory}}." },
     { "q": "Can I manage multiple warehouses?", "a": "Yes. Track stock per location, transfer between them and see live quantities everywhere." },
     { "q": "Does it support barcodes?", "a": "Yes. Scan a supplier barcode, a SKU or a printed QR label to count and move stock faster, with batch and unit-of-measure support." },
     { "q": "How is stock valued?", "a": "Choose average cost or FIFO. Valuation updates with every movement and posts to your accounting automatically." },

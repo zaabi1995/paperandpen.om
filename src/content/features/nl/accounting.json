@@ -9,7 +9,7 @@
   "heroEyebrow": "Extra module",
   "heroTitle": "Een boekhouding die <em class=\"text-copper-400 not-italic\">vanzelf sluit</em>",
   "heroSubtitle": "Elke factuur, betaling en inkoop wordt automatisch geboekt in een echt grootboek met dubbel boekhouden. Zie je winst, balans en belastingpositie in realtime, zonder een spreadsheet aan te raken.",
-  "heroBullets": ["Automatisch dubbel boekhouden, geen handmatige memoriaalboekingen", "Winst-en-verliesrekening en balans in realtime", "Btw-aangifte met één klik"],
+  "heroBullets": ["{{price:accounting}}", "Winst-en-verliesrekening en balans in realtime", "Btw-aangifte met één klik"],
   "features": [
     { "icon": "accounting", "title": "Automatisch boekhouden", "desc": "Verkopen, betalingen en uitgaven komen in het grootboek op het moment dat ze plaatsvinden." },
     { "icon": "chart", "title": "Actuele financiële cijfers", "desc": "Winst-en-verliesrekening, balans en kasstroom, altijd bijgewerkt." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Heb ik kennis van boekhouden nodig?", "a": "Nee. Boekingen worden automatisch gemaakt vanuit je facturen, betalingen en inkopen, zodat je een correcte dubbele boekhouding hebt zonder zelf memoriaalboekingen te schrijven." },
-    { "q": "Is boekhouding gratis?", "a": "Boekhouding is een optionele betaalde add-on. Verkoop en Facturatie is voor altijd gratis, en je zet Boekhouding aan wanneer je volledige jaarrekeningen wilt." },
+    { "q": "Is boekhouding gratis?", "a": "Boekhouding is een optionele betaalde add-on. Verkoop en Facturatie is voor altijd gratis, en je zet Boekhouding aan wanneer je volledige jaarrekeningen wilt. {{price:accounting}}." },
     { "q": "Kan het btw-aangiften maken?", "a": "Ja. Het houdt voorbelasting en af te dragen btw bij (bijvoorbeeld configureerbare btw in de GCC, of elk tarief dat je instelt) en maakt een aangifte die klaar is om in te dienen." },
     { "q": "Werkt het met meerdere valuta?", "a": "Ja. Boek en rapporteer in elke valuta, met automatische koerswinst en koersverlies." },
     { "q": "Kan ik mijn bank afstemmen?", "a": "Ja. Importeer bankregels of koppel ze aan facturen en betalingen, zodat je grootboek altijd is afgestemd." }

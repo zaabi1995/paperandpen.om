@@ -9,7 +9,7 @@
   "heroEyebrow": "Módulo complementar",
   "heroTitle": "Livros que <em class=\"text-copper-400 not-italic\">fecham sozinhos</em>",
   "heroSubtitle": "Cada fatura, pagamento e compra é lançado automaticamente em um razão de partidas dobradas. Veja seu lucro, balanço e posição fiscal em tempo real, sem abrir uma planilha.",
-  "heroBullets": ["Partidas dobradas automáticas, sem lançamentos manuais", "DRE e balanço em tempo real", "Declarações de IVA em um clique"],
+  "heroBullets": ["{{price:accounting}}", "DRE e balanço em tempo real", "Declarações de IVA em um clique"],
   "features": [
     { "icon": "accounting", "title": "Escrituração automática", "desc": "Vendas, pagamentos e despesas vão para o razão no momento em que acontecem." },
     { "icon": "chart", "title": "Números ao vivo", "desc": "DRE, balanço e fluxo de caixa, sempre atualizados." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Preciso saber contabilidade para usar?", "a": "Não. Os lançamentos são feitos automaticamente a partir das suas faturas, pagamentos e compras, então você tem livros corretos em partidas dobradas sem escrever lançamentos." },
-    { "q": "A contabilidade é grátis?", "a": "A Contabilidade é um complemento pago opcional. Vendas e Faturamento é grátis para sempre, e você ativa a Contabilidade quando quiser demonstrações financeiras completas." },
+    { "q": "A contabilidade é grátis?", "a": "A Contabilidade é um complemento pago opcional. Vendas e Faturamento é grátis para sempre, e você ativa a Contabilidade quando quiser demonstrações financeiras completas. {{price:accounting}}." },
     { "q": "Ele gera declarações de IVA?", "a": "Sim. Ele acompanha o imposto de entrada e de saída (por exemplo, o IVA configurável do GCC ou qualquer alíquota que você definir) e gera uma declaração pronta para envio." },
     { "q": "Ele lida com várias moedas?", "a": "Sim. Lance e gere relatórios em qualquer moeda, com ganho e perda cambial automáticos." },
     { "q": "Posso conciliar meu banco?", "a": "Sim. Importe ou associe as linhas do extrato a faturas e pagamentos para manter seu razão conciliado." }

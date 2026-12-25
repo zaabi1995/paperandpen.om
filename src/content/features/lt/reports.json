@@ -9,7 +9,7 @@
   "heroEyebrow": "Papildomas modulis",
   "heroTitle": "Sprendimai, paremti <em class=\"text-copper-400 not-italic\">aktualiais skaičiais</em>",
   "heroSubtitle": "Kiekvienas pardavimas, mokėjimas ir judėjimas realiuoju laiku sudedamas į aiškius skydelius ir ataskaitas. Matykite, kas parduodama, kas jums skolingas ir kur jūsų pelnas, tada eksportuokite bet kur.",
-  "heroBullets": ["Skydeliai realiuoju laiku", "Perėjimas iki šaltinio dokumento", "Eksportas į Excel ar PDF"],
+  "heroBullets": ["{{price:reports}}", "Perėjimas iki šaltinio dokumento", "Eksportas į Excel ar PDF"],
   "features": [
     { "icon": "reports", "title": "Pardavimų analitika", "desc": "Matykite populiariausias prekes, geriausius klientus ir tendencijas bet kuriuo laikotarpiu." },
     { "icon": "chart", "title": "Finansinės ataskaitos", "desc": "Pelno (nuostolių) ataskaita, balansas, pinigų srautai ir gautinų sumų senėjimas." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Dalykitės ir gilinkitės", "title": "Ataskaitos, kuriomis pasitikės buhalteris ir valdyba", "body": "Iš bet kurios ataskaitos pereikite tiesiai prie šaltinio dokumento, tada eksportuokite į Excel ar PDF buhalteriui, bankui ar valdybai. Teikite ataskaitas bet kokia valiuta ir perjunkite sąsają į arabų, anglų, hindi, bengalų ar urdu kalbą, kad visi skaitytų tuos pačius skaičius savo kalba.", "items": ["Perėjimas iki kiekvienos operacijos", "Eksportas į Excel ir PDF", "Daug valiutų ir daug kalbų"] }
   ],
   "faqs": [
-    { "q": "Ar ataskaitos nemokamos?", "a": "Ataskaitos yra pasirenkamas mokamas priedas. Nemokamas visam laikui pagrindas apima sąskaitų skydelius, o pilnas ataskaitų rinkinys prieinamas, kai reikia gilesnės analitikos." },
+    { "q": "Ar ataskaitos nemokamos?", "a": "Ataskaitos yra pasirenkamas mokamas priedas. Nemokamas visam laikui pagrindas apima sąskaitų skydelius, o pilnas ataskaitų rinkinys prieinamas, kai reikia gilesnės analitikos. {{price:reports}}." },
     { "q": "Ar ataskaitos rodomos realiuoju laiku?", "a": "Taip. Kiekviena operacija įrašoma iš karto, todėl skydeliai ir ataskaitos visada atspindi dabartinę jūsų verslo padėtį." },
     { "q": "Ar galiu eksportuoti ataskaitas?", "a": "Taip. Eksportuokite į Excel ar PDF ir pasidalykite su buhalteriu, banku ar valdyba." },
     { "q": "Ar galiu atsekti skaičių iki šaltinio?", "a": "Taip. Spustelėkite bet kurį skaičių ir pereikite iki konkrečios sąskaitos, mokėjimo ar žurnalo įrašo." },

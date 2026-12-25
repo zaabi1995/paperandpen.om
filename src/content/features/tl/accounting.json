@@ -9,7 +9,7 @@
   "heroEyebrow": "Add-on na module",
   "heroTitle": "Librong <em class=\"text-copper-400 not-italic\">kusang nagbabalanse</em>",
   "heroSubtitle": "Kusang pumapasok sa maayos na double-entry ledger ang bawat invoice, bayad at purchase. Makita ang real-time na kita, balance sheet at posisyon sa tax nang hindi humahawak ng spreadsheet.",
-  "heroBullets": ["Awtomatikong double-entry, walang manual na journal", "Real-time na P&L at balance sheet", "VAT return sa isang click"],
+  "heroBullets": ["{{price:accounting}}", "Real-time na P&L at balance sheet", "VAT return sa isang click"],
   "features": [
     { "icon": "accounting", "title": "Awtomatikong bookkeeping", "desc": "Pumapasok sa ledger ang benta, bayad at gastos habang nangyayari ang mga ito." },
     { "icon": "chart", "title": "Live na financials", "desc": "Profit and loss, balance sheet at cash flow, laging updated." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Kailangan ko ba ng kaalaman sa accounting para gamitin ito?", "a": "Hindi. Kusang pumapasok ang mga entry mula sa invoice, bayad at purchase mo, kaya tama ang double-entry na libro mo nang hindi sumusulat ng journal." },
-    { "q": "Libre ba ang accounting?", "a": "Opsyonal na bayad na add-on ang Accounting. Libre habambuhay ang Benta at Invoicing, at bubuksan mo ang Accounting kapag gusto mo na ng kumpletong financial statement." },
+    { "q": "Libre ba ang accounting?", "a": "Opsyonal na bayad na add-on ang Accounting. Libre habambuhay ang Benta at Invoicing, at bubuksan mo ang Accounting kapag gusto mo na ng kumpletong financial statement. {{price:accounting}}." },
     { "q": "Kaya ba nitong gumawa ng VAT return?", "a": "Oo. Sinusubaybayan nito ang input at output tax (halimbawa ang naa-adjust na GCC VAT, o kahit anong rate na itakda mo) at gumagawa ng return na handang i-file." },
     { "q": "Kaya ba nito ang maraming currency?", "a": "Oo. Mag-post at mag-ulat sa kahit anong currency, na may awtomatikong foreign-exchange gain at loss." },
     { "q": "Puwede ko bang i-reconcile ang bangko ko?", "a": "Oo. Mag-import o itugma ang mga linya ng bangko sa invoice at bayad para laging reconciled ang ledger mo." }

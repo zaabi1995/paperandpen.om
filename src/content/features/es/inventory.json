@@ -9,7 +9,7 @@
   "heroEyebrow": "Módulo complementario",
   "heroTitle": "Un stock en el que <em class=\"text-copper-400 not-italic\">confiar</em>, en tiempo real",
   "heroSubtitle": "Sabe exactamente qué tienes, dónde está y cuánto vale. El inventario se actualiza en cuanto facturas o recibes mercancía, así que tus cifras están siempre al día.",
-  "heroBullets": ["Stock en tiempo real en todos los almacenes", "Alertas de stock bajo y de reposición", "La valoración se registra en tus libros"],
+  "heroBullets": ["{{price:inventory}}", "Alertas de stock bajo y de reposición", "La valoración se registra en tus libros"],
   "features": [
     { "icon": "inventory", "title": "Stock en tiempo real", "desc": "Las cantidades se actualizan en cuanto vendes, compras o trasladas mercancía." },
     { "icon": "truck", "title": "Varios almacenes", "desc": "Controla y traslada stock entre ubicaciones y sucursales con visibilidad total." },
@@ -23,7 +23,7 @@
     { "eyebrow": "El stock llega a los libros", "title": "De la estantería al balance", "body": "El inventario no es solo contar cajas, es dinero real en tu balance. Paper & Pen valora el stock por coste medio o FIFO y registra los movimientos en contabilidad de forma automática, así que tu coste de ventas y el valor de tus existencias siempre cuadran. Funciona en cualquier moneda y para cualquier mercado.", "items": ["Coste medio o FIFO", "Registro automático en contabilidad", "Compras en varias monedas"] }
   ],
   "faqs": [
-    { "q": "¿El inventario está incluido gratis?", "a": "Inventario es un complemento de pago opcional. El módulo principal de Ventas y Facturación es gratis para siempre, y añades Inventario cuando necesites controlar el stock en tiempo real." },
+    { "q": "¿El inventario está incluido gratis?", "a": "Inventario es un complemento de pago opcional. El módulo principal de Ventas y Facturación es gratis para siempre, y añades Inventario cuando necesites controlar el stock en tiempo real. {{price:inventory}}." },
     { "q": "¿Puedo gestionar varios almacenes?", "a": "Sí. Controla el stock por ubicación, traslada entre ellas y ve las cantidades al día en todas partes." },
     { "q": "¿Admite códigos de barras?", "a": "Sí. Escanea el código de barras del proveedor, un SKU o una etiqueta QR impresa para contar y mover stock más rápido, con control de lotes y unidades de medida." },
     { "q": "¿Cómo se valora el stock?", "a": "Elige coste medio o FIFO. La valoración se actualiza con cada movimiento y se registra en tu contabilidad de forma automática." },

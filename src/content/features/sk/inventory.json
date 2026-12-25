@@ -9,7 +9,7 @@
   "heroEyebrow": "Doplnkový modul",
   "heroTitle": "Zásoby, ktorým môžete <em class=\"text-copper-400 not-italic\">veriť</em>, v reálnom čase",
   "heroSubtitle": "Vedzte presne, čo máte, kde to je a akú to má hodnotu. Sklad sa aktualizuje v okamihu, keď vystavíte faktúru alebo prijmete tovar, takže čísla sú vždy aktuálne.",
-  "heroBullets": ["Aktuálne zásoby vo všetkých skladoch", "Upozornenia na nízky stav a doobjednanie", "Ocenenie sa zaúčtuje do kníh"],
+  "heroBullets": ["{{price:inventory}}", "Upozornenia na nízky stav a doobjednanie", "Ocenenie sa zaúčtuje do kníh"],
   "features": [
     { "icon": "inventory", "title": "Zásoby v reálnom čase", "desc": "Množstvá sa zmenia v okamihu predaja, nákupu alebo presunu tovaru." },
     { "icon": "truck", "title": "Viac skladov", "desc": "Sledujte a presúvajte zásoby medzi miestami a pobočkami s úplným prehľadom." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Sklad a účtovníctvo spolu", "title": "Od regála po súvahu", "body": "Sklad nie je len počítanie krabíc, sú to skutočné peniaze vo vašej súvahe. Paper & Pen oceňuje zásoby priemernou cenou alebo metódou FIFO a pohyby automaticky zaúčtuje, takže náklady na predaný tovar aj hodnota zásob sú vždy odsúhlasené. Funguje v akejkoľvek mene na akomkoľvek trhu.", "items": ["Priemerná cena alebo FIFO", "Automatické zaúčtovanie", "Nákupy vo viacerých menách"] }
   ],
   "faqs": [
-    { "q": "Je sklad zahrnutý zadarmo?", "a": "Sklad je voliteľný platený doplnok. Základný modul Predaj a fakturácia je navždy zadarmo a Sklad pridáte, keď potrebujete riadiť zásoby v reálnom čase." },
+    { "q": "Je sklad zahrnutý zadarmo?", "a": "Sklad je voliteľný platený doplnok. Základný modul Predaj a fakturácia je navždy zadarmo a Sklad pridáte, keď potrebujete riadiť zásoby v reálnom čase. {{price:inventory}}." },
     { "q": "Môžem spravovať viac skladov?", "a": "Áno. Sledujte zásoby podľa miesta, presúvajte ich medzi miestami a všade vidíte aktuálne množstvá." },
     { "q": "Podporuje čiarové kódy?", "a": "Áno. Naskenujte čiarový kód dodávateľa, SKU alebo vytlačený QR štítok a zásoby spočítate a presuniete rýchlejšie, s podporou šarží a merných jednotiek." },
     { "q": "Ako sa zásoby oceňujú?", "a": "Vyberte si priemernú cenu alebo FIFO. Ocenenie sa mení s každým pohybom a automaticky sa zaúčtuje." },

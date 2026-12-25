@@ -9,7 +9,7 @@
   "heroEyebrow": "Papildmodulis",
   "heroTitle": "Ražo pēc pasūtījuma, <em class=\"text-copper-400 not-italic\">rēķini līdz pēdējam riālam</em>",
   "heroSubtitle": "Pārvērt izejvielas gatavā produkcijā ar materiālu specifikācijām un darba uzdevumiem, kamēr Paper & Pen seko katras sastāvdaļas izmaksām, lai tu vienmēr zinātu savu īsto peļņas normu.",
-  "heroBullets": ["Materiālu specifikācijas un darba uzdevumi", "Automātisks krājumu patēriņš", "Īstas ražošanas izmaksas"],
+  "heroBullets": ["{{price:manufacturing}}", "Automātisks krājumu patēriņš", "Īstas ražošanas izmaksas"],
   "features": [
     { "icon": "manufacturing", "title": "Materiālu specifikācijas", "desc": "Nosaki, kas ietilpst katrā produktā, ar daudzumiem un apakšmezgliem." },
     { "icon": "doc", "title": "Darba uzdevumi", "desc": "Plāno un seko ražošanas partijām no izejvielām līdz gatavajai produkcijai." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Zini savu īsto peļņas normu", "title": "Izmaksu aprēķins, kas saka patiesību", "body": "Minēt izmaksas nozīmē minēt peļņu. Paper & Pen apvieno materiālu un pieskaitāmās izmaksas īstā gatavās produkcijas pašizmaksā, grāmato to tavās grāmatās un parāda peļņas normu katram pārdevumam. Darbojas jebkurā valūtā, tāpēc vari iepirkt un pārdot pāri robežām.", "items": ["Materiālu un pieskaitāmo izmaksu aprēķins", "Automātiska grāmatošana grāmatvedībā", "Peļņas norma katram produktam un pasūtījumam"] }
   ],
   "faqs": [
-    { "q": "Vai ražošana ir bez maksas?", "a": "Ražošana ir izvēles maksas papildmodulis. Pamata modulis Pārdošana un rēķini ir bez maksas uz visiem laikiem, un Ražošanu tu pievieno, kad ražo preces." },
+    { "q": "Vai ražošana ir bez maksas?", "a": "Ražošana ir izvēles maksas papildmodulis. Pamata modulis Pārdošana un rēķini ir bez maksas uz visiem laikiem, un Ražošanu tu pievieno, kad ražo preces. {{price:manufacturing}}." },
     { "q": "Vai varu veidot materiālu specifikācijas?", "a": "Jā. Izveido BOM katram produktam, ieskaitot apakšmezglus, un izmanto to atkārtoti katrā ražošanas reizē." },
     { "q": "Vai tā automātiski patērē krājumus?", "a": "Jā. Kad apstrādā darba uzdevumu, izejvielas tiek patērētas un gatavā produkcija automātiski pievienota noliktavai." },
     { "q": "Kā tiek aprēķinātas ražošanas izmaksas?", "a": "Materiālu un pieskaitāmās izmaksas tiek apkopotas gatavās produkcijas vērtībā, kas grāmatojas grāmatvedībā, tāpēc tavas peļņas normas ir precīzas." },

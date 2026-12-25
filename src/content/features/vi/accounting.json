@@ -9,7 +9,7 @@
   "heroEyebrow": "Mô-đun bổ sung",
   "heroTitle": "Sổ sách <em class=\"text-copper-400 not-italic\">tự cân đối</em>",
   "heroSubtitle": "Mọi hóa đơn, khoản thanh toán và giao dịch mua hàng đều tự động ghi vào sổ cái kép chuẩn mực. Xem lợi nhuận, bảng cân đối kế toán và tình hình thuế theo thời gian thực mà không cần mở bảng tính.",
-  "heroBullets": ["Bút toán kép tự động, không cần ghi sổ thủ công", "Báo cáo lãi lỗ và bảng cân đối kế toán theo thời gian thực", "Tờ khai thuế GTGT chỉ với một cú nhấp"],
+  "heroBullets": ["{{price:accounting}}", "Báo cáo lãi lỗ và bảng cân đối kế toán theo thời gian thực", "Tờ khai thuế GTGT chỉ với một cú nhấp"],
   "features": [
     { "icon": "accounting", "title": "Ghi sổ tự động", "desc": "Bán hàng, thanh toán và chi phí được ghi vào sổ cái ngay khi phát sinh." },
     { "icon": "chart", "title": "Báo cáo tài chính trực tiếp", "desc": "Báo cáo lãi lỗ, bảng cân đối kế toán và dòng tiền, luôn được cập nhật." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Tôi có cần kiến thức kế toán để sử dụng không?", "a": "Không. Bút toán được ghi tự động từ hóa đơn, khoản thanh toán và giao dịch mua hàng, nên bạn có sổ sách kế toán kép chính xác mà không cần tự viết bút toán." },
-    { "q": "Mô-đun kế toán có miễn phí không?", "a": "Kế toán là mô-đun bổ sung trả phí, tùy chọn. Bán hàng và hóa đơn miễn phí mãi mãi, và bạn bật Kế toán khi muốn có báo cáo tài chính đầy đủ." },
+    { "q": "Mô-đun kế toán có miễn phí không?", "a": "Kế toán là mô-đun bổ sung trả phí, tùy chọn. Bán hàng và hóa đơn miễn phí mãi mãi, và bạn bật Kế toán khi muốn có báo cáo tài chính đầy đủ. {{price:accounting}}." },
     { "q": "Có lập được tờ khai thuế GTGT không?", "a": "Có. Hệ thống theo dõi thuế đầu vào và đầu ra (ví dụ thuế GTGT có thể cấu hình cho vùng GCC, hoặc bất kỳ thuế suất nào bạn đặt) và tạo tờ khai sẵn sàng nộp." },
     { "q": "Có hỗ trợ nhiều loại tiền tệ không?", "a": "Có. Ghi sổ và báo cáo bằng mọi loại tiền tệ, tự động tính lãi lỗ chênh lệch tỷ giá." },
     { "q": "Tôi có thể đối chiếu ngân hàng không?", "a": "Có. Nhập hoặc khớp các dòng sao kê ngân hàng với hóa đơn và khoản thanh toán để sổ cái luôn khớp." }

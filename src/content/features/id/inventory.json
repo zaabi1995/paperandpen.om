@@ -9,7 +9,7 @@
   "heroEyebrow": "Modul tambahan",
   "heroTitle": "Stok yang bisa Anda <em class=\"text-copper-400 not-italic\">percaya</em>, secara real-time",
   "heroSubtitle": "Ketahui persis apa yang Anda miliki, di mana letaknya dan berapa nilainya. Inventaris diperbarui saat Anda membuat faktur atau menerima barang, jadi angka Anda selalu terkini.",
-  "heroBullets": ["Stok langsung di semua gudang", "Peringatan stok menipis dan pemesanan ulang", "Valuasi tercatat ke pembukuan"],
+  "heroBullets": ["{{price:inventory}}", "Peringatan stok menipis dan pemesanan ulang", "Valuasi tercatat ke pembukuan"],
   "features": [
     { "icon": "inventory", "title": "Stok real-time", "desc": "Jumlah barang diperbarui saat Anda menjual, membeli atau memindahkan barang." },
     { "icon": "truck", "title": "Multigudang", "desc": "Pantau dan pindahkan stok antarlokasi dan cabang dengan visibilitas penuh." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Stok bertemu pembukuan", "title": "Dari rak ke neraca", "body": "Inventaris bukan sekadar menghitung kardus, ini uang sungguhan di neraca Anda. Paper & Pen menilai stok dengan metode rata-rata atau FIFO dan mencatat pergerakannya ke akuntansi secara otomatis, sehingga harga pokok penjualan dan nilai stok Anda selalu terekonsiliasi. Berfungsi dalam mata uang apa pun untuk pasar mana pun.", "items": ["Metode rata-rata atau FIFO", "Tercatat otomatis ke akuntansi", "Pembelian multimata uang"] }
   ],
   "faqs": [
-    { "q": "Apakah inventaris sudah termasuk gratis?", "a": "Inventaris adalah modul tambahan berbayar yang opsional. Modul inti Penjualan & Faktur gratis selamanya, dan Anda menambah Inventaris saat membutuhkan kontrol stok real-time." },
+    { "q": "Apakah inventaris sudah termasuk gratis?", "a": "Inventaris adalah modul tambahan berbayar yang opsional. Modul inti Penjualan & Faktur gratis selamanya, dan Anda menambah Inventaris saat membutuhkan kontrol stok real-time. {{price:inventory}}." },
     { "q": "Bisakah saya mengelola beberapa gudang?", "a": "Bisa. Pantau stok per lokasi, pindahkan antarlokasi dan lihat jumlah terkini di mana saja." },
     { "q": "Apakah mendukung barcode?", "a": "Ya. Pindai barcode pemasok, SKU, atau label QR yang dicetak untuk menghitung dan memindahkan stok lebih cepat, dengan dukungan batch dan satuan." },
     { "q": "Bagaimana stok dinilai?", "a": "Pilih biaya rata-rata atau FIFO. Valuasi diperbarui di setiap pergerakan dan tercatat ke akuntansi Anda secara otomatis." },

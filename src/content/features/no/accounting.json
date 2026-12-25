@@ -9,7 +9,7 @@
   "heroEyebrow": "Tilleggsmodul",
   "heroTitle": "Et regnskap som <em class=\"text-copper-400 not-italic\">går opp av seg selv</em>",
   "heroSubtitle": "Hver faktura, betaling og innkjøp føres automatisk i en ordentlig hovedbok med dobbelt bokføring. Se resultat, balanse og skatteposisjon i sanntid uten å åpne et regneark.",
-  "heroBullets": ["Automatisk dobbelt bokføring, ingen manuelle bilag", "Resultat og balanse i sanntid", "MVA-meldinger med ett klikk"],
+  "heroBullets": ["{{price:accounting}}", "Resultat og balanse i sanntid", "MVA-meldinger med ett klikk"],
   "features": [
     { "icon": "accounting", "title": "Automatisk bokføring", "desc": "Salg, betalinger og utgifter føres i hovedboken i det de skjer." },
     { "icon": "chart", "title": "Oppdaterte regnskapstall", "desc": "Resultatregnskap, balanse og kontantstrøm, alltid oppdatert." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Må jeg kunne regnskap for å bruke det?", "a": "Nei. Posteringene føres automatisk fra fakturaene, betalingene og innkjøpene dine, så du får et korrekt regnskap med dobbelt bokføring uten å føre bilag selv." },
-    { "q": "Er regnskapet gratis?", "a": "Regnskap er et valgfritt betalt tillegg. Salg og fakturering er gratis for alltid, og du slår på Regnskap når du vil ha fullstendige regnskapsrapporter." },
+    { "q": "Er regnskapet gratis?", "a": "Regnskap er et valgfritt betalt tillegg. Salg og fakturering er gratis for alltid, og du slår på Regnskap når du vil ha fullstendige regnskapsrapporter. {{price:accounting}}." },
     { "q": "Kan det lage MVA-meldinger?", "a": "Ja. Det følger inngående og utgående MVA (for eksempel justerbar MVA i Gulfstatene, eller hvilken som helst sats du setter) og lager en melding klar til innsending." },
     { "q": "Håndterer det flere valutaer?", "a": "Ja. Bokfør og rapporter i hvilken som helst valuta, med automatisk valutagevinst og valutatap." },
     { "q": "Kan jeg avstemme banken?", "a": "Ja. Importer eller koble banklinjer mot fakturaer og betalinger, så hovedboken alltid er avstemt." }

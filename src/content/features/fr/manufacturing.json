@@ -9,7 +9,7 @@
   "heroEyebrow": "Module complémentaire",
   "heroTitle": "Fabriquez à la commande, <em class=\"text-copper-400 not-italic\">au rial près</em>",
   "heroSubtitle": "Transformez vos matières premières en produits finis avec des nomenclatures et des ordres de fabrication, pendant que Paper & Pen suit le coût de chaque composant : vous connaissez toujours votre vraie marge.",
-  "heroBullets": ["Nomenclatures et ordres de fabrication", "Consommation de stock automatique", "Coût de revient réel"],
+  "heroBullets": ["{{price:manufacturing}}", "Consommation de stock automatique", "Coût de revient réel"],
   "features": [
     { "icon": "manufacturing", "title": "Nomenclatures", "desc": "Définissez ce qui compose chaque produit, avec quantités et sous-ensembles." },
     { "icon": "doc", "title": "Ordres de fabrication", "desc": "Planifiez et suivez vos séries, des matières premières au stock de produits finis." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Connaissez votre vraie marge", "title": "Des coûts qui disent la vérité", "body": "Deviner son coût, c'est deviner son bénéfice. Paper & Pen cumule matières et frais généraux en un vrai coût de produit fini, le comptabilise et affiche la marge sur chaque vente. Dans toutes les devises, pour acheter et vendre au-delà des frontières.", "items": ["Coût matières plus frais généraux", "Comptabilisation automatique", "Marge par produit et par commande"] }
   ],
   "faqs": [
-    { "q": "Le module Production est-il gratuit ?", "a": "La Production est un module complémentaire payant et optionnel. Le module de base Ventes et Facturation est gratuit pour toujours, et vous ajoutez la Production quand vous fabriquez des produits." },
+    { "q": "Le module Production est-il gratuit ?", "a": "La Production est un module complémentaire payant et optionnel. Le module de base Ventes et Facturation est gratuit pour toujours, et vous ajoutez la Production quand vous fabriquez des produits. {{price:manufacturing}}." },
     { "q": "Puis-je définir des nomenclatures ?", "a": "Oui. Créez une nomenclature (BOM) pour chaque produit, sous-ensembles compris, et réutilisez-la pour chaque série." },
     { "q": "Le stock est-il consommé automatiquement ?", "a": "Oui. Lorsque vous traitez un ordre de fabrication, les matières premières sont consommées et les produits finis ajoutés au stock automatiquement." },
     { "q": "Comment le coût de production est-il calculé ?", "a": "Les coûts matières et les frais généraux se cumulent dans la valeur des produits finis, qui est comptabilisée pour que vos marges soient exactes." },

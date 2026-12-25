@@ -9,7 +9,7 @@
   "heroEyebrow": "Doplnkový modul",
   "heroTitle": "Účty, ktoré sa <em class=\"text-copper-400 not-italic\">vyrovnajú samy</em>",
   "heroSubtitle": "Každá faktúra, platba a nákup sa automaticky zaúčtuje do riadnej podvojnej hlavnej knihy. Zisk, súvahu a daňovú pozíciu vidíte v reálnom čase bez jedinej tabuľky.",
-  "heroBullets": ["Automatické podvojné účtovanie bez ručných zápisov", "Výsledovka a súvaha v reálnom čase", "Priznanie k DPH jedným kliknutím"],
+  "heroBullets": ["{{price:accounting}}", "Výsledovka a súvaha v reálnom čase", "Priznanie k DPH jedným kliknutím"],
   "features": [
     { "icon": "accounting", "title": "Automatické účtovanie", "desc": "Predaje, platby a výdavky sa zaúčtujú do hlavnej knihy hneď, ako vzniknú." },
     { "icon": "chart", "title": "Financie naživo", "desc": "Výkaz ziskov a strát, súvaha a peňažné toky, vždy aktuálne." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Potrebujem na používanie znalosti účtovníctva?", "a": "Nie. Zápisy sa vytvárajú automaticky z vašich faktúr, platieb a nákupov, takže máte správne podvojné účtovníctvo bez písania zápisov." },
-    { "q": "Je účtovníctvo zadarmo?", "a": "Účtovníctvo je voliteľný platený doplnok. Predaj a fakturácia sú navždy zadarmo a Účtovníctvo zapnete, keď budete chcieť úplné finančné výkazy." },
+    { "q": "Je účtovníctvo zadarmo?", "a": "Účtovníctvo je voliteľný platený doplnok. Predaj a fakturácia sú navždy zadarmo a Účtovníctvo zapnete, keď budete chcieť úplné finančné výkazy. {{price:accounting}}." },
     { "q": "Dokáže pripraviť priznanie k DPH?", "a": "Áno. Sleduje daň na vstupe aj na výstupe (napríklad nastaviteľnú DPH v krajinách Zálivu alebo akúkoľvek sadzbu, ktorú nastavíte) a vytvorí priznanie pripravené na podanie." },
     { "q": "Zvláda viac mien?", "a": "Áno. Účtujte a vykazujte v akejkoľvek mene s automatickými kurzovými ziskami a stratami." },
     { "q": "Môžem párovať bankový účet?", "a": "Áno. Importujte alebo spárujte bankové pohyby s faktúrami a platbami, aby bola vaša hlavná kniha odsúhlasená." }

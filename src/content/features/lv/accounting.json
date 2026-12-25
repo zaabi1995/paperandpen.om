@@ -9,7 +9,7 @@
   "heroEyebrow": "Papildmodulis",
   "heroTitle": "Grāmatas, kas <em class=\"text-copper-400 not-italic\">sabalansējas pašas</em>",
   "heroSubtitle": "Katrs rēķins, maksājums un pirkums automātiski nonāk pilnvērtīgā divkāršā ieraksta virsgrāmatā. Redzi peļņu, bilanci un nodokļu stāvokli reāllaikā, neaizskarot nevienu izklājlapu.",
-  "heroBullets": ["Automātisks divkāršais ieraksts, bez manuāliem kontējumiem", "Peļņas vai zaudējumu aprēķins un bilance reāllaikā", "PVN deklarācijas ar vienu klikšķi"],
+  "heroBullets": ["{{price:accounting}}", "Peļņas vai zaudējumu aprēķins un bilance reāllaikā", "PVN deklarācijas ar vienu klikšķi"],
   "features": [
     { "icon": "accounting", "title": "Automātiska uzskaite", "desc": "Pārdošana, maksājumi un izdevumi tiek grāmatoti virsgrāmatā tajā brīdī, kad tie notiek." },
     { "icon": "chart", "title": "Finanses reāllaikā", "desc": "Peļņas vai zaudējumu aprēķins, bilance un naudas plūsma, vienmēr aktuāli." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Vai man vajag grāmatvedības zināšanas?", "a": "Nē. Ieraksti tiek grāmatoti automātiski no taviem rēķiniem, maksājumiem un pirkumiem, tāpēc tev ir pareizas divkāršā ieraksta grāmatas bez kontējumu rakstīšanas." },
-    { "q": "Vai grāmatvedība ir bez maksas?", "a": "Grāmatvedība ir izvēles maksas papildmodulis. Pārdošana un rēķini ir bez maksas uz visiem laikiem, un Grāmatvedību tu ieslēdz, kad vajag pilnus finanšu pārskatus." },
+    { "q": "Vai grāmatvedība ir bez maksas?", "a": "Grāmatvedība ir izvēles maksas papildmodulis. Pārdošana un rēķini ir bez maksas uz visiem laikiem, un Grāmatvedību tu ieslēdz, kad vajag pilnus finanšu pārskatus. {{price:accounting}}." },
     { "q": "Vai tā sagatavo PVN deklarācijas?", "a": "Jā. Tā seko priekšnodoklim un aprēķinātajam nodoklim (piemēram, pielāgojamam PVN Līča valstīs vai jebkurai tevis noteiktai likmei) un izveido iesniegšanai gatavu deklarāciju." },
     { "q": "Vai tā atbalsta vairākas valūtas?", "a": "Jā. Grāmato un veido atskaites jebkurā valūtā ar automātisku valūtas kursa peļņu un zaudējumiem." },
     { "q": "Vai varu saskaņot banku?", "a": "Jā. Importē vai sasaisti bankas izraksta rindas ar rēķiniem un maksājumiem, lai virsgrāmata vienmēr būtu saskaņota." }

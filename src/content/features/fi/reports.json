@@ -9,7 +9,7 @@
   "heroEyebrow": "Lisämoduuli",
   "heroTitle": "Päätökset, joiden takana ovat <em class=\"text-copper-400 not-italic\">ajantasaiset luvut</em>",
   "heroSubtitle": "Jokainen myynti, maksu ja liike kertyy selkeisiin koontinäyttöihin ja raportteihin reaaliajassa. Näe, mikä myy, kuka on sinulle velkaa ja mistä tuloksesi tulee, ja vie tiedot minne tahansa.",
-  "heroBullets": ["Reaaliaikaiset koontinäytöt", "Siirry alkuperäiseen tositteeseen", "Vienti Exceliin tai PDF:ksi"],
+  "heroBullets": ["{{price:reports}}", "Siirry alkuperäiseen tositteeseen", "Vienti Exceliin tai PDF:ksi"],
   "features": [
     { "icon": "reports", "title": "Myyntianalytiikka", "desc": "Näe parhaat tuotteet, parhaat asiakkaat ja trendit miltä tahansa ajanjaksolta." },
     { "icon": "chart", "title": "Talousraportit", "desc": "Tuloslaskelma, tase, kassavirta ja myyntisaamisten ikäjakauma." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Jaa ja kaiva syvemmälle", "title": "Raportit, joihin kirjanpitäjäsi ja hallituksesi luottavat", "body": "Siirry mistä tahansa raportista suoraan alkuperäiseen tositteeseen ja vie tiedot Exceliin tai PDF:ksi kirjanpitäjällesi, pankillesi tai hallitukselle. Raportoi millä tahansa valuutalla ja vaihda käyttöliittymän kieleksi arabia, englanti, hindi, bengali tai urdu, niin kaikki lukevat samoja lukuja omalla kielellään.", "items": ["Porautuminen jokaiseen tapahtumaan", "Vienti Exceliin ja PDF:ksi", "Monivaluuttainen ja monikielinen"] }
   ],
   "faqs": [
-    { "q": "Ovatko raportit ilmaisia?", "a": "Raportit on valinnainen maksullinen lisäosa. Ikuisesti ilmainen ydin sisältää laskutuksen koontinäytöt, ja täysi raportointikokonaisuus on saatavilla, kun tarvitset syvempää analytiikkaa." },
+    { "q": "Ovatko raportit ilmaisia?", "a": "Raportit on valinnainen maksullinen lisäosa. Ikuisesti ilmainen ydin sisältää laskutuksen koontinäytöt, ja täysi raportointikokonaisuus on saatavilla, kun tarvitset syvempää analytiikkaa. {{price:reports}}." },
     { "q": "Ovatko raportit reaaliaikaisia?", "a": "Kyllä. Jokainen tapahtuma kirjautuu heti, joten koontinäytöt ja raportit kertovat aina yrityksesi nykytilan." },
     { "q": "Voinko viedä raportteja?", "a": "Kyllä. Vie Exceliin tai PDF:ksi ja jaa kirjanpitäjällesi, pankillesi tai hallitukselle." },
     { "q": "Voinko jäljittää luvun sen lähteeseen?", "a": "Kyllä. Klikkaa mitä tahansa lukua, niin pääset tarkalleen sen takana olevaan laskuun, maksuun tai kirjausvientiin." },

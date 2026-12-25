@@ -9,7 +9,7 @@
   "heroEyebrow": "Mòdul complementari",
   "heroTitle": "Un estoc <em class=\"text-copper-400 not-italic\">fiable</em>, en temps real",
   "heroSubtitle": "Sàpigues exactament què tens, on és i quant val. L'inventari s'actualitza a l'instant quan factures o reps mercaderia, així que les xifres sempre són al dia.",
-  "heroBullets": ["Estoc en directe a tots els magatzems", "Avisos d'estoc baix i de reposició", "La valoració es registra a la comptabilitat"],
+  "heroBullets": ["{{price:inventory}}", "Avisos d'estoc baix i de reposició", "La valoració es registra a la comptabilitat"],
   "features": [
     { "icon": "inventory", "title": "Estoc en temps real", "desc": "Les quantitats s'actualitzen quan vens, compres o traspasses mercaderia." },
     { "icon": "truck", "title": "Multimagatzem", "desc": "Controla i traspassa estoc entre ubicacions i sucursals amb visibilitat total." },
@@ -23,7 +23,7 @@
     { "eyebrow": "L'estoc i els llibres, junts", "title": "Del prestatge al balanç", "body": "L'inventari no és només comptar caixes, són diners reals al balanç. Paper & Pen valora l'estoc amb cost mitjà o FIFO i registra els moviments a la comptabilitat automàticament, així que el cost de les vendes i el valor de l'estoc sempre quadren. Funciona en qualsevol moneda i per a qualsevol mercat.", "items": ["Cost mitjà o FIFO", "Es registra sol a la comptabilitat", "Compres en diverses monedes"] }
   ],
   "faqs": [
-    { "q": "L'inventari està inclòs gratis?", "a": "Inventari és un complement opcional de pagament. El mòdul principal de Vendes i Facturació és gratis per sempre, i afegeixes Inventari quan necessites controlar l'estoc en temps real." },
+    { "q": "L'inventari està inclòs gratis?", "a": "Inventari és un complement opcional de pagament. El mòdul principal de Vendes i Facturació és gratis per sempre, i afegeixes Inventari quan necessites controlar l'estoc en temps real. {{price:inventory}}." },
     { "q": "Puc gestionar diversos magatzems?", "a": "Sí. Controla l'estoc per ubicació, fes traspassos entre ubicacions i consulta les quantitats en directe a tot arreu." },
     { "q": "Admet codis de barres?", "a": "Sí. Escaneja el codi de barres d'un proveïdor, un SKU o una etiqueta QR impresa per comptar i moure estoc més ràpid, amb lots i unitats de mesura." },
     { "q": "Com es valora l'estoc?", "a": "Tria cost mitjà o FIFO. La valoració s'actualitza a cada moviment i es registra a la comptabilitat automàticament." },

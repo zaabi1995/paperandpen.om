@@ -9,7 +9,7 @@
   "heroEyebrow": "Lisamoodul",
   "heroTitle": "Tooda tellimuse järgi, <em class=\"text-copper-400 not-italic\">arvesta kulu viimase riaalini</em>",
   "heroSubtitle": "Muuda tooraine valmistoodanguks materjalide nimekirjade ja töökäskudega, samal ajal kui Paper & Pen jälgib iga komponendi kulu, nii et tead alati oma tegelikku marginaali.",
-  "heroBullets": ["Materjalide nimekirjad ja töökäsud", "Automaatne tooraine kulumine", "Tootmise tegelik omahind"],
+  "heroBullets": ["{{price:manufacturing}}", "Automaatne tooraine kulumine", "Tootmise tegelik omahind"],
   "features": [
     { "icon": "manufacturing", "title": "Materjalide nimekirjad", "desc": "Määra, mis iga toote sisse läheb, koos koguste ja alamkoostudega." },
     { "icon": "doc", "title": "Töökäsud", "desc": "Planeeri ja jälgi tootmist toorainest kuni valmis kaubani laos." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Tea oma tegelikku marginaali", "title": "Kuluarvestus, mis räägib tõtt", "body": "Kulu oletamine tähendab kasumi oletamist. Paper & Pen liidab materjali- ja üldkulud valmistoodangu tegelikuks omahinnaks, kirjendab selle raamatutesse ja näitab marginaali igal müügil. Töötab mis tahes valuutas, nii et saad osta ja müüa üle piiride.", "items": ["Materjali- ja üldkulude arvestus", "Kirjendub automaatselt raamatupidamisse", "Marginaal toote ja tellimuse kaupa"] }
   ],
   "faqs": [
-    { "q": "Kas tootmine on tasuta?", "a": "Tootmine on valikuline tasuline lisamoodul. Põhimoodul müük ja arveldamine on igavesti tasuta ning tootmise mooduli lisad siis, kui valmistad tooteid." },
+    { "q": "Kas tootmine on tasuta?", "a": "Tootmine on valikuline tasuline lisamoodul. Põhimoodul müük ja arveldamine on igavesti tasuta ning tootmise mooduli lisad siis, kui valmistad tooteid. {{price:manufacturing}}." },
     { "q": "Kas saan koostada materjalide nimekirju?", "a": "Jah. Koosta igale tootele materjalide nimekiri (BOM) koos alamkoostudega ja kasuta seda igal tootmiskorral uuesti." },
     { "q": "Kas tooraine kulub automaatselt?", "a": "Jah. Töökäsu töötlemisel kulub tooraine ja valmistoodang lisatakse lattu automaatselt." },
     { "q": "Kuidas tootmise omahind arvutatakse?", "a": "Materjali- ja üldkulud liidetakse valmistoodangu väärtuseks, mis kirjendub raamatupidamisse, nii et su marginaalid on täpsed." },

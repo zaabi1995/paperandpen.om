@@ -9,7 +9,7 @@
   "heroEyebrow": "Moduł dodatkowy",
   "heroTitle": "Księgi, które <em class=\"text-copper-400 not-italic\">bilansują się same</em>",
   "heroSubtitle": "Każda faktura, płatność i zakup trafia automatycznie do pełnej księgi w podwójnym zapisie. Widzisz zysk, bilans i sytuację podatkową na żywo, bez dotykania arkusza kalkulacyjnego.",
-  "heroBullets": ["Automatyczny podwójny zapis, bez ręcznych księgowań", "Rachunek zysków i strat oraz bilans na żywo", "Deklaracje VAT jednym kliknięciem"],
+  "heroBullets": ["{{price:accounting}}", "Rachunek zysków i strat oraz bilans na żywo", "Deklaracje VAT jednym kliknięciem"],
   "features": [
     { "icon": "accounting", "title": "Automatyczne księgowanie", "desc": "Sprzedaż, płatności i wydatki trafiają do księgi w chwili, gdy się dzieją." },
     { "icon": "chart", "title": "Finanse na żywo", "desc": "Rachunek zysków i strat, bilans i przepływy pieniężne zawsze aktualne." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Czy potrzebuję wiedzy księgowej?", "a": "Nie. Zapisy powstają automatycznie z Twoich faktur, płatności i zakupów, więc masz poprawne księgi w podwójnym zapisie bez pisania księgowań." },
-    { "q": "Czy księgowość jest darmowa?", "a": "Księgowość to opcjonalny, płatny moduł dodatkowy. Sprzedaż i faktury są bezpłatne na zawsze, a Księgowość włączasz, gdy potrzebujesz pełnych sprawozdań finansowych." },
+    { "q": "Czy księgowość jest darmowa?", "a": "Księgowość to opcjonalny, płatny moduł dodatkowy. Sprzedaż i faktury są bezpłatne na zawsze, a Księgowość włączasz, gdy potrzebujesz pełnych sprawozdań finansowych. {{price:accounting}}." },
     { "q": "Czy przygotowuje deklaracje VAT?", "a": "Tak. Śledzi podatek naliczony i należny (na przykład konfigurowalny VAT w krajach Zatoki albo dowolną ustawioną stawkę) i tworzy deklarację gotową do złożenia." },
     { "q": "Czy obsługuje wiele walut?", "a": "Tak. Księguj i raportuj w dowolnej walucie z automatycznymi zyskami i stratami kursowymi." },
     { "q": "Czy mogę uzgadniać rachunek bankowy?", "a": "Tak. Importuj lub dopasowuj pozycje z wyciągu do faktur i płatności, by księga była zawsze uzgodniona." }

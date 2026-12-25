@@ -9,7 +9,7 @@
   "heroEyebrow": "Dodatni modul",
   "heroTitle": "Proizvodite po narudžbi, <em class=\"text-copper-400 not-italic\">s troškom do rijala</em>",
   "heroSubtitle": "Pretvorite sirovine u gotove proizvode pomoću sastavnica i radnih naloga, dok Paper & Pen prati trošak svake komponente kako biste uvijek znali stvarnu maržu.",
-  "heroBullets": ["Sastavnice i radni nalozi", "Automatsko trošenje zaliha", "Stvarna kalkulacija proizvodnje"],
+  "heroBullets": ["{{price:manufacturing}}", "Automatsko trošenje zaliha", "Stvarna kalkulacija proizvodnje"],
   "features": [
     { "icon": "manufacturing", "title": "Sastavnice", "desc": "Odredite što ulazi u svaki proizvod, s količinama i podsklopovima." },
     { "icon": "doc", "title": "Radni nalozi", "desc": "Planirajte i pratite proizvodne serije od sirovina do gotove robe na zalihi." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Znajte stvarnu maržu", "title": "Kalkulacija koja govori istinu", "body": "Nagađati trošak znači nagađati dobit. Paper & Pen zbraja materijal i režije u stvarni trošak gotovog proizvoda, knjiži ga u vaše knjige i prikazuje maržu na svakoj prodaji. Radi u bilo kojoj valuti, pa možete nabavljati i prodavati preko granica.", "items": ["Kalkulacija materijala i režija", "Automatsko knjiženje u računovodstvo", "Marža po proizvodu i po narudžbi"] }
   ],
   "faqs": [
-    { "q": "Je li proizvodnja besplatna?", "a": "Proizvodnja je neobavezan, plaćeni dodatni modul. Osnovni modul Prodaja i fakturiranje zauvijek je besplatan, a Proizvodnju dodajete kad proizvodite robu." },
+    { "q": "Je li proizvodnja besplatna?", "a": "Proizvodnja je neobavezan, plaćeni dodatni modul. Osnovni modul Prodaja i fakturiranje zauvijek je besplatan, a Proizvodnju dodajete kad proizvodite robu. {{price:manufacturing}}." },
     { "q": "Mogu li definirati sastavnice?", "a": "Da. Izradite sastavnicu (BOM) za svaki proizvod, uključujući podsklopove, i koristite je u svakoj proizvodnoj seriji." },
     { "q": "Troši li zalihe automatski?", "a": "Da. Kad obradite radni nalog, sirovine se troše, a gotovi proizvodi automatski dodaju u zalihe." },
     { "q": "Kako se računa trošak proizvodnje?", "a": "Troškovi materijala i režija zbrajaju se u vrijednost gotovih proizvoda, koja se knjiži u računovodstvo kako bi vaše marže bile točne." },

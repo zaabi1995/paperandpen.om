@@ -9,7 +9,7 @@
   "heroEyebrow": "Moduli ya nyongeza",
   "heroTitle": "Tengeneza kwa oda, <em class=\"text-copper-400 not-italic\">gharama sahihi hadi rial ya mwisho</em>",
   "heroSubtitle": "Geuza malighafi kuwa bidhaa zilizokamilika kwa orodha za malighafi na maagizo ya kazi, huku Paper & Pen ikifuatilia gharama ya kila kijenzi ili ujue faida yako halisi daima.",
-  "heroBullets": ["Orodha za malighafi na maagizo ya kazi", "Matumizi ya stoku kiotomatiki", "Gharama halisi za uzalishaji"],
+  "heroBullets": ["{{price:manufacturing}}", "Matumizi ya stoku kiotomatiki", "Gharama halisi za uzalishaji"],
   "features": [
     { "icon": "manufacturing", "title": "Orodha za malighafi", "desc": "Bainisha kinachoingia katika kila bidhaa, pamoja na idadi na viunganishi vidogo." },
     { "icon": "doc", "title": "Maagizo ya kazi", "desc": "Panga na fuatilia mizunguko ya uzalishaji kutoka malighafi hadi stoku iliyokamilika." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Jua faida yako halisi", "title": "Gharama zinazosema ukweli", "body": "Kukisia gharama yako ni kukisia faida yako. Paper & Pen hujumuisha malighafi na gharama za uendeshaji kuwa gharama halisi ya bidhaa zilizokamilika, huirekodi kwenye vitabu vyako, na kuonyesha faida kwa kila mauzo. Inafanya kazi kwa sarafu yoyote, kwa hivyo unaweza kununua na kuuza kuvuka mipaka.", "items": ["Gharama za malighafi pamoja na za uendeshaji", "Hurekodiwa kwenye uhasibu kiotomatiki", "Faida kwa kila bidhaa, kwa kila oda"] }
   ],
   "faqs": [
-    { "q": "Je, uzalishaji ni bure?", "a": "Uzalishaji ni nyongeza ya hiari ya kulipia. Moduli ya msingi ya Mauzo na Ankara ni bure milele, na unaongeza Uzalishaji unapotengeneza bidhaa." },
+    { "q": "Je, uzalishaji ni bure?", "a": "Uzalishaji ni nyongeza ya hiari ya kulipia. Moduli ya msingi ya Mauzo na Ankara ni bure milele, na unaongeza Uzalishaji unapotengeneza bidhaa. {{price:manufacturing}}." },
     { "q": "Je, naweza kubainisha orodha za malighafi?", "a": "Ndiyo. Unda BOM kwa kila bidhaa, ikiwemo viunganishi vidogo, na uitumie tena katika kila mzunguko wa uzalishaji." },
     { "q": "Je, inatumia stoku kiotomatiki?", "a": "Ndiyo. Unaposhughulikia agizo la kazi, malighafi hutumika na bidhaa zilizokamilika huongezwa kwenye hesabu ya bidhaa kiotomatiki." },
     { "q": "Gharama ya uzalishaji hukokotolewaje?", "a": "Gharama za malighafi na za uendeshaji hujumuishwa kuwa thamani ya bidhaa zilizokamilika, ambayo hurekodiwa kwenye uhasibu ili faida zako ziwe sahihi." },

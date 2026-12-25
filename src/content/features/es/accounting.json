@@ -9,7 +9,7 @@
   "heroEyebrow": "Módulo complementario",
   "heroTitle": "Libros que <em class=\"text-copper-400 not-italic\">cuadran solos</em>",
   "heroSubtitle": "Cada factura, pago y compra se registra de forma automática en un libro mayor por partida doble. Ve tu beneficio, tu balance y tu situación fiscal en tiempo real sin tocar una hoja de cálculo.",
-  "heroBullets": ["Partida doble automática, sin asientos manuales", "Pérdidas y ganancias y balance en tiempo real", "Declaraciones de IVA en un clic"],
+  "heroBullets": ["{{price:accounting}}", "Pérdidas y ganancias y balance en tiempo real", "Declaraciones de IVA en un clic"],
   "features": [
     { "icon": "accounting", "title": "Contabilidad automática", "desc": "Ventas, pagos y gastos se registran en el libro mayor en cuanto ocurren." },
     { "icon": "chart", "title": "Estados financieros al día", "desc": "Pérdidas y ganancias, balance y flujo de caja, siempre actualizados." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "¿Necesito saber contabilidad para usarlo?", "a": "No. Los asientos se registran solos a partir de tus facturas, pagos y compras, así que tienes libros por partida doble correctos sin escribir asientos." },
-    { "q": "¿La contabilidad es gratis?", "a": "Contabilidad es un complemento de pago opcional. Ventas y Facturación es gratis para siempre, y activas Contabilidad cuando quieras estados financieros completos." },
+    { "q": "¿La contabilidad es gratis?", "a": "Contabilidad es un complemento de pago opcional. Ventas y Facturación es gratis para siempre, y activas Contabilidad cuando quieras estados financieros completos. {{price:accounting}}." },
     { "q": "¿Puede generar declaraciones de IVA?", "a": "Sí. Controla el impuesto soportado y repercutido (por ejemplo, el IVA configurable del CCG o cualquier tipo que definas) y genera una declaración lista para presentar." },
     { "q": "¿Trabaja con varias monedas?", "a": "Sí. Registra y genera informes en cualquier moneda, con diferencias de cambio automáticas." },
     { "q": "¿Puedo conciliar mi banco?", "a": "Sí. Importa o empareja los movimientos bancarios con facturas y pagos para mantener tu libro mayor conciliado." }

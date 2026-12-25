@@ -9,7 +9,7 @@
   "heroEyebrow": "Mô-đun bổ sung",
   "heroTitle": "Tồn kho <em class=\"text-copper-400 not-italic\">đáng tin cậy</em>, theo thời gian thực",
   "heroSubtitle": "Biết chính xác bạn có gì, ở đâu và trị giá bao nhiêu. Kho hàng cập nhật ngay khi bạn xuất hóa đơn hoặc nhận hàng, nên số liệu luôn trực tiếp.",
-  "heroBullets": ["Tồn kho trực tiếp ở mọi kho", "Cảnh báo sắp hết hàng và đặt hàng lại", "Định giá ghi vào sổ sách"],
+  "heroBullets": ["{{price:inventory}}", "Cảnh báo sắp hết hàng và đặt hàng lại", "Định giá ghi vào sổ sách"],
   "features": [
     { "icon": "inventory", "title": "Tồn kho theo thời gian thực", "desc": "Số lượng cập nhật ngay khi bạn bán, mua hoặc chuyển hàng." },
     { "icon": "truck", "title": "Nhiều kho", "desc": "Theo dõi và chuyển hàng giữa các địa điểm, chi nhánh với khả năng quan sát đầy đủ." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Kho hàng gặp sổ sách", "title": "Từ kệ hàng đến bảng cân đối kế toán", "body": "Quản lý kho không chỉ là đếm thùng hàng, đó là tiền thật trên bảng cân đối kế toán của bạn. Paper & Pen định giá tồn kho theo giá bình quân hoặc FIFO và tự động ghi các biến động vào kế toán, nên giá vốn hàng bán và giá trị tồn kho luôn khớp. Dùng được với mọi loại tiền tệ, cho mọi thị trường.", "items": ["Giá bình quân hoặc FIFO", "Tự động ghi vào kế toán", "Mua hàng đa tiền tệ"] }
   ],
   "faqs": [
-    { "q": "Kho hàng có được bao gồm miễn phí không?", "a": "Kho hàng là mô-đun bổ sung trả phí, tùy chọn. Mô-đun lõi Bán hàng và hóa đơn miễn phí mãi mãi, và bạn thêm Kho hàng khi cần kiểm soát tồn kho theo thời gian thực." },
+    { "q": "Kho hàng có được bao gồm miễn phí không?", "a": "Kho hàng là mô-đun bổ sung trả phí, tùy chọn. Mô-đun lõi Bán hàng và hóa đơn miễn phí mãi mãi, và bạn thêm Kho hàng khi cần kiểm soát tồn kho theo thời gian thực. {{price:inventory}}." },
     { "q": "Tôi có thể quản lý nhiều kho không?", "a": "Có. Theo dõi tồn kho theo từng địa điểm, chuyển hàng giữa các kho và xem số lượng trực tiếp ở mọi nơi." },
     { "q": "Có hỗ trợ mã vạch không?", "a": "Có. Quét mã vạch của nhà cung cấp, SKU hoặc nhãn QR đã in để kiểm đếm và nhập xuất hàng nhanh hơn, có hỗ trợ lô và đơn vị tính." },
     { "q": "Tồn kho được định giá như thế nào?", "a": "Chọn giá bình quân hoặc FIFO. Giá trị cập nhật sau mỗi biến động và tự động ghi vào kế toán." },

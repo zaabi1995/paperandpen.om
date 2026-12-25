@@ -9,7 +9,7 @@
   "heroEyebrow": "Papildomas modulis",
   "heroTitle": "Gaminkite pagal užsakymą, <em class=\"text-copper-400 not-italic\">skaičiuokite iki rialo</em>",
   "heroSubtitle": "Paverskite žaliavas gatava produkcija su medžiagų sąrašais ir gamybos užsakymais, o Paper & Pen seka kiekvieno komponento kainą, kad visada žinotumėte tikrąją maržą.",
-  "heroBullets": ["Medžiagų sąrašai ir gamybos užsakymai", "Automatinis atsargų sunaudojimas", "Tikra gamybos savikaina"],
+  "heroBullets": ["{{price:manufacturing}}", "Automatinis atsargų sunaudojimas", "Tikra gamybos savikaina"],
   "features": [
     { "icon": "manufacturing", "title": "Medžiagų sąrašai", "desc": "Apibrėžkite, kas sudaro kiekvieną gaminį, su kiekiais ir surinkimo mazgais." },
     { "icon": "doc", "title": "Gamybos užsakymai", "desc": "Planuokite ir sekite gamybos partijas nuo žaliavų iki gatavų atsargų." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Žinokite tikrąją maržą", "title": "Savikaina, kuri sako tiesą", "body": "Spėlioti savikainą reiškia spėlioti pelną. Paper & Pen sudeda medžiagų ir pridėtines išlaidas į tikrą gatavos produkcijos savikainą, įrašo ją į apskaitą ir rodo maržą kiekviename pardavime. Veikia bet kokia valiuta, todėl galite pirkti ir parduoti per sienas.", "items": ["Medžiagų ir pridėtinių išlaidų savikaina", "Automatiškai įrašoma į apskaitą", "Marža kiekvienam gaminiui ir užsakymui"] }
   ],
   "faqs": [
-    { "q": "Ar gamyba nemokama?", "a": "Gamyba yra pasirenkamas mokamas priedas. Pagrindinis modulis Pardavimai ir sąskaitos nemokamas visam laikui, o Gamybą pridedate, kai gaminate prekes." },
+    { "q": "Ar gamyba nemokama?", "a": "Gamyba yra pasirenkamas mokamas priedas. Pagrindinis modulis Pardavimai ir sąskaitos nemokamas visam laikui, o Gamybą pridedate, kai gaminate prekes. {{price:manufacturing}}." },
     { "q": "Ar galiu apibrėžti medžiagų sąrašus?", "a": "Taip. Sukurkite BOM kiekvienam gaminiui, įskaitant surinkimo mazgus, ir naudokite jį kiekvienoje gamybos partijoje." },
     { "q": "Ar atsargos sunaudojamos automatiškai?", "a": "Taip. Kai vykdote gamybos užsakymą, žaliavos sunaudojamos, o gatava produkcija automatiškai pridedama prie atsargų." },
     { "q": "Kaip apskaičiuojama gamybos savikaina?", "a": "Medžiagų ir pridėtinės išlaidos sudedamos į gatavos produkcijos vertę, kuri įrašoma į apskaitą, todėl jūsų maržos tikslios." },

@@ -9,7 +9,7 @@
   "heroEyebrow": "Kiegészítő modul",
   "heroTitle": "Döntések <em class=\"text-copper-400 not-italic\">élő számokra</em> építve",
   "heroSubtitle": "Minden eladás, fizetés és mozgás áttekinthető irányítópultokba és jelentésekbe összesül, valós időben. Lássa, mi fogy, ki tartozik Önnek és hol a nyereség, majd exportálja bárhová.",
-  "heroBullets": ["Valós idejű irányítópultok", "Lefúrás a forrásbizonylatig", "Export Excelbe vagy PDF-be"],
+  "heroBullets": ["{{price:reports}}", "Lefúrás a forrásbizonylatig", "Export Excelbe vagy PDF-be"],
   "features": [
     { "icon": "reports", "title": "Értékesítési elemzések", "desc": "Lássa a legkelendőbb termékeket, a legjobb ügyfeleket és a trendeket bármely időszakra." },
     { "icon": "chart", "title": "Pénzügyi kimutatások", "desc": "Eredménykimutatás, mérleg, cash flow és korosított kintlévőségek." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Megosztás és mélyebb elemzés", "title": "Jelentések, amelyekben könyvelője és igazgatósága megbízik", "body": "Bármely jelentésből lefúrhat egyenesen a forrásbizonylatig, majd exportálhat Excelbe vagy PDF-be a könyvelőjének, a bankjának vagy az igazgatóságnak. Készítsen jelentést bármilyen pénznemben, és váltsa a felületet arab, angol, hindi, bengáli vagy urdu nyelvre, hogy mindenki ugyanazokat a számokat olvassa a saját nyelvén.", "items": ["Lefúrás minden tranzakcióig", "Export Excelbe és PDF-be", "Több pénznem és több nyelv"] }
   ],
   "faqs": [
-    { "q": "Ingyenesek a jelentések?", "a": "A Jelentések választható, fizetős kiegészítő modul. Az örökre ingyenes alap tartalmazza a számlázási irányítópultokat, a teljes jelentéscsomag pedig akkor érhető el, amikor mélyebb elemzésekre van szüksége." },
+    { "q": "Ingyenesek a jelentések?", "a": "A Jelentések választható, fizetős kiegészítő modul. Az örökre ingyenes alap tartalmazza a számlázási irányítópultokat, a teljes jelentéscsomag pedig akkor érhető el, amikor mélyebb elemzésekre van szüksége. {{price:reports}}." },
     { "q": "Valós idejűek a jelentések?", "a": "Igen. Minden tranzakció élőben könyvelődik, így az irányítópultok és a jelentések mindig vállalkozása aktuális állapotát mutatják." },
     { "q": "Exportálhatom a jelentéseket?", "a": "Igen. Exportáljon Excelbe vagy PDF-be, hogy megossza könyvelőjével, bankjával vagy az igazgatósággal." },
     { "q": "Visszakövethetek egy számot a forrásáig?", "a": "Igen. Kattintson bármely számra, és fúrjon le a pontos számláig, fizetésig vagy könyvelési tételig, amely mögötte áll." },

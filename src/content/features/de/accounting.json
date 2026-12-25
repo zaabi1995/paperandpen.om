@@ -9,7 +9,7 @@
   "heroEyebrow": "Zusatzmodul",
   "heroTitle": "Bücher, die <em class=\"text-copper-400 not-italic\">von selbst aufgehen</em>",
   "heroSubtitle": "Jede Rechnung, jede Zahlung und jeder Einkauf wird automatisch in ein sauberes Hauptbuch mit doppelter Buchführung gebucht. Sehen Sie Gewinn, Bilanz und Steuerposition in Echtzeit, ganz ohne Tabellenkalkulation.",
-  "heroBullets": ["Automatische doppelte Buchführung, keine manuellen Buchungssätze", "GuV und Bilanz in Echtzeit", "MwSt.-Erklärung mit einem Klick"],
+  "heroBullets": ["{{price:accounting}}", "GuV und Bilanz in Echtzeit", "MwSt.-Erklärung mit einem Klick"],
   "features": [
     { "icon": "accounting", "title": "Automatische Buchführung", "desc": "Verkäufe, Zahlungen und Ausgaben werden im Moment des Geschehens ins Hauptbuch gebucht." },
     { "icon": "chart", "title": "Aktuelle Finanzzahlen", "desc": "Gewinn- und Verlustrechnung, Bilanz und Cashflow, immer auf dem neuesten Stand." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Brauche ich Buchhaltungskenntnisse?", "a": "Nein. Buchungen entstehen automatisch aus Ihren Rechnungen, Zahlungen und Einkäufen. So erhalten Sie korrekte doppelte Buchführung, ohne Buchungssätze zu schreiben." },
-    { "q": "Ist die Buchhaltung kostenlos?", "a": "Buchhaltung ist ein optionales, kostenpflichtiges Zusatzmodul. Vertrieb & Rechnungen ist für immer kostenlos, und Sie schalten die Buchhaltung zu, wenn Sie vollständige Jahresabschlüsse brauchen." },
+    { "q": "Ist die Buchhaltung kostenlos?", "a": "Buchhaltung ist ein optionales, kostenpflichtiges Zusatzmodul. Vertrieb & Rechnungen ist für immer kostenlos, und Sie schalten die Buchhaltung zu, wenn Sie vollständige Jahresabschlüsse brauchen. {{price:accounting}}." },
     { "q": "Kann es MwSt.-Erklärungen erstellen?", "a": "Ja. Es verfolgt Vorsteuer und Umsatzsteuer (zum Beispiel einstellbare GCC-MwSt. oder jeden von Ihnen festgelegten Satz) und erstellt eine abgabefertige Erklärung." },
     { "q": "Unterstützt es mehrere Währungen?", "a": "Ja. Buchen und berichten Sie in jeder Währung, mit automatischen Kursgewinnen und Kursverlusten." },
     { "q": "Kann ich meine Bank abgleichen?", "a": "Ja. Importieren Sie Bankumsätze oder gleichen Sie sie mit Rechnungen und Zahlungen ab, damit Ihr Hauptbuch stimmt." }

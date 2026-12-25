@@ -9,7 +9,7 @@
   "heroEyebrow": "Módulo complementario",
   "heroTitle": "Fabrica por pedido, <em class=\"text-copper-400 not-italic\">con el coste al último rial</em>",
   "heroSubtitle": "Convierte materias primas en producto terminado con listas de materiales y órdenes de trabajo, mientras Paper & Pen controla el coste de cada componente para que siempre sepas tu margen real.",
-  "heroBullets": ["Listas de materiales y órdenes de trabajo", "Consumo de stock automático", "Coste de producción real"],
+  "heroBullets": ["{{price:manufacturing}}", "Consumo de stock automático", "Coste de producción real"],
   "features": [
     { "icon": "manufacturing", "title": "Listas de materiales", "desc": "Define qué lleva cada producto, con cantidades y subconjuntos." },
     { "icon": "doc", "title": "Órdenes de trabajo", "desc": "Planifica y sigue cada tanda de producción, de la materia prima al stock terminado." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Conoce tu margen real", "title": "Costes que dicen la verdad", "body": "Adivinar tu coste es adivinar tu beneficio. Paper & Pen suma materiales y gastos generales en un coste real del producto terminado, lo registra en tus libros y muestra el margen de cada venta. Funciona en cualquier moneda, así que puedes comprar y vender más allá de tus fronteras.", "items": ["Coste de materiales más gastos generales", "Registro automático en contabilidad", "Margen por producto y por pedido"] }
   ],
   "faqs": [
-    { "q": "¿La fabricación es gratis?", "a": "Fabricación es un complemento de pago opcional. El módulo principal de Ventas y Facturación es gratis para siempre, y añades Fabricación cuando produces bienes." },
+    { "q": "¿La fabricación es gratis?", "a": "Fabricación es un complemento de pago opcional. El módulo principal de Ventas y Facturación es gratis para siempre, y añades Fabricación cuando produces bienes. {{price:manufacturing}}." },
     { "q": "¿Puedo definir listas de materiales?", "a": "Sí. Crea una lista de materiales (BOM) para cada producto, con subconjuntos incluidos, y reutilízala en cada tanda de producción." },
     { "q": "¿Consume el stock de forma automática?", "a": "Sí. Cuando procesas una orden de trabajo, la materia prima se consume y el producto terminado entra en inventario de forma automática." },
     { "q": "¿Cómo se calcula el coste de producción?", "a": "Los costes de materiales y gastos generales se suman en el valor del producto terminado, que se registra en contabilidad para que tus márgenes sean exactos." },

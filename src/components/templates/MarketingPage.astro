@@ -40,6 +40,13 @@ const t = useTranslations(locale);
 const data = fillPrices(Astro.props.data, t);
 
 const path = `${basePath}/${data.slug}`;
+/* A page of a paid module shows its price in the hero, so the note "free forever" stays away. Two of them have a free tool beside the module. */
+const paid = (Astro.props.data.heroBullets ?? []).some((b: string) => b.includes('{{price:'));
+const FREE_TOOLS: Record<string, string> = {
+  'purchase-orders': '/tools/free-purchase-order-generator',
+  'delivery-notes': '/tools/free-delivery-note-generator',
+};
+const freeTool = basePath === '/invoicing' ? FREE_TOOLS[data.slug] : undefined;
 const signupQ = signupQuery(data.signupTemplate, data.signupModules);
 const crumbs = [
   { name: t('nav.home'), url: '/' },
@@ -135,7 +142,8 @@ if (faqs.length) jsonld.push(graph(faqPage(faqs)));
     title={data.heroTitle}
     subtitle={data.heroSubtitle}
     bullets={data.heroBullets}
-    secondaryCta={{ href: '/pricing', label: t('nav.pricing') }}
+    secondaryCta={freeTool ? { href: freeTool, label: await labelFor(freeTool, locale, t) } : { href: '/pricing', label: t('nav.pricing') }}
+    freeNote={!paid}
     signupQuery={signupQ}
   />
 

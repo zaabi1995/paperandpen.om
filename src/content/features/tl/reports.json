@@ -9,7 +9,7 @@
   "heroEyebrow": "Add-on na module",
   "heroTitle": "Desisyong suportado ng <em class=\"text-copper-400 not-italic\">live na numero</em>",
   "heroSubtitle": "Bawat benta, bayad at galaw ay naiipon sa malinaw na dashboard at ulat, real time. Makita kung ano ang mabenta, sino ang may utang sa iyo at nasaan ang kita mo, saka i-export ito kahit saan.",
-  "heroBullets": ["Real-time na dashboard", "Bumaba hanggang source document", "I-export sa Excel o PDF"],
+  "heroBullets": ["{{price:reports}}", "Bumaba hanggang source document", "I-export sa Excel o PDF"],
   "features": [
     { "icon": "reports", "title": "Sales analytics", "desc": "Makita ang top na produkto, pinakamagagaling na kliyente at trend sa kahit anong period." },
     { "icon": "chart", "title": "Financial report", "desc": "Profit and loss, balance sheet, cash flow at aged receivables." },
@@ -23,7 +23,7 @@
     { "eyebrow": "I-share at maghukay pa", "title": "Ulat na pagkakatiwalaan ng accountant at board mo", "body": "Bumaba mula sa kahit anong ulat diretso sa source document, saka i-export sa Excel o PDF para sa accountant, bangko o board mo. Mag-ulat sa kahit anong currency, at ilipat ang interface sa Arabic, Ingles, Hindi, Bengali o Urdu para pare-parehong numero ang mabasa ng lahat sa sarili nilang wika.", "items": ["Drill-down sa bawat transaksyon", "I-export sa Excel at PDF", "Multi-currency at maraming wika"] }
   ],
   "faqs": [
-    { "q": "Libre ba ang mga ulat?", "a": "Opsyonal na bayad na add-on ang Mga Ulat. Kasama sa libre-habambuhay na core ang dashboard ng invoicing, at available ang buong reporting suite kapag kailangan mo na ng mas malalim na analytics." },
+    { "q": "Libre ba ang mga ulat?", "a": "Opsyonal na bayad na add-on ang Mga Ulat. Kasama sa libre-habambuhay na core ang dashboard ng invoicing, at available ang buong reporting suite kapag kailangan mo na ng mas malalim na analytics. {{price:reports}}." },
     { "q": "Real time ba ang mga ulat?", "a": "Oo. Live na pumapasok ang bawat transaksyon, kaya laging ipinapakita ng dashboard at ulat ang kasalukuyang lagay ng negosyo mo." },
     { "q": "Puwede ko bang i-export ang mga ulat?", "a": "Oo. I-export sa Excel o PDF para i-share sa accountant, bangko o board mo." },
     { "q": "Puwede ko bang sundan ang isang numero pabalik sa source nito?", "a": "Oo. I-click ang kahit anong numero para bumaba hanggang sa eksaktong invoice, bayad o journal entry sa likod nito." },

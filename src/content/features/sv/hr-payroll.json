@@ -8,8 +8,8 @@
   "keywords": "hr-system, lönesystem, lönebesked, närvaro, ledighetshantering, avgångsvederlag, wps, personaladministration",
   "heroEyebrow": "Tilläggsmodul",
   "heroTitle": "Betala ditt team <em class=\"text-copper-400 not-italic\">rätt</em>, varje gång",
-  "heroSubtitle": "Anställda, närvaro, ledighet och lön i en prydlig modul. Kör en lönekörning, skapa lönebesked och bokför lönerna på några minuter, inte dagar.",
-  "heroBullets": ["Kör lönen på några minuter", "Lönebesked och självservice för ledighet", "Bokförs direkt i redovisningen"],
+  "heroSubtitle": "HR-modulen omfattar personalakter, avtal och ledighet. Lön och närvaro är egna moduler. Planen Growth innehåller alla tre.",
+  "heroBullets": ["{{price:hr}}", "Lönebesked och självservice för ledighet", "Bokförs direkt i redovisningen"],
   "features": [
     { "icon": "hr", "title": "Personalregister", "desc": "En profil per person: avtal, lön, dokument och historik." },
     { "icon": "clock", "title": "Närvaro och övertid", "desc": "Registrera skift, övertid och frånvaro som flödar in i lönen." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Var du än har anställda", "title": "Lön som passar ditt land och din valuta", "body": "Betala personalen i valfri valuta och ställ in de tillägg, avdrag och regler för avgångsvederlag som gäller där du verkar. Med gränssnitt på arabiska, engelska, hindi, bengali och urdu kan ditt team läsa sina egna lönebesked och ansöka om ledighet på sitt eget språk.", "items": ["Löner i valfri valuta", "Konfigurerbara tillägg och avdrag", "Redo för avgångsvederlag"] }
   ],
   "faqs": [
-    { "q": "Är HR och lön gratis?", "a": "Det är ett valfritt betalt tillägg. Kärnan som är gratis för alltid omfattar Försäljning och fakturering, och du lägger till HR och lön när du behöver hantera personal och löner." },
+    { "q": "Är HR och lön gratis?", "a": "Det är ett valfritt betalt tillägg. {{price:hr}}. HR-modulen omfattar personalakter, avtal och ledighet. Lön och närvaro är egna moduler. Planen Growth innehåller alla tre." },
     { "q": "Kan jag köra lönen i valfri valuta?", "a": "Ja. Betala ditt team i OMR, AED, SAR, USD, EUR eller valfri valuta, med tillägg och avdrag inställda enligt dina regler." },
     { "q": "Hanterar det närvaro och ledighet?", "a": "Ja. Registrera närvaro och övertid, ställ in ledighetsregler, godkänn ansökningar och följ saldon, allt kopplat till lönen." },
     { "q": "Bokförs lönen i redovisningen?", "a": "Ja. Varje körning bokför löner, tillägg och periodiseringar i huvudboken automatiskt när Redovisning är aktiverat." },

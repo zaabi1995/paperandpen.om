@@ -9,7 +9,7 @@
   "heroEyebrow": "Doplňkový modul",
   "heroTitle": "Vyrábějte na zakázku, <em class=\"text-copper-400 not-italic\">s kalkulací na riál přesně</em>",
   "heroSubtitle": "Proměňte suroviny v hotové výrobky pomocí kusovníků a výrobních příkazů. Paper & Pen přitom sleduje náklady na každou komponentu, takže vždy znáte skutečnou marži.",
-  "heroBullets": ["Kusovníky a výrobní příkazy", "Automatická spotřeba zásob", "Skutečná kalkulace výroby"],
+  "heroBullets": ["{{price:manufacturing}}", "Automatická spotřeba zásob", "Skutečná kalkulace výroby"],
   "features": [
     { "icon": "manufacturing", "title": "Kusovníky", "desc": "Určete, z čeho se každý výrobek skládá, včetně množství a podsestav." },
     { "icon": "doc", "title": "Výrobní příkazy", "desc": "Plánujte a sledujte výrobní dávky od surovin po hotové zásoby." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Znejte skutečnou marži", "title": "Kalkulace, která říká pravdu", "body": "Odhadovat náklady znamená odhadovat zisk. Paper & Pen sečte materiál a režii do skutečných nákladů hotového výrobku, zaúčtuje je a u každého prodeje ukáže marži. Funguje v jakékoli měně, takže můžete nakupovat i prodávat přes hranice.", "items": ["Kalkulace materiálu a režie", "Automatické zaúčtování", "Marže za výrobek i za objednávku"] }
   ],
   "faqs": [
-    { "q": "Je výroba zdarma?", "a": "Výroba je volitelný placený doplněk. Základní modul Prodej a fakturace je navždy zdarma a Výrobu přidáte, když vyrábíte zboží." },
+    { "q": "Je výroba zdarma?", "a": "Výroba je volitelný placený doplněk. Základní modul Prodej a fakturace je navždy zdarma a Výrobu přidáte, když vyrábíte zboží. {{price:manufacturing}}." },
     { "q": "Mohu definovat kusovníky?", "a": "Ano. Vytvořte BOM pro každý výrobek, včetně podsestav, a použijte jej v každé výrobní dávce." },
     { "q": "Spotřebovává zásoby automaticky?", "a": "Ano. Při zpracování výrobního příkazu se suroviny automaticky spotřebují a hotové výrobky přibudou na sklad." },
     { "q": "Jak se počítají výrobní náklady?", "a": "Náklady na materiál a režii se sečtou do hodnoty hotových výrobků, která se zaúčtuje, takže vaše marže jsou přesné." },

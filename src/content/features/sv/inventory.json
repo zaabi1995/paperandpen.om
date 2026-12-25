@@ -9,7 +9,7 @@
   "heroEyebrow": "Tilläggsmodul",
   "heroTitle": "Ett lager du kan <em class=\"text-copper-400 not-italic\">lita på</em>, i realtid",
   "heroSubtitle": "Vet exakt vad du har, var det finns och vad det är värt. Lagret uppdateras i samma stund som du fakturerar eller tar emot varor, så dina siffror är alltid aktuella.",
-  "heroBullets": ["Aktuellt saldo i alla lagerställen", "Varningar för lågt saldo och beställningspunkter", "Lagervärdet bokförs i redovisningen"],
+  "heroBullets": ["{{price:inventory}}", "Varningar för lågt saldo och beställningspunkter", "Lagervärdet bokförs i redovisningen"],
   "features": [
     { "icon": "inventory", "title": "Lager i realtid", "desc": "Antalen uppdateras i samma stund som du säljer, köper in eller flyttar varor." },
     { "icon": "truck", "title": "Flera lagerställen", "desc": "Följ och flytta lager mellan platser och filialer med full överblick." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Lagret möter bokföringen", "title": "Från hyllan till balansräkningen", "body": "Lager handlar inte bara om att räkna lådor, det är riktiga pengar i din balansräkning. Paper & Pen värderar lagret med genomsnittspris eller FIFO och bokför rörelserna i redovisningen automatiskt, så att kostnaden för sålda varor och lagervärdet alltid stämmer. Fungerar i valfri valuta för alla marknader.", "items": ["Genomsnittspris eller FIFO", "Bokförs automatiskt i redovisningen", "Inköp i flera valutor"] }
   ],
   "faqs": [
-    { "q": "Ingår lagret gratis?", "a": "Lager är ett valfritt betalt tillägg. Kärnmodulen Försäljning och fakturering är gratis för alltid, och du lägger till Lager när du behöver lagerstyrning i realtid." },
+    { "q": "Ingår lagret gratis?", "a": "Lager är ett valfritt betalt tillägg. Kärnmodulen Försäljning och fakturering är gratis för alltid, och du lägger till Lager när du behöver lagerstyrning i realtid. {{price:inventory}}." },
     { "q": "Kan jag hantera flera lagerställen?", "a": "Ja. Följ lagret per plats, flytta mellan dem och se aktuella antal överallt." },
     { "q": "Stöder det streckkoder?", "a": "Ja. Skanna en leverantörsstreckkod, ett artikelnummer eller en utskriven QR-etikett för att inventera och flytta lager snabbare, med stöd för batch och enheter." },
     { "q": "Hur värderas lagret?", "a": "Välj genomsnittspris eller FIFO. Värderingen uppdateras vid varje rörelse och bokförs i redovisningen automatiskt." },

@@ -9,7 +9,7 @@
   "heroEyebrow": "Eklenti modül",
   "heroTitle": "<em class=\"text-copper-400 not-italic\">Canlı rakamlara</em> dayanan kararlar",
   "heroSubtitle": "Her satış, ödeme ve hareket gerçek zamanlı olarak net panolarda ve raporlarda toplanır. Neyin satıldığını, size kimin borçlu olduğunu ve kârınızın nerede olduğunu görün, sonra istediğiniz yere aktarın.",
-  "heroBullets": ["Gerçek zamanlı panolar", "Kaynak belgeye kadar inin", "Excel veya PDF olarak dışa aktarın"],
+  "heroBullets": ["{{price:reports}}", "Kaynak belgeye kadar inin", "Excel veya PDF olarak dışa aktarın"],
   "features": [
     { "icon": "reports", "title": "Satış analizi", "desc": "Herhangi bir dönem için en çok satan ürünleri, en iyi müşterileri ve eğilimleri görün." },
     { "icon": "chart", "title": "Mali raporlar", "desc": "Kâr zarar, bilanço, nakit akışı ve alacak yaşlandırma." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Paylaşın ve derinleşin", "title": "Muhasebecinizin ve yönetim kurulunuzun güveneceği raporlar", "body": "Herhangi bir rapordan doğrudan kaynak belgeye inin, ardından muhasebeciniz, bankanız veya yönetim kurulunuz için Excel veya PDF olarak dışa aktarın. Her para biriminde raporlayın, arayüzü Arapça, İngilizce, Hintçe, Bengalce veya Urducaya geçirin, herkes aynı rakamları kendi dilinde okusun.", "items": ["Her işleme kadar ayrıntıya inme", "Excel ve PDF olarak dışa aktarma", "Çoklu para birimi ve çok dilli"] }
   ],
   "faqs": [
-    { "q": "Raporlar ücretsiz mi?", "a": "Raporlar isteğe bağlı ücretli bir eklentidir. Sonsuza kadar ücretsiz çekirdek faturalama panolarını içerir; daha derin analize ihtiyaç duyduğunuzda tam raporlama paketi kullanılabilir." },
+    { "q": "Raporlar ücretsiz mi?", "a": "Raporlar isteğe bağlı ücretli bir eklentidir. Sonsuza kadar ücretsiz çekirdek faturalama panolarını içerir; daha derin analize ihtiyaç duyduğunuzda tam raporlama paketi kullanılabilir. {{price:reports}}." },
     { "q": "Raporlar gerçek zamanlı mı?", "a": "Evet. Her işlem canlı işlenir, böylece panolar ve raporlar işletmenizin güncel durumunu her zaman yansıtır." },
     { "q": "Raporları dışa aktarabilir miyim?", "a": "Evet. Muhasebeciniz, bankanız veya yönetim kurulunuzla paylaşmak için Excel veya PDF olarak dışa aktarın." },
     { "q": "Bir rakamın kaynağını izleyebilir miyim?", "a": "Evet. Herhangi bir rakama tıklayarak arkasındaki faturaya, ödemeye veya yevmiye kaydına kadar inin." },

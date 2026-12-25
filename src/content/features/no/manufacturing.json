@@ -9,7 +9,7 @@
   "heroEyebrow": "Tilleggsmodul",
   "heroTitle": "Produser på bestilling, <em class=\"text-copper-400 not-italic\">kalkuler på rialen</em>",
   "heroSubtitle": "Gjør råvarer om til ferdigvarer med stykklister og arbeidsordrer, mens Paper & Pen følger kostnaden for hver komponent, så du alltid kjenner din reelle margin.",
-  "heroBullets": ["Stykklister og arbeidsordrer", "Automatisk lagertrekk", "Ekte produksjonskalkyle"],
+  "heroBullets": ["{{price:manufacturing}}", "Automatisk lagertrekk", "Ekte produksjonskalkyle"],
   "features": [
     { "icon": "manufacturing", "title": "Stykklister", "desc": "Angi hva som går inn i hvert produkt, med antall og underenheter." },
     { "icon": "doc", "title": "Arbeidsordrer", "desc": "Planlegg og følg produksjonsserier fra råvarer til ferdig lager." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Kjenn din reelle margin", "title": "En kalkyle som forteller sannheten", "body": "Å gjette kostnaden er å gjette fortjenesten. Paper & Pen samler material- og indirekte kostnader til en ekte kostnad for ferdigvarene, fører den i regnskapet og viser marginen på hvert salg. Fungerer i alle valutaer, så du kan kjøpe inn og selge på tvers av landegrenser.", "items": ["Kalkyle med material og indirekte kostnader", "Føres automatisk i regnskapet", "Margin per produkt og per ordre"] }
   ],
   "faqs": [
-    { "q": "Er produksjon gratis?", "a": "Produksjon er et valgfritt betalt tillegg. Kjernemodulen Salg og fakturering er gratis for alltid, og du legger til Produksjon når du lager varer." },
+    { "q": "Er produksjon gratis?", "a": "Produksjon er et valgfritt betalt tillegg. Kjernemodulen Salg og fakturering er gratis for alltid, og du legger til Produksjon når du lager varer. {{price:manufacturing}}." },
     { "q": "Kan jeg lage stykklister?", "a": "Ja. Lag en stykkliste (BOM) for hvert produkt, også med underenheter, og bruk den om igjen i hver produksjonsserie." },
     { "q": "Trekker det lager automatisk?", "a": "Ja. Når du behandler en arbeidsordre, trekkes råvarene og ferdigvarene legges til på lager automatisk." },
     { "q": "Hvordan beregnes produksjonskostnaden?", "a": "Material- og indirekte kostnader samles i verdien på ferdigvarene, som føres i regnskapet så marginene dine blir riktige." },

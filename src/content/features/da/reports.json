@@ -9,7 +9,7 @@
   "heroEyebrow": "Tilvalgsmodul",
   "heroTitle": "Beslutninger bygget på <em class=\"text-copper-400 not-italic\">tal i realtid</em>",
   "heroSubtitle": "Hvert salg, hver betaling og hver bevægelse samles i klare dashboards og rapporter i realtid. Se hvad der sælger, hvem der skylder dig, og hvor overskuddet er, og eksportér det, hvorhen du vil.",
-  "heroBullets": ["Dashboards i realtid", "Gå helt ned til bilaget", "Eksport til Excel eller PDF"],
+  "heroBullets": ["{{price:reports}}", "Gå helt ned til bilaget", "Eksport til Excel eller PDF"],
   "features": [
     { "icon": "reports", "title": "Salgsanalyse", "desc": "Se de bedste produkter, de bedste kunder og tendenser over enhver periode." },
     { "icon": "chart", "title": "Regnskabsrapporter", "desc": "Resultatopgørelse, balance, pengestrøm og aldersfordelte debitorer." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Del og grav dybere", "title": "Rapporter, din revisor og din bestyrelse stoler på", "body": "Gå fra enhver rapport direkte til bilaget, og eksportér til Excel eller PDF til din revisor, bank eller bestyrelse. Rapportér i enhver valuta, og skift brugerfladen til arabisk, engelsk, hindi, bengali eller urdu, så alle læser de samme tal på deres eget sprog.", "items": ["Gå ned i hver transaktion", "Eksport til Excel og PDF", "Flere valutaer og flere sprog"] }
   ],
   "faqs": [
-    { "q": "Er rapporter gratis?", "a": "Rapporter er et valgfrit betalt tilvalg. Den gratis kerne omfatter dashboards til fakturering, og den fulde rapportpakke er klar, når du har brug for dybere analyser." },
+    { "q": "Er rapporter gratis?", "a": "Rapporter er et valgfrit betalt tilvalg. Den gratis kerne omfatter dashboards til fakturering, og den fulde rapportpakke er klar, når du har brug for dybere analyser. {{price:reports}}." },
     { "q": "Er rapporterne i realtid?", "a": "Ja. Hver transaktion bogføres med det samme, så dashboards og rapporter altid viser, hvordan virksomheden står lige nu." },
     { "q": "Kan jeg eksportere rapporter?", "a": "Ja. Eksportér til Excel eller PDF, og del dem med din revisor, bank eller bestyrelse." },
     { "q": "Kan jeg følge et tal tilbage til kilden?", "a": "Ja. Klik på ethvert tal for at gå ned til præcis den faktura, betaling eller postering, der ligger bag." },

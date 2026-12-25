@@ -9,7 +9,7 @@
   "heroEyebrow": "Mòdul complementari",
   "heroTitle": "Fabrica per encàrrec, <em class=\"text-copper-400 not-italic\">amb el cost fins a l'últim rial</em>",
   "heroSubtitle": "Converteix la matèria primera en producte acabat amb llistes de materials i ordres de treball, mentre Paper & Pen controla el cost de cada component perquè sempre sàpigues el teu marge real.",
-  "heroBullets": ["Llistes de materials i ordres de treball", "Consum d'estoc automàtic", "Costos de producció reals"],
+  "heroBullets": ["{{price:manufacturing}}", "Consum d'estoc automàtic", "Costos de producció reals"],
   "features": [
     { "icon": "manufacturing", "title": "Llistes de materials", "desc": "Defineix què porta cada producte, amb quantitats i subconjunts." },
     { "icon": "doc", "title": "Ordres de treball", "desc": "Planifica i segueix les tandes de producció, de la matèria primera a l'estoc acabat." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Coneix el teu marge real", "title": "Uns costos que diuen la veritat", "body": "Endevinar el cost és endevinar el benefici. Paper & Pen suma materials i despeses generals en un cost real del producte acabat, el registra als llibres i mostra el marge de cada venda. Funciona en qualsevol moneda, perquè puguis comprar i vendre a altres països.", "items": ["Cost de materials més despeses generals", "Es registra sol a la comptabilitat", "Marge per producte i per comanda"] }
   ],
   "faqs": [
-    { "q": "La producció és gratuïta?", "a": "Producció és un complement opcional de pagament. El mòdul principal de Vendes i Facturació és gratis per sempre, i afegeixes Producció quan fabriques productes." },
+    { "q": "La producció és gratuïta?", "a": "Producció és un complement opcional de pagament. El mòdul principal de Vendes i Facturació és gratis per sempre, i afegeixes Producció quan fabriques productes. {{price:manufacturing}}." },
     { "q": "Puc definir llistes de materials?", "a": "Sí. Crea una llista de materials (BOM) per a cada producte, amb subconjunts, i reutilitza-la a cada tanda de producció." },
     { "q": "Consumeix l'estoc automàticament?", "a": "Sí. Quan processes una ordre de treball, la matèria primera es consumeix i el producte acabat s'afegeix a l'inventari automàticament." },
     { "q": "Com es calcula el cost de producció?", "a": "Els costos de materials i de despeses generals se sumen al valor del producte acabat, que es registra a la comptabilitat perquè els marges siguin exactes." },

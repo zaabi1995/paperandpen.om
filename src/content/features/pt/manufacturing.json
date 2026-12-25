@@ -9,7 +9,7 @@
   "heroEyebrow": "Módulo complementar",
   "heroTitle": "Produza sob encomenda, <em class=\"text-copper-400 not-italic\">com custo até o último rial</em>",
   "heroSubtitle": "Transforme matéria-prima em produto acabado com listas de materiais e ordens de produção, enquanto o Paper & Pen acompanha o custo de cada componente para você sempre saber sua margem real.",
-  "heroBullets": ["Listas de materiais e ordens de produção", "Consumo de estoque automático", "Custeio real da produção"],
+  "heroBullets": ["{{price:manufacturing}}", "Consumo de estoque automático", "Custeio real da produção"],
   "features": [
     { "icon": "manufacturing", "title": "Listas de materiais", "desc": "Defina o que entra em cada produto, com quantidades e submontagens." },
     { "icon": "doc", "title": "Ordens de produção", "desc": "Planeje e acompanhe lotes de produção, da matéria-prima ao estoque acabado." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Conheça sua margem real", "title": "Um custeio que diz a verdade", "body": "Chutar o custo é chutar o lucro. O Paper & Pen soma material e custos indiretos em um custo real do produto acabado, lança nos seus livros e mostra a margem em cada venda. Funciona em qualquer moeda, para você comprar e vender além das fronteiras.", "items": ["Custeio de material mais custos indiretos", "Lançamento automático na contabilidade", "Margem por produto e por pedido"] }
   ],
   "faqs": [
-    { "q": "O módulo de produção é grátis?", "a": "A Produção é um complemento pago opcional. O módulo principal de Vendas e Faturamento é grátis para sempre, e você adiciona a Produção quando fabrica produtos." },
+    { "q": "O módulo de produção é grátis?", "a": "A Produção é um complemento pago opcional. O módulo principal de Vendas e Faturamento é grátis para sempre, e você adiciona a Produção quando fabrica produtos. {{price:manufacturing}}." },
     { "q": "Posso definir listas de materiais?", "a": "Sim. Monte uma BOM para cada produto, incluindo submontagens, e reutilize em todos os lotes de produção." },
     { "q": "Ele consome o estoque automaticamente?", "a": "Sim. Quando você processa uma ordem de produção, a matéria-prima é consumida e o produto acabado entra no estoque automaticamente." },
     { "q": "Como o custo de produção é calculado?", "a": "Os custos de material e indiretos são somados no valor do produto acabado, que é lançado na contabilidade para que suas margens fiquem corretas." },

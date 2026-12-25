@@ -9,7 +9,7 @@
   "heroEyebrow": "Moduli ya nyongeza",
   "heroTitle": "Stoku unayoweza <em class=\"text-copper-400 not-italic\">kuiamini</em>, kwa wakati halisi",
   "heroSubtitle": "Jua hasa ulicho nacho, kilipo na thamani yake. Hesabu ya bidhaa inasasishwa papo hapo unapotoa ankara au kupokea bidhaa, kwa hivyo namba zako huwa hai daima.",
-  "heroBullets": ["Stoku hai katika maghala yote", "Arifa za kupungua na kuagiza upya", "Thamani hurekodiwa kwenye vitabu vyako"],
+  "heroBullets": ["{{price:inventory}}", "Arifa za kupungua na kuagiza upya", "Thamani hurekodiwa kwenye vitabu vyako"],
   "features": [
     { "icon": "inventory", "title": "Stoku kwa wakati halisi", "desc": "Idadi husasishwa papo hapo unapouza, kununua au kuhamisha bidhaa." },
     { "icon": "truck", "title": "Maghala mengi", "desc": "Fuatilia na hamisha stoku kati ya maeneo na matawi kwa uwazi kamili." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Stoku inakutana na vitabu", "title": "Kutoka rafu hadi mizania", "body": "Hesabu ya bidhaa si kuhesabu masanduku tu, ni pesa halisi kwenye mizania yako. Paper & Pen hukadiria thamani ya stoku kwa gharama ya wastani au FIFO na kurekodi mienendo kwenye uhasibu kiotomatiki, kwa hivyo gharama ya bidhaa zilizouzwa na thamani ya stoku huwa zimepatanishwa daima. Inafanya kazi kwa sarafu yoyote katika soko lolote.", "items": ["Gharama ya wastani au FIFO", "Hurekodiwa kwenye uhasibu kiotomatiki", "Ununuzi kwa sarafu nyingi"] }
   ],
   "faqs": [
-    { "q": "Je, hesabu ya bidhaa imejumuishwa bure?", "a": "Hesabu ya Bidhaa ni nyongeza ya hiari ya kulipia. Moduli ya msingi ya Mauzo na Ankara ni bure milele, na unaongeza Hesabu ya Bidhaa unapohitaji udhibiti wa stoku kwa wakati halisi." },
+    { "q": "Je, hesabu ya bidhaa imejumuishwa bure?", "a": "Hesabu ya Bidhaa ni nyongeza ya hiari ya kulipia. Moduli ya msingi ya Mauzo na Ankara ni bure milele, na unaongeza Hesabu ya Bidhaa unapohitaji udhibiti wa stoku kwa wakati halisi. {{price:inventory}}." },
     { "q": "Je, naweza kusimamia maghala mengi?", "a": "Ndiyo. Fuatilia stoku kwa kila eneo, hamisha kati yao na ona idadi hai kila mahali." },
     { "q": "Je, inasaidia misimbopau?", "a": "Ndiyo. Changanua msimbopau wa msambazaji, SKU au lebo ya QR iliyochapishwa ili kuhesabu na kuhamisha bidhaa kwa haraka zaidi, pamoja na usaidizi wa bechi na kipimo." },
     { "q": "Thamani ya stoku hukadiriwaje?", "a": "Chagua gharama ya wastani au FIFO. Thamani husasishwa kwa kila mwenendo na kurekodiwa kwenye uhasibu wako kiotomatiki." },

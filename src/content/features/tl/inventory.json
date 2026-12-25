@@ -9,7 +9,7 @@
   "heroEyebrow": "Add-on na module",
   "heroTitle": "Stock na <em class=\"text-copper-400 not-italic\">mapagkakatiwalaan</em>, real time",
   "heroSubtitle": "Alamin nang eksakto kung ano ang meron ka, nasaan ito at magkano ang halaga nito. Nag-a-update ang imbentaryo sa sandaling mag-invoice ka o tumanggap ng paninda, kaya laging live ang mga numero mo.",
-  "heroBullets": ["Live na stock sa lahat ng bodega", "Alert sa low-stock at reorder", "Pumapasok sa libro ang valuation"],
+  "heroBullets": ["{{price:inventory}}", "Alert sa low-stock at reorder", "Pumapasok sa libro ang valuation"],
   "features": [
     { "icon": "inventory", "title": "Real-time na stock", "desc": "Nag-a-update ang dami sa sandaling magbenta, bumili o maglipat ka ng paninda." },
     { "icon": "truck", "title": "Maraming bodega", "desc": "Subaybayan at ilipat ang stock sa iba't ibang lokasyon at branch nang kita ang lahat." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Kung saan nagtatagpo ang stock at libro", "title": "Mula estante hanggang balance sheet", "body": "Hindi lang pagbilang ng kahon ang imbentaryo, totoong pera ito sa balance sheet mo. Binibigyang-halaga ng Paper & Pen ang stock gamit ang average o FIFO costing at kusang ipinapasok ang galaw sa accounting, kaya laging reconciled ang cost of goods sold at halaga ng stock mo. Gumagana sa kahit anong currency para sa kahit anong merkado.", "items": ["Average o FIFO costing", "Kusang pumapasok sa accounting", "Multi-currency na pagbili"] }
   ],
   "faqs": [
-    { "q": "Kasama ba nang libre ang imbentaryo?", "a": "Opsyonal na bayad na add-on ang Imbentaryo. Libre habambuhay ang core na module na Benta at Invoicing, at idaragdag mo ang Imbentaryo kapag kailangan mo na ng real-time na kontrol sa stock." },
+    { "q": "Kasama ba nang libre ang imbentaryo?", "a": "Opsyonal na bayad na add-on ang Imbentaryo. Libre habambuhay ang core na module na Benta at Invoicing, at idaragdag mo ang Imbentaryo kapag kailangan mo na ng real-time na kontrol sa stock. {{price:inventory}}." },
     { "q": "Puwede ba akong mamahala ng maraming bodega?", "a": "Oo. Subaybayan ang stock bawat lokasyon, maglipat sa pagitan ng mga ito at makita ang live na dami saanman." },
     { "q": "Sinusuportahan ba nito ang barcode?", "a": "Oo. I-scan ang barcode ng supplier, ang SKU o ang naka-print na QR label para mas mabilis magbilang at maglipat ng stock, may suporta sa batch at unit of measure." },
     { "q": "Paano binibigyang-halaga ang stock?", "a": "Pumili ng average cost o FIFO. Nag-a-update ang valuation sa bawat galaw at kusang pumapasok sa accounting mo." },

@@ -9,7 +9,7 @@
   "heroEyebrow": "Doplňkový modul",
   "heroTitle": "Účetnictví, které <em class=\"text-copper-400 not-italic\">sedí samo</em>",
   "heroSubtitle": "Každá faktura, platba a nákup se automaticky zaúčtuje do řádné podvojné hlavní knihy. Zisk, rozvahu a daňovou pozici vidíte v reálném čase, bez jediné tabulky.",
-  "heroBullets": ["Automatické podvojné účtování bez ručních zápisů", "Výsledovka a rozvaha v reálném čase", "Přiznání k DPH jedním kliknutím"],
+  "heroBullets": ["{{price:accounting}}", "Výsledovka a rozvaha v reálném čase", "Přiznání k DPH jedním kliknutím"],
   "features": [
     { "icon": "accounting", "title": "Automatické účtování", "desc": "Prodeje, platby a výdaje se zaúčtují do hlavní knihy hned, jak nastanou." },
     { "icon": "chart", "title": "Aktuální výkazy", "desc": "Výsledovka, rozvaha a peněžní toky, vždy aktuální." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Potřebuji k používání znalost účetnictví?", "a": "Ne. Zápisy se účtují automaticky z vašich faktur, plateb a nákupů, takže máte správné podvojné účetnictví bez psaní účetních zápisů." },
-    { "q": "Je účetnictví zdarma?", "a": "Účetnictví je volitelný placený doplněk. Prodej a fakturace jsou navždy zdarma a Účetnictví zapnete, až budete chtít úplné účetní výkazy." },
+    { "q": "Je účetnictví zdarma?", "a": "Účetnictví je volitelný placený doplněk. Prodej a fakturace jsou navždy zdarma a Účetnictví zapnete, až budete chtít úplné účetní výkazy. {{price:accounting}}." },
     { "q": "Umí připravit přiznání k DPH?", "a": "Ano. Sleduje daň na vstupu i na výstupu (například nastavitelnou DPH ve státech Zálivu nebo jakoukoli sazbu, kterou nastavíte) a vytvoří přiznání připravené k podání." },
     { "q": "Zvládá více měn?", "a": "Ano. Účtujte a vykazujte v jakékoli měně s automatickými kurzovými zisky a ztrátami." },
     { "q": "Mohu párovat bankovní účet?", "a": "Ano. Importujte bankovní pohyby nebo je párujte s fakturami a platbami, aby hlavní kniha byla vždy odsouhlasená." }

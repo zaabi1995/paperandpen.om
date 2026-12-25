@@ -26,10 +26,9 @@
     { "feature": "السعر الابتدائي", "values": ["مجاني", "OMR 12"] },
     { "feature": "واجهة عربية من اليمين إلى اليسار", "values": [true, true] },
     { "feature": "تعدد العملات", "values": [true, true] },
-    { "feature": "واجهة متعددة اللغات (5)", "values": [true, "عربي / إنجليزي"] },
     { "feature": "مدفوعات محلية (Paymob)", "values": [true, "Stripe"] },
-    { "feature": "ضريبة الخليج قابلة للضبط معدّة مسبقاً", "values": [true, true] },
-    { "feature": "المخزون والموارد البشرية والتصنيع", "values": ["إضافات وحدات", "Premium, OMR 25"] }
+    { "feature": "إعداد جاهز لضريبة القيمة المضافة الخليجية", "values": [true, true] },
+    { "feature": "المخزون والموارد البشرية والتصنيع", "values": ["وحدات إضافية", "Premium, OMR 25"] }
   ],
   "sources": [
     { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }

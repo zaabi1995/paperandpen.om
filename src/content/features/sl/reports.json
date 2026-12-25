@@ -9,7 +9,7 @@
   "heroEyebrow": "Dodatni modul",
   "heroTitle": "Odločitve na podlagi <em class=\"text-copper-400 not-italic\">sprotnih številk</em>",
   "heroSubtitle": "Vsaka prodaja, plačilo in premik se v realnem času zbere v jasne nadzorne plošče in poročila. Poglejte, kaj se prodaja, kdo vam dolguje in kje je vaš dobiček, nato pa izvozite, kamor želite.",
-  "heroBullets": ["Nadzorne plošče v realnem času", "Do izvirnega dokumenta z enim klikom", "Izvoz v Excel ali PDF"],
+  "heroBullets": ["{{price:reports}}", "Do izvirnega dokumenta z enim klikom", "Izvoz v Excel ali PDF"],
   "features": [
     { "icon": "reports", "title": "Prodajna analitika", "desc": "Oglejte si najboljše izdelke, najboljše stranke in trende za katero koli obdobje." },
     { "icon": "chart", "title": "Finančna poročila", "desc": "Izkaz poslovnega izida, bilanca stanja, denarni tok in starostna struktura terjatev." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Delite in raziščite globlje", "title": "Poročila, ki jim zaupajo računovodja in uprava", "body": "Iz katerega koli poročila se prebijte do izvirnega dokumenta, nato pa izvozite v Excel ali PDF za računovodjo, banko ali upravo. Poročajte v kateri koli valuti in vmesnik preklopite v arabščino, angleščino, hindijščino, bengalščino ali urdu, da vsi berejo iste številke v svojem jeziku.", "items": ["Vpogled do vsake transakcije", "Izvoz v Excel in PDF", "Več valut in več jezikov"] }
   ],
   "faqs": [
-    { "q": "Ali so poročila brezplačna?", "a": "Poročila so izbirni plačljivi dodatek. Jedro, ki je brezplačno za vedno, vključuje nadzorne plošče za račune, celoten nabor poročil pa je na voljo, ko potrebujete globljo analitiko." },
+    { "q": "Ali so poročila brezplačna?", "a": "Poročila so izbirni plačljivi dodatek. Jedro, ki je brezplačno za vedno, vključuje nadzorne plošče za račune, celoten nabor poročil pa je na voljo, ko potrebujete globljo analitiko. {{price:reports}}." },
     { "q": "Ali so poročila v realnem času?", "a": "Da. Vsaka transakcija se knjiži sproti, zato nadzorne plošče in poročila vedno prikazujejo trenutno stanje vašega podjetja." },
     { "q": "Ali lahko poročila izvozim?", "a": "Da. Izvozite v Excel ali PDF in jih delite z računovodjo, banko ali upravo." },
     { "q": "Ali lahko številko izsledim do izvirnika?", "a": "Da. Kliknite katero koli številko in se prebijte do točnega računa, plačila ali temeljnice za njo." },

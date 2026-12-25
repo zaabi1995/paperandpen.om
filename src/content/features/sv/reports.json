@@ -9,7 +9,7 @@
   "heroEyebrow": "Tilläggsmodul",
   "heroTitle": "Beslut som bygger på <em class=\"text-copper-400 not-italic\">aktuella siffror</em>",
   "heroSubtitle": "Varje försäljning, betalning och lagerrörelse summeras i tydliga översikter och rapporter, i realtid. Se vad som säljer, vem som är skyldig dig och var vinsten finns, och exportera sedan vart du vill.",
-  "heroBullets": ["Översikter i realtid", "Gå ner till underlaget", "Exportera till Excel eller PDF"],
+  "heroBullets": ["{{price:reports}}", "Gå ner till underlaget", "Exportera till Excel eller PDF"],
   "features": [
     { "icon": "reports", "title": "Försäljningsanalys", "desc": "Se de bästa produkterna, de bästa kunderna och trender för valfri period." },
     { "icon": "chart", "title": "Finansiella rapporter", "desc": "Resultaträkning, balansräkning, kassaflöde och åldersanalys av kundfordringar." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Dela och gräv djupare", "title": "Rapporter som din redovisningskonsult och styrelse litar på", "body": "Gå från valfri rapport direkt till underlaget och exportera sedan till Excel eller PDF för din redovisningskonsult, bank eller styrelse. Rapportera i valfri valuta och växla gränssnittet till arabiska, engelska, hindi, bengali eller urdu så att alla läser samma siffror på sitt eget språk.", "items": ["Gå ner till varje transaktion", "Export till Excel och PDF", "Flera valutor och flera språk"] }
   ],
   "faqs": [
-    { "q": "Är rapporterna gratis?", "a": "Rapporter är ett valfritt betalt tillägg. Kärnan som är gratis för alltid innehåller översikter för fakturering, och hela rapportpaketet finns när du behöver djupare analys." },
+    { "q": "Är rapporterna gratis?", "a": "Rapporter är ett valfritt betalt tillägg. Kärnan som är gratis för alltid innehåller översikter för fakturering, och hela rapportpaketet finns när du behöver djupare analys. {{price:reports}}." },
     { "q": "Är rapporterna i realtid?", "a": "Ja. Varje transaktion bokförs direkt, så översikter och rapporter visar alltid företagets aktuella läge." },
     { "q": "Kan jag exportera rapporter?", "a": "Ja. Exportera till Excel eller PDF för att dela med din redovisningskonsult, bank eller styrelse." },
     { "q": "Kan jag spåra en siffra till underlaget?", "a": "Ja. Klicka på valfri siffra för att gå ner till exakt den faktura, betalning eller verifikation som ligger bakom." },

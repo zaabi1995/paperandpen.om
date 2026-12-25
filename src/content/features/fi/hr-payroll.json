@@ -8,8 +8,8 @@
   "keywords": "hr-ohjelma, palkanlaskentaohjelma, palkkalaskelma, läsnäolon seuranta, lomien hallinta, työsuhteen päättymiskorvaus, palkanmaksu, henkilöstöhallinto",
   "heroEyebrow": "Lisämoduuli",
   "heroTitle": "Maksa tiimillesi <em class=\"text-copper-400 not-italic\">oikein</em>, joka kerta",
-  "heroSubtitle": "Työntekijät, läsnäolo, lomat ja palkat yhdessä selkeässä moduulissa. Aja palkkakausi, luo palkkalaskelmat ja kirjaa palkat kirjanpitoon minuuteissa, ei päivissä.",
-  "heroBullets": ["Palkanlaskenta minuuteissa", "Palkkalaskelmat ja lomat itsepalveluna", "Kirjautuu suoraan kirjanpitoon"],
+  "heroSubtitle": "HR-moduuli kattaa henkilöstötiedot, sopimukset ja lomat. Palkanlaskenta ja läsnäolo ovat erillisiä moduuleja. Growth-paketti sisältää kaikki kolme.",
+  "heroBullets": ["{{price:hr}}", "Palkkalaskelmat ja lomat itsepalveluna", "Kirjautuu suoraan kirjanpitoon"],
   "features": [
     { "icon": "hr", "title": "Työntekijätiedot", "desc": "Yksi profiili jokaiselle: työsopimus, palkka, asiakirjat ja historia." },
     { "icon": "clock", "title": "Läsnäolo ja ylityöt", "desc": "Kirjaa vuorot, ylityöt ja poissaolot, jotka siirtyvät palkanlaskentaan." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Missä tahansa työllistät", "title": "Palkanlaskenta, joka sopii maahasi ja valuuttaasi", "body": "Maksa henkilöstölle palkkaa millä tahansa valuutalla ja määritä lisät, vähennykset ja päättymiskorvaussäännöt, jotka koskevat toimintamaatasi. Arabian-, englannin-, hindin-, bengalin- ja urdunkielisen käyttöliittymän ansiosta tiimisi voi lukea palkkalaskelmansa ja hakea lomaa omalla kielellään.", "items": ["Palkat millä tahansa valuutalla", "Säädettävät lisät ja vähennykset", "Valmis työsuhteen päättymiskorvauksiin"] }
   ],
   "faqs": [
-    { "q": "Onko HR ja palkat ilmainen?", "a": "Se on valinnainen maksullinen lisäosa. Ilmainen ydin kattaa Myynnin ja laskutuksen, ja lisäät HR:n ja palkat, kun tarvitset henkilöstön ja palkkojen hallintaa." },
+    { "q": "Onko HR ja palkat ilmainen?", "a": "Se on valinnainen maksullinen lisäosa. {{price:hr}}. HR-moduuli kattaa henkilöstötiedot, sopimukset ja lomat. Palkanlaskenta ja läsnäolo ovat erillisiä moduuleja. Growth-paketti sisältää kaikki kolme." },
     { "q": "Voinko maksaa palkat millä tahansa valuutalla?", "a": "Kyllä. Maksa tiimillesi OMR-, AED-, SAR-, USD- tai EUR-valuutassa tai millä tahansa muulla valuutalla, lisät ja vähennykset sääntöjesi mukaan määritettyinä." },
     { "q": "Hoitaako se läsnäolon ja lomat?", "a": "Kyllä. Kirjaa läsnäolo ja ylityöt, määritä lomasäännöt, hyväksy hakemukset ja seuraa saldoja, ja kaikki siirtyy palkanlaskentaan." },
     { "q": "Kirjautuvatko palkat kirjanpitoon?", "a": "Kyllä. Kun Kirjanpito on käytössä, jokainen ajo kirjaa palkat, lisät ja jaksotukset pääkirjaasi automaattisesti." },

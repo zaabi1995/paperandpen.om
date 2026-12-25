@@ -9,7 +9,7 @@
   "heroEyebrow": "Tilläggsmodul",
   "heroTitle": "Böcker som <em class=\"text-copper-400 not-italic\">stämmer av sig själva</em>",
   "heroSubtitle": "Varje faktura, betalning och inköp bokförs automatiskt i en riktig huvudbok med dubbel bokföring. Se ditt resultat, din balansräkning och din skatteposition i realtid utan att röra ett kalkylark.",
-  "heroBullets": ["Automatisk dubbel bokföring, inga manuella verifikationer", "Resultat- och balansräkning i realtid", "Momsdeklarationer med ett klick"],
+  "heroBullets": ["{{price:accounting}}", "Resultat- och balansräkning i realtid", "Momsdeklarationer med ett klick"],
   "features": [
     { "icon": "accounting", "title": "Automatisk bokföring", "desc": "Försäljning, betalningar och utgifter bokförs i huvudboken direkt när de sker." },
     { "icon": "chart", "title": "Aktuella rapporter", "desc": "Resultaträkning, balansräkning och kassaflöde, alltid uppdaterade." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Behöver jag kunna redovisning för att använda det?", "a": "Nej. Posterna bokförs automatiskt från dina fakturor, betalningar och inköp, så du får korrekt dubbel bokföring utan att skriva verifikationer." },
-    { "q": "Är redovisningen gratis?", "a": "Redovisning är ett valfritt betalt tillägg. Försäljning och fakturering är gratis för alltid, och du slår på Redovisning när du vill ha fullständiga finansiella rapporter." },
+    { "q": "Är redovisningen gratis?", "a": "Redovisning är ett valfritt betalt tillägg. Försäljning och fakturering är gratis för alltid, och du slår på Redovisning när du vill ha fullständiga finansiella rapporter. {{price:accounting}}." },
     { "q": "Kan det ta fram momsdeklarationer?", "a": "Ja. Det håller koll på ingående och utgående moms (till exempel konfigurerbar moms i Gulfstaterna eller valfri sats du anger) och tar fram en deklaration klar att lämna in." },
     { "q": "Hanterar det flera valutor?", "a": "Ja. Bokför och rapportera i valfri valuta, med automatiska kursvinster och kursförluster." },
     { "q": "Kan jag stämma av mitt bankkonto?", "a": "Ja. Importera eller matcha bankrader mot fakturor och betalningar så att huvudboken alltid är avstämd." }

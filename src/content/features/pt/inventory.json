@@ -9,7 +9,7 @@
   "heroEyebrow": "Módulo complementar",
   "heroTitle": "Um estoque <em class=\"text-copper-400 not-italic\">confiável</em>, em tempo real",
   "heroSubtitle": "Saiba exatamente o que você tem, onde está e quanto vale. O estoque é atualizado no instante em que você fatura ou recebe mercadorias, então seus números estão sempre ao vivo.",
-  "heroBullets": ["Estoque ao vivo em todos os depósitos", "Alertas de estoque baixo e reposição", "Valorização lançada nos seus livros"],
+  "heroBullets": ["{{price:inventory}}", "Alertas de estoque baixo e reposição", "Valorização lançada nos seus livros"],
   "features": [
     { "icon": "inventory", "title": "Estoque em tempo real", "desc": "As quantidades mudam no momento em que você vende, compra ou transfere mercadorias." },
     { "icon": "truck", "title": "Vários depósitos", "desc": "Controle e transfira estoque entre locais e filiais com visibilidade total." },
@@ -23,7 +23,7 @@
     { "eyebrow": "O estoque encontra os livros", "title": "Da prateleira ao balanço", "body": "Estoque não é só contar caixas, é dinheiro de verdade no seu balanço. O Paper & Pen valoriza o estoque por custo médio ou PEPS e lança as movimentações na contabilidade automaticamente, então seu custo das mercadorias vendidas e o valor do estoque estão sempre conciliados. Funciona em qualquer moeda, para qualquer mercado.", "items": ["Custo médio ou PEPS", "Lançamento automático na contabilidade", "Compras em várias moedas"] }
   ],
   "faqs": [
-    { "q": "O estoque está incluído de graça?", "a": "O Estoque é um complemento pago opcional. O módulo principal de Vendas e Faturamento é grátis para sempre, e você adiciona o Estoque quando precisar de controle em tempo real." },
+    { "q": "O estoque está incluído de graça?", "a": "O Estoque é um complemento pago opcional. O módulo principal de Vendas e Faturamento é grátis para sempre, e você adiciona o Estoque quando precisar de controle em tempo real. {{price:inventory}}." },
     { "q": "Posso gerenciar vários depósitos?", "a": "Sim. Controle o estoque por local, transfira entre eles e veja as quantidades ao vivo em todos." },
     { "q": "Ele aceita código de barras?", "a": "Sim. Escaneie o código de barras do fornecedor, um SKU ou uma etiqueta QR impressa para contar e movimentar estoque mais rápido, com suporte a lotes e unidades de medida." },
     { "q": "Como o estoque é valorizado?", "a": "Escolha custo médio ou PEPS. A valorização é atualizada a cada movimentação e lançada na sua contabilidade automaticamente." },

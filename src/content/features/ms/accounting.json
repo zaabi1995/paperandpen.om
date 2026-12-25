@@ -9,7 +9,7 @@
   "heroEyebrow": "Modul tambahan",
   "heroTitle": "Buku akaun yang <em class=\"text-copper-400 not-italic\">seimbang sendiri</em>",
   "heroSubtitle": "Setiap invois, bayaran dan pembelian direkodkan ke lejar catatan bergu yang betul secara automatik. Lihat untung, kunci kira-kira dan kedudukan cukai anda secara masa nyata tanpa menyentuh hamparan.",
-  "heroBullets": ["Catatan bergu automatik, tiada jurnal manual", "Untung rugi dan kunci kira-kira masa nyata", "Penyata SST/VAT dengan satu klik"],
+  "heroBullets": ["{{price:accounting}}", "Untung rugi dan kunci kira-kira masa nyata", "Penyata SST/VAT dengan satu klik"],
   "features": [
     { "icon": "accounting", "title": "Simpan kira automatik", "desc": "Jualan, bayaran dan perbelanjaan direkodkan ke lejar sebaik sahaja ia berlaku." },
     { "icon": "chart", "title": "Kewangan langsung", "desc": "Untung rugi, kunci kira-kira dan aliran tunai, sentiasa terkini." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Adakah saya perlu pengetahuan perakaunan untuk menggunakannya?", "a": "Tidak. Catatan direkodkan secara automatik daripada invois, bayaran dan pembelian anda, jadi anda mendapat buku catatan bergu yang betul tanpa menulis jurnal." },
-    { "q": "Adakah perakaunan percuma?", "a": "Perakaunan ialah modul tambahan berbayar pilihan. Jualan & Invois percuma selamanya, dan anda hidupkan Perakaunan apabila anda mahukan penyata kewangan penuh." },
+    { "q": "Adakah perakaunan percuma?", "a": "Perakaunan ialah modul tambahan berbayar pilihan. Jualan & Invois percuma selamanya, dan anda hidupkan Perakaunan apabila anda mahukan penyata kewangan penuh. {{price:accounting}}." },
     { "q": "Bolehkah ia menghasilkan penyata VAT atau SST?", "a": "Ya. Ia menjejak cukai input dan output (contohnya VAT GCC boleh laras, atau sebarang kadar yang anda tetapkan) dan menjana penyata yang sedia difailkan." },
     { "q": "Adakah ia mengendalikan pelbagai mata wang?", "a": "Ya. Rekod dan lapor dalam sebarang mata wang, dengan untung dan rugi pertukaran asing secara automatik." },
     { "q": "Bolehkah saya menyesuaikan akaun bank saya?", "a": "Ya. Import atau padankan baris bank dengan invois dan bayaran supaya lejar anda kekal sepadan." }

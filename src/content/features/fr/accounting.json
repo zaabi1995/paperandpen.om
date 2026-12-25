@@ -9,7 +9,7 @@
   "heroEyebrow": "Module complémentaire",
   "heroTitle": "Des comptes qui <em class=\"text-copper-400 not-italic\">s'équilibrent tout seuls</em>",
   "heroSubtitle": "Chaque facture, paiement et achat est enregistré automatiquement dans un vrai grand livre en partie double. Voyez en temps réel votre bénéfice, votre bilan et votre situation fiscale, sans toucher à un tableur.",
-  "heroBullets": ["Partie double automatique, sans écritures manuelles", "Compte de résultat et bilan en temps réel", "Déclarations de TVA en un clic"],
+  "heroBullets": ["{{price:accounting}}", "Compte de résultat et bilan en temps réel", "Déclarations de TVA en un clic"],
   "features": [
     { "icon": "accounting", "title": "Tenue des comptes automatique", "desc": "Ventes, paiements et dépenses sont comptabilisés au fil de l'eau." },
     { "icon": "chart", "title": "États financiers en direct", "desc": "Compte de résultat, bilan et flux de trésorerie, toujours à jour." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Faut-il des connaissances en comptabilité pour l'utiliser ?", "a": "Non. Les écritures sont générées automatiquement à partir de vos factures, paiements et achats : vous obtenez une comptabilité en partie double correcte sans saisir d'écritures." },
-    { "q": "La comptabilité est-elle gratuite ?", "a": "La comptabilité est un module complémentaire payant et optionnel. Ventes et Facturation est gratuit pour toujours, et vous activez la Comptabilité quand vous voulez des états financiers complets." },
+    { "q": "La comptabilité est-elle gratuite ?", "a": "La comptabilité est un module complémentaire payant et optionnel. Ventes et Facturation est gratuit pour toujours, et vous activez la Comptabilité quand vous voulez des états financiers complets. {{price:accounting}}." },
     { "q": "Peut-il produire les déclarations de TVA ?", "a": "Oui. Il suit la TVA déductible et collectée (par exemple une TVA configurable pour les pays du Golfe, ou tout taux que vous définissez) et génère une déclaration prête à déposer." },
     { "q": "Gère-t-il plusieurs devises ?", "a": "Oui. Comptabilisez et produisez vos rapports dans toutes les devises, avec gains et pertes de change automatiques." },
     { "q": "Puis-je faire mon rapprochement bancaire ?", "a": "Oui. Importez ou associez les lignes bancaires aux factures et aux paiements pour garder votre grand livre rapproché." }

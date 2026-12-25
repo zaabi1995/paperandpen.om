@@ -9,7 +9,7 @@
   "heroEyebrow": "Módulo complementario",
   "heroTitle": "Decisiones respaldadas por <em class=\"text-copper-400 not-italic\">cifras al día</em>",
   "heroSubtitle": "Cada venta, pago y movimiento se resume en paneles e informes claros, en tiempo real. Ve qué se vende, quién te debe y dónde está tu beneficio, y expórtalo a donde quieras.",
-  "heroBullets": ["Paneles en tiempo real", "Llega al documento de origen", "Exporta a Excel o PDF"],
+  "heroBullets": ["{{price:reports}}", "Llega al documento de origen", "Exporta a Excel o PDF"],
   "features": [
     { "icon": "reports", "title": "Análisis de ventas", "desc": "Ve los productos más vendidos, los mejores clientes y las tendencias de cualquier periodo." },
     { "icon": "chart", "title": "Informes financieros", "desc": "Pérdidas y ganancias, balance, flujo de caja y antigüedad de saldos de clientes." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Comparte y profundiza", "title": "Informes en los que confían tu contable y tu consejo", "body": "Baja desde cualquier informe directamente al documento de origen y exporta a Excel o PDF para tu contable, tu banco o tu consejo. Genera informes en cualquier moneda y cambia la interfaz a árabe, inglés, hindi, bengalí o urdu para que todos lean las mismas cifras en su idioma.", "items": ["Detalle hasta cada transacción", "Exporta a Excel y PDF", "Multimoneda y multilingüe"] }
   ],
   "faqs": [
-    { "q": "¿Los informes son gratis?", "a": "Informes es un complemento de pago opcional. El núcleo gratis para siempre incluye paneles de facturación, y el conjunto completo de informes está disponible cuando necesites un análisis más profundo." },
+    { "q": "¿Los informes son gratis?", "a": "Informes es un complemento de pago opcional. El núcleo gratis para siempre incluye paneles de facturación, y el conjunto completo de informes está disponible cuando necesites un análisis más profundo. {{price:reports}}." },
     { "q": "¿Los informes son en tiempo real?", "a": "Sí. Cada transacción se registra al momento, así que los paneles y los informes reflejan siempre el estado actual de tu negocio." },
     { "q": "¿Puedo exportar los informes?", "a": "Sí. Exporta a Excel o PDF para compartirlos con tu contable, tu banco o tu consejo." },
     { "q": "¿Puedo rastrear una cifra hasta su origen?", "a": "Sí. Haz clic en cualquier cifra para bajar hasta la factura, el pago o el asiento contable exacto que hay detrás." },

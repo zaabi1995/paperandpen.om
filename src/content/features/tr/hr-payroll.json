@@ -8,8 +8,8 @@
   "keywords": "ik yazılımı, bordro programı, maaş bordrosu, personel devam takibi, izin yönetimi, kıdem tazminatı, wps, personel yönetimi",
   "heroEyebrow": "Eklenti modül",
   "heroTitle": "Ekibinize her seferinde <em class=\"text-copper-400 not-italic\">doğru</em> ödeme yapın",
-  "heroSubtitle": "Çalışanlar, devam, izin ve bordro tek düzenli bir modülde. Bir bordro dönemi çalıştırın, maaş bordrolarını oluşturun ve maaşları günler değil dakikalar içinde hesaplarınıza işleyin.",
-  "heroBullets": ["Dakikalar içinde bordro", "Maaş bordrosu ve izin için self servis", "Doğrudan muhasebeye işlenir"],
+  "heroSubtitle": "İK modülü personel dosyalarını, sözleşmeleri ve izinleri kapsar. Bordro ve puantaj ayrı modüllerdir. Growth planı üçünü de içerir.",
+  "heroBullets": ["{{price:hr}}", "Maaş bordrosu ve izin için self servis", "Doğrudan muhasebeye işlenir"],
   "features": [
     { "icon": "hr", "title": "Çalışan kayıtları", "desc": "Kişi başına tek profil: sözleşme, maaş, belgeler ve geçmiş." },
     { "icon": "clock", "title": "Devam ve fazla mesai", "desc": "Bordroya akan vardiyaları, fazla mesaiyi ve devamsızlıkları kaydedin." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Nerede istihdam ederseniz edin", "title": "Ülkenize ve para biriminize uyan bordro", "body": "Personelinize her para biriminde ödeme yapın, faaliyet gösterdiğiniz yerde geçerli yan hakları, kesintileri ve kıdem tazminatı kurallarını yapılandırın. Arapça, İngilizce, Hintçe, Bengalce ve Urduca arayüzler sayesinde ekibiniz kendi maaş bordrosunu okuyabilir ve kendi dilinde izin talep edebilir.", "items": ["Her para biriminde maaş", "Yapılandırılabilir yan haklar ve kesintiler", "Kıdem tazminatına hazır"] }
   ],
   "faqs": [
-    { "q": "İK ve Bordro ücretsiz mi?", "a": "İsteğe bağlı ücretli bir eklentidir. Sonsuza kadar ücretsiz çekirdek Satış ve Faturalama'yı kapsar; personel ve maaş yönetmeniz gerektiğinde İK ve Bordro'yu eklersiniz." },
+    { "q": "İK ve Bordro ücretsiz mi?", "a": "İsteğe bağlı ücretli bir eklentidir. {{price:hr}}. İK modülü personel dosyalarını, sözleşmeleri ve izinleri kapsar. Bordro ve puantaj ayrı modüllerdir. Growth planı üçünü de içerir." },
     { "q": "Her para biriminde bordro çalıştırabilir miyim?", "a": "Evet. Ekibinize OMR, AED, SAR, USD, EUR veya herhangi bir para biriminde ödeme yapın; yan haklar ve kesintiler kurallarınıza göre yapılandırılır." },
     { "q": "Devam ve izinleri yönetiyor mu?", "a": "Evet. Devamı ve fazla mesaiyi kaydedin, izin politikaları belirleyin, talepleri onaylayın ve bakiyeleri takip edin; hepsi bordroya akar." },
     { "q": "Bordro muhasebeye işleniyor mu?", "a": "Evet. Muhasebe açık olduğunda her çalıştırma maaşları, yan hakları ve tahakkukları defterinize otomatik işler." },

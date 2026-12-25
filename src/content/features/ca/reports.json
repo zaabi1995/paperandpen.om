@@ -9,7 +9,7 @@
   "heroEyebrow": "Mòdul complementari",
   "heroTitle": "Decisions basades en <em class=\"text-copper-400 not-italic\">xifres en directe</em>",
   "heroSubtitle": "Cada venda, cobrament i moviment s'agrupa en taulers i informes clars, en temps real. Mira què es ven, qui et deu diners i on és el teu benefici, i després exporta-ho on vulguis.",
-  "heroBullets": ["Taulers en temps real", "Arriba fins al document d'origen", "Exporta a Excel o PDF"],
+  "heroBullets": ["{{price:reports}}", "Arriba fins al document d'origen", "Exporta a Excel o PDF"],
   "features": [
     { "icon": "reports", "title": "Analítica de vendes", "desc": "Mira els productes més venuts, els millors clients i les tendències de qualsevol període." },
     { "icon": "chart", "title": "Informes financers", "desc": "Compte de resultats, balanç, flux de caixa i antiguitat de cobraments." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Comparteix i aprofundeix", "title": "Informes en què confiaran el teu comptable i el teu consell", "body": "Des de qualsevol informe, arriba directament al document d'origen i exporta a Excel o PDF per al teu comptable, el banc o el consell d'administració. Fes informes en qualsevol moneda i canvia la interfície a àrab, anglès, hindi, bengalí o urdú perquè tothom llegeixi les mateixes xifres en el seu idioma.", "items": ["Detall fins a cada operació", "Exportació a Excel i PDF", "Multimoneda i multilingüe"] }
   ],
   "faqs": [
-    { "q": "Els informes són gratuïts?", "a": "Informes és un complement opcional de pagament. El nucli gratuït per sempre inclou taulers de facturació, i el paquet complet d'informes està disponible quan necessites una analítica més detallada." },
+    { "q": "Els informes són gratuïts?", "a": "Informes és un complement opcional de pagament. El nucli gratuït per sempre inclou taulers de facturació, i el paquet complet d'informes està disponible quan necessites una analítica més detallada. {{price:reports}}." },
     { "q": "Els informes són en temps real?", "a": "Sí. Cada operació es registra en directe, de manera que els taulers i els informes sempre mostren l'estat actual del negoci." },
     { "q": "Puc exportar els informes?", "a": "Sí. Exporta a Excel o PDF per compartir-los amb el teu comptable, el banc o el consell d'administració." },
     { "q": "Puc seguir una xifra fins a l'origen?", "a": "Sí. Fes clic a qualsevol xifra per arribar a la factura, el cobrament o l'assentament exacte que hi ha al darrere." },

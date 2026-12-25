@@ -9,7 +9,7 @@
   "heroEyebrow": "Lisämoduuli",
   "heroTitle": "Kirjanpito, joka <em class=\"text-copper-400 not-italic\">täsmää itsestään</em>",
   "heroSubtitle": "Jokainen lasku, maksu ja osto kirjautuu automaattisesti oikeaan kahdenkertaiseen pääkirjaan. Näet tuloksesi, taseesi ja veroasemasi reaaliajassa koskematta taulukkoon.",
-  "heroBullets": ["Automaattinen kahdenkertainen kirjaus ilman käsin tehtyjä vientejä", "Tuloslaskelma ja tase reaaliajassa", "ALV-ilmoitukset yhdellä klikkauksella"],
+  "heroBullets": ["{{price:accounting}}", "Tuloslaskelma ja tase reaaliajassa", "ALV-ilmoitukset yhdellä klikkauksella"],
   "features": [
     { "icon": "accounting", "title": "Automaattinen kirjanpito", "desc": "Myynnit, maksut ja kulut kirjautuvat pääkirjaan sitä mukaa kuin ne tapahtuvat." },
     { "icon": "chart", "title": "Ajantasaiset luvut", "desc": "Tuloslaskelma, tase ja kassavirta, aina ajan tasalla." },
@@ -24,7 +24,7 @@
   ],
   "faqs": [
     { "q": "Tarvitsenko kirjanpidon osaamista?", "a": "Et. Viennit kirjautuvat automaattisesti laskuistasi, maksuistasi ja ostoistasi, joten saat oikean kahdenkertaisen kirjanpidon kirjoittamatta vientejä itse." },
-    { "q": "Onko kirjanpito ilmaista?", "a": "Kirjanpito on valinnainen maksullinen lisäosa. Myynti ja laskutus on ilmaista ikuisesti, ja otat Kirjanpidon käyttöön, kun haluat täydet tilinpäätöslaskelmat." },
+    { "q": "Onko kirjanpito ilmaista?", "a": "Kirjanpito on valinnainen maksullinen lisäosa. Myynti ja laskutus on ilmaista ikuisesti, ja otat Kirjanpidon käyttöön, kun haluat täydet tilinpäätöslaskelmat. {{price:accounting}}." },
     { "q": "Voiko sillä tehdä ALV-ilmoituksia?", "a": "Kyllä. Se seuraa osto- ja myyntiveroa (esimerkiksi Lahden maiden säädettävää ALV:tä tai mitä tahansa asettamaasi kantaa) ja luo ilmoitusvalmiin ilmoituksen." },
     { "q": "Toimiiko se useilla valuutoilla?", "a": "Kyllä. Kirjaa ja raportoi millä tahansa valuutalla, ja kurssivoitot ja -tappiot lasketaan automaattisesti." },
     { "q": "Voinko täsmäyttää pankkitilini?", "a": "Kyllä. Tuo pankkitapahtumat tai täsmäytä ne laskuihin ja maksuihin, niin pääkirjasi pysyy täsmäytettynä." }

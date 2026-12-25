@@ -9,7 +9,7 @@
   "heroEyebrow": "Modul tambahan",
   "heroTitle": "Keputusan yang didukung <em class=\"text-copper-400 not-italic\">angka terkini</em>",
   "heroSubtitle": "Setiap penjualan, pembayaran dan pergerakan stok terangkum dalam dasbor dan laporan yang jelas, secara real-time. Lihat apa yang laku, siapa yang berutang kepada Anda dan di mana laba Anda, lalu ekspor ke mana saja.",
-  "heroBullets": ["Dasbor real-time", "Telusuri ke dokumen sumber", "Ekspor ke Excel atau PDF"],
+  "heroBullets": ["{{price:reports}}", "Telusuri ke dokumen sumber", "Ekspor ke Excel atau PDF"],
   "features": [
     { "icon": "reports", "title": "Analitik penjualan", "desc": "Lihat produk terlaris, klien terbaik dan tren di periode apa pun." },
     { "icon": "chart", "title": "Laporan keuangan", "desc": "Laba rugi, neraca, arus kas dan umur piutang." },
@@ -23,7 +23,7 @@
     { "eyebrow": "Bagikan dan gali lebih dalam", "title": "Laporan yang dipercaya akuntan dan direksi Anda", "body": "Telusuri dari laporan mana pun langsung ke dokumen sumber, lalu ekspor ke Excel atau PDF untuk akuntan, bank atau direksi Anda. Buat laporan dalam mata uang apa pun, dan ganti antarmuka ke bahasa Arab, Inggris, Hindi, Bengali atau Urdu agar semua orang membaca angka yang sama dalam bahasanya sendiri.", "items": ["Telusuri hingga setiap transaksi", "Ekspor ke Excel dan PDF", "Multimata uang dan multibahasa"] }
   ],
   "faqs": [
-    { "q": "Apakah modul Laporan gratis?", "a": "Laporan adalah modul tambahan berbayar yang opsional. Inti yang gratis selamanya sudah mencakup dasbor faktur, dan paket laporan lengkap tersedia saat Anda membutuhkan analitik lebih dalam." },
+    { "q": "Apakah modul Laporan gratis?", "a": "Laporan adalah modul tambahan berbayar yang opsional. Inti yang gratis selamanya sudah mencakup dasbor faktur, dan paket laporan lengkap tersedia saat Anda membutuhkan analitik lebih dalam. {{price:reports}}." },
     { "q": "Apakah laporannya real-time?", "a": "Ya. Setiap transaksi tercatat langsung, jadi dasbor dan laporan selalu mencerminkan kondisi bisnis Anda saat ini." },
     { "q": "Bisakah saya mengekspor laporan?", "a": "Bisa. Ekspor ke Excel atau PDF untuk dibagikan kepada akuntan, bank atau direksi Anda." },
     { "q": "Bisakah saya menelusuri angka ke sumbernya?", "a": "Bisa. Klik angka mana pun untuk menelusuri ke faktur, pembayaran atau entri jurnal persis di baliknya." },
