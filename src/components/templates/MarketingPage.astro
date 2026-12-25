@@ -52,6 +52,19 @@ const faqs = (data.faqs || []).map((f: any) => ({ q: f.q, a: f.a }));
 const related = await Promise.all(
   (data.related || []).map(async (href: string) => ({ href, title: await labelFor(href, locale, t) }))
 );
+/* Q+ is the group's app for the counter: a shop that needs a till and a queue is better served there (job PP10). */
+const QPLUS: Record<string, [string, string, string]> = {
+  restaurants: ['cafe-pos-oman', 'Q+: till and order queue for cafes', 'Q+: نقطة بيع وطابور طلبات للمقاهي'],
+  salons: ['barber-shop-queue-system-oman', 'Q+: queue and checkout for barbershops', 'Q+: الطابور والدفع لصالونات الحلاقة'],
+  laundry: ['laundry-pos-oman', 'Q+: till for laundries', 'Q+: نقطة بيع للمغاسل'],
+  automotive: ['car-wash-pos-oman', 'Q+: queue and till for car washes', 'Q+: طابور ونقطة بيع لمغاسل السيارات'],
+  'healthcare-clinics': ['clinic-queue-system-oman', 'Q+: patient queue and billing for clinics', 'Q+: طابور المرضى والفوترة للعيادات'],
+  retail: ['pos-system-oman', 'Q+: free till for small shops', 'Q+: نقطة بيع مجانية للمحلات الصغيرة'],
+};
+const sister = basePath === '/industries' && (locale === 'en' || locale === 'ar') ? QPLUS[data.slug] : undefined;
+if (sister) {
+  related.unshift({ href: `https://qplus.om/${locale === 'ar' ? 'ar/' : ''}${sister[0]}`, title: sister[locale === 'ar' ? 2 : 1] });
+}
 
 /*
  * Glossary cross-links. The product pages and the glossary are two halves of

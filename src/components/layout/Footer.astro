@@ -8,6 +8,22 @@ const lp = (p: string) => localizePath(p, locale);
 const demoUrl = `https://demo.paperandpen.om/?l=${locale === 'ar' ? 'ar' : 'en'}`; // the demo speaks English and Arabic
 const year = 2026;
 
+/* The Oman pages had 1 to 12 links each (job PP5). Labels only in the two languages of the country. */
+const OMAN: Partial<Record<Locale, { href: string; label: string }[]>> = {
+  en: [
+    { href: '/vat/oman', label: 'VAT in Oman' },
+    { href: '/e-invoicing/oman', label: 'Fawtara e-invoicing' },
+    { href: '/compare/best-free-invoicing-software-oman', label: 'Free invoicing in Oman' },
+    { href: '/erp-software-oman', label: 'ERP software in Oman' },
+  ],
+  ar: [
+    { href: '/vat/oman', label: 'ضريبة القيمة المضافة في عُمان' },
+    { href: '/e-invoicing/oman', label: 'الفوترة الإلكترونية (فوترة)' },
+    { href: '/compare/best-free-invoicing-software-oman', label: 'برنامج فوترة مجاني في عُمان' },
+    { href: '/erp-software-oman', label: 'برنامج ERP في عُمان' },
+  ],
+};
+
 const cols = [
   {
     id: 'product',
@@ -53,6 +69,7 @@ const cols = [
       { href: '/industries', label: t('mega.allIndustries') },
       { href: '/blog', label: t('footer.blog') },
       { href: '/faq', label: t('footer.faq') },
+      ...(OMAN[locale] ?? []),
     ],
   },
   {

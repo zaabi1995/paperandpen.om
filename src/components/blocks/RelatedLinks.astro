@@ -37,7 +37,7 @@ const rule = 'border-ink-200';
           {links.map((l) => (
             <li class={`border-t ${rule}`}>
               <a
-                href={lp(l.href)}
+                href={l.href.startsWith('https:') ? l.href : lp(l.href)}
                 class="group flex items-center justify-between gap-4 py-4 text-ink-500 no-underline transition-colors hover:text-electric-500"
               >
                 <span>

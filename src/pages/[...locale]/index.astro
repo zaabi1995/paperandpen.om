@@ -58,6 +58,10 @@ const INTENT_RESOLVER = {
     erpBody: 'Invoicing, inventory, accounting, HR, manufacturing and reporting in one browser-based workspace.',
     erpLink: 'Explore Paper & Pen ERP',
     accountingLink: 'Accounting and VAT invoicing software in Oman',
+    fawtaraTitle: 'Fawtara e-invoicing: two dates in 2027',
+    fawtaraBody: 'It starts in Oman on 1 April 2027 for businesses with supplies above OMR 5 million a year, and on 1 October 2027 for all other VAT-registered businesses.',
+    fawtaraLink: 'See which date is yours',
+    vatLink: 'VAT rules in Oman, with sources',
     stationeryTitle: 'Stationery supplies in Oman',
     stationeryBody: 'Writing tools, notepads, folders, organisers and branded stationery supplied to businesses by quote.',
     stationeryLink: 'Request corporate stationery',
@@ -70,6 +74,10 @@ const INTENT_RESOLVER = {
     erpBody: 'الفوترة والمخزون والمحاسبة والموارد البشرية والتصنيع والتقارير في مساحة عمل واحدة عبر المتصفح.',
     erpLink: 'استكشف نظام Paper & Pen ERP',
     accountingLink: 'برنامج محاسبة وفواتير ضريبية في عُمان',
+    fawtaraTitle: 'الفوترة الإلكترونية (فوترة): موعدان في 2027',
+    fawtaraBody: 'تبدأ في عُمان في 1 أبريل 2027 للأعمال التي تتجاوز توريداتها 5 ملايين ريال عُماني في السنة، وفي 1 أكتوبر 2027 لبقية الأعمال المسجلة في ضريبة القيمة المضافة.',
+    fawtaraLink: 'اعرف أي موعد يخصك',
+    vatLink: 'قواعد الضريبة في عُمان مع المصادر',
     stationeryTitle: 'قرطاسية ولوازم مكتبية في عُمان',
     stationeryBody: 'أدوات كتابة ودفاتر وملفات ومنظمات وقرطاسية تحمل هوية الشركات، حسب عرض سعر.',
     stationeryLink: 'اطلب قرطاسية الشركات',
@@ -741,12 +749,18 @@ const keywords = 'free ERP, cloud ERP, free invoicing software, online invoicing
           <h2 id="offer-resolver-title" class="font-display text-display-sm text-ink-500">{intentResolver.title}</h2>
           <p class="lede mt-6">{intentResolver.body}</p>
         </div>
-        <div class="mt-10 grid gap-8 sm:grid-cols-2">
+        <div class="mt-10 grid gap-8 md:grid-cols-3">
           <article class="border-t border-ink-200 pt-6">
             <h3 class="font-display text-2xl text-ink-500">{intentResolver.erpTitle}</h3>
             <p class="mt-3 max-w-[62ch] text-base leading-relaxed text-ink-500">{intentResolver.erpBody}</p>
             <a href={lp('/erp-software-oman')} class="mt-5 inline-flex font-bold text-ink-500 underline decoration-2 underline-offset-4 hover:text-electric-500">{intentResolver.erpLink}</a>
             <a href={lp('/accounting-software-oman')} class="mt-3 block w-fit font-bold text-ink-500 underline decoration-2 underline-offset-4 hover:text-electric-500">{intentResolver.accountingLink}</a>
+          </article>
+          <article class="border-t border-ink-200 pt-6">
+            <h3 class="font-display text-2xl text-ink-500">{intentResolver.fawtaraTitle}</h3>
+            <p class="mt-3 max-w-[62ch] text-base leading-relaxed text-ink-500">{intentResolver.fawtaraBody}</p>
+            <a href={lp('/e-invoicing/oman')} class="mt-5 inline-flex font-bold text-ink-500 underline decoration-2 underline-offset-4 hover:text-electric-500">{intentResolver.fawtaraLink}</a>
+            <a href={lp('/vat/oman')} class="mt-3 block w-fit font-bold text-ink-500 underline decoration-2 underline-offset-4 hover:text-electric-500">{intentResolver.vatLink}</a>
           </article>
           <article class="border-t border-ink-200 pt-6">
             <h3 class="font-display text-2xl text-ink-500">{intentResolver.stationeryTitle}</h3>
