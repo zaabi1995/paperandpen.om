@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "Libreng-habambuhay na plan", "values": [true, "Limitadong libreng tier"] },
-    { "feature": "Panimulang presyo", "values": ["Libre", "Mga bayad na plan"] },
-    { "feature": "Arabic RTL na interface", "values": [true, "Bahagya"] },
-    { "feature": "Multi-currency", "values": [true, true] },
-    { "feature": "UI sa maraming wika (5)", "values": [true, "Limitado"] },
-    { "feature": "Lokal na bayad (Paymob)", "values": [true, false] },
-    { "feature": "Preset na naa-adjust na GCC VAT", "values": [true, true] },
-    { "feature": "Bilis ng onboarding", "values": ["Ilang minuto", "Kailangan ng setup"] },
+    { "feature": "Panimulang presyo", "values": ["Libre", "$0"] },
+    { "feature": "Arabic RTL na interface", "values": [true, true] },
+    { "feature": "Multi-currency", "values": [true, "Professional, $30"] },
+    { "feature": "Lokal na bayad (Paymob)", "values": [true, "PayTabs"] },
+    { "feature": "Preset na naa-adjust na GCC VAT", "values": [true, "Standard, $18"] },
     { "feature": "Module ng imbentaryo, HR at manufacturing", "values": [true, "Add-on / mas mataas na tier"] }
   ],
   "faqs": [
-    { "q": "Magandang alternatibo ba sa Zoho Books ang Paper & Pen?", "a": "Oo, lalo na kung gusto mo ng libreng invoicing core, totoong Arabic na interface at native na Gulf currency. Napakahusay ng Zoho Books, pero wala itong libreng-habambuhay na core at bahagya lang ang suporta nito sa Arabic." },
+    { "q": "Magandang alternatibo ba sa Zoho Books ang Paper & Pen?", "a": "Oo, lalo na kung gusto mo ng libreng invoicing core, totoong Arabic na interface at native na Gulf currency." },
     { "q": "Libre ba talaga ang Paper & Pen?", "a": "Libre habambuhay ang benta at invoicing, walang limit sa invoice o customer. Magbabayad ka lang kung magdadagdag ka ng opsyonal na module tulad ng Imbentaryo, HR o Accounting." },
     { "q": "Kaya ba ng Paper & Pen ang multi-currency tulad ng Zoho?", "a": "Oo. Puwede kang mag-invoice sa OMR, AED, SAR, USD, EUR at iba pa, may tamang decimal at currency bawat dokumento." },
     { "q": "Puwede ba akong tumanggap ng card payment gaya sa Zoho?", "a": "Oo. Kasama na ang Paymob at mga regional na gateway, kaya nakakabayad gamit ang card ang mga customer sa GCC at higit pa mula sa link ng invoice." },

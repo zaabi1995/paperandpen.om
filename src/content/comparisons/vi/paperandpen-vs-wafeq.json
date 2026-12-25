@@ -22,15 +22,14 @@
   ],
   "matrixCols": ["Paper & Pen", "Wafeq"],
   "matrix": [
-    { "feature": "Gói miễn phí mãi mãi", "values": [true, "Giới hạn / dùng thử"] },
-    { "feature": "Giá khởi điểm", "values": ["Miễn phí", "Gói trả phí"] },
+    { "feature": "Gói miễn phí mãi mãi", "values": [true, false] },
+    { "feature": "Giá khởi điểm", "values": ["Miễn phí", "OMR 12"] },
     { "feature": "Giao diện tiếng Ả Rập RTL", "values": [true, true] },
     { "feature": "Đa tiền tệ", "values": [true, true] },
     { "feature": "Giao diện đa ngôn ngữ (5)", "values": [true, "Ả Rập / Anh"] },
     { "feature": "Thanh toán tại địa phương (Paymob)", "values": [true, "Tùy trường hợp"] },
     { "feature": "Mẫu thuế GTGT GCC có thể cấu hình", "values": [true, true] },
-    { "feature": "Kho hàng, nhân sự và sản xuất", "values": [true, "Thiên về kế toán"] },
-    { "feature": "Tốc độ bắt đầu sử dụng", "values": ["Vài phút", "Vài phút"] }
+    { "feature": "Kho hàng, nhân sự và sản xuất", "values": [true, "Premium, OMR 25"] }
   ],
   "faqs": [
     { "q": "Paper & Pen có phải là lựa chọn thay thế Wafeq tốt không?", "a": "Có. Phần mềm có cùng thế mạnh ưu tiên tiếng Ả Rập, nhưng bắt đầu miễn phí và mở rộng thành ERP đầy đủ với kho hàng, nhân sự và sản xuất, không chỉ kế toán. Wafeq vẫn là lựa chọn mạnh cho kế toán đám mây tập trung." },

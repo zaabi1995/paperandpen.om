@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "Offre gratuite pour toujours", "values": [true, "Offre gratuite limitée"] },
-    { "feature": "Prix de départ", "values": ["Gratuit", "Offres payantes"] },
-    { "feature": "Interface en arabe RTL", "values": [true, "Partielle"] },
-    { "feature": "Multidevise", "values": [true, true] },
-    { "feature": "Interface multilingue (5)", "values": [true, "Limitée"] },
-    { "feature": "Paiements locaux (Paymob)", "values": [true, false] },
-    { "feature": "Préréglage TVA configurable du Golfe", "values": [true, true] },
-    { "feature": "Rapidité de prise en main", "values": ["Quelques minutes", "Paramétrage nécessaire"] },
+    { "feature": "Prix de départ", "values": ["Gratuit", "$0"] },
+    { "feature": "Interface en arabe RTL", "values": [true, true] },
+    { "feature": "Multidevise", "values": [true, "Professional, $30"] },
+    { "feature": "Paiements locaux (Paymob)", "values": [true, "PayTabs"] },
+    { "feature": "Préréglage TVA configurable du Golfe", "values": [true, "Standard, $18"] },
     { "feature": "Modules Stocks, RH et production", "values": [true, "Modules ou offres supérieures"] }
   ],
   "faqs": [
-    { "q": "Paper & Pen est-il une bonne alternative à Zoho Books ?", "a": "Oui, surtout si vous voulez un socle de facturation gratuit, une vraie interface en arabe et les devises du Golfe natives. Zoho Books est excellent, mais il n'a pas de socle gratuit pour toujours et sa prise en charge de l'arabe est partielle." },
+    { "q": "Paper & Pen est-il une bonne alternative à Zoho Books ?", "a": "Oui, surtout si vous voulez un socle de facturation gratuit, une vraie interface en arabe et les devises du Golfe natives." },
     { "q": "Paper & Pen est-il vraiment gratuit ?", "a": "Les ventes et la facturation sont gratuites pour toujours, sans limite de factures ni de clients. Vous ne payez que si vous ajoutez des modules optionnels comme les Stocks, les RH ou la Comptabilité." },
     { "q": "Paper & Pen gère-t-il le multidevise comme Zoho ?", "a": "Oui. Vous pouvez facturer en OMR, AED, SAR, USD, EUR et bien d'autres, avec les bonnes décimales et une devise par document." },
     { "q": "Puis-je accepter les paiements par carte comme avec Zoho ?", "a": "Oui. Paymob et des passerelles régionales sont intégrés : vos clients, dans le Golfe et au-delà, paient par carte depuis le lien de la facture." },

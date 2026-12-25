@@ -155,6 +155,9 @@ const comparisons = defineCollection({
     matrix: z.array(
       z.object({ feature: z.string(), values: z.array(z.union([z.boolean(), z.string()])) })
     ),
+    /* Under the table: when and where the prices of the others were read. */
+    note: z.string().optional(),
+    sources: z.array(z.object({ label: z.string(), url: z.string() })).optional(),
   }),
 });
 

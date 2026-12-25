@@ -23,12 +23,10 @@
   "matrixCols": ["Paper & Pen", "Odoo"],
   "matrix": [
     { "feature": "Tarif navždy zdarma", "values": [true, "Bezplatný tarif s jednou aplikací"] },
-    { "feature": "Cena od", "values": ["Zdarma", "Placeno za uživatele"] },
-    { "feature": "Náročnost nastavení", "values": ["Minuty", "Zavádění"] },
-    { "feature": "Arabské rozhraní zprava doleva", "values": [true, "Částečné"] },
+    { "feature": "Cena od", "values": ["Zdarma", "$0, 1 app"] },
     { "feature": "Více měn", "values": [true, true] },
     { "feature": "Místní platby (Paymob)", "values": [true, "Přes konfiguraci"] },
-    { "feature": "Předvolba nastavitelné DPH pro státy Zálivu", "values": [true, "Nastavitelné"] },
+    { "feature": "Předvolba nastavitelné DPH pro státy Zálivu", "values": [true, true] },
     { "feature": "Plné moduly ERP", "values": ["Modulární doplňky", true] },
     { "feature": "Nejlépe se hodí", "values": ["Malé a střední firmy, které chtějí jednoduché a zdarma", "Složité, přizpůsobené provozy"] }
   ],
@@ -36,8 +34,7 @@
     { "q": "Je Paper & Pen dobrá alternativa k Odoo?", "a": "Ano, pro malé a střední firmy, které chtějí začít zdarma, rychle se rozběhnout a pracovat v arabštině. Odoo zůstává silnější volbou pro velmi složité, silně přizpůsobené provozy s rozpočtem na zavedení." },
     { "q": "Je Paper & Pen levnější než Odoo?", "a": "Výchozí bod je zdarma pro neomezenou fakturaci, bez poplatku za uživatele a bez nákladů na zavedení. Platíte jen za volitelné moduly, které zapnete." },
     { "q": "Jak dlouho trvá nastavení oproti Odoo?", "a": "Minuty. Zaregistrujete se, nastavíte měnu a daň a odešlete fakturu ten samý den, bez partnera a bez fáze zavádění." },
-    { "q": "Má Paper & Pen sklad a výrobu jako Odoo?", "a": "Ano, jako volitelné moduly. Sklad, HR, Účetnictví a Výrobu můžete přidat, až do nich vyrostete, místo abyste platili za všechno předem." },
-    { "q": "Je arabské prostředí lepší?", "a": "Paper & Pen je na prvním místě arabský, s plným rozhraním zprava doleva a arabskými doklady, zatímco arabská podpora v Odoo je částečná a často závisí na konfiguraci." }
+    { "q": "Má Paper & Pen sklad a výrobu jako Odoo?", "a": "Ano, jako volitelné moduly. Sklad, HR, Účetnictví a Výrobu můžete přidat, až do nich vyrostete, místo abyste platili za všechno předem." }
   ],
   "related": ["/compare/paperandpen-vs-tally", "/compare/paperandpen-vs-zoho", "/free-invoicing-software", "/pricing", "/features/invoicing"],
   "ctaTitle": "Přeskočte zavádění",

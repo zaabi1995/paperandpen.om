@@ -18,22 +18,21 @@
   ],
   "sections": [
     { "eyebrow": "Kuidas valida", "title": "Mis on Omaanis arveldamisel oluline", "body": "Enamik tööriistu oskab koostada PDF-arve. Omaani ettevõtte jaoks on tegelikud erinevused selles, kas on olemas päris tasuta pakett, OMR kolme kümnendkohaga, Omaani 5% käibemaksu eelseade, korralik araabiakeelne liides ja võimalus, et kliendid saaksid maksta veebis kaardiga. Kaalu neid viit punkti ja lühinimekiri selgub kiiresti.", "items": ["Päris igavesti tasuta pakett, mitte prooviperiood", "OMR (3 kümnendkohta) ja 5% käibemaks", "Araabia paremalt vasakule, mitu valuutat ja veebis kaardimaksed"] },
-    { "eyebrow": "Lühinimekiri", "title": "Kuidas peamised valikud võrdlevad", "body": "Paper & Pen on arveldamiseks igavesti tasuta, araabia keel on esikohal, OMR ja 5% käibemaks on sisse ehitatud ning Paymobi kaardimaksed toimivad kohe, ja hiljem kasvab see täisväärtuslikuks ERP-ks. Zoho Books on võimekas raamatupidamislahendus, kuid sellel pole igavesti tasuta põhiosa ja araabia keele tugi on osaline. Wafeq pakub korralikku araabiakeelset raamatupidamist, kuid on tasuline ja rohkem raamatupidamisele keskendunud. Tasuta, araabiakeelse ja Omaaniks valmis alguse jaoks on Paper & Pen kõige selgem valik, Zoho ja Wafeq sobivad aga meeskondadele, kes soovivad tasulist, raamatupidamiskeskset toodet.", "items": ["Paper & Pen: tasuta, araabia keel esikohal, OMR ja Paymob, tee täisväärtusliku ERP-ni", "Zoho Books: võimekas, tasuline põhiosa, osaline araabia keel", "Wafeq: korralik araabiakeelne raamatupidamine, tasuline, raamatupidamiskeskne"] }
+    { "eyebrow": "Lühinimekiri", "title": "Kuidas peamised valikud võrdlevad", "body": "Paper & Pen on arveldamiseks igavesti tasuta, araabia keel on esikohal, OMR ja 5% käibemaks on sisse ehitatud ning Paymobi kaardimaksed toimivad kohe, ja hiljem kasvab see täisväärtuslikuks ERP-ks. Wafeq pakub korralikku araabiakeelset raamatupidamist, kuid on tasuline ja rohkem raamatupidamisele keskendunud.", "items": ["Paper & Pen: tasuta, araabia keel esikohal, OMR ja Paymob, tee täisväärtusliku ERP-ni", "Wafeq: korralik araabiakeelne raamatupidamine, tasuline, raamatupidamiskeskne"] }
   ],
   "matrixCols": ["Paper & Pen", "Zoho Books", "Wafeq"],
   "matrix": [
-    { "feature": "Igavesti tasuta pakett", "values": [true, "Piiratud tasuta pakett", "Piiratud / prooviperiood"] },
-    { "feature": "Alghind", "values": ["Tasuta", "Tasulised paketid", "Tasulised paketid"] },
+    { "feature": "Igavesti tasuta pakett", "values": [true, "Piiratud tasuta pakett", false] },
+    { "feature": "Alghind", "values": ["Tasuta", "$0", "OMR 12"] },
     { "feature": "OMR (3 kümnendkohta)", "values": [true, "Seadistatav", true] },
-    { "feature": "Omaani 5% käibemaksu eelseade", "values": [true, "Seadistatav", true] },
-    { "feature": "Araabia paremalt vasakule liides", "values": [true, "Osaline", true] },
-    { "feature": "Mitu valuutat", "values": [true, true, true] },
-    { "feature": "Veebimaksed (Paymob)", "values": [true, false, "Erineb"] },
-    { "feature": "Laohaldus, personal ja tootmine", "values": [true, "Lisamoodulid / kõrgemad paketid", "Raamatupidamiskeskne"] },
-    { "feature": "Kasutuselevõtu kiirus", "values": ["Minutid", "Vajab seadistamist", "Minutid"] }
+    { "feature": "Omaani 5% käibemaksu eelseade", "values": [true, "Standard, $18", true] },
+    { "feature": "Araabia paremalt vasakule liides", "values": [true, true, true] },
+    { "feature": "Mitu valuutat", "values": [true, "Professional, $30", true] },
+    { "feature": "Veebimaksed (Paymob)", "values": [true, "PayTabs", "Erineb"] },
+    { "feature": "Laohaldus, personal ja tootmine", "values": [true, "Lisamoodulid / kõrgemad paketid", "Premium, OMR 25"] }
   ],
   "faqs": [
-    { "q": "Milline on parim tasuta arvetarkvara Omaanis?", "a": "Päriselt tasuta alguse jaoks koos OMR-i, 5% käibemaksu, araabiakeelse liidese ja veebis kaardimaksetega on Paper & Pen tugevaim valik. Zoho Books ja Wafeq on võimekad, kuid tasulised ja rohkem raamatupidamiskesksed." },
+    { "q": "Milline on parim tasuta arvetarkvara Omaanis?", "a": "Päriselt tasuta alguse jaoks koos OMR-i, 5% käibemaksu, araabiakeelse liidese ja veebis kaardimaksetega on Paper & Pen tugevaim valik." },
     { "q": "Kas Paper & Pen on Omaani ettevõtetele tasuta?", "a": "Jah. Müük ja arveldamine on igavesti tasuta, ilma arvete ja klientide arvu piiranguta. Maksad ainult valikuliste moodulite eest, nagu laohaldus, personal või raamatupidamine." },
     { "q": "Kas see käsitleb OMR-i ja 5% käibemaksu õigesti?", "a": "Jah. Omaani riaali toetatakse kolme kümnendkohaga ja Omaani 5% käibemaksumäär on eelseadistatud. Maks ja valuuta on seadistatavad ka mis tahes muu turu jaoks." },
     { "q": "Kas mu kliendid saavad Omaanis arveid veebis tasuda?", "a": "Jah. Paymob ja piirkondlikud makseväravad on sisse ehitatud, nii et kliendid maksavad kaardiga otse arve lingilt." },

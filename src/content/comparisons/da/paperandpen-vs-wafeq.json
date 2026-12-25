@@ -22,15 +22,14 @@
   ],
   "matrixCols": ["Paper & Pen", "Wafeq"],
   "matrix": [
-    { "feature": "Gratis plan for altid", "values": [true, "Begrænset / prøveperiode"] },
-    { "feature": "Startpris", "values": ["Gratis", "Betalte planer"] },
+    { "feature": "Gratis plan for altid", "values": [true, false] },
+    { "feature": "Startpris", "values": ["Gratis", "OMR 12"] },
     { "feature": "Arabisk brugerflade fra højre mod venstre", "values": [true, true] },
     { "feature": "Flere valutaer", "values": [true, true] },
     { "feature": "Brugerflade på flere sprog (5)", "values": [true, "AR / EN"] },
     { "feature": "Lokale betalinger (Paymob)", "values": [true, "Varierer"] },
     { "feature": "Indstillelig momsskabelon for Golfstaterne", "values": [true, true] },
-    { "feature": "Lager, HR og produktion", "values": [true, "Fokus på regnskab"] },
-    { "feature": "Hurtig opstart", "values": ["Minutter", "Minutter"] }
+    { "feature": "Lager, HR og produktion", "values": [true, "Premium, OMR 25"] }
   ],
   "faqs": [
     { "q": "Er Paper & Pen et godt alternativ til Wafeq?", "a": "Ja. Det har samme styrke med arabisk først, men starter gratis og udvider til et fuldt ERP med lager, HR og produktion, ikke kun regnskab. Wafeq er stadig et stærkt valg til fokuseret regnskab i skyen." },

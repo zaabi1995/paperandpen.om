@@ -23,12 +23,10 @@
   "matrixCols": ["Paper & Pen", "Odoo"],
   "matrix": [
     { "feature": "Pla gratuït per sempre", "values": [true, "Nivell gratuït d'una aplicació"] },
-    { "feature": "Preu inicial", "values": ["Gratis", "De pagament per usuari"] },
-    { "feature": "Esforç de configuració", "values": ["Minuts", "Implantació"] },
-    { "feature": "Interfície en àrab de dreta a esquerra", "values": [true, "Parcial"] },
+    { "feature": "Preu inicial", "values": ["Gratis", "$0, 1 app"] },
     { "feature": "Multimoneda", "values": [true, true] },
     { "feature": "Pagaments locals (Paymob)", "values": [true, "Amb configuració"] },
-    { "feature": "IVA configurable del GCC predefinit", "values": [true, "Configurable"] },
+    { "feature": "IVA configurable del GCC predefinit", "values": [true, true] },
     { "feature": "Mòduls d'ERP complet", "values": ["Complements modulars", true] },
     { "feature": "Ideal per a", "values": ["Pimes que volen senzillesa i gratuïtat", "Operacions complexes i personalitzades"] }
   ],
@@ -36,8 +34,7 @@
     { "q": "Paper & Pen és una bona alternativa a Odoo?", "a": "Sí, per a petites i mitjanes empreses que volen començar gratis, arrencar de pressa i treballar en àrab. Odoo continua sent l'opció més forta per a operacions molt complexes i molt personalitzades amb pressupost d'implantació." },
     { "q": "Paper & Pen és més barat que Odoo?", "a": "El punt de partida és gratuït amb facturació il·limitada, sense quota per usuari ni cost d'implantació. Només pagues pels mòduls opcionals que actives." },
     { "q": "Quant es triga a configurar-lo en comparació amb Odoo?", "a": "Minuts. Et registres, defineixes la moneda i l'impost, i envies una factura el mateix dia, sense partner ni fase d'implantació." },
-    { "q": "Paper & Pen té inventari i producció com Odoo?", "a": "Sí, com a mòduls opcionals. Pots afegir Inventari, RH, Comptabilitat i Producció quan els necessitis, en lloc de pagar-ho tot d'entrada." },
-    { "q": "L'experiència en àrab és millor?", "a": "Paper & Pen està pensat primer per a l'àrab, amb una interfície completament de dreta a esquerra i documents en àrab, mentre que el suport d'Odoo per a l'àrab és parcial i sovint depèn de la configuració." }
+    { "q": "Paper & Pen té inventari i producció com Odoo?", "a": "Sí, com a mòduls opcionals. Pots afegir Inventari, RH, Comptabilitat i Producció quan els necessitis, en lloc de pagar-ho tot d'entrada." }
   ],
   "related": ["/compare/paperandpen-vs-tally", "/compare/paperandpen-vs-zoho", "/free-invoicing-software", "/pricing", "/features/invoicing"],
   "ctaTitle": "Estalvia't la implantació",

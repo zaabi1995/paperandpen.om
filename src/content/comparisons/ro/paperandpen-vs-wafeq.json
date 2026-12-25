@@ -22,15 +22,14 @@
   ],
   "matrixCols": ["Paper & Pen", "Wafeq"],
   "matrix": [
-    { "feature": "Plan gratuit pentru totdeauna", "values": [true, "Limitat / probă"] },
-    { "feature": "Preț de pornire", "values": ["Gratuit", "Planuri plătite"] },
+    { "feature": "Plan gratuit pentru totdeauna", "values": [true, false] },
+    { "feature": "Preț de pornire", "values": ["Gratuit", "OMR 12"] },
     { "feature": "Interfață în arabă RTL", "values": [true, true] },
     { "feature": "Multivalută", "values": [true, true] },
     { "feature": "Interfață în mai multe limbi (5)", "values": [true, "AR / EN"] },
     { "feature": "Plăți locale (Paymob)", "values": [true, "Variază"] },
     { "feature": "Presetare TVA configurabil pentru țările din Golf", "values": [true, true] },
-    { "feature": "Stocuri, HR și producție", "values": [true, "Axat pe contabilitate"] },
-    { "feature": "Viteza de pornire", "values": ["Câteva minute", "Câteva minute"] }
+    { "feature": "Stocuri, HR și producție", "values": [true, "Premium, OMR 25"] }
   ],
   "faqs": [
     { "q": "Paper & Pen este o alternativă bună la Wafeq?", "a": "Da. Oferă aceeași forță în arabă, dar pornește gratuit și se extinde într-un ERP complet, cu stocuri, HR și producție, nu doar contabilitate. Wafeq rămâne o alegere puternică pentru contabilitate în cloud, concentrată." },

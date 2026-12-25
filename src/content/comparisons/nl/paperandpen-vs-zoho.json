@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "Gratis abonnement voor altijd", "values": [true, "Beperkt gratis niveau"] },
-    { "feature": "Startprijs", "values": ["Gratis", "Betaalde abonnementen"] },
-    { "feature": "Arabische RTL-interface", "values": [true, "Gedeeltelijk"] },
-    { "feature": "Meerdere valuta", "values": [true, true] },
-    { "feature": "Interface in meerdere talen (5)", "values": [true, "Beperkt"] },
-    { "feature": "Lokale betalingen (Paymob)", "values": [true, false] },
-    { "feature": "Instelbare btw voor de GCC als standaard", "values": [true, true] },
-    { "feature": "Snelheid van opstarten", "values": ["Minuten", "Inrichting nodig"] },
+    { "feature": "Startprijs", "values": ["Gratis", "$0"] },
+    { "feature": "Arabische RTL-interface", "values": [true, true] },
+    { "feature": "Meerdere valuta", "values": [true, "Professional, $30"] },
+    { "feature": "Lokale betalingen (Paymob)", "values": [true, "PayTabs"] },
+    { "feature": "Instelbare btw voor de GCC als standaard", "values": [true, "Standard, $18"] },
     { "feature": "Modules voor voorraad, HR en productie", "values": [true, "Add-ons / hogere niveaus"] }
   ],
   "faqs": [
-    { "q": "Is Paper & Pen een goed alternatief voor Zoho Books?", "a": "Ja, vooral als je een gratis facturatiebasis, een echte Arabische interface en valuta's uit de Golfregio wilt. Zoho Books is uitstekend, maar heeft geen gratis basis voor altijd en de Arabische ondersteuning is gedeeltelijk." },
+    { "q": "Is Paper & Pen een goed alternatief voor Zoho Books?", "a": "Ja, vooral als je een gratis facturatiebasis, een echte Arabische interface en valuta's uit de Golfregio wilt." },
     { "q": "Is Paper & Pen echt gratis?", "a": "Verkoop en facturatie zijn voor altijd gratis, zonder limiet op het aantal facturen of klanten. Je betaalt alleen als je optionele modules toevoegt zoals Voorraad, HR of Boekhouding." },
     { "q": "Kan Paper & Pen met meerdere valuta werken zoals Zoho?", "a": "Ja. Je kunt factureren in OMR, AED, SAR, USD, EUR en meer, met de juiste decimalen en valuta per document." },
     { "q": "Kan ik kaartbetalingen aannemen zoals met Zoho?", "a": "Ja. Paymob en regionale betaalproviders zijn ingebouwd, zodat klanten in de GCC en daarbuiten via de factuurlink met een kaart kunnen betalen." },

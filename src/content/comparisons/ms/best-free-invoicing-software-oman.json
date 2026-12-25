@@ -18,22 +18,21 @@
   ],
   "sections": [
     { "eyebrow": "Cara memilih", "title": "Apa yang penting untuk invois di Oman", "body": "Kebanyakan alat boleh menghasilkan invois PDF. Perbezaan sebenar bagi perniagaan Oman ialah sama ada terdapat pelan percuma yang tulen, OMR asli dengan tiga titik perpuluhan, pratetap VAT 5% Oman, antara muka bahasa Arab yang betul, dan cara untuk pelanggan membayar dalam talian dengan kad. Timbang lima perkara ini dan senarai pendek akan jelas dengan cepat.", "items": ["Pelan percuma selamanya yang sebenar, bukan percubaan", "OMR asli (3 titik perpuluhan) dan VAT 5%", "Bahasa Arab RTL, pelbagai mata wang dan bayaran kad dalam talian"] },
-    { "eyebrow": "Senarai pendek", "title": "Bagaimana pilihan utama dibandingkan", "body": "Paper & Pen percuma selamanya untuk invois, mengutamakan bahasa Arab, asli untuk OMR dan VAT 5%, dan menerima bayaran kad Paymob sedia digunakan, kemudian berkembang menjadi ERP penuh. Zoho Books ialah suite perakaunan yang berkebolehan tetapi tiada teras percuma selamanya dan sokongan bahasa Arabnya separa. Wafeq menawarkan perakaunan bahasa Arab yang kukuh tetapi berbayar dan lebih tertumpu pada perakaunan. Untuk permulaan yang percuma, berbahasa Arab dan sedia untuk Oman, Paper & Pen ialah pilihan paling jelas, manakala Zoho dan Wafeq sesuai untuk pasukan yang mahukan produk berbayar yang diterajui perakaunan.", "items": ["Paper & Pen: percuma, mengutamakan bahasa Arab, OMR dan Paymob, laluan ke ERP penuh", "Zoho Books: berkebolehan, teras berbayar, bahasa Arab separa", "Wafeq: perakaunan bahasa Arab yang kukuh, berbayar, tertumpu pada perakaunan"] }
+    { "eyebrow": "Senarai pendek", "title": "Bagaimana pilihan utama dibandingkan", "body": "Paper & Pen percuma selamanya untuk invois, mengutamakan bahasa Arab, asli untuk OMR dan VAT 5%, dan menerima bayaran kad Paymob sedia digunakan, kemudian berkembang menjadi ERP penuh. Wafeq menawarkan perakaunan bahasa Arab yang kukuh tetapi berbayar dan lebih tertumpu pada perakaunan.", "items": ["Paper & Pen: percuma, mengutamakan bahasa Arab, OMR dan Paymob, laluan ke ERP penuh", "Wafeq: perakaunan bahasa Arab yang kukuh, berbayar, tertumpu pada perakaunan"] }
   ],
   "matrixCols": ["Paper & Pen", "Zoho Books", "Wafeq"],
   "matrix": [
-    { "feature": "Pelan percuma selamanya", "values": [true, "Peringkat percuma terhad", "Terhad / percubaan"] },
-    { "feature": "Harga permulaan", "values": ["Percuma", "Pelan berbayar", "Pelan berbayar"] },
+    { "feature": "Pelan percuma selamanya", "values": [true, "Peringkat percuma terhad", false] },
+    { "feature": "Harga permulaan", "values": ["Percuma", "$0", "OMR 12"] },
     { "feature": "OMR asli (3 titik perpuluhan)", "values": [true, "Boleh dikonfigurasi", true] },
-    { "feature": "Pratetap VAT 5% Oman", "values": [true, "Boleh dikonfigurasi", true] },
-    { "feature": "Antara muka bahasa Arab RTL", "values": [true, "Separa", true] },
-    { "feature": "Pelbagai mata wang", "values": [true, true, true] },
-    { "feature": "Bayaran dalam talian (Paymob)", "values": [true, false, "Berbeza-beza"] },
-    { "feature": "Inventori, HR & pembuatan", "values": [true, "Tambahan / peringkat lebih tinggi", "Tertumpu pada perakaunan"] },
-    { "feature": "Kepantasan permulaan", "values": ["Beberapa minit", "Perlu persediaan", "Beberapa minit"] }
+    { "feature": "Pratetap VAT 5% Oman", "values": [true, "Standard, $18", true] },
+    { "feature": "Antara muka bahasa Arab RTL", "values": [true, true, true] },
+    { "feature": "Pelbagai mata wang", "values": [true, "Professional, $30", true] },
+    { "feature": "Bayaran dalam talian (Paymob)", "values": [true, "PayTabs", "Berbeza-beza"] },
+    { "feature": "Inventori, HR & pembuatan", "values": [true, "Tambahan / peringkat lebih tinggi", "Premium, OMR 25"] }
   ],
   "faqs": [
-    { "q": "Apakah perisian invois percuma terbaik di Oman?", "a": "Untuk permulaan yang benar-benar percuma dengan OMR asli, VAT 5%, antara muka bahasa Arab dan bayaran kad dalam talian, Paper & Pen ialah pilihan paling kukuh. Zoho Books dan Wafeq berkebolehan tetapi berbayar dan lebih diterajui perakaunan." },
+    { "q": "Apakah perisian invois percuma terbaik di Oman?", "a": "Untuk permulaan yang benar-benar percuma dengan OMR asli, VAT 5%, antara muka bahasa Arab dan bayaran kad dalam talian, Paper & Pen ialah pilihan paling kukuh." },
     { "q": "Adakah Paper & Pen percuma untuk perniagaan di Oman?", "a": "Ya. Jualan dan invois percuma selamanya tanpa had bilangan invois atau pelanggan. Anda hanya membayar untuk modul pilihan seperti Inventori, HR atau Perakaunan." },
     { "q": "Adakah ia mengendalikan OMR dan VAT 5% dengan betul?", "a": "Ya. Rial Oman disokong dengan tiga titik perpuluhan dan kadar VAT 5% Oman dipratetap. Cukai dan mata wang juga boleh dikonfigurasi untuk mana-mana pasaran lain." },
     { "q": "Bolehkah pelanggan saya membayar invois dalam talian di Oman?", "a": "Ya. Paymob dan get laluan serantau terbina dalam, jadi pelanggan membayar dengan kad terus daripada pautan invois." },

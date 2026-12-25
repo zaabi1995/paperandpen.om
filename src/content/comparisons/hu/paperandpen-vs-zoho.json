@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "Örökre ingyenes csomag", "values": [true, "Korlátozott ingyenes szint"] },
-    { "feature": "Kezdő ár", "values": ["Ingyenes", "Fizetős csomagok"] },
-    { "feature": "Arab, jobbról balra író felület", "values": [true, "Részleges"] },
-    { "feature": "Több pénznem", "values": [true, true] },
-    { "feature": "Többnyelvű felület (5)", "values": [true, "Korlátozott"] },
-    { "feature": "Helyi fizetés (Paymob)", "values": [true, false] },
-    { "feature": "Előre beállított, testre szabható Öböl menti ÁFA", "values": [true, true] },
-    { "feature": "Bevezetés gyorsasága", "values": ["Percek", "Beállítást igényel"] },
+    { "feature": "Kezdő ár", "values": ["Ingyenes", "$0"] },
+    { "feature": "Arab, jobbról balra író felület", "values": [true, true] },
+    { "feature": "Több pénznem", "values": [true, "Professional, $30"] },
+    { "feature": "Helyi fizetés (Paymob)", "values": [true, "PayTabs"] },
+    { "feature": "Előre beállított, testre szabható Öböl menti ÁFA", "values": [true, "Standard, $18"] },
     { "feature": "Készlet-, HR- és gyártási modulok", "values": [true, "Kiegészítők / magasabb csomagok"] }
   ],
   "faqs": [
-    { "q": "Jó Zoho Books-alternatíva a Paper & Pen?", "a": "Igen, különösen, ha ingyenes számlázási alapot, valódi arab felületet és natív Öböl menti pénznemeket szeretne. A Zoho Books kiváló, de nincs örökre ingyenes alapja, és az arab támogatása részleges." },
+    { "q": "Jó Zoho Books-alternatíva a Paper & Pen?", "a": "Igen, különösen, ha ingyenes számlázási alapot, valódi arab felületet és natív Öböl menti pénznemeket szeretne." },
     { "q": "Tényleg ingyenes a Paper & Pen?", "a": "Az értékesítés és a számlázás örökre ingyenes, a számlák és ügyfelek száma korlátlan. Csak akkor fizet, ha választható modulokat ad hozzá, például Készletet, HR-t vagy Könyvelést." },
     { "q": "Kezel több pénznemet a Paper & Pen, mint a Zoho?", "a": "Igen. Számlázhat OMR, AED, SAR, USD, EUR és más pénznemekben, helyes tizedesjegyekkel és bizonylatonkénti pénznemmel." },
     { "q": "Fogadhatok kártyás fizetést, mint a Zohóval?", "a": "Igen. A Paymob és a regionális fizetési szolgáltatók be vannak építve, így az ügyfelek az Öböl menti országokban és azon túl is kártyával fizethetnek a számla linkjéről." },

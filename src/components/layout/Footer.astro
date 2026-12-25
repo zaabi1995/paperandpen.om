@@ -1,8 +1,11 @@
 ---
-import { useTranslations, localizePath, type Locale } from '@/i18n';
+import { useTranslations, localizePath, pageLocales, LOCALE_META, type Locale } from '@/i18n';
 
-interface Props { locale: Locale }
-const { locale } = Astro.props;
+interface Props { locale: Locale; path: string; noTwin?: boolean; twinLocales?: readonly Locale[] }
+const { locale, path, noTwin = false, twinLocales = pageLocales(path) } = Astro.props;
+/* The language menu opens with a script. A search robot that runs none, OpenAI's for one, finds the English and the
+   Arabic version of a page only through these plain links. */
+const twins = noTwin ? [] : (['en', 'ar'] as Locale[]).filter((l) => l !== locale && twinLocales.includes(l));
 const t = useTranslations(locale);
 const lp = (p: string) => localizePath(p, locale);
 const demoUrl = `https://demo.paperandpen.om/?l=${locale === 'ar' ? 'ar' : 'en'}`; // the demo speaks English and Arabic
@@ -181,6 +184,9 @@ const cols = [
       </a>
       <script is:inline defer src="/openui-directory.bc9bf5bf.js"></script>
     </div>}
+    {twins.length > 0 && <p class="mt-4 flex gap-6">
+      {twins.map((l) => <a class="footer-link" href={localizePath(path, l)} hreflang={LOCALE_META[l].hreflang} lang={l}>{l === 'ar' ? 'العربية' : 'English'}</a>)}
+    </p>}
     {/* One hairline, then the quiet line. No second dark block, no logo repeat. */}
     <div class="mt-16 flex flex-col items-start gap-4 border-t border-white/20 pt-8 sm:flex-row sm:items-center sm:justify-between">
       <p class="text-[13px] text-cream-50">{t('footer.rights', { year })}</p>

@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "永久免费方案", "values": [true, "有限的免费版"] },
-    { "feature": "起步价格", "values": ["免费", "付费方案"] },
-    { "feature": "阿拉伯语从右到左界面", "values": [true, "部分"] },
-    { "feature": "多币种", "values": [true, true] },
-    { "feature": "多语言界面（5 种）", "values": [true, "有限"] },
-    { "feature": "本地收款（Paymob）", "values": [true, false] },
-    { "feature": "海湾地区可配置增值税预设", "values": [true, true] },
-    { "feature": "上手速度", "values": ["几分钟", "需要配置"] },
+    { "feature": "起步价格", "values": ["免费", "$0"] },
+    { "feature": "阿拉伯语从右到左界面", "values": [true, true] },
+    { "feature": "多币种", "values": [true, "Professional, $30"] },
+    { "feature": "本地收款（Paymob）", "values": [true, "PayTabs"] },
+    { "feature": "海湾地区可配置增值税预设", "values": [true, "Standard, $18"] },
     { "feature": "库存、人事与生产制造模块", "values": [true, "附加组件 / 更高版本"] }
   ],
   "faqs": [
-    { "q": "Paper & Pen 是好的 Zoho Books 替代方案吗？", "a": "是的，尤其是如果您想要免费的开票核心、真正的阿拉伯语界面和原生海湾地区货币。Zoho Books 很出色，但没有永久免费的核心，阿拉伯语支持也只是部分。" },
+    { "q": "Paper & Pen 是好的 Zoho Books 替代方案吗？", "a": "是的，尤其是如果您想要免费的开票核心、真正的阿拉伯语界面和原生海湾地区货币。" },
     { "q": "Paper & Pen 真的免费吗？", "a": "销售与开票永久免费，发票和客户数量不受限制。只有添加库存、人事或会计等可选模块时才需付费。" },
     { "q": "Paper & Pen 能像 Zoho 一样处理多币种吗？", "a": "能。您可以用 OMR、AED、SAR、USD、EUR 等货币开票，小数位准确，每份单据可单独设置货币。" },
     { "q": "可以像用 Zoho 那样接受银行卡付款吗？", "a": "可以。内置 Paymob 和区域支付网关，海湾地区及其他地区的客户都能通过发票链接用银行卡付款。" },

@@ -22,15 +22,14 @@
   ],
   "matrixCols": ["Paper & Pen", "Wafeq"],
   "matrix": [
-    { "feature": "Örökre ingyenes csomag", "values": [true, "Korlátozott / próbaidőszak"] },
-    { "feature": "Kezdő ár", "values": ["Ingyenes", "Fizetős csomagok"] },
+    { "feature": "Örökre ingyenes csomag", "values": [true, false] },
+    { "feature": "Kezdő ár", "values": ["Ingyenes", "OMR 12"] },
     { "feature": "Arab, jobbról balra író felület", "values": [true, true] },
     { "feature": "Több pénznem", "values": [true, true] },
     { "feature": "Többnyelvű felület (5)", "values": [true, "AR / EN"] },
     { "feature": "Helyi fizetés (Paymob)", "values": [true, "Változó"] },
     { "feature": "Előre beállított, testre szabható Öböl menti ÁFA", "values": [true, true] },
-    { "feature": "Készlet, HR és gyártás", "values": [true, "Könyvelésközpontú"] },
-    { "feature": "Bevezetés gyorsasága", "values": ["Percek", "Percek"] }
+    { "feature": "Készlet, HR és gyártás", "values": [true, "Premium, OMR 25"] }
   ],
   "faqs": [
     { "q": "Jó Wafeq-alternatíva a Paper & Pen?", "a": "Igen. Ugyanazt az arab nyelvre épülő erősséget kínálja, de ingyenesen indul, és teljes ERP-vé bővül készlettel, HR-rel és gyártással, nem csak könyveléssel. A fókuszált felhőalapú könyveléshez a Wafeq továbbra is erős választás." },

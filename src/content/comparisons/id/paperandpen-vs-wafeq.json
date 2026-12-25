@@ -22,15 +22,14 @@
   ],
   "matrixCols": ["Paper & Pen", "Wafeq"],
   "matrix": [
-    { "feature": "Paket gratis selamanya", "values": [true, "Terbatas / uji coba"] },
-    { "feature": "Harga awal", "values": ["Gratis", "Paket berbayar"] },
+    { "feature": "Paket gratis selamanya", "values": [true, false] },
+    { "feature": "Harga awal", "values": ["Gratis", "OMR 12"] },
     { "feature": "Antarmuka Arab RTL", "values": [true, true] },
     { "feature": "Multimata uang", "values": [true, true] },
     { "feature": "Antarmuka multibahasa (5)", "values": [true, "AR / EN"] },
     { "feature": "Pembayaran lokal (Paymob)", "values": [true, "Bervariasi"] },
     { "feature": "Preset PPN GCC yang bisa diatur", "values": [true, true] },
-    { "feature": "Inventaris, SDM & manufaktur", "values": [true, "Fokus akuntansi"] },
-    { "feature": "Kecepatan mulai", "values": ["Menit", "Menit"] }
+    { "feature": "Inventaris, SDM & manufaktur", "values": [true, "Premium, OMR 25"] }
   ],
   "faqs": [
     { "q": "Apakah Paper & Pen alternatif Wafeq yang baik?", "a": "Ya. Paper & Pen menawarkan kekuatan utamakan Arab yang sama, tetapi dimulai gratis dan berkembang menjadi ERP lengkap dengan inventaris, SDM & Penggajian dan manufaktur, bukan akuntansi saja. Wafeq tetap pilihan kuat untuk akuntansi cloud yang terfokus." },

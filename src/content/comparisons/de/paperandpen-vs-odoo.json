@@ -23,12 +23,10 @@
   "matrixCols": ["Paper & Pen", "Odoo"],
   "matrix": [
     { "feature": "Tarif für immer kostenlos", "values": [true, "Gratisstufe für eine App"] },
-    { "feature": "Einstiegspreis", "values": ["Kostenlos", "Kostenpflichtig pro Nutzer"] },
-    { "feature": "Aufwand für die Einrichtung", "values": ["Minuten", "Einführungsprojekt"] },
-    { "feature": "Arabische Oberfläche von rechts nach links", "values": [true, "Teilweise"] },
+    { "feature": "Einstiegspreis", "values": ["Kostenlos", "$0, 1 app"] },
     { "feature": "Mehrere Währungen", "values": [true, true] },
     { "feature": "Lokale Zahlungen (Paymob)", "values": [true, "Über Konfiguration"] },
-    { "feature": "Voreinstellung für einstellbare GCC-MwSt.", "values": [true, "Einstellbar"] },
+    { "feature": "Voreinstellung für einstellbare GCC-MwSt.", "values": [true, true] },
     { "feature": "Vollständige ERP-Module", "values": ["Modulare Zusätze", true] },
     { "feature": "Passt am besten zu", "values": ["KMU, die es einfach und kostenlos wollen", "Komplexe, angepasste Abläufe"] }
   ],
@@ -36,8 +34,7 @@
     { "q": "Ist Paper & Pen eine gute Alternative zu Odoo?", "a": "Ja, für kleine und mittlere Unternehmen, die kostenlos starten, schnell live gehen und auf Arabisch arbeiten wollen. Odoo bleibt die stärkere Wahl für sehr komplexe, stark angepasste Abläufe mit Budget für die Einführung." },
     { "q": "Ist Paper & Pen günstiger als Odoo?", "a": "Der Einstieg ist kostenlos, mit unbegrenzten Rechnungen, ohne Gebühr pro Nutzer und ohne Einführungskosten. Sie zahlen nur für optionale Module, die Sie einschalten." },
     { "q": "Wie lange dauert die Einrichtung im Vergleich zu Odoo?", "a": "Minuten. Sie registrieren sich, stellen Währung und Steuer ein und senden am selben Tag eine Rechnung, ohne Partner und ohne Einführungsphase." },
-    { "q": "Hat Paper & Pen Lager und Fertigung wie Odoo?", "a": "Ja, als optionale Module. Lager, Personal, Buchhaltung und Fertigung fügen Sie hinzu, wenn Sie hineinwachsen, statt alles im Voraus zu bezahlen." },
-    { "q": "Ist das Arabisch besser?", "a": "Paper & Pen ist Arabisch zuerst, mit kompletter Oberfläche von rechts nach links und arabischen Dokumenten. Bei Odoo ist die arabische Unterstützung teilweise und hängt oft von der Konfiguration ab." }
+    { "q": "Hat Paper & Pen Lager und Fertigung wie Odoo?", "a": "Ja, als optionale Module. Lager, Personal, Buchhaltung und Fertigung fügen Sie hinzu, wenn Sie hineinwachsen, statt alles im Voraus zu bezahlen." }
   ],
   "related": ["/compare/paperandpen-vs-tally", "/compare/paperandpen-vs-zoho", "/free-invoicing-software", "/pricing", "/features/invoicing"],
   "ctaTitle": "Sparen Sie sich das Einführungsprojekt",

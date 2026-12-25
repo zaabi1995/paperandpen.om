@@ -18,22 +18,21 @@
   ],
   "sections": [
     { "eyebrow": "Comment choisir", "title": "Ce qui compte pour facturer à Oman", "body": "La plupart des outils savent produire une facture en PDF. Les vraies différences, pour une entreprise omanaise, tiennent à cinq points : une vraie offre gratuite, l'OMR natif à trois décimales, le préréglage de TVA à 5 % d'Oman, une vraie interface en arabe et un moyen pour les clients de payer en ligne par carte. Pesez ces cinq points et la liste se resserre vite.", "items": ["Une vraie offre gratuite pour toujours, pas un essai", "OMR natif (3 décimales) et TVA à 5 %", "Arabe RTL, multidevise et paiement en ligne par carte"] },
-    { "eyebrow": "La sélection", "title": "Comment se comparent les principales options", "body": "Paper & Pen est gratuit pour toujours pour la facturation, pensé d'abord pour l'arabe, natif en OMR et en TVA à 5 %, et accepte les paiements par carte Paymob dès le départ, puis évolue vers un ERP complet. Zoho Books est une suite comptable performante, mais sans socle gratuit pour toujours et avec un arabe partiel. Wafeq propose une comptabilité solide en arabe, mais payante et davantage centrée sur la comptabilité. Pour démarrer gratuitement, en arabe et prêt pour Oman, Paper & Pen est le choix le plus clair, tandis que Zoho et Wafeq conviennent aux équipes qui veulent un produit payant centré sur la comptabilité.", "items": ["Paper & Pen : gratuit, arabe d'abord, OMR et Paymob, évolution vers un ERP complet", "Zoho Books : performant, socle payant, arabe partiel", "Wafeq : comptabilité solide en arabe, payant, centré sur la comptabilité"] }
+    { "eyebrow": "La sélection", "title": "Comment se comparent les principales options", "body": "Paper & Pen est gratuit pour toujours pour la facturation, pensé d'abord pour l'arabe, natif en OMR et en TVA à 5 %, et accepte les paiements par carte Paymob dès le départ, puis évolue vers un ERP complet. Wafeq propose une comptabilité solide en arabe, mais payante et davantage centrée sur la comptabilité.", "items": ["Paper & Pen : gratuit, arabe d'abord, OMR et Paymob, évolution vers un ERP complet", "Wafeq : comptabilité solide en arabe, payant, centré sur la comptabilité"] }
   ],
   "matrixCols": ["Paper & Pen", "Zoho Books", "Wafeq"],
   "matrix": [
-    { "feature": "Offre gratuite pour toujours", "values": [true, "Offre gratuite limitée", "Limitée / essai"] },
-    { "feature": "Prix de départ", "values": ["Gratuit", "Offres payantes", "Offres payantes"] },
+    { "feature": "Offre gratuite pour toujours", "values": [true, "Offre gratuite limitée", false] },
+    { "feature": "Prix de départ", "values": ["Gratuit", "$0", "OMR 12"] },
     { "feature": "OMR natif (3 décimales)", "values": [true, "Paramétrable", true] },
-    { "feature": "Préréglage TVA à 5 % d'Oman", "values": [true, "Paramétrable", true] },
-    { "feature": "Interface en arabe RTL", "values": [true, "Partielle", true] },
-    { "feature": "Multidevise", "values": [true, true, true] },
-    { "feature": "Paiement en ligne (Paymob)", "values": [true, false, "Variable"] },
-    { "feature": "Stocks, RH et production", "values": [true, "Modules ou offres supérieures", "Centré sur la comptabilité"] },
-    { "feature": "Rapidité de prise en main", "values": ["Quelques minutes", "Paramétrage nécessaire", "Quelques minutes"] }
+    { "feature": "Préréglage TVA à 5 % d'Oman", "values": [true, "Standard, $18", true] },
+    { "feature": "Interface en arabe RTL", "values": [true, true, true] },
+    { "feature": "Multidevise", "values": [true, "Professional, $30", true] },
+    { "feature": "Paiement en ligne (Paymob)", "values": [true, "PayTabs", "Variable"] },
+    { "feature": "Stocks, RH et production", "values": [true, "Modules ou offres supérieures", "Premium, OMR 25"] }
   ],
   "faqs": [
-    { "q": "Quel est le meilleur logiciel de facturation gratuit à Oman ?", "a": "Pour un démarrage vraiment gratuit avec l'OMR natif, la TVA à 5 %, une interface en arabe et le paiement en ligne par carte, Paper & Pen est le meilleur choix. Zoho Books et Wafeq sont performants, mais payants et davantage centrés sur la comptabilité." },
+    { "q": "Quel est le meilleur logiciel de facturation gratuit à Oman ?", "a": "Pour un démarrage vraiment gratuit avec l'OMR natif, la TVA à 5 %, une interface en arabe et le paiement en ligne par carte, Paper & Pen est le meilleur choix." },
     { "q": "Paper & Pen est-il gratuit pour les entreprises à Oman ?", "a": "Oui. Les ventes et la facturation sont gratuites pour toujours, sans limite de factures ni de clients. Vous ne payez que les modules optionnels comme les Stocks, les RH ou la Comptabilité." },
     { "q": "L'OMR et la TVA à 5 % sont-ils bien gérés ?", "a": "Oui. Le rial omanais est géré à trois décimales et le taux de TVA de 5 % d'Oman est préréglé. La taxe et la devise sont aussi paramétrables pour tout autre marché." },
     { "q": "Mes clients peuvent-ils payer leurs factures en ligne à Oman ?", "a": "Oui. Paymob et des passerelles régionales sont intégrés : vos clients paient par carte directement depuis le lien de la facture." },

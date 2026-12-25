@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "Nemokamas planas visam laikui", "values": [true, "Ribotas nemokamas planas"] },
-    { "feature": "Pradinė kaina", "values": ["Nemokamai", "Mokami planai"] },
-    { "feature": "Arabų kalbos sąsaja iš dešinės į kairę", "values": [true, "Dalinė"] },
-    { "feature": "Kelios valiutos", "values": [true, true] },
-    { "feature": "Daugiakalbė sąsaja (5)", "values": [true, "Ribota"] },
-    { "feature": "Vietiniai mokėjimai (Paymob)", "values": [true, false] },
-    { "feature": "Reguliuojamas Įlankos šalių PVM nustatymas", "values": [true, true] },
-    { "feature": "Pradžios greitis", "values": ["Minutės", "Reikia diegimo"] },
+    { "feature": "Pradinė kaina", "values": ["Nemokamai", "$0"] },
+    { "feature": "Arabų kalbos sąsaja iš dešinės į kairę", "values": [true, true] },
+    { "feature": "Kelios valiutos", "values": [true, "Professional, $30"] },
+    { "feature": "Vietiniai mokėjimai (Paymob)", "values": [true, "PayTabs"] },
+    { "feature": "Reguliuojamas Įlankos šalių PVM nustatymas", "values": [true, "Standard, $18"] },
     { "feature": "Atsargų, personalo ir gamybos moduliai", "values": [true, "Priedai / aukštesni planai"] }
   ],
   "faqs": [
-    { "q": "Ar Paper & Pen yra gera Zoho Books alternatyva?", "a": "Taip, ypač jei norite nemokamo sąskaitų pagrindo, tikros arabų kalbos sąsajos ir natūralių Įlankos valiutų. Zoho Books puikus, bet jis neturi nemokamo visam laikui pagrindo, o jo arabų kalbos palaikymas dalinis." },
+    { "q": "Ar Paper & Pen yra gera Zoho Books alternatyva?", "a": "Taip, ypač jei norite nemokamo sąskaitų pagrindo, tikros arabų kalbos sąsajos ir natūralių Įlankos valiutų." },
     { "q": "Ar Paper & Pen tikrai nemokama?", "a": "Pardavimai ir sąskaitos nemokami visam laikui, be jokio sąskaitų ar klientų skaičiaus apribojimo. Mokate tik tada, jei pridedate papildomus modulius, pavyzdžiui, atsargų, personalo ar apskaitos." },
     { "q": "Ar Paper & Pen tvarko kelias valiutas kaip Zoho?", "a": "Taip. Galite išrašyti sąskaitas OMR, AED, SAR, USD, EUR ir kitomis valiutomis, su teisingais skaitmenimis po kablelio ir valiuta kiekvienam dokumentui." },
     { "q": "Ar galiu priimti mokėjimus kortelėmis kaip su Zoho?", "a": "Taip. Paymob ir regioniniai mokėjimų šliuzai integruoti, todėl klientai Įlankos šalyse ir už jų ribų gali sumokėti kortele iš sąskaitos nuorodos." },

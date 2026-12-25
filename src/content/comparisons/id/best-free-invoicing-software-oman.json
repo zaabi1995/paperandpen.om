@@ -46,10 +46,9 @@
     {
       "eyebrow": "Daftar pendek",
       "title": "Perbandingan pilihan utama",
-      "body": "Paper & Pen gratis selamanya untuk faktur, mengutamakan bahasa Arab, bawaan OMR dan PPN 5%, dan langsung menerima pembayaran kartu Paymob, lalu bisa berkembang menjadi ERP lengkap. Zoho Books adalah rangkaian akuntansi yang mumpuni tetapi tidak punya inti gratis selamanya dan dukungan bahasa Arabnya hanya sebagian. Wafeq menawarkan akuntansi bahasa Arab yang solid tetapi berbayar dan lebih berfokus pada akuntansi. Untuk awal yang gratis, berbahasa Arab dan siap untuk Oman, Paper & Pen adalah pilihan paling jelas, sedangkan Zoho dan Wafeq cocok untuk tim yang menginginkan produk berbayar yang berpusat pada akuntansi.",
+      "body": "Paper & Pen gratis selamanya untuk faktur, mengutamakan bahasa Arab, bawaan OMR dan PPN 5%, dan langsung menerima pembayaran kartu Paymob, lalu bisa berkembang menjadi ERP lengkap. Wafeq menawarkan akuntansi bahasa Arab yang solid tetapi berbayar dan lebih berfokus pada akuntansi.",
       "items": [
         "Paper & Pen: gratis, utamakan Arab, OMR dan Paymob, jalur menuju ERP lengkap",
-        "Zoho Books: mumpuni, inti berbayar, Arab sebagian",
         "Wafeq: akuntansi Arab yang solid, berbayar, fokus akuntansi"
       ]
     }
@@ -65,15 +64,15 @@
       "values": [
         true,
         "Paket gratis terbatas",
-        "Terbatas / uji coba"
+        false
       ]
     },
     {
       "feature": "Harga awal",
       "values": [
         "Gratis",
-        "Paket berbayar",
-        "Paket berbayar"
+        "$0",
+        "OMR 12"
       ]
     },
     {
@@ -88,7 +87,7 @@
       "feature": "Preset PPN 5% Oman",
       "values": [
         true,
-        "Bisa diatur",
+        "Standard, $18",
         true
       ]
     },
@@ -96,7 +95,7 @@
       "feature": "Antarmuka Arab RTL",
       "values": [
         true,
-        "Sebagian",
+        true,
         true
       ]
     },
@@ -104,7 +103,7 @@
       "feature": "Multimata uang",
       "values": [
         true,
-        true,
+        "Professional, $30",
         true
       ]
     },
@@ -112,7 +111,7 @@
       "feature": "Pembayaran online (Paymob)",
       "values": [
         true,
-        false,
+        "PayTabs",
         "Bervariasi"
       ]
     },
@@ -121,22 +120,14 @@
       "values": [
         true,
         "Add-on / paket lebih tinggi",
-        "Fokus akuntansi"
-      ]
-    },
-    {
-      "feature": "Kecepatan mulai",
-      "values": [
-        "Menit",
-        "Perlu penyiapan",
-        "Menit"
+        "Premium, OMR 25"
       ]
     }
   ],
   "faqs": [
     {
       "q": "Apa software faktur gratis terbaik di Oman?",
-      "a": "Untuk awal yang benar-benar gratis dengan OMR bawaan, PPN 5%, antarmuka bahasa Arab dan pembayaran kartu online, Paper & Pen adalah pilihan terkuat. Zoho Books dan Wafeq mumpuni tetapi berbayar dan lebih berpusat pada akuntansi."
+      "a": "Untuk awal yang benar-benar gratis dengan OMR bawaan, PPN 5%, antarmuka bahasa Arab dan pembayaran kartu online, Paper & Pen adalah pilihan terkuat."
     },
     {
       "q": "Apakah Paper & Pen gratis untuk bisnis di Oman?",

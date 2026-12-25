@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "Pelan percuma selamanya", "values": [true, "Peringkat percuma terhad"] },
-    { "feature": "Harga permulaan", "values": ["Percuma", "Pelan berbayar"] },
-    { "feature": "Antara muka bahasa Arab RTL", "values": [true, "Separa"] },
-    { "feature": "Pelbagai mata wang", "values": [true, true] },
-    { "feature": "Antara muka pelbagai bahasa (5)", "values": [true, "Terhad"] },
-    { "feature": "Bayaran tempatan (Paymob)", "values": [true, false] },
-    { "feature": "Pratetap VAT boleh laras Teluk (GCC)", "values": [true, true] },
-    { "feature": "Kepantasan permulaan", "values": ["Beberapa minit", "Perlu persediaan"] },
+    { "feature": "Harga permulaan", "values": ["Percuma", "$0"] },
+    { "feature": "Antara muka bahasa Arab RTL", "values": [true, true] },
+    { "feature": "Pelbagai mata wang", "values": [true, "Professional, $30"] },
+    { "feature": "Bayaran tempatan (Paymob)", "values": [true, "PayTabs"] },
+    { "feature": "Pratetap VAT boleh laras Teluk (GCC)", "values": [true, "Standard, $18"] },
     { "feature": "Modul inventori, HR & pembuatan", "values": [true, "Tambahan / peringkat lebih tinggi"] }
   ],
   "faqs": [
-    { "q": "Adakah Paper & Pen alternatif Zoho Books yang baik?", "a": "Ya, terutamanya jika anda mahukan teras invois percuma, antara muka bahasa Arab yang sebenar dan mata wang Teluk asli. Zoho Books sangat baik, tetapi ia tiada teras percuma selamanya dan sokongan bahasa Arabnya separa." },
+    { "q": "Adakah Paper & Pen alternatif Zoho Books yang baik?", "a": "Ya, terutamanya jika anda mahukan teras invois percuma, antara muka bahasa Arab yang sebenar dan mata wang Teluk asli." },
     { "q": "Adakah Paper & Pen benar-benar percuma?", "a": "Jualan dan invois percuma selamanya tanpa had bilangan invois atau pelanggan. Anda hanya membayar jika menambah modul pilihan seperti Inventori, HR atau Perakaunan." },
     { "q": "Adakah Paper & Pen mengendalikan pelbagai mata wang seperti Zoho?", "a": "Ya. Anda boleh membuat invois dalam OMR, AED, SAR, USD, EUR dan banyak lagi, dengan titik perpuluhan yang betul dan mata wang bagi setiap dokumen." },
     { "q": "Bolehkah saya menerima bayaran kad seperti dengan Zoho?", "a": "Ya. Paymob dan get laluan serantau terbina dalam, jadi pelanggan di negara Teluk (GCC) dan di luar boleh membayar dengan kad daripada pautan invois." },

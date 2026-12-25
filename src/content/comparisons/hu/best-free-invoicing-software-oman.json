@@ -18,22 +18,21 @@
   ],
   "sections": [
     { "eyebrow": "Hogyan válasszon", "title": "Mi számít a számlázásban Ománban", "body": "A legtöbb eszköz tud PDF-számlát készíteni. Egy ománi vállalkozás számára a valódi különbségek: van-e igazi ingyenes csomag, natív OMR három tizedesjeggyel, előre beállított ománi 5% ÁFA, rendes arab felület, és lehetőség arra, hogy az ügyfelek online, kártyával fizessenek. Mérlegelje ezt az öt szempontot, és a szűkített lista gyorsan kirajzolódik.", "items": ["Valódi, örökre ingyenes csomag, nem próbaidőszak", "Natív OMR (3 tizedesjegy) és 5% ÁFA", "Arab, jobbról balra író felület, több pénznem és online kártyás fizetés"] },
-    { "eyebrow": "A szűkített lista", "title": "Hogyan viszonyulnak egymáshoz a fő lehetőségek", "body": "A Paper & Pen örökre ingyenes a számlázáshoz, arab nyelvre épül, natívan kezeli az OMR-t és az 5% ÁFA-t, alapból fogadja a Paymob kártyás fizetést, majd teljes ERP-vé bővül. A Zoho Books képes könyvelési csomag, de nincs örökre ingyenes alapja, és az arab támogatása csak részleges. A Wafeq szilárd arab nyelvű könyvelést kínál, de fizetős és inkább könyvelésre összpontosít. Az ingyenes, arab nyelvű, Ománra kész kezdéshez a Paper & Pen a legegyértelműbb választás, míg a Zoho és a Wafeq azoknak a csapatoknak való, amelyek fizetős, könyvelésközpontú terméket szeretnének.", "items": ["Paper & Pen: ingyenes, arab nyelvre épül, OMR és Paymob, út a teljes ERP-hez", "Zoho Books: képes, fizetős alap, részleges arab", "Wafeq: szilárd arab könyvelés, fizetős, könyvelésközpontú"] }
+    { "eyebrow": "A szűkített lista", "title": "Hogyan viszonyulnak egymáshoz a fő lehetőségek", "body": "A Paper & Pen örökre ingyenes a számlázáshoz, arab nyelvre épül, natívan kezeli az OMR-t és az 5% ÁFA-t, alapból fogadja a Paymob kártyás fizetést, majd teljes ERP-vé bővül. A Wafeq szilárd arab nyelvű könyvelést kínál, de fizetős és inkább könyvelésre összpontosít.", "items": ["Paper & Pen: ingyenes, arab nyelvre épül, OMR és Paymob, út a teljes ERP-hez", "Wafeq: szilárd arab könyvelés, fizetős, könyvelésközpontú"] }
   ],
   "matrixCols": ["Paper & Pen", "Zoho Books", "Wafeq"],
   "matrix": [
-    { "feature": "Örökre ingyenes csomag", "values": [true, "Korlátozott ingyenes szint", "Korlátozott / próbaidőszak"] },
-    { "feature": "Kezdő ár", "values": ["Ingyenes", "Fizetős csomagok", "Fizetős csomagok"] },
+    { "feature": "Örökre ingyenes csomag", "values": [true, "Korlátozott ingyenes szint", false] },
+    { "feature": "Kezdő ár", "values": ["Ingyenes", "$0", "OMR 12"] },
     { "feature": "Natív OMR (3 tizedesjegy)", "values": [true, "Beállítható", true] },
-    { "feature": "Előre beállított ománi 5% ÁFA", "values": [true, "Beállítható", true] },
-    { "feature": "Arab, jobbról balra író felület", "values": [true, "Részleges", true] },
-    { "feature": "Több pénznem", "values": [true, true, true] },
-    { "feature": "Online fizetés (Paymob)", "values": [true, false, "Változó"] },
-    { "feature": "Készlet, HR és gyártás", "values": [true, "Kiegészítők / magasabb csomagok", "Könyvelésközpontú"] },
-    { "feature": "Bevezetés gyorsasága", "values": ["Percek", "Beállítást igényel", "Percek"] }
+    { "feature": "Előre beállított ománi 5% ÁFA", "values": [true, "Standard, $18", true] },
+    { "feature": "Arab, jobbról balra író felület", "values": [true, true, true] },
+    { "feature": "Több pénznem", "values": [true, "Professional, $30", true] },
+    { "feature": "Online fizetés (Paymob)", "values": [true, "PayTabs", "Változó"] },
+    { "feature": "Készlet, HR és gyártás", "values": [true, "Kiegészítők / magasabb csomagok", "Premium, OMR 25"] }
   ],
   "faqs": [
-    { "q": "Melyik a legjobb ingyenes számlázó program Ománban?", "a": "A valóban ingyenes kezdéshez natív OMR-rel, 5% ÁFA-val, arab felülettel és online kártyás fizetéssel a Paper & Pen a legerősebb választás. A Zoho Books és a Wafeq képes eszközök, de fizetősek és inkább könyvelésközpontúak." },
+    { "q": "Melyik a legjobb ingyenes számlázó program Ománban?", "a": "A valóban ingyenes kezdéshez natív OMR-rel, 5% ÁFA-val, arab felülettel és online kártyás fizetéssel a Paper & Pen a legerősebb választás." },
     { "q": "Ingyenes a Paper & Pen az ománi vállalkozások számára?", "a": "Igen. Az értékesítés és a számlázás örökre ingyenes, a számlák és ügyfelek száma korlátlan. Csak a választható modulokért fizet, például a Készletért, a HR-ért vagy a Könyvelésért." },
     { "q": "Helyesen kezeli az OMR-t és az 5% ÁFA-t?", "a": "Igen. Az ománi riál három tizedesjeggyel támogatott, és az ománi 5% ÁFA-kulcs előre be van állítva. Az adó és a pénznem bármely más piacra is beállítható." },
     { "q": "Fizethetnek az ügyfeleim online Ománban?", "a": "Igen. A Paymob és a regionális fizetési szolgáltatók be vannak építve, így az ügyfelek közvetlenül a számla linkjéről fizetnek kártyával." },

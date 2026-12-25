@@ -22,15 +22,14 @@
   ],
   "matrixCols": ["Paper & Pen", "Wafeq"],
   "matrix": [
-    { "feature": "Libreng-habambuhay na plan", "values": [true, "Limitado / trial"] },
-    { "feature": "Panimulang presyo", "values": ["Libre", "Mga bayad na plan"] },
+    { "feature": "Libreng-habambuhay na plan", "values": [true, false] },
+    { "feature": "Panimulang presyo", "values": ["Libre", "OMR 12"] },
     { "feature": "Arabic RTL na interface", "values": [true, true] },
     { "feature": "Multi-currency", "values": [true, true] },
     { "feature": "UI sa maraming wika (5)", "values": [true, "AR / EN"] },
     { "feature": "Lokal na bayad (Paymob)", "values": [true, "Depende"] },
     { "feature": "Preset na naa-adjust na GCC VAT", "values": [true, true] },
-    { "feature": "Imbentaryo, HR at manufacturing", "values": [true, "Nakatuon sa accounting"] },
-    { "feature": "Bilis ng onboarding", "values": ["Ilang minuto", "Ilang minuto"] }
+    { "feature": "Imbentaryo, HR at manufacturing", "values": [true, "Premium, OMR 25"] }
   ],
   "faqs": [
     { "q": "Magandang alternatibo ba sa Wafeq ang Paper & Pen?", "a": "Oo. Nag-aalok ito ng parehong lakas sa pagiging Arabic-first, pero libre sa simula at lumalawak bilang buong ERP na may imbentaryo, HR at manufacturing, hindi accounting lang. Nananatiling malakas na pagpili ang Wafeq para sa nakatuong cloud accounting." },

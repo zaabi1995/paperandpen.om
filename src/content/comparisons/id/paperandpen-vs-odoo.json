@@ -70,21 +70,7 @@
       "feature": "Harga awal",
       "values": [
         "Gratis",
-        "Berbayar per pengguna"
-      ]
-    },
-    {
-      "feature": "Upaya penyiapan",
-      "values": [
-        "Menit",
-        "Implementasi"
-      ]
-    },
-    {
-      "feature": "Antarmuka Arab RTL",
-      "values": [
-        true,
-        "Sebagian"
+        "$0, 1 app"
       ]
     },
     {
@@ -105,7 +91,7 @@
       "feature": "Preset PPN GCC yang bisa diatur",
       "values": [
         true,
-        "Bisa diatur"
+        true
       ]
     },
     {
@@ -139,10 +125,6 @@
     {
       "q": "Apakah Paper & Pen punya inventaris dan manufaktur seperti Odoo?",
       "a": "Ya, sebagai modul opsional. Anda bisa menambah Inventaris, SDM & Penggajian, Akuntansi dan Manufaktur saat bisnis tumbuh ke sana, alih-alih membayar semuanya di awal."
-    },
-    {
-      "q": "Apakah pengalaman bahasa Arabnya lebih baik?",
-      "a": "Paper & Pen mengutamakan bahasa Arab dengan antarmuka penuh dari kanan ke kiri dan dokumen berbahasa Arab, sementara dukungan bahasa Arab Odoo hanya sebagian dan sering bergantung pada konfigurasi."
     }
   ],
   "related": [

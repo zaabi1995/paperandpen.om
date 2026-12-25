@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "永久免費方案", "values": [true, "有限的免費版"] },
-    { "feature": "起始價格", "values": ["免費", "付費方案"] },
-    { "feature": "阿拉伯語由右至左介面", "values": [true, "部分"] },
-    { "feature": "多幣別", "values": [true, true] },
-    { "feature": "多語言介面（5 種）", "values": [true, "有限"] },
-    { "feature": "在地收款（Paymob）", "values": [true, false] },
-    { "feature": "海灣地區可設定營業稅預設值", "values": [true, true] },
-    { "feature": "上手速度", "values": ["幾分鐘", "需要設定"] },
+    { "feature": "起始價格", "values": ["免費", "$0"] },
+    { "feature": "阿拉伯語由右至左介面", "values": [true, true] },
+    { "feature": "多幣別", "values": [true, "Professional, $30"] },
+    { "feature": "在地收款（Paymob）", "values": [true, "PayTabs"] },
+    { "feature": "海灣地區可設定營業稅預設值", "values": [true, "Standard, $18"] },
     { "feature": "庫存、人資與生產製造模組", "values": [true, "附加元件 / 更高方案"] }
   ],
   "faqs": [
-    { "q": "Paper & Pen 是好的 Zoho Books 替代方案嗎？", "a": "是的，尤其是如果您想要免費的開立發票核心、真正的阿拉伯語介面和原生海灣地區幣別。Zoho Books 很出色，但沒有永久免費的核心，阿拉伯語支援也只是部分。" },
+    { "q": "Paper & Pen 是好的 Zoho Books 替代方案嗎？", "a": "是的，尤其是如果您想要免費的開立發票核心、真正的阿拉伯語介面和原生海灣地區幣別。" },
     { "q": "Paper & Pen 真的免費嗎？", "a": "銷售與開立發票永久免費，發票和客戶數量沒有限制。只有加入庫存、人資或會計等選購模組時才需付費。" },
     { "q": "Paper & Pen 能像 Zoho 一樣處理多幣別嗎？", "a": "能。您可以用 OMR、AED、SAR、USD、EUR 等幣別開立發票，小數位數正確，每張單據可以分別設定幣別。" },
     { "q": "可以像用 Zoho 那樣接受刷卡付款嗎？", "a": "可以。內建 Paymob 和區域金流閘道，海灣地區及其他地區的客戶都能透過發票連結刷卡付款。" },

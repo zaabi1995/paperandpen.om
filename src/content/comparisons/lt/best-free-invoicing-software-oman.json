@@ -18,22 +18,21 @@
   ],
   "sections": [
     { "eyebrow": "Kaip pasirinkti", "title": "Kas svarbu išrašant sąskaitas Omane", "body": "Dauguma įrankių gali sukurti PDF sąskaitą. Tikrieji skirtumai Omano verslui yra tai, ar yra tikras nemokamas planas, natūralus OMR su trimis skaitmenimis po kablelio, iš anksto nustatytas Omano 5% PVM, tinkama arabų kalbos sąsaja ir būdas klientams sumokėti kortele internetu. Įvertinkite šiuos penkis dalykus, ir trumpasis sąrašas greitai paaiškės.", "items": ["Tikras nemokamas visam laikui planas, o ne bandomasis laikotarpis", "Natūralus OMR (3 skaitmenys po kablelio) ir 5% PVM", "Arabų kalba iš dešinės į kairę, kelios valiutos ir mokėjimai kortele internetu"] },
-    { "eyebrow": "Trumpasis sąrašas", "title": "Kaip palyginami pagrindiniai variantai", "body": "Paper & Pen nemokama visam laikui sąskaitoms, su arabų kalba pirmoje vietoje, natūraliai pritaikyta OMR ir 5% PVM, iš karto priima Paymob mokėjimus kortelėmis ir vėliau išauga į pilną ERP sistemą. Zoho Books yra pajėgus apskaitos paketas, bet neturi nemokamo visam laikui pagrindo ir tik iš dalies palaiko arabų kalbą. Wafeq siūlo tvirtą apskaitą arabų kalba, bet yra mokama ir labiau orientuota į apskaitą. Nemokamai pradžiai su arabų kalba ir Omano poreikiais Paper & Pen yra aiškiausias pasirinkimas, o Zoho ir Wafeq tinka komandoms, norinčioms mokamo, į apskaitą orientuoto produkto.", "items": ["Paper & Pen: nemokama, arabų kalba pirmoje vietoje, OMR ir Paymob, kelias iki pilnos ERP", "Zoho Books: pajėgi, mokamas pagrindas, dalinė arabų kalba", "Wafeq: tvirta apskaita arabų kalba, mokama, orientuota į apskaitą"] }
+    { "eyebrow": "Trumpasis sąrašas", "title": "Kaip palyginami pagrindiniai variantai", "body": "Paper & Pen nemokama visam laikui sąskaitoms, su arabų kalba pirmoje vietoje, natūraliai pritaikyta OMR ir 5% PVM, iš karto priima Paymob mokėjimus kortelėmis ir vėliau išauga į pilną ERP sistemą. Wafeq siūlo tvirtą apskaitą arabų kalba, bet yra mokama ir labiau orientuota į apskaitą.", "items": ["Paper & Pen: nemokama, arabų kalba pirmoje vietoje, OMR ir Paymob, kelias iki pilnos ERP", "Wafeq: tvirta apskaita arabų kalba, mokama, orientuota į apskaitą"] }
   ],
   "matrixCols": ["Paper & Pen", "Zoho Books", "Wafeq"],
   "matrix": [
-    { "feature": "Nemokamas planas visam laikui", "values": [true, "Ribotas nemokamas planas", "Ribotas / bandomasis"] },
-    { "feature": "Pradinė kaina", "values": ["Nemokamai", "Mokami planai", "Mokami planai"] },
+    { "feature": "Nemokamas planas visam laikui", "values": [true, "Ribotas nemokamas planas", false] },
+    { "feature": "Pradinė kaina", "values": ["Nemokamai", "$0", "OMR 12"] },
     { "feature": "Natūralus OMR (3 skaitmenys po kablelio)", "values": [true, "Reguliuojama", true] },
-    { "feature": "Iš anksto nustatytas Omano 5% PVM", "values": [true, "Reguliuojama", true] },
-    { "feature": "Arabų kalbos sąsaja iš dešinės į kairę", "values": [true, "Dalinė", true] },
-    { "feature": "Kelios valiutos", "values": [true, true, true] },
-    { "feature": "Mokėjimai internetu (Paymob)", "values": [true, false, "Priklauso"] },
-    { "feature": "Atsargos, personalas ir gamyba", "values": [true, "Priedai / aukštesni planai", "Orientuota į apskaitą"] },
-    { "feature": "Pradžios greitis", "values": ["Minutės", "Reikia diegimo", "Minutės"] }
+    { "feature": "Iš anksto nustatytas Omano 5% PVM", "values": [true, "Standard, $18", true] },
+    { "feature": "Arabų kalbos sąsaja iš dešinės į kairę", "values": [true, true, true] },
+    { "feature": "Kelios valiutos", "values": [true, "Professional, $30", true] },
+    { "feature": "Mokėjimai internetu (Paymob)", "values": [true, "PayTabs", "Priklauso"] },
+    { "feature": "Atsargos, personalas ir gamyba", "values": [true, "Priedai / aukštesni planai", "Premium, OMR 25"] }
   ],
   "faqs": [
-    { "q": "Kokia geriausia nemokama sąskaitų programa Omane?", "a": "Tikrai nemokamai pradžiai su natūraliu OMR, 5% PVM, arabų kalbos sąsaja ir mokėjimais kortele internetu Paper & Pen yra stipriausias pasirinkimas. Zoho Books ir Wafeq yra pajėgios, bet mokamos ir labiau orientuotos į apskaitą." },
+    { "q": "Kokia geriausia nemokama sąskaitų programa Omane?", "a": "Tikrai nemokamai pradžiai su natūraliu OMR, 5% PVM, arabų kalbos sąsaja ir mokėjimais kortele internetu Paper & Pen yra stipriausias pasirinkimas." },
     { "q": "Ar Paper & Pen nemokama Omano verslui?", "a": "Taip. Pardavimai ir sąskaitos nemokami visam laikui, be jokio sąskaitų ar klientų skaičiaus apribojimo. Mokate tik už papildomus modulius, pavyzdžiui, atsargų, personalo ar apskaitos." },
     { "q": "Ar ji teisingai tvarko OMR ir 5% PVM?", "a": "Taip. Omano rialas palaikomas su trimis skaitmenimis po kablelio, o Omano 5% PVM tarifas nustatytas iš anksto. Mokesčiai ir valiuta taip pat reguliuojami bet kuriai kitai rinkai." },
     { "q": "Ar mano klientai Omane gali apmokėti sąskaitas internetu?", "a": "Taip. Paymob ir regioniniai mokėjimų šliuzai integruoti, todėl klientai moka kortele tiesiai iš sąskaitos nuorodos." },

@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "Igavesti tasuta pakett", "values": [true, "Piiratud tasuta pakett"] },
-    { "feature": "Alghind", "values": ["Tasuta", "Tasulised paketid"] },
-    { "feature": "Araabia paremalt vasakule liides", "values": [true, "Osaline"] },
-    { "feature": "Mitu valuutat", "values": [true, true] },
-    { "feature": "Mitmekeelne liides (5)", "values": [true, "Piiratud"] },
-    { "feature": "Kohalikud maksed (Paymob)", "values": [true, false] },
-    { "feature": "Lahe riikide seadistatava käibemaksu eelseade", "values": [true, true] },
-    { "feature": "Kasutuselevõtu kiirus", "values": ["Minutid", "Vajab seadistamist"] },
+    { "feature": "Alghind", "values": ["Tasuta", "$0"] },
+    { "feature": "Araabia paremalt vasakule liides", "values": [true, true] },
+    { "feature": "Mitu valuutat", "values": [true, "Professional, $30"] },
+    { "feature": "Kohalikud maksed (Paymob)", "values": [true, "PayTabs"] },
+    { "feature": "Lahe riikide seadistatava käibemaksu eelseade", "values": [true, "Standard, $18"] },
     { "feature": "Laohalduse, personali ja tootmise moodulid", "values": [true, "Lisamoodulid / kõrgemad paketid"] }
   ],
   "faqs": [
-    { "q": "Kas Paper & Pen on hea Zoho Booksi alternatiiv?", "a": "Jah, eriti kui soovid tasuta arvelduse põhiosa, tõelist araabiakeelset liidest ja Lahe riikide valuutasid. Zoho Books on suurepärane, kuid sellel pole igavesti tasuta põhiosa ja araabia keele tugi on osaline." },
+    { "q": "Kas Paper & Pen on hea Zoho Booksi alternatiiv?", "a": "Jah, eriti kui soovid tasuta arvelduse põhiosa, tõelist araabiakeelset liidest ja Lahe riikide valuutasid." },
     { "q": "Kas Paper & Pen on päriselt tasuta?", "a": "Müük ja arveldamine on igavesti tasuta, ilma arvete ja klientide arvu piiranguta. Maksad ainult siis, kui lisad valikulisi mooduleid, nagu laohaldus, personal või raamatupidamine." },
     { "q": "Kas Paper & Pen toetab mitut valuutat nagu Zoho?", "a": "Jah. Saad esitada arveid OMR-ides, AED-des, SAR-ides, USD-des, EUR-ides ja muus valuutas, õigete kümnendkohtade ja dokumendipõhise valuutaga." },
     { "q": "Kas saan võtta kaardimakseid nagu Zohoga?", "a": "Jah. Paymob ja piirkondlikud makseväravad on sisse ehitatud, nii et kliendid Lahe riikides ja mujal saavad maksta kaardiga arve lingilt." },

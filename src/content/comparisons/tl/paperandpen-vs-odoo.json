@@ -23,12 +23,10 @@
   "matrixCols": ["Paper & Pen", "Odoo"],
   "matrix": [
     { "feature": "Libreng-habambuhay na plan", "values": [true, "Libreng tier na iisang app"] },
-    { "feature": "Panimulang presyo", "values": ["Libre", "Bayad bawat user"] },
-    { "feature": "Pagod sa setup", "values": ["Ilang minuto", "Implementation"] },
-    { "feature": "Arabic RTL na interface", "values": [true, "Bahagya"] },
+    { "feature": "Panimulang presyo", "values": ["Libre", "$0, 1 app"] },
     { "feature": "Multi-currency", "values": [true, true] },
     { "feature": "Lokal na bayad (Paymob)", "values": [true, "Sa pamamagitan ng configuration"] },
-    { "feature": "Preset na naa-adjust na GCC VAT", "values": [true, "Naa-adjust"] },
+    { "feature": "Preset na naa-adjust na GCC VAT", "values": [true, true] },
     { "feature": "Buong ERP module", "values": ["Modular na add-on", true] },
     { "feature": "Pinakabagay para sa", "values": ["SMB na gusto ng simple at libre", "Masalimuot at customised na operasyon"] }
   ],
@@ -36,8 +34,7 @@
     { "q": "Magandang alternatibo ba sa Odoo ang Paper & Pen?", "a": "Oo, para sa maliliit at katamtamang negosyo na gustong magsimula nang libre, mabilis maging live at magtrabaho sa Arabic. Nananatiling mas malakas na pagpili ang Odoo para sa napakasalimuot at mabigat na customised na operasyon na may budget sa implementation." },
     { "q": "Mas mura ba ang Paper & Pen kaysa sa Odoo?", "a": "Libre ang simula para sa walang limit na invoicing, walang bayad bawat user at walang gastos sa implementation. Magbabayad ka lang para sa opsyonal na module na ina-activate mo." },
     { "q": "Gaano katagal ang setup kumpara sa Odoo?", "a": "Ilang minuto. Mag-sign up ka, itakda ang currency at tax mo, at magpadala ng invoice sa araw ding iyon, walang partner o implementation phase." },
-    { "q": "May imbentaryo at manufacturing ba ang Paper & Pen tulad ng Odoo?", "a": "Oo, bilang opsyonal na module. Puwede mong idagdag ang Imbentaryo, HR, Accounting at Manufacturing kapag lumaki ka na para sa mga ito, sa halip na bayaran ang lahat nang pauna." },
-    { "q": "Mas maganda ba ang karanasan sa Arabic?", "a": "Arabic-first ang Paper & Pen na may buong right-to-left na interface at Arabic na dokumento, samantalang bahagya lang ang suporta ng Odoo sa Arabic at madalas nakadepende sa configuration." }
+    { "q": "May imbentaryo at manufacturing ba ang Paper & Pen tulad ng Odoo?", "a": "Oo, bilang opsyonal na module. Puwede mong idagdag ang Imbentaryo, HR, Accounting at Manufacturing kapag lumaki ka na para sa mga ito, sa halip na bayaran ang lahat nang pauna." }
   ],
   "related": ["/compare/paperandpen-vs-tally", "/compare/paperandpen-vs-zoho", "/free-invoicing-software", "/pricing", "/features/invoicing"],
   "ctaTitle": "Laktawan ang implementation",

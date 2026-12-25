@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "Gratis plan for altid", "values": [true, "Begrænset gratis plan"] },
-    { "feature": "Startpris", "values": ["Gratis", "Betalte planer"] },
-    { "feature": "Arabisk brugerflade fra højre mod venstre", "values": [true, "Delvis"] },
-    { "feature": "Flere valutaer", "values": [true, true] },
-    { "feature": "Brugerflade på flere sprog (5)", "values": [true, "Begrænset"] },
-    { "feature": "Lokale betalinger (Paymob)", "values": [true, false] },
-    { "feature": "Indstillelig momsskabelon for Golfstaterne", "values": [true, true] },
-    { "feature": "Hurtig opstart", "values": ["Minutter", "Kræver opsætning"] },
+    { "feature": "Startpris", "values": ["Gratis", "$0"] },
+    { "feature": "Arabisk brugerflade fra højre mod venstre", "values": [true, true] },
+    { "feature": "Flere valutaer", "values": [true, "Professional, $30"] },
+    { "feature": "Lokale betalinger (Paymob)", "values": [true, "PayTabs"] },
+    { "feature": "Indstillelig momsskabelon for Golfstaterne", "values": [true, "Standard, $18"] },
     { "feature": "Moduler til lager, HR og produktion", "values": [true, "Tilvalg / højere planer"] }
   ],
   "faqs": [
-    { "q": "Er Paper & Pen et godt alternativ til Zoho Books?", "a": "Ja, især hvis du vil have en gratis faktureringskerne, en ægte arabisk brugerflade og indbyggede Golf-valutaer. Zoho Books er fremragende, men har ingen kerne, der er gratis for altid, og den arabiske understøttelse er kun delvis." },
+    { "q": "Er Paper & Pen et godt alternativ til Zoho Books?", "a": "Ja, især hvis du vil have en gratis faktureringskerne, en ægte arabisk brugerflade og indbyggede Golf-valutaer." },
     { "q": "Er Paper & Pen virkelig gratis?", "a": "Salg og fakturering er gratis for altid uden grænse for antal fakturaer eller kunder. Du betaler kun, hvis du tilføjer valgfrie moduler som Lager, HR eller Regnskab." },
     { "q": "Håndterer Paper & Pen flere valutaer ligesom Zoho?", "a": "Ja. Du kan fakturere i OMR, AED, SAR, USD, EUR og flere, med de rigtige decimaler og valuta pr. dokument." },
     { "q": "Kan jeg tage imod kortbetaling, som jeg kan med Zoho?", "a": "Ja. Paymob og regionale betalingsløsninger er indbygget, så kunder i Golfstaterne og andre steder kan betale med kort fra fakturalinket." },

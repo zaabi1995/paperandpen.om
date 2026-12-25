@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "Piano gratuito per sempre", "values": [true, "Livello gratuito limitato"] },
-    { "feature": "Prezzo di partenza", "values": ["Gratis", "Piani a pagamento"] },
-    { "feature": "Interfaccia in arabo RTL", "values": [true, "Parziale"] },
-    { "feature": "Multivaluta", "values": [true, true] },
-    { "feature": "Interfaccia multilingua (5)", "values": [true, "Limitata"] },
-    { "feature": "Pagamenti locali (Paymob)", "values": [true, false] },
-    { "feature": "IVA del GCC configurabile preimpostata", "values": [true, true] },
-    { "feature": "Rapidità di avvio", "values": ["Minuti", "Serve configurazione"] },
+    { "feature": "Prezzo di partenza", "values": ["Gratis", "$0"] },
+    { "feature": "Interfaccia in arabo RTL", "values": [true, true] },
+    { "feature": "Multivaluta", "values": [true, "Professional, $30"] },
+    { "feature": "Pagamenti locali (Paymob)", "values": [true, "PayTabs"] },
+    { "feature": "IVA del GCC configurabile preimpostata", "values": [true, "Standard, $18"] },
     { "feature": "Moduli Magazzino, Risorse umane e Produzione", "values": [true, "Moduli aggiuntivi / piani superiori"] }
   ],
   "faqs": [
-    { "q": "Paper & Pen è una buona alternativa a Zoho Books?", "a": "Sì, soprattutto se vuoi un nucleo di fatturazione gratuito, una vera interfaccia in arabo e le valute del Golfo native. Zoho Books è eccellente, ma non ha un nucleo gratuito per sempre e il suo supporto all'arabo è parziale." },
+    { "q": "Paper & Pen è una buona alternativa a Zoho Books?", "a": "Sì, soprattutto se vuoi un nucleo di fatturazione gratuito, una vera interfaccia in arabo e le valute del Golfo native." },
     { "q": "Paper & Pen è davvero gratuito?", "a": "Vendite e fatturazione sono gratis per sempre, senza limiti al numero di fatture o di clienti. Paghi solo se aggiungi moduli facoltativi come Magazzino, Risorse umane o Contabilità." },
     { "q": "Paper & Pen gestisce più valute come Zoho?", "a": "Sì. Puoi fatturare in OMR, AED, SAR, USD, EUR e altre valute, con i decimali corretti e una valuta per ogni documento." },
     { "q": "Posso accettare pagamenti con carta come con Zoho?", "a": "Sì. Paymob e i gateway regionali sono integrati, così i clienti del GCC e non solo pagano con carta dal link della fattura." },

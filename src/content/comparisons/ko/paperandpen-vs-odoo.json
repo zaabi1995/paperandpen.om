@@ -23,12 +23,10 @@
   "matrixCols": ["Paper & Pen", "Odoo"],
   "matrix": [
     { "feature": "평생 무료 플랜", "values": [true, "앱 하나만 쓰는 무료 등급"] },
-    { "feature": "시작 가격", "values": ["무료", "사용자당 유료"] },
-    { "feature": "설정에 드는 노력", "values": ["몇 분", "구축 필요"] },
-    { "feature": "아랍어 RTL 화면", "values": [true, "부분 지원"] },
+    { "feature": "시작 가격", "values": ["무료", "$0, 1 app"] },
     { "feature": "다중 통화", "values": [true, true] },
     { "feature": "현지 결제 (Paymob)", "values": [true, "설정을 통해"] },
-    { "feature": "걸프 설정 가능 부가가치세 기본 설정", "values": [true, "설정 가능"] },
+    { "feature": "걸프 설정 가능 부가가치세 기본 설정", "values": [true, true] },
     { "feature": "전체 ERP 모듈", "values": ["모듈형 추가 기능", true] },
     { "feature": "적합한 대상", "values": ["간단하고 무료를 원하는 중소기업", "복잡하고 맞춤화된 운영"] }
   ],
@@ -36,8 +34,7 @@
     { "q": "Paper & Pen은 좋은 Odoo 대안인가요?", "a": "네, 무료로 시작해 빠르게 도입하고 아랍어로 일하고 싶은 중소기업에는 그렇습니다. 구축 예산이 있고 매우 복잡하며 맞춤화가 많은 운영에는 Odoo가 여전히 더 강한 선택입니다." },
     { "q": "Paper & Pen이 Odoo보다 저렴한가요?", "a": "시작은 무제한 인보이스가 무료이며, 사용자당 요금도 구축 비용도 없습니다. 켜는 선택형 모듈에 대해서만 비용을 냅니다." },
     { "q": "Odoo와 비교하면 설정은 얼마나 걸리나요?", "a": "몇 분입니다. 가입하고 통화와 세금을 설정하면 당일에 인보이스를 보낼 수 있으며, 파트너도 구축 단계도 없습니다." },
-    { "q": "Paper & Pen에도 Odoo 같은 재고와 제조 기능이 있나요?", "a": "네, 선택형 모듈로 있습니다. 모든 것을 처음부터 사지 않고 성장하면서 재고, 인사, 회계, 제조를 추가할 수 있습니다." },
-    { "q": "아랍어 사용 경험이 더 나은가요?", "a": "Paper & Pen은 완전한 오른쪽에서 왼쪽 방향의 화면과 아랍어 문서를 갖춘 아랍어 우선 제품입니다. Odoo의 아랍어 지원은 부분적이고 설정에 좌우되는 경우가 많습니다." }
+    { "q": "Paper & Pen에도 Odoo 같은 재고와 제조 기능이 있나요?", "a": "네, 선택형 모듈로 있습니다. 모든 것을 처음부터 사지 않고 성장하면서 재고, 인사, 회계, 제조를 추가할 수 있습니다." }
   ],
   "related": ["/compare/paperandpen-vs-tally", "/compare/paperandpen-vs-zoho", "/free-invoicing-software", "/pricing", "/features/invoicing"],
   "ctaTitle": "구축 과정은 건너뛰세요",

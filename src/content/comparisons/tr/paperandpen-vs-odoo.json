@@ -23,12 +23,10 @@
   "matrixCols": ["Paper & Pen", "Odoo"],
   "matrix": [
     { "feature": "Sonsuza dek ücretsiz plan", "values": [true, "Tek uygulamalık ücretsiz plan"] },
-    { "feature": "Başlangıç fiyatı", "values": ["Ücretsiz", "Kullanıcı başına ücretli"] },
-    { "feature": "Kurulum emeği", "values": ["Dakikalar", "Uygulama projesi"] },
-    { "feature": "Arapça sağdan sola arayüz", "values": [true, "Kısmi"] },
+    { "feature": "Başlangıç fiyatı", "values": ["Ücretsiz", "$0, 1 app"] },
     { "feature": "Çoklu para birimi", "values": [true, true] },
     { "feature": "Yerel ödemeler (Paymob)", "values": [true, "Yapılandırma ile"] },
-    { "feature": "Yapılandırılabilir Körfez KDV ön ayarı", "values": [true, "Yapılandırılabilir"] },
+    { "feature": "Yapılandırılabilir Körfez KDV ön ayarı", "values": [true, true] },
     { "feature": "Tam ERP modülleri", "values": ["Modüler eklentiler", true] },
     { "feature": "En uygun kullanım", "values": ["Basit ve ücretsiz isteyen KOBİ'ler", "Karmaşık, özelleştirilmiş operasyonlar"] }
   ],
@@ -36,8 +34,7 @@
     { "q": "Paper & Pen iyi bir Odoo alternatifi mi?", "a": "Evet, ücretsiz başlamak, hızla yayına girmek ve Arapça çalışmak isteyen küçük ve orta ölçekli işletmeler için. Uygulama bütçesi olan, çok karmaşık ve yoğun biçimde özelleştirilmiş operasyonlar için Odoo daha güçlü seçim olmaya devam eder." },
     { "q": "Paper & Pen, Odoo'dan daha mı ucuz?", "a": "Başlangıç noktası sınırsız faturalama için ücretsizdir. Kullanıcı başına ücret ve uygulama maliyeti yoktur. Yalnızca açtığınız isteğe bağlı modüller için ödersiniz." },
     { "q": "Odoo'ya kıyasla kurulum ne kadar sürer?", "a": "Dakikalar. Kaydolur, para birimi ve vergiyi ayarlar, aynı gün fatura gönderirsiniz. İş ortağı veya uygulama aşaması yoktur." },
-    { "q": "Paper & Pen'de Odoo'daki gibi stok ve üretim var mı?", "a": "Evet, isteğe bağlı modüller olarak. Her şey için baştan ödeme yapmak yerine büyüdükçe Stok, İK, Muhasebe ve Üretim ekleyebilirsiniz." },
-    { "q": "Arapça deneyimi daha mı iyi?", "a": "Paper & Pen önce Arapçayı düşünür, tam sağdan sola arayüz ve Arapça belgeler sunar. Odoo'nun Arapça desteği kısmidir ve çoğunlukla yapılandırmaya bağlıdır." }
+    { "q": "Paper & Pen'de Odoo'daki gibi stok ve üretim var mı?", "a": "Evet, isteğe bağlı modüller olarak. Her şey için baştan ödeme yapmak yerine büyüdükçe Stok, İK, Muhasebe ve Üretim ekleyebilirsiniz." }
   ],
   "related": ["/compare/paperandpen-vs-tally", "/compare/paperandpen-vs-zoho", "/free-invoicing-software", "/pricing", "/features/invoicing"],
   "ctaTitle": "Uygulama sürecini atlayın",

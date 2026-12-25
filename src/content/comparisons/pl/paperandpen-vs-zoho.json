@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "Plan darmowy na zawsze", "values": [true, "Ograniczony poziom darmowy"] },
-    { "feature": "Cena początkowa", "values": ["Za darmo", "Plany płatne"] },
-    { "feature": "Interfejs arabski RTL", "values": [true, "Częściowy"] },
-    { "feature": "Wiele walut", "values": [true, true] },
-    { "feature": "Interfejs w 5 językach", "values": [true, "Ograniczony"] },
-    { "feature": "Płatności lokalne (Paymob)", "values": [true, false] },
-    { "feature": "Gotowy konfigurowalny VAT dla krajów Zatoki", "values": [true, true] },
-    { "feature": "Szybkość wdrożenia", "values": ["Minuty", "Wymaga konfiguracji"] },
+    { "feature": "Cena początkowa", "values": ["Za darmo", "$0"] },
+    { "feature": "Interfejs arabski RTL", "values": [true, true] },
+    { "feature": "Wiele walut", "values": [true, "Professional, $30"] },
+    { "feature": "Płatności lokalne (Paymob)", "values": [true, "PayTabs"] },
+    { "feature": "Gotowy konfigurowalny VAT dla krajów Zatoki", "values": [true, "Standard, $18"] },
     { "feature": "Moduły magazynu, HR i produkcji", "values": [true, "Dodatki / wyższe plany"] }
   ],
   "faqs": [
-    { "q": "Czy Paper & Pen to dobra alternatywa dla Zoho Books?", "a": "Tak, zwłaszcza jeśli chcesz darmowego rdzenia fakturowania, prawdziwego interfejsu arabskiego i natywnych walut Zatoki. Zoho Books jest świetne, ale nie ma darmowego rdzenia na zawsze, a wsparcie arabskiego jest częściowe." },
+    { "q": "Czy Paper & Pen to dobra alternatywa dla Zoho Books?", "a": "Tak, zwłaszcza jeśli chcesz darmowego rdzenia fakturowania, prawdziwego interfejsu arabskiego i natywnych walut Zatoki." },
     { "q": "Czy Paper & Pen naprawdę jest darmowy?", "a": "Sprzedaż i fakturowanie są darmowe na zawsze, bez limitu faktur i klientów. Płacisz tylko, jeśli dodasz opcjonalne moduły, takie jak Magazyn, HR czy Księgowość." },
     { "q": "Czy Paper & Pen obsługuje wiele walut jak Zoho?", "a": "Tak. Możesz fakturować w OMR, AED, SAR, USD, EUR i innych, z poprawną liczbą miejsc po przecinku i walutą w każdym dokumencie." },
     { "q": "Czy mogę przyjmować płatności kartą jak w Zoho?", "a": "Tak. Paymob i regionalne bramki są wbudowane, więc klienci w krajach Zatoki i poza nimi mogą płacić kartą z linku do faktury." },

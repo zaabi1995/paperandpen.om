@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "Plan som er gratis for alltid", "values": [true, "Begrenset gratisnivå"] },
-    { "feature": "Startpris", "values": ["Gratis", "Betalte planer"] },
-    { "feature": "Arabisk grensesnitt fra høyre mot venstre", "values": [true, "Delvis"] },
-    { "feature": "Flere valutaer", "values": [true, true] },
-    { "feature": "Grensesnitt på flere språk (5)", "values": [true, "Begrenset"] },
-    { "feature": "Lokale betalinger (Paymob)", "values": [true, false] },
-    { "feature": "Justerbar MVA for Gulfstatene ferdig innstilt", "values": [true, true] },
-    { "feature": "Tid til oppstart", "values": ["Minutter", "Krever oppsett"] },
+    { "feature": "Startpris", "values": ["Gratis", "$0"] },
+    { "feature": "Arabisk grensesnitt fra høyre mot venstre", "values": [true, true] },
+    { "feature": "Flere valutaer", "values": [true, "Professional, $30"] },
+    { "feature": "Lokale betalinger (Paymob)", "values": [true, "PayTabs"] },
+    { "feature": "Justerbar MVA for Gulfstatene ferdig innstilt", "values": [true, "Standard, $18"] },
     { "feature": "Moduler for lager, HR og produksjon", "values": [true, "Tillegg / høyere nivåer"] }
   ],
   "faqs": [
-    { "q": "Er Paper & Pen et godt alternativ til Zoho Books?", "a": "Ja, særlig hvis du vil ha en gratis faktureringskjerne, et ekte arabisk grensesnitt og innebygde valutaer for Gulfstatene. Zoho Books er utmerket, men har ingen kjerne som er gratis for alltid, og den arabiske støtten er delvis." },
+    { "q": "Er Paper & Pen et godt alternativ til Zoho Books?", "a": "Ja, særlig hvis du vil ha en gratis faktureringskjerne, et ekte arabisk grensesnitt og innebygde valutaer for Gulfstatene." },
     { "q": "Er Paper & Pen virkelig gratis?", "a": "Salg og fakturering er gratis for alltid, uten grense på antall fakturaer eller kunder. Du betaler bare hvis du legger til valgfrie moduler som Lager, HR eller Regnskap." },
     { "q": "Håndterer Paper & Pen flere valutaer slik som Zoho?", "a": "Ja. Du kan fakturere i OMR, AED, SAR, USD, EUR og flere, med riktige desimaler og valuta per dokument." },
     { "q": "Kan jeg ta imot kortbetaling slik jeg kan med Zoho?", "a": "Ja. Paymob og regionale betalingsløsninger er innebygd, så kunder i Gulfstatene og ellers kan betale med kort fra fakturalenken." },

@@ -8,7 +8,7 @@ import SubdomainChecker from '@/components/islands/SubdomainChecker.tsx';
 import ModulePicker from '@/components/islands/ModulePicker.tsx';
 import LangMock from '@/components/blocks/AppMockup.astro';
 import Icon from '@/components/blocks/Icon.astro';
-import { getCollection } from 'astro:content';
+import { getCollection, getEntry } from 'astro:content';
 import { useTranslations, tRaw, localizePath, isRTL, type Locale, HREFLANG } from '@/i18n';
 import { localeStaticPaths, hubEntries } from '@/lib/paths';
 import { faqPage, graph, softwareApplication, webPage } from '@/lib/schema';
@@ -19,21 +19,8 @@ const t = useTranslations(locale);
 const lp = (p: string) => localizePath(p, locale);
 const rtl = isRTL(locale);
 
-const compareCols = [t('compare.pp'), t('compare.zoho'), t('compare.odoo'), t('compare.tally'), t('compare.sowaan')];
-/* Every cell here has to survive a competitor reading it. Zoho and Odoo both
- * ship an Arabic RTL interface, and the 5-language and <5-minute rows could not
- * be defended against either, so those two rows were removed (Oct 2026). */
-const featKeys = ['arabic', 'gcc_pricing', 'free_trial', 'local_support', 'paymob'];
-const MATRIX: Record<string, boolean[]> = {
-  arabic: [true, true, true, false, true],
-  gcc_pricing: [true, false, false, true, true],
-  free_trial: [true, true, true, false, false],
-  local_support: [true, false, false, false, true],
-  multi_lang: [true, false, false, false, false],
-  paymob: [true, false, false, false, false],
-  onboarding: [true, false, false, false, false],
-};
-const compareRows = featKeys.map((k) => ({ feature: t(`compare.rows.${k}`), values: MATRIX[k] }));
+/* The table of the Oman buyer's guide, so that a rival's price is corrected in one place. */
+const guide = (await getEntry('comparisons', `${locale}/best-free-invoicing-software-oman`))!.data;
 
 const h = (k: string) => t(`home2.${k}`);
 const INDUSTRIES = await getCollection('industries');
@@ -739,7 +726,7 @@ const keywords = 'free ERP, cloud ERP, free invoicing software, online invoicing
   </section>
 
   {/* Compare */}
-  <ComparisonTable eyebrow={t('compare.eyebrow')} title={t('compare.title')} cols={compareCols} rows={compareRows} bg="white" />
+  <ComparisonTable eyebrow={t('compare.eyebrow')} title={t('compare.title')} cols={guide.matrixCols} rows={guide.matrix} bg="white" />
 
   {(locale === 'en' || locale === 'ar') && (
     <section class="band band-tint band-tight" aria-labelledby="offer-resolver-title">

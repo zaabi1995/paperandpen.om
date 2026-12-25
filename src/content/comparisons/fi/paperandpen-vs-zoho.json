@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "Ikuisesti ilmainen paketti", "values": [true, "Rajoitettu ilmaistaso"] },
-    { "feature": "Aloitushinta", "values": ["Ilmainen", "Maksulliset paketit"] },
-    { "feature": "Arabian RTL-käyttöliittymä", "values": [true, "Osittainen"] },
-    { "feature": "Monivaluuttaisuus", "values": [true, true] },
-    { "feature": "Monikielinen käyttöliittymä (5)", "values": [true, "Rajoitettu"] },
-    { "feature": "Paikalliset maksut (Paymob)", "values": [true, false] },
-    { "feature": "GCC-maiden säädettävä ALV-esiasetus", "values": [true, true] },
-    { "feature": "Käyttöönoton nopeus", "values": ["Minuutteja", "Vaatii määrityksiä"] },
+    { "feature": "Aloitushinta", "values": ["Ilmainen", "$0"] },
+    { "feature": "Arabian RTL-käyttöliittymä", "values": [true, true] },
+    { "feature": "Monivaluuttaisuus", "values": [true, "Professional, $30"] },
+    { "feature": "Paikalliset maksut (Paymob)", "values": [true, "PayTabs"] },
+    { "feature": "GCC-maiden säädettävä ALV-esiasetus", "values": [true, "Standard, $18"] },
     { "feature": "Varasto-, HR- ja tuotantomoduulit", "values": [true, "Lisäosat / ylemmät tasot"] }
   ],
   "faqs": [
-    { "q": "Onko Paper & Pen hyvä vaihtoehto Zoho Booksille?", "a": "Kyllä, erityisesti jos haluat ilmaisen laskutusytimen, aidon arabiankielisen käyttöliittymän ja Lahden alueen valuutat valmiina. Zoho Books on erinomainen, mutta siinä ei ole ikuisesti ilmaista ydintä ja sen arabian tuki on osittainen." },
+    { "q": "Onko Paper & Pen hyvä vaihtoehto Zoho Booksille?", "a": "Kyllä, erityisesti jos haluat ilmaisen laskutusytimen, aidon arabiankielisen käyttöliittymän ja Lahden alueen valuutat valmiina." },
     { "q": "Onko Paper & Pen todella ilmainen?", "a": "Myynti ja laskutus ovat ilmaisia ikuisesti, eikä laskujen tai asiakkaiden määrää ole rajoitettu. Maksat vain, jos lisäät valinnaisia moduuleja, kuten Varastonhallinta, HR tai Kirjanpito." },
     { "q": "Tukeeko Paper & Pen useita valuuttoja kuten Zoho?", "a": "Kyllä. Voit laskuttaa OMR-, AED-, SAR-, USD-, EUR-valuutassa ja muissa oikeilla desimaaleilla ja tositekohtaisella valuutalla." },
     { "q": "Voinko ottaa vastaan korttimaksuja kuten Zohossa?", "a": "Kyllä. Paymob ja alueelliset maksunvälittäjät ovat sisäänrakennettuina, joten asiakkaat GCC-maissa ja muualla voivat maksaa kortilla laskulinkistä." },

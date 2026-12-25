@@ -23,12 +23,10 @@
   "matrixCols": ["Paper & Pen", "Odoo"],
   "matrix": [
     { "feature": "Bezmaksas plāns uz visiem laikiem", "values": [true, "Bezmaksas līmenis vienai lietotnei"] },
-    { "feature": "Sākuma cena", "values": ["Bez maksas", "Maksa par lietotāju"] },
-    { "feature": "Ieviešanas piepūle", "values": ["Minūtes", "Ieviešanas projekts"] },
-    { "feature": "Arābu RTL saskarne", "values": [true, "Daļēji"] },
+    { "feature": "Sākuma cena", "values": ["Bez maksas", "$0, 1 app"] },
     { "feature": "Vairākas valūtas", "values": [true, true] },
     { "feature": "Vietējie maksājumi (Paymob)", "values": [true, "Ar konfigurāciju"] },
-    { "feature": "Iestatīts pielāgojams Līča valstu PVN", "values": [true, "Iestatāms"] },
+    { "feature": "Iestatīts pielāgojams Līča valstu PVN", "values": [true, true] },
     { "feature": "Pilni ERP moduļi", "values": ["Modulāri papildinājumi", true] },
     { "feature": "Kam vislabāk der", "values": ["MVU, kas vēlas vienkāršu un bezmaksas", "Sarežģītām, pielāgotām darbībām"] }
   ],
@@ -36,8 +34,7 @@
     { "q": "Vai Paper & Pen ir laba Odoo alternatīva?", "a": "Jā, maziem un vidējiem uzņēmumiem, kas vēlas sākt bez maksas, ātri sākt darbu un strādāt arābu valodā. Odoo joprojām ir spēcīgāka izvēle ļoti sarežģītām, stipri pielāgotām darbībām ar ieviešanas budžetu." },
     { "q": "Vai Paper & Pen ir lētāka par Odoo?", "a": "Sākums ir bez maksas ar neierobežotiem rēķiniem, bez maksas par lietotāju un bez ieviešanas izmaksām. Maksā tikai par izvēles moduļiem, ko ieslēdz." },
     { "q": "Cik ilgi aizņem ieviešana salīdzinājumā ar Odoo?", "a": "Dažas minūtes. Tu reģistrējies, iestati valūtu un nodokli un nosūti rēķinu tajā pašā dienā, bez partnera vai ieviešanas posma." },
-    { "q": "Vai Paper & Pen ir noliktava un ražošana kā Odoo?", "a": "Jā, kā izvēles moduļi. Vari pievienot Noliktavu, Personālu, Grāmatvedību un Ražošanu, kad līdz tiem izaudz, nevis maksāt par visu uzreiz." },
-    { "q": "Vai darbs arābu valodā ir labāks?", "a": "Paper & Pen ir veidota ar arābu valodu pirmajā vietā, ar pilnu saskarni no labās uz kreiso un arābu dokumentiem, savukārt Odoo arābu valodas atbalsts ir daļējs un bieži atkarīgs no konfigurācijas." }
+    { "q": "Vai Paper & Pen ir noliktava un ražošana kā Odoo?", "a": "Jā, kā izvēles moduļi. Vari pievienot Noliktavu, Personālu, Grāmatvedību un Ražošanu, kad līdz tiem izaudz, nevis maksāt par visu uzreiz." }
   ],
   "related": ["/compare/paperandpen-vs-tally", "/compare/paperandpen-vs-zoho", "/free-invoicing-software", "/pricing", "/features/invoicing"],
   "ctaTitle": "Izlaid ieviešanas projektu",

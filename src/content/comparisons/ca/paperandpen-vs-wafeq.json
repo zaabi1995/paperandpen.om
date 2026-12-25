@@ -22,15 +22,14 @@
   ],
   "matrixCols": ["Paper & Pen", "Wafeq"],
   "matrix": [
-    { "feature": "Pla gratuït per sempre", "values": [true, "Limitat / prova"] },
-    { "feature": "Preu inicial", "values": ["Gratis", "Plans de pagament"] },
+    { "feature": "Pla gratuït per sempre", "values": [true, false] },
+    { "feature": "Preu inicial", "values": ["Gratis", "OMR 12"] },
     { "feature": "Interfície en àrab de dreta a esquerra", "values": [true, true] },
     { "feature": "Multimoneda", "values": [true, true] },
     { "feature": "Interfície multilingüe (5)", "values": [true, "AR / EN"] },
     { "feature": "Pagaments locals (Paymob)", "values": [true, "Variable"] },
     { "feature": "IVA configurable del GCC predefinit", "values": [true, true] },
-    { "feature": "Inventari, RH i producció", "values": [true, "Centrat en la comptabilitat"] },
-    { "feature": "Rapidesa d'arrencada", "values": ["Minuts", "Minuts"] }
+    { "feature": "Inventari, RH i producció", "values": [true, "Premium, OMR 25"] }
   ],
   "faqs": [
     { "q": "Paper & Pen és una bona alternativa a Wafeq?", "a": "Sí. Ofereix la mateixa força en àrab, però comença gratis i s'amplia fins a un ERP complet amb inventari, RH i producció, no només comptabilitat. Wafeq continua sent una bona opció per a una comptabilitat al núvol centrada." },

@@ -22,15 +22,14 @@
   ],
   "matrixCols": ["Paper & Pen", "Wafeq"],
   "matrix": [
-    { "feature": "Tarif navždy zdarma", "values": [true, "Omezený / zkušební"] },
-    { "feature": "Cena od", "values": ["Zdarma", "Placené tarify"] },
+    { "feature": "Tarif navždy zdarma", "values": [true, false] },
+    { "feature": "Cena od", "values": ["Zdarma", "OMR 12"] },
     { "feature": "Arabské rozhraní zprava doleva", "values": [true, true] },
     { "feature": "Více měn", "values": [true, true] },
     { "feature": "Vícejazyčné rozhraní (5)", "values": [true, "AR / EN"] },
     { "feature": "Místní platby (Paymob)", "values": [true, "Různé"] },
     { "feature": "Předvolba nastavitelné DPH pro státy Zálivu", "values": [true, true] },
-    { "feature": "Sklad, HR a výroba", "values": [true, "Zaměřeno na účetnictví"] },
-    { "feature": "Rychlost zahájení", "values": ["Minuty", "Minuty"] }
+    { "feature": "Sklad, HR a výroba", "values": [true, "Premium, OMR 25"] }
   ],
   "faqs": [
     { "q": "Je Paper & Pen dobrá alternativa k Wafeq?", "a": "Ano. Nabízí stejnou sílu nejdřív v arabštině, ale začíná zdarma a rozšiřuje se do plného ERP se skladem, HR a výrobou, ne jen s účetnictvím. Wafeq zůstává silnou volbou pro cílené cloudové účetnictví." },

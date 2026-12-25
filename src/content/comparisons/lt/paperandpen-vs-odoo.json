@@ -23,12 +23,10 @@
   "matrixCols": ["Paper & Pen", "Odoo"],
   "matrix": [
     { "feature": "Nemokamas planas visam laikui", "values": [true, "Nemokama viena programa"] },
-    { "feature": "Pradinė kaina", "values": ["Nemokamai", "Mokama už naudotoją"] },
-    { "feature": "Diegimo pastangos", "values": ["Minutės", "Diegimo projektas"] },
-    { "feature": "Arabų kalbos sąsaja iš dešinės į kairę", "values": [true, "Dalinė"] },
+    { "feature": "Pradinė kaina", "values": ["Nemokamai", "$0, 1 app"] },
     { "feature": "Kelios valiutos", "values": [true, true] },
     { "feature": "Vietiniai mokėjimai (Paymob)", "values": [true, "Per konfigūraciją"] },
-    { "feature": "Reguliuojamas Įlankos šalių PVM nustatymas", "values": [true, "Reguliuojama"] },
+    { "feature": "Reguliuojamas Įlankos šalių PVM nustatymas", "values": [true, true] },
     { "feature": "Pilni ERP moduliai", "values": ["Moduliniai priedai", true] },
     { "feature": "Kam geriausiai tinka", "values": ["MVĮ, norinčioms paprastumo ir nemokamai", "Sudėtingoms, pritaikytoms operacijoms"] }
   ],
@@ -36,8 +34,7 @@
     { "q": "Ar Paper & Pen yra gera Odoo alternatyva?", "a": "Taip, mažoms ir vidutinėms įmonėms, norinčioms pradėti nemokamai, greitai pradėti veikti ir dirbti arabų kalba. Odoo lieka stipresnis pasirinkimas labai sudėtingoms, stipriai pritaikytoms operacijoms su diegimo biudžetu." },
     { "q": "Ar Paper & Pen pigesnė už Odoo?", "a": "Pradžia nemokama su neribotu sąskaitų išrašymu, be mokesčio už naudotoją ir be diegimo išlaidų. Mokate tik už papildomus modulius, kuriuos įjungiate." },
     { "q": "Kiek užtrunka diegimas, palyginti su Odoo?", "a": "Kelias minutes. Užsiregistruojate, nustatote valiutą ir mokesčius ir tą pačią dieną išsiunčiate sąskaitą, be partnerio ar diegimo etapo." },
-    { "q": "Ar Paper & Pen turi atsargų ir gamybos funkcijas kaip Odoo?", "a": "Taip, kaip papildomus modulius. Atsargų, personalo, apskaitos ir gamybos modulius galite pridėti, kai jų prireikia augant, o ne mokėti už viską iš anksto." },
-    { "q": "Ar darbas arabų kalba geresnis?", "a": "Paper & Pen turi arabų kalbą pirmoje vietoje su pilna sąsaja iš dešinės į kairę ir dokumentais arabų kalba, o Odoo arabų kalbos palaikymas dalinis ir dažnai priklauso nuo konfigūracijos." }
+    { "q": "Ar Paper & Pen turi atsargų ir gamybos funkcijas kaip Odoo?", "a": "Taip, kaip papildomus modulius. Atsargų, personalo, apskaitos ir gamybos modulius galite pridėti, kai jų prireikia augant, o ne mokėti už viską iš anksto." }
   ],
   "related": ["/compare/paperandpen-vs-tally", "/compare/paperandpen-vs-zoho", "/free-invoicing-software", "/pricing", "/features/invoicing"],
   "ctaTitle": "Praleiskite diegimo projektą",

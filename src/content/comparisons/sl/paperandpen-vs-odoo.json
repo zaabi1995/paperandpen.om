@@ -23,12 +23,10 @@
   "matrixCols": ["Paper & Pen", "Odoo"],
   "matrix": [
     { "feature": "Paket brezplačno za vedno", "values": [true, "Brezplačno za eno aplikacijo"] },
-    { "feature": "Začetna cena", "values": ["Brezplačno", "Plačljivo na uporabnika"] },
-    { "feature": "Napor pri nastavitvi", "values": ["Minute", "Uvedbeni projekt"] },
-    { "feature": "Arabski vmesnik RTL", "values": [true, "Delno"] },
+    { "feature": "Začetna cena", "values": ["Brezplačno", "$0, 1 app"] },
     { "feature": "Več valut", "values": [true, true] },
     { "feature": "Lokalna plačila (Paymob)", "values": [true, "Prek konfiguracije"] },
-    { "feature": "Prednastavljen nastavljiv DDV za Zaliv", "values": [true, "Nastavljivo"] },
+    { "feature": "Prednastavljen nastavljiv DDV za Zaliv", "values": [true, true] },
     { "feature": "Celoviti moduli ERP", "values": ["Modularni dodatki", true] },
     { "feature": "Najbolj primeren za", "values": ["MSP, ki želijo preprosto in brezplačno", "Zapleteno poslovanje po meri"] }
   ],
@@ -36,8 +34,7 @@
     { "q": "Ali je Paper & Pen dobra alternativa za Odoo?", "a": "Da, za mala in srednja podjetja, ki želijo začeti brezplačno, hitro zagnati delo in delati v arabščini. Odoo ostaja močnejša izbira za zelo zapleteno, močno prilagojeno poslovanje s proračunom za uvedbo." },
     { "q": "Ali je Paper & Pen cenejši od Odoo?", "a": "Začetek je brezplačen za neomejeno izdajanje računov, brez naročnine na uporabnika in brez stroškov uvedbe. Plačate le izbirne module, ki jih vklopite." },
     { "q": "Koliko traja nastavitev v primerjavi z Odoo?", "a": "Nekaj minut. Registrirate se, nastavite valuto in davek ter isti dan pošljete račun, brez partnerja ali faze uvedbe." },
-    { "q": "Ali ima Paper & Pen zaloge in proizvodnjo kot Odoo?", "a": "Da, kot izbirne module. Zaloge, Kadre, Računovodstvo in Proizvodnjo dodate, ko vanje prerastete, namesto da bi vse plačali vnaprej." },
-    { "q": "Ali je izkušnja v arabščini boljša?", "a": "Paper & Pen ima arabščino na prvem mestu, s celotnim vmesnikom od desne proti levi in arabskimi dokumenti, medtem ko je podpora za arabščino v Odoo delna in pogosto odvisna od konfiguracije." }
+    { "q": "Ali ima Paper & Pen zaloge in proizvodnjo kot Odoo?", "a": "Da, kot izbirne module. Zaloge, Kadre, Računovodstvo in Proizvodnjo dodate, ko vanje prerastete, namesto da bi vse plačali vnaprej." }
   ],
   "related": ["/compare/paperandpen-vs-tally", "/compare/paperandpen-vs-zoho", "/free-invoicing-software", "/pricing", "/features/invoicing"],
   "ctaTitle": "Preskočite uvedbo",

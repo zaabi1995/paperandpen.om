@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "Plan gratis para siempre", "values": [true, "Plan gratis limitado"] },
-    { "feature": "Precio inicial", "values": ["Gratis", "Planes de pago"] },
-    { "feature": "Interfaz en árabe de derecha a izquierda", "values": [true, "Parcial"] },
-    { "feature": "Multimoneda", "values": [true, true] },
-    { "feature": "Interfaz multilingüe (5)", "values": [true, "Limitada"] },
-    { "feature": "Pagos locales (Paymob)", "values": [true, false] },
-    { "feature": "IVA del CCG configurable de serie", "values": [true, true] },
-    { "feature": "Rapidez de puesta en marcha", "values": ["Minutos", "Requiere configuración"] },
+    { "feature": "Precio inicial", "values": ["Gratis", "$0"] },
+    { "feature": "Interfaz en árabe de derecha a izquierda", "values": [true, true] },
+    { "feature": "Multimoneda", "values": [true, "Professional, $30"] },
+    { "feature": "Pagos locales (Paymob)", "values": [true, "PayTabs"] },
+    { "feature": "IVA del CCG configurable de serie", "values": [true, "Standard, $18"] },
     { "feature": "Módulos de inventario, RR. HH. y fabricación", "values": [true, "Complementos / planes superiores"] }
   ],
   "faqs": [
-    { "q": "¿Paper & Pen es una buena alternativa a Zoho Books?", "a": "Sí, sobre todo si quieres un núcleo de facturación gratis, una auténtica interfaz en árabe y monedas del Golfo nativas. Zoho Books es excelente, pero no tiene un núcleo gratis para siempre y su soporte de árabe es parcial." },
+    { "q": "¿Paper & Pen es una buena alternativa a Zoho Books?", "a": "Sí, sobre todo si quieres un núcleo de facturación gratis, una auténtica interfaz en árabe y monedas del Golfo nativas." },
     { "q": "¿Paper & Pen es gratis de verdad?", "a": "Ventas y facturación son gratis para siempre, sin límite de facturas ni de clientes. Solo pagas si añades módulos opcionales, como Inventario, RR. HH. o Contabilidad." },
     { "q": "¿Paper & Pen trabaja con varias monedas como Zoho?", "a": "Sí. Puedes facturar en OMR, AED, SAR, USD, EUR y más, con los decimales correctos y una moneda por documento." },
     { "q": "¿Puedo aceptar pagos con tarjeta como con Zoho?", "a": "Sí. Paymob y otras pasarelas regionales vienen integradas, así los clientes del CCG y de fuera pueden pagar con tarjeta desde el enlace de la factura." },

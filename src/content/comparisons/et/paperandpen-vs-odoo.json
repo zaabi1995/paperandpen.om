@@ -23,12 +23,10 @@
   "matrixCols": ["Paper & Pen", "Odoo"],
   "matrix": [
     { "feature": "Igavesti tasuta pakett", "values": [true, "Ühe rakenduse tasuta pakett"] },
-    { "feature": "Alghind", "values": ["Tasuta", "Tasuline kasutaja kohta"] },
-    { "feature": "Seadistamise vaev", "values": ["Minutid", "Juurutusprojekt"] },
-    { "feature": "Araabia paremalt vasakule liides", "values": [true, "Osaline"] },
+    { "feature": "Alghind", "values": ["Tasuta", "$0, 1 app"] },
     { "feature": "Mitu valuutat", "values": [true, true] },
     { "feature": "Kohalikud maksed (Paymob)", "values": [true, "Seadistamise kaudu"] },
-    { "feature": "Lahe riikide seadistatava käibemaksu eelseade", "values": [true, "Seadistatav"] },
+    { "feature": "Lahe riikide seadistatava käibemaksu eelseade", "values": [true, true] },
     { "feature": "Täielikud ERP moodulid", "values": ["Moodulilised lisad", true] },
     { "feature": "Kellele sobib", "values": ["Väikesed ja keskmised ettevõtted, kes soovivad lihtsat ja tasuta lahendust", "Keerukad, kohandatud tegevused"] }
   ],
@@ -36,8 +34,7 @@
     { "q": "Kas Paper & Pen on hea Odoo alternatiiv?", "a": "Jah, väikestele ja keskmistele ettevõtetele, kes soovivad alustada tasuta, kiiresti käivituda ja töötada araabia keeles. Odoo jääb tugevamaks valikuks väga keerukate ja tugevalt kohandatud tegevuste puhul, millel on juurutuseelarve." },
     { "q": "Kas Paper & Pen on Odoost odavam?", "a": "Alguspunkt on piiramatu arveldamise jaoks tasuta, ilma kasutajapõhise tasu ja juurutuskuluta. Maksad ainult valikuliste moodulite eest, mille sisse lülitad." },
     { "q": "Kui kaua seadistamine Odooga võrreldes võtab?", "a": "Minuteid. Registreerud, määrad valuuta ja maksu ning saadad arve samal päeval, ilma partneri ja juurutusetapita." },
-    { "q": "Kas Paper & Penil on ladu ja tootmine nagu Odool?", "a": "Jah, valikuliste moodulitena. Saad lisada laohalduse, personali, raamatupidamise ja tootmise siis, kui nendeni kasvad, selle asemel et kõige eest kohe maksta." },
-    { "q": "Kas araabiakeelne kogemus on parem?", "a": "Paper & Pen seab araabia keele esikohale, pakkudes täielikult paremalt vasakule liidest ja araabiakeelseid dokumente, samas kui Odoo araabia keele tugi on osaline ja sõltub sageli seadistusest." }
+    { "q": "Kas Paper & Penil on ladu ja tootmine nagu Odool?", "a": "Jah, valikuliste moodulitena. Saad lisada laohalduse, personali, raamatupidamise ja tootmise siis, kui nendeni kasvad, selle asemel et kõige eest kohe maksta." }
   ],
   "related": ["/compare/paperandpen-vs-tally", "/compare/paperandpen-vs-zoho", "/free-invoicing-software", "/pricing", "/features/invoicing"],
   "ctaTitle": "Jäta juurutusprojekt vahele",

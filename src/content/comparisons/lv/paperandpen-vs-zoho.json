@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "Bezmaksas plāns uz visiem laikiem", "values": [true, "Ierobežots bezmaksas līmenis"] },
-    { "feature": "Sākuma cena", "values": ["Bez maksas", "Maksas plāni"] },
-    { "feature": "Arābu RTL saskarne", "values": [true, "Daļēji"] },
-    { "feature": "Vairākas valūtas", "values": [true, true] },
-    { "feature": "Daudzvalodu saskarne (5)", "values": [true, "Ierobežoti"] },
-    { "feature": "Vietējie maksājumi (Paymob)", "values": [true, false] },
-    { "feature": "Iestatīts pielāgojams Līča valstu PVN", "values": [true, true] },
-    { "feature": "Ieviešanas ātrums", "values": ["Minūtes", "Vajag iestatīšanu"] },
+    { "feature": "Sākuma cena", "values": ["Bez maksas", "$0"] },
+    { "feature": "Arābu RTL saskarne", "values": [true, true] },
+    { "feature": "Vairākas valūtas", "values": [true, "Professional, $30"] },
+    { "feature": "Vietējie maksājumi (Paymob)", "values": [true, "PayTabs"] },
+    { "feature": "Iestatīts pielāgojams Līča valstu PVN", "values": [true, "Standard, $18"] },
     { "feature": "Noliktavas, personāla un ražošanas moduļi", "values": [true, "Papildmoduļi / augstāki plāni"] }
   ],
   "faqs": [
-    { "q": "Vai Paper & Pen ir laba Zoho Books alternatīva?", "a": "Jā, it īpaši, ja vēlies bezmaksas rēķinu pamatu, īstu arābu saskarni un Līča valstu valūtas. Zoho Books ir lielisks, taču tam nav bezmaksas pamata uz visiem laikiem un arābu valodas atbalsts ir daļējs." },
+    { "q": "Vai Paper & Pen ir laba Zoho Books alternatīva?", "a": "Jā, it īpaši, ja vēlies bezmaksas rēķinu pamatu, īstu arābu saskarni un Līča valstu valūtas." },
     { "q": "Vai Paper & Pen tiešām ir bez maksas?", "a": "Pārdošana un rēķini ir bez maksas uz visiem laikiem bez ierobežojuma rēķinu vai klientu skaitam. Maksā tikai tad, ja pievieno izvēles moduļus, piemēram, Noliktavu, Personālu vai Grāmatvedību." },
     { "q": "Vai Paper & Pen atbalsta vairākas valūtas kā Zoho?", "a": "Jā. Vari izrakstīt rēķinus OMR, AED, SAR, USD, EUR un citās valūtās ar pareizām decimālzīmēm un valūtu katram dokumentam." },
     { "q": "Vai varu pieņemt karšu maksājumus kā ar Zoho?", "a": "Jā. Paymob un reģionālās maksājumu vārtejas ir iebūvētas, tāpēc klienti Līča valstīs un citur var maksāt ar karti no rēķina saites." },

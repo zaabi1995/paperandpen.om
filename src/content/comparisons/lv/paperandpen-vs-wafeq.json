@@ -22,15 +22,14 @@
   ],
   "matrixCols": ["Paper & Pen", "Wafeq"],
   "matrix": [
-    { "feature": "Bezmaksas plāns uz visiem laikiem", "values": [true, "Ierobežots / izmēģinājums"] },
-    { "feature": "Sākuma cena", "values": ["Bez maksas", "Maksas plāni"] },
+    { "feature": "Bezmaksas plāns uz visiem laikiem", "values": [true, false] },
+    { "feature": "Sākuma cena", "values": ["Bez maksas", "OMR 12"] },
     { "feature": "Arābu RTL saskarne", "values": [true, true] },
     { "feature": "Vairākas valūtas", "values": [true, true] },
     { "feature": "Daudzvalodu saskarne (5)", "values": [true, "AR / EN"] },
     { "feature": "Vietējie maksājumi (Paymob)", "values": [true, "Atkarīgs"] },
     { "feature": "Iestatīts pielāgojams Līča valstu PVN", "values": [true, true] },
-    { "feature": "Noliktava, personāls un ražošana", "values": [true, "Orientēts uz grāmatvedību"] },
-    { "feature": "Ieviešanas ātrums", "values": ["Minūtes", "Minūtes"] }
+    { "feature": "Noliktava, personāls un ražošana", "values": [true, "Premium, OMR 25"] }
   ],
   "faqs": [
     { "q": "Vai Paper & Pen ir laba Wafeq alternatīva?", "a": "Jā. Tā piedāvā tādu pašu stiprumu arābu valodā, bet sākas bez maksas un izaug līdz pilnai ERP ar noliktavu, personālu un ražošanu, ne tikai grāmatvedību. Wafeq joprojām ir spēcīga izvēle mērķtiecīgai grāmatvedībai mākonī." },

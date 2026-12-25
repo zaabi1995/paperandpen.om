@@ -18,22 +18,21 @@
   ],
   "sections": [
     { "eyebrow": "Så väljer du", "title": "Det som räknas vid fakturering i Oman", "body": "De flesta verktyg kan skapa en PDF-faktura. De verkliga skillnaderna för ett omanskt företag är om det finns en riktig gratisplan, omansk rial med tre decimaler, Omans momssats på 5 % som standard, ett ordentligt arabiskt gränssnitt och ett sätt för kunderna att betala online med kort. Väg de fem punkterna mot varandra så blir urvalet snabbt tydligt.", "items": ["En riktig gratisplan för alltid, inte en provperiod", "OMR (3 decimaler) och 5 % moms som standard", "Arabiska RTL, flera valutor och kortbetalning online"] },
-    { "eyebrow": "Urvalet", "title": "Så jämförs de viktigaste alternativen", "body": "Paper & Pen är gratis för alltid för fakturering, arabiskt först, anpassat för OMR och 5 % moms och tar emot Paymob-kortbetalningar direkt, och växer sedan till ett fullständigt ERP. Zoho Books är en kapabel redovisningssvit men saknar en gratis kärna för alltid och har bara delvis arabiska. Wafeq erbjuder gedigen arabisk redovisning men är betald och mer inriktad på redovisning. För en gratis, arabisk och Oman-redo start är Paper & Pen det tydligaste valet, medan Zoho och Wafeq passar team som vill ha en betald, redovisningsstyrd produkt.", "items": ["Paper & Pen: gratis, arabiskt först, OMR och Paymob, väg till fullt ERP", "Zoho Books: kapabelt, betald kärna, delvis arabiska", "Wafeq: gedigen arabisk redovisning, betald, inriktad på redovisning"] }
+    { "eyebrow": "Urvalet", "title": "Så jämförs de viktigaste alternativen", "body": "Paper & Pen är gratis för alltid för fakturering, arabiskt först, anpassat för OMR och 5 % moms och tar emot Paymob-kortbetalningar direkt, och växer sedan till ett fullständigt ERP. Wafeq erbjuder gedigen arabisk redovisning men är betald och mer inriktad på redovisning.", "items": ["Paper & Pen: gratis, arabiskt först, OMR och Paymob, väg till fullt ERP", "Wafeq: gedigen arabisk redovisning, betald, inriktad på redovisning"] }
   ],
   "matrixCols": ["Paper & Pen", "Zoho Books", "Wafeq"],
   "matrix": [
-    { "feature": "Gratisplan för alltid", "values": [true, "Begränsad gratisnivå", "Begränsad / provperiod"] },
-    { "feature": "Startpris", "values": ["Gratis", "Betalda planer", "Betalda planer"] },
+    { "feature": "Gratisplan för alltid", "values": [true, "Begränsad gratisnivå", false] },
+    { "feature": "Startpris", "values": ["Gratis", "$0", "OMR 12"] },
     { "feature": "OMR som standard (3 decimaler)", "values": [true, "Går att ställa in", true] },
-    { "feature": "Omans 5 % moms som standard", "values": [true, "Går att ställa in", true] },
-    { "feature": "Arabiskt gränssnitt (RTL)", "values": [true, "Delvis", true] },
-    { "feature": "Flera valutor", "values": [true, true, true] },
-    { "feature": "Onlinebetalningar (Paymob)", "values": [true, false, "Varierar"] },
-    { "feature": "Lager, HR och tillverkning", "values": [true, "Tillägg / högre nivåer", "Inriktad på redovisning"] },
-    { "feature": "Hur snabbt man kommer igång", "values": ["Minuter", "Kräver uppsättning", "Minuter"] }
+    { "feature": "Omans 5 % moms som standard", "values": [true, "Standard, $18", true] },
+    { "feature": "Arabiskt gränssnitt (RTL)", "values": [true, true, true] },
+    { "feature": "Flera valutor", "values": [true, "Professional, $30", true] },
+    { "feature": "Onlinebetalningar (Paymob)", "values": [true, "PayTabs", "Varierar"] },
+    { "feature": "Lager, HR och tillverkning", "values": [true, "Tillägg / högre nivåer", "Premium, OMR 25"] }
   ],
   "faqs": [
-    { "q": "Vilket är det bästa gratis faktureringsprogrammet i Oman?", "a": "För en verkligt gratis start med OMR, 5 % moms, arabiskt gränssnitt och kortbetalningar online är Paper & Pen det starkaste valet. Zoho Books och Wafeq är kapabla men betalda och mer redovisningsstyrda." },
+    { "q": "Vilket är det bästa gratis faktureringsprogrammet i Oman?", "a": "För en verkligt gratis start med OMR, 5 % moms, arabiskt gränssnitt och kortbetalningar online är Paper & Pen det starkaste valet." },
     { "q": "Är Paper & Pen gratis för företag i Oman?", "a": "Ja. Försäljning och fakturering är gratis för alltid, utan gräns för antal fakturor eller kunder. Du betalar bara för valfria moduler som Lager, HR eller Redovisning." },
     { "q": "Hanterar det OMR och 5 % moms korrekt?", "a": "Ja. Omansk rial stöds med tre decimaler och Omans momssats på 5 % är inställd från start. Skatt och valuta går också att ställa in för alla andra marknader." },
     { "q": "Kan mina kunder betala fakturor online i Oman?", "a": "Ja. Paymob och regionala betalväxlar ingår, så kunderna betalar med kort direkt från fakturalänken." },

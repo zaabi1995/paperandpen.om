@@ -22,15 +22,14 @@
   ],
   "matrixCols": ["Paper & Pen", "Wafeq"],
   "matrix": [
-    { "feature": "Plan darmowy na zawsze", "values": [true, "Ograniczony / okres próbny"] },
-    { "feature": "Cena początkowa", "values": ["Za darmo", "Plany płatne"] },
+    { "feature": "Plan darmowy na zawsze", "values": [true, false] },
+    { "feature": "Cena początkowa", "values": ["Za darmo", "OMR 12"] },
     { "feature": "Interfejs arabski RTL", "values": [true, true] },
     { "feature": "Wiele walut", "values": [true, true] },
     { "feature": "Interfejs w 5 językach", "values": [true, "AR / EN"] },
     { "feature": "Płatności lokalne (Paymob)", "values": [true, "Różnie"] },
     { "feature": "Gotowy konfigurowalny VAT dla krajów Zatoki", "values": [true, true] },
-    { "feature": "Magazyn, HR i produkcja", "values": [true, "Nastawienie na księgowość"] },
-    { "feature": "Szybkość wdrożenia", "values": ["Minuty", "Minuty"] }
+    { "feature": "Magazyn, HR i produkcja", "values": [true, "Premium, OMR 25"] }
   ],
   "faqs": [
     { "q": "Czy Paper & Pen to dobra alternatywa dla Wafeq?", "a": "Tak. Oferuje tę samą siłę arabskiego na pierwszym miejscu, ale startuje za darmo i rozrasta się w pełny ERP z magazynem, HR i produkcją, a nie tylko księgowość. Wafeq pozostaje mocnym wyborem dla skoncentrowanej księgowości w chmurze." },

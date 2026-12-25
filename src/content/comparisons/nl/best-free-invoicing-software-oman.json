@@ -18,22 +18,21 @@
   ],
   "sections": [
     { "eyebrow": "Hoe kies je", "title": "Waar het om draait bij factureren in Oman", "body": "De meeste tools maken een PDF-factuur. De echte verschillen voor een Omaans bedrijf zijn of er een echt gratis abonnement is, OMR met drie decimalen, het btw-tarief van 5% in Oman als standaard, een goede Arabische interface en een manier waarop klanten online met een kaart kunnen betalen. Weeg die vijf punten en de shortlist wordt snel duidelijk.", "items": ["Een echt gratis abonnement voor altijd, geen proefperiode", "OMR (3 decimalen) en 5% btw", "Arabisch RTL, meerdere valuta en online kaartbetalingen"] },
-    { "eyebrow": "De shortlist", "title": "Hoe de belangrijkste opties zich verhouden", "body": "Paper & Pen is gratis voor altijd voor facturatie, Arabisch als uitgangspunt, native voor OMR en 5% btw, neemt Paymob-kaartbetalingen kant-en-klaar op en groeit door naar een volledig ERP. Zoho Books is een capabele boekhoudsuite, maar heeft geen gratis basis voor altijd en maar gedeeltelijk Arabisch. Wafeq biedt degelijke Arabische boekhouding, maar is betaald en meer op boekhouden gericht. Voor een gratis, Arabische start die klaar is voor Oman is Paper & Pen de duidelijkste keuze, terwijl Zoho en Wafeq beter passen bij teams die een betaald, boekhoudgericht product willen.", "items": ["Paper & Pen: gratis, Arabisch als uitgangspunt, OMR en Paymob, pad naar een volledig ERP", "Zoho Books: capabel, betaalde basis, gedeeltelijk Arabisch", "Wafeq: degelijke Arabische boekhouding, betaald, boekhoudgericht"] }
+    { "eyebrow": "De shortlist", "title": "Hoe de belangrijkste opties zich verhouden", "body": "Paper & Pen is gratis voor altijd voor facturatie, Arabisch als uitgangspunt, native voor OMR en 5% btw, neemt Paymob-kaartbetalingen kant-en-klaar op en groeit door naar een volledig ERP. Wafeq biedt degelijke Arabische boekhouding, maar is betaald en meer op boekhouden gericht.", "items": ["Paper & Pen: gratis, Arabisch als uitgangspunt, OMR en Paymob, pad naar een volledig ERP", "Wafeq: degelijke Arabische boekhouding, betaald, boekhoudgericht"] }
   ],
   "matrixCols": ["Paper & Pen", "Zoho Books", "Wafeq"],
   "matrix": [
-    { "feature": "Gratis abonnement voor altijd", "values": [true, "Beperkt gratis niveau", "Beperkt / proefperiode"] },
-    { "feature": "Startprijs", "values": ["Gratis", "Betaalde abonnementen", "Betaalde abonnementen"] },
+    { "feature": "Gratis abonnement voor altijd", "values": [true, "Beperkt gratis niveau", false] },
+    { "feature": "Startprijs", "values": ["Gratis", "$0", "OMR 12"] },
     { "feature": "OMR (3 decimalen)", "values": [true, "Instelbaar", true] },
-    { "feature": "5% btw in Oman als standaard", "values": [true, "Instelbaar", true] },
-    { "feature": "Arabische RTL-interface", "values": [true, "Gedeeltelijk", true] },
-    { "feature": "Meerdere valuta", "values": [true, true, true] },
-    { "feature": "Online betalingen (Paymob)", "values": [true, false, "Wisselend"] },
-    { "feature": "Voorraad, HR en productie", "values": [true, "Add-ons / hogere niveaus", "Boekhoudgericht"] },
-    { "feature": "Snelheid van opstarten", "values": ["Minuten", "Inrichting nodig", "Minuten"] }
+    { "feature": "5% btw in Oman als standaard", "values": [true, "Standard, $18", true] },
+    { "feature": "Arabische RTL-interface", "values": [true, true, true] },
+    { "feature": "Meerdere valuta", "values": [true, "Professional, $30", true] },
+    { "feature": "Online betalingen (Paymob)", "values": [true, "PayTabs", "Wisselend"] },
+    { "feature": "Voorraad, HR en productie", "values": [true, "Add-ons / hogere niveaus", "Premium, OMR 25"] }
   ],
   "faqs": [
-    { "q": "Wat is de beste gratis facturatiesoftware in Oman?", "a": "Voor een echt gratis start met OMR, 5% btw, een Arabische interface en online kaartbetalingen is Paper & Pen de sterkste keuze. Zoho Books en Wafeq zijn capabel, maar betaald en meer boekhoudgericht." },
+    { "q": "Wat is de beste gratis facturatiesoftware in Oman?", "a": "Voor een echt gratis start met OMR, 5% btw, een Arabische interface en online kaartbetalingen is Paper & Pen de sterkste keuze." },
     { "q": "Is Paper & Pen gratis voor bedrijven in Oman?", "a": "Ja. Verkoop en facturatie zijn voor altijd gratis, zonder limiet op het aantal facturen of klanten. Je betaalt alleen voor optionele modules zoals Voorraad, HR of Boekhouding." },
     { "q": "Verwerkt het OMR en 5% btw correct?", "a": "Ja. De Omaanse rial wordt ondersteund met drie decimalen en het btw-tarief van 5% in Oman is vooringesteld. Btw en valuta zijn ook instelbaar voor elke andere markt." },
     { "q": "Kunnen mijn klanten facturen online betalen in Oman?", "a": "Ja. Paymob en regionale betaalproviders zijn ingebouwd, zodat klanten rechtstreeks via de factuurlink met een kaart betalen." },

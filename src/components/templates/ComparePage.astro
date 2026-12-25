@@ -14,7 +14,7 @@ import ComparisonTable from '@/components/blocks/ComparisonTable.astro';
 import FeatureSplit from '@/components/blocks/FeatureSplit.astro';
 import FaqAccordion from '@/components/blocks/FaqAccordion.astro';
 import CtaBand from '@/components/blocks/CtaBand.astro';
-import { useTranslations, type Locale } from '@/i18n';
+import { useTranslations, localizePath, type Locale } from '@/i18n';
 import { graph, organization, softwareApplication, faqPage, breadcrumbList } from '@/lib/schema';
 
 interface Props {
@@ -75,7 +75,16 @@ if (faqs.length) jsonld.push(graph(faqPage(faqs)));
     secondaryCta={{ href: '/pricing', label: t('nav.pricing') }}
   />
 
-  <ComparisonTable {locale} cols={data.matrixCols} rows={rows} band="sky" />
+  <ComparisonTable {locale} cols={data.matrixCols} rows={rows} band="sky">
+    {data.note && <p class="mt-8 max-w-3xl text-sm leading-relaxed text-ink-500">{data.note}</p>}
+    {data.sources && (
+      <ul class="mt-3 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+        {data.sources.map((s: { label: string; url: string }) => (
+          <li><a href={s.url.startsWith('https:') ? s.url : localizePath(s.url, locale)} class="font-semibold text-ink-500 underline underline-offset-4 hover:text-electric-500" {...(s.url.startsWith('https:') ? { rel: 'noopener nofollow', target: '_blank' } : {})}>{s.label}</a></li>
+        ))}
+      </ul>
+    )}
+  </ComparisonTable>
 
   {sections.map((s: any, i: number) => (
     <FeatureSplit

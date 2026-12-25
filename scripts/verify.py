@@ -103,6 +103,14 @@ for f, h in DOC.items():
     if m and m.group(1) != want: lang_mismatch.append((REL[f], m.group(1)))
 if lang_mismatch: fails.append(f'{len(lang_mismatch)} html lang mismatches: {lang_mismatch[:5]}')
 
+# The language menu is a script. A search robot that runs none finds the English and the Arabic twin through a plain link only.
+no_twin = []
+for f, h in DOC.items():
+    if 'og:type' not in h or '<footer' not in h: continue
+    for lang, href in re.findall(r'<link rel="alternate" hreflang="(en|ar)" href="https://paperandpen\.om([^"]*)"', h):
+        if href != REL[f] and f'<a class="footer-link" href="{href}"' not in h: no_twin.append((REL[f], lang))
+if no_twin: fails.append(f'{len(no_twin)} pages without a plain link to their English or Arabic version: {no_twin[:5]}')
+
 # ------------------------------------------------------ 3. meta length + canonical
 long_t, long_d, no_canon = [], [], []
 for f, h in DOC.items():

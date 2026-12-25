@@ -22,15 +22,14 @@
   ],
   "matrixCols": ["Paper & Pen", "Wafeq"],
   "matrix": [
-    { "feature": "Sonsuza dek ücretsiz plan", "values": [true, "Sınırlı / deneme"] },
-    { "feature": "Başlangıç fiyatı", "values": ["Ücretsiz", "Ücretli planlar"] },
+    { "feature": "Sonsuza dek ücretsiz plan", "values": [true, false] },
+    { "feature": "Başlangıç fiyatı", "values": ["Ücretsiz", "OMR 12"] },
     { "feature": "Arapça sağdan sola arayüz", "values": [true, true] },
     { "feature": "Çoklu para birimi", "values": [true, true] },
     { "feature": "Çok dilli arayüz (5)", "values": [true, "AR / EN"] },
     { "feature": "Yerel ödemeler (Paymob)", "values": [true, "Değişir"] },
     { "feature": "Yapılandırılabilir Körfez KDV ön ayarı", "values": [true, true] },
-    { "feature": "Stok, İK ve üretim", "values": [true, "Muhasebe odaklı"] },
-    { "feature": "Kurulum hızı", "values": ["Dakikalar", "Dakikalar"] }
+    { "feature": "Stok, İK ve üretim", "values": [true, "Premium, OMR 25"] }
   ],
   "faqs": [
     { "q": "Paper & Pen iyi bir Wafeq alternatifi mi?", "a": "Evet. Aynı önce Arapça gücünü sunar, ama ücretsiz başlar ve yalnızca muhasebeyle sınırlı kalmayıp stok, İK ve üretimi de kapsayan tam bir ERP'ye uzanır. Wafeq, odaklı bulut muhasebesi için güçlü bir seçim olmaya devam eder." },

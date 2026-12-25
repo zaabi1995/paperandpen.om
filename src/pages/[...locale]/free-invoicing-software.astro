@@ -1,4 +1,5 @@
 ---
+import { getEntry } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/blocks/PageHero.astro';
 import FeatureGrid from '@/components/blocks/FeatureGrid.astro';
@@ -35,14 +36,8 @@ const faqs = [
   { q: t('fi.faq.q4'), a: t('fi.faq.a4') },
 ];
 
-const compareCols = [t('compare.pp'), 'Zoho', 'Tally', 'QuickBooks'];
-const rows = [
-  { feature: t('compare.rows.free_trial'), values: [true, true, false, false] },
-  { feature: t('compare.rows.arabic'), values: [true, false, false, false] },
-  { feature: t('compare.rows.gcc_pricing'), values: [true, false, true, false] },
-  { feature: t('compare.rows.paymob'), values: [true, false, false, false] },
-  { feature: t('compare.rows.local_support'), values: [true, false, false, false] },
-];
+/* The table of the Oman buyer's guide, so that a rival's price is corrected in one place. */
+const guide = (await getEntry('comparisons', `${locale}/best-free-invoicing-software-oman`))!.data;
 
 /* This page IS the features hub, so it links every feature page rather than a
    hand-picked four. Before r375 six feature pages were reachable only from the
@@ -99,7 +94,7 @@ const jsonld = [
   <FeatureGrid eyebrow={t('fi.docsEyebrow')} title={t('fi.docsTitle')} subtitle={t('fi.docsSub')} features={docFeatures} bg="white" />
   <FeatureSplit eyebrow={t('fi.s1.eyebrow')} title={t('fi.s1.title')} body={t('fi.s1.body')} items={[t('fi.s1.i1'), t('fi.s1.i2'), t('fi.s1.i3')]} bg="cream" />
   <FeatureSplit eyebrow={t('fi.s2.eyebrow')} title={t('fi.s2.title')} body={t('fi.s2.body')} items={[t('fi.s2.i1'), t('fi.s2.i2'), t('fi.s2.i3')]} flip bg="white" />
-  <ComparisonTable eyebrow={t('fi.cmpEyebrow')} title={t('fi.cmpTitle')} cols={compareCols} rows={rows} bg="cream" />
+  <ComparisonTable eyebrow={t('fi.cmpEyebrow')} title={t('fi.cmpTitle')} cols={guide.matrixCols} rows={guide.matrix} bg="cream" />
   <FaqAccordion title={t('faqSection.title')} eyebrow={t('faqSection.eyebrow')} faqs={faqs} bg="white" />
   <RelatedLinks {locale} title={t('related.title')} links={related} />
   <CtaBand {locale} />

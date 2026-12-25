@@ -22,15 +22,14 @@
   ],
   "matrixCols": ["Paper & Pen", "Wafeq"],
   "matrix": [
-    { "feature": "Paket zauvijek besplatno", "values": [true, "Ograničeno / probno"] },
-    { "feature": "Početna cijena", "values": ["Besplatno", "Plaćeni paketi"] },
+    { "feature": "Paket zauvijek besplatno", "values": [true, false] },
+    { "feature": "Početna cijena", "values": ["Besplatno", "OMR 12"] },
     { "feature": "Arapsko sučelje zdesna nalijevo", "values": [true, true] },
     { "feature": "Više valuta", "values": [true, true] },
     { "feature": "Sučelje na više jezika (5)", "values": [true, "AR / EN"] },
     { "feature": "Lokalna plaćanja (Paymob)", "values": [true, "Ovisi"] },
     { "feature": "Unaprijed postavljen podesivi PDV za GCC", "values": [true, true] },
-    { "feature": "Zalihe, HR i proizvodnja", "values": [true, "Usmjeren na računovodstvo"] },
-    { "feature": "Brzina uvođenja", "values": ["Minute", "Minute"] }
+    { "feature": "Zalihe, HR i proizvodnja", "values": [true, "Premium, OMR 25"] }
   ],
   "faqs": [
     { "q": "Je li Paper & Pen dobra alternativa za Wafeq?", "a": "Da. Nudi istu snagu arapskog na prvom mjestu, ali počinje besplatno i širi se u potpun ERP sa zalihama, HR-om i proizvodnjom, a ne samo računovodstvom. Wafeq ostaje snažan izbor za usmjereno računovodstvo u oblaku." },

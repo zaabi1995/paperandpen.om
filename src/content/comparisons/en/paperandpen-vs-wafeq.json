@@ -22,15 +22,14 @@
   ],
   "matrixCols": ["Paper & Pen", "Wafeq"],
   "matrix": [
-    { "feature": "Free forever plan", "values": [true, "Limited / trial"] },
-    { "feature": "Starting price", "values": ["Free", "Paid plans"] },
+    { "feature": "Free forever plan", "values": [true, false] },
+    { "feature": "Starting price", "values": ["Free", "OMR 12"] },
     { "feature": "Arabic RTL interface", "values": [true, true] },
     { "feature": "Multi-currency", "values": [true, true] },
     { "feature": "Multi-language UI (5)", "values": [true, "AR / EN"] },
     { "feature": "Local payments (Paymob)", "values": [true, "Varies"] },
     { "feature": "GCC configurable VAT preset", "values": [true, true] },
-    { "feature": "Inventory, HR & manufacturing", "values": [true, "Accounting-focused"] },
-    { "feature": "Onboarding speed", "values": ["Minutes", "Minutes"] }
+    { "feature": "Inventory, HR & manufacturing", "values": [true, "Premium, OMR 25"] }
   ],
   "faqs": [
     { "q": "Is Paper & Pen a good Wafeq alternative?", "a": "Yes. It offers the same Arabic-first strength, but starts free and extends into a full ERP with inventory, HR and manufacturing, not accounting alone. Wafeq remains a strong choice for focused cloud accounting." },

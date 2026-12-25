@@ -23,12 +23,10 @@
   "matrixCols": ["Paper & Pen", "Odoo"],
   "matrix": [
     { "feature": "Mpango wa bure milele", "values": [true, "Kiwango cha bure cha programu moja"] },
-    { "feature": "Bei ya kuanzia", "values": ["Bure", "Kulipia kwa kila mtumiaji"] },
-    { "feature": "Juhudi za kuanza", "values": ["Dakika", "Utekelezaji"] },
-    { "feature": "Kiolesura cha Kiarabu RTL", "values": [true, "Kwa sehemu"] },
+    { "feature": "Bei ya kuanzia", "values": ["Bure", "$0, 1 app"] },
     { "feature": "Sarafu nyingi", "values": [true, true] },
     { "feature": "Malipo ya ndani (Paymob)", "values": [true, "Kupitia usanidi"] },
-    { "feature": "Mpangilio wa VAT ya Ghuba unaorekebishwa", "values": [true, "Inarekebishwa"] },
+    { "feature": "Mpangilio wa VAT ya Ghuba unaorekebishwa", "values": [true, true] },
     { "feature": "Moduli kamili za ERP", "values": ["Nyongeza za moduli", true] },
     { "feature": "Inafaa zaidi kwa", "values": ["Biashara ndogo na za kati zinazotaka urahisi na bure", "Shughuli tata zilizobinafsishwa"] }
   ],
@@ -36,8 +34,7 @@
     { "q": "Je, Paper & Pen ni mbadala mzuri wa Odoo?", "a": "Ndiyo, kwa biashara ndogo na za kati zinazotaka kuanza bure, kuwa tayari haraka na kufanya kazi kwa Kiarabu. Odoo inabaki chaguo imara zaidi kwa shughuli tata sana zilizobinafsishwa kwa kiasi kikubwa zenye bajeti ya utekelezaji." },
     { "q": "Je, Paper & Pen ni nafuu kuliko Odoo?", "a": "Mwanzo ni bure kwa ankara bila kikomo, bila ada kwa kila mtumiaji na bila gharama ya utekelezaji. Unalipia tu moduli za hiari unazowasha." },
     { "q": "Kuanza kunachukua muda gani ukilinganisha na Odoo?", "a": "Dakika. Unajisajili, unaweka sarafu na kodi yako, na unatuma ankara siku hiyo hiyo, bila mshirika wala awamu ya utekelezaji." },
-    { "q": "Je, Paper & Pen ina hesabu ya bidhaa na uzalishaji kama Odoo?", "a": "Ndiyo, kama moduli za hiari. Unaweza kuongeza Hesabu ya Bidhaa, Rasilimali Watu, Uhasibu na Uzalishaji unapokua kuzihitaji, badala ya kulipia kila kitu mapema." },
-    { "q": "Je, uzoefu wa Kiarabu ni bora zaidi?", "a": "Paper & Pen ni ya Kiarabu kwanza ikiwa na kiolesura kamili kutoka kulia kwenda kushoto na hati za Kiarabu, wakati msaada wa Kiarabu wa Odoo ni wa sehemu na mara nyingi unategemea usanidi." }
+    { "q": "Je, Paper & Pen ina hesabu ya bidhaa na uzalishaji kama Odoo?", "a": "Ndiyo, kama moduli za hiari. Unaweza kuongeza Hesabu ya Bidhaa, Rasilimali Watu, Uhasibu na Uzalishaji unapokua kuzihitaji, badala ya kulipia kila kitu mapema." }
   ],
   "related": ["/compare/paperandpen-vs-tally", "/compare/paperandpen-vs-zoho", "/free-invoicing-software", "/pricing", "/features/invoicing"],
   "ctaTitle": "Ruka mradi wa utekelezaji",

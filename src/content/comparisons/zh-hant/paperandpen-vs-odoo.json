@@ -23,12 +23,10 @@
   "matrixCols": ["Paper & Pen", "Odoo"],
   "matrix": [
     { "feature": "永久免費方案", "values": [true, "單一應用程式免費版"] },
-    { "feature": "起始價格", "values": ["免費", "依使用者付費"] },
-    { "feature": "設定工作量", "values": ["幾分鐘", "需要導入"] },
-    { "feature": "阿拉伯語由右至左介面", "values": [true, "部分"] },
+    { "feature": "起始價格", "values": ["免費", "$0, 1 app"] },
     { "feature": "多幣別", "values": [true, true] },
     { "feature": "在地收款（Paymob）", "values": [true, "需透過設定"] },
-    { "feature": "海灣地區可設定營業稅預設值", "values": [true, "可設定"] },
+    { "feature": "海灣地區可設定營業稅預設值", "values": [true, true] },
     { "feature": "完整 ERP 模組", "values": ["模組化附加元件", true] },
     { "feature": "最適合", "values": ["想要簡單和免費的中小企業", "複雜、客製化的營運"] }
   ],
@@ -36,8 +34,7 @@
     { "q": "Paper & Pen 是好的 Odoo 替代方案嗎？", "a": "是的，適合想免費起步、快速上線並用阿拉伯語工作的中小企業。對於高度複雜、大量客製且有導入預算的營運，Odoo 仍是更強的選擇。" },
     { "q": "Paper & Pen 比 Odoo 便宜嗎？", "a": "無限開立發票免費起步，沒有依使用者收費，也沒有導入成本。只為您開啟的選購模組付費。" },
     { "q": "和 Odoo 相比，設定需要多久？", "a": "幾分鐘。註冊、設定幣別和稅率，當天就能寄出發票，不需合作夥伴，也沒有導入階段。" },
-    { "q": "Paper & Pen 有像 Odoo 那樣的庫存和生產製造功能嗎？", "a": "有，以選購模組的形式提供。您可以在業務成長到需要時再加入庫存、人資、會計和生產製造，而不必一開始就為所有功能付費。" },
-    { "q": "阿拉伯語體驗比較好嗎？", "a": "Paper & Pen 阿拉伯語優先，擁有完整的由右至左介面和阿拉伯語單據，而 Odoo 的阿拉伯語支援是部分的，而且常常取決於設定。" }
+    { "q": "Paper & Pen 有像 Odoo 那樣的庫存和生產製造功能嗎？", "a": "有，以選購模組的形式提供。您可以在業務成長到需要時再加入庫存、人資、會計和生產製造，而不必一開始就為所有功能付費。" }
   ],
   "related": ["/compare/paperandpen-vs-tally", "/compare/paperandpen-vs-zoho", "/free-invoicing-software", "/pricing", "/features/invoicing"],
   "ctaTitle": "省掉導入專案",

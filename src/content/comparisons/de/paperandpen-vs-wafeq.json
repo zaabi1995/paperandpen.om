@@ -22,15 +22,14 @@
   ],
   "matrixCols": ["Paper & Pen", "Wafeq"],
   "matrix": [
-    { "feature": "Tarif für immer kostenlos", "values": [true, "Begrenzt / Testphase"] },
-    { "feature": "Einstiegspreis", "values": ["Kostenlos", "Bezahltarife"] },
+    { "feature": "Tarif für immer kostenlos", "values": [true, false] },
+    { "feature": "Einstiegspreis", "values": ["Kostenlos", "OMR 12"] },
     { "feature": "Arabische Oberfläche von rechts nach links", "values": [true, true] },
     { "feature": "Mehrere Währungen", "values": [true, true] },
     { "feature": "Oberfläche in mehreren Sprachen (5)", "values": [true, "AR / EN"] },
     { "feature": "Lokale Zahlungen (Paymob)", "values": [true, "Unterschiedlich"] },
     { "feature": "Voreinstellung für einstellbare GCC-MwSt.", "values": [true, true] },
-    { "feature": "Lager, Personal & Fertigung", "values": [true, "Auf Buchhaltung ausgerichtet"] },
-    { "feature": "Dauer der Einrichtung", "values": ["Minuten", "Minuten"] }
+    { "feature": "Lager, Personal & Fertigung", "values": [true, "Premium, OMR 25"] }
   ],
   "faqs": [
     { "q": "Ist Paper & Pen eine gute Alternative zu Wafeq?", "a": "Ja. Es bietet dieselbe Stärke mit Arabisch zuerst, startet aber kostenlos und wächst zu einem vollständigen ERP mit Lager, Personal und Fertigung, nicht nur Buchhaltung. Wafeq bleibt eine starke Wahl für reine Cloud-Buchhaltung." },

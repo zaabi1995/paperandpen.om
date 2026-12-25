@@ -23,12 +23,10 @@
   "matrixCols": ["Paper & Pen", "Odoo"],
   "matrix": [
     { "feature": "Pelan percuma selamanya", "values": [true, "Peringkat percuma satu aplikasi"] },
-    { "feature": "Harga permulaan", "values": ["Percuma", "Berbayar setiap pengguna"] },
-    { "feature": "Usaha persediaan", "values": ["Beberapa minit", "Pelaksanaan"] },
-    { "feature": "Antara muka bahasa Arab RTL", "values": [true, "Separa"] },
+    { "feature": "Harga permulaan", "values": ["Percuma", "$0, 1 app"] },
     { "feature": "Pelbagai mata wang", "values": [true, true] },
     { "feature": "Bayaran tempatan (Paymob)", "values": [true, "Melalui konfigurasi"] },
-    { "feature": "Pratetap VAT boleh laras Teluk (GCC)", "values": [true, "Boleh dikonfigurasi"] },
+    { "feature": "Pratetap VAT boleh laras Teluk (GCC)", "values": [true, true] },
     { "feature": "Modul ERP penuh", "values": ["Tambahan modular", true] },
     { "feature": "Paling sesuai untuk", "values": ["PKS yang mahukan mudah & percuma", "Operasi kompleks dan tersuai"] }
   ],
@@ -36,8 +34,7 @@
     { "q": "Adakah Paper & Pen alternatif Odoo yang baik?", "a": "Ya, untuk perniagaan kecil dan sederhana yang mahu bermula secara percuma, sedia dengan cepat dan bekerja dalam bahasa Arab. Odoo kekal pilihan lebih kukuh untuk operasi yang sangat kompleks dan banyak disesuaikan dengan bajet pelaksanaan." },
     { "q": "Adakah Paper & Pen lebih murah daripada Odoo?", "a": "Titik permulaannya percuma untuk invois tanpa had, tanpa yuran setiap pengguna dan tanpa kos pelaksanaan. Anda hanya membayar untuk modul pilihan yang anda aktifkan." },
     { "q": "Berapa lama persediaan berbanding Odoo?", "a": "Beberapa minit. Anda mendaftar, menetapkan mata wang dan cukai, dan menghantar invois pada hari yang sama, tanpa rakan kongsi atau fasa pelaksanaan." },
-    { "q": "Adakah Paper & Pen mempunyai inventori dan pembuatan seperti Odoo?", "a": "Ya, sebagai modul pilihan. Anda boleh menambah Inventori, HR, Perakaunan dan Pembuatan apabila perniagaan anda memerlukannya, dan bukan membayar untuk segala-galanya sejak awal." },
-    { "q": "Adakah pengalaman bahasa Arab lebih baik?", "a": "Paper & Pen mengutamakan bahasa Arab dengan antara muka kanan ke kiri sepenuhnya dan dokumen bahasa Arab, manakala sokongan bahasa Arab Odoo separa dan sering bergantung pada konfigurasi." }
+    { "q": "Adakah Paper & Pen mempunyai inventori dan pembuatan seperti Odoo?", "a": "Ya, sebagai modul pilihan. Anda boleh menambah Inventori, HR, Perakaunan dan Pembuatan apabila perniagaan anda memerlukannya, dan bukan membayar untuk segala-galanya sejak awal." }
   ],
   "related": ["/compare/paperandpen-vs-tally", "/compare/paperandpen-vs-zoho", "/free-invoicing-software", "/pricing", "/features/invoicing"],
   "ctaTitle": "Langkau projek pelaksanaan",

@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "Free forever plan", "values": [true, "Limited free tier"] },
-    { "feature": "Starting price", "values": ["Free", "Paid plans"] },
-    { "feature": "Arabic RTL interface", "values": [true, "Partial"] },
-    { "feature": "Multi-currency", "values": [true, true] },
-    { "feature": "Multi-language UI (5)", "values": [true, "Limited"] },
-    { "feature": "Local payments (Paymob)", "values": [true, false] },
-    { "feature": "GCC configurable VAT preset", "values": [true, true] },
-    { "feature": "Onboarding speed", "values": ["Minutes", "Setup needed"] },
+    { "feature": "Starting price", "values": ["Free", "$0"] },
+    { "feature": "Arabic RTL interface", "values": [true, true] },
+    { "feature": "Multi-currency", "values": [true, "Professional, $30"] },
+    { "feature": "Local payments (Paymob)", "values": [true, "PayTabs"] },
+    { "feature": "GCC configurable VAT preset", "values": [true, "Standard, $18"] },
     { "feature": "Inventory, HR & manufacturing modules", "values": [true, "Add-ons / higher tiers"] }
   ],
   "faqs": [
-    { "q": "Is Paper & Pen a good Zoho Books alternative?", "a": "Yes, especially if you want a free invoicing core, a true Arabic interface and native Gulf currencies. Zoho Books is excellent, but it has no free-forever core and its Arabic support is partial." },
+    { "q": "Is Paper & Pen a good Zoho Books alternative?", "a": "Yes, if you want VAT on your invoices without a monthly bill. Zoho Books has a free plan too, for one user and an accountant. Its plan list for Oman (25 December 2026) shows VAT tracking only from the Standard plan, at $18 a month. The free plan of Paper & Pen has 3 users and prints the VAT. Zoho Books is the better choice if you already work in other Zoho programs." },
     { "q": "Is Paper & Pen really free?", "a": "Sales and invoicing are free forever with no limit on invoices or customers. You only pay if you add optional modules such as Inventory, HR or Accounting." },
     { "q": "Does Paper & Pen handle multi-currency like Zoho?", "a": "Yes. You can invoice in OMR, AED, SAR, USD, EUR and more, with correct decimals and per-document currency." },
     { "q": "Can I take card payments like I can with Zoho?", "a": "Yes. Paymob and regional gateways are built in, so customers in the GCC and beyond can pay by card from the invoice link." },

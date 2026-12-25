@@ -166,7 +166,7 @@ const scriptFont = SCRIPT_FONTS[locale];
     <main id="main" tabindex="-1" class="flex-1">
       <slot />
     </main>
-    {!bare && <Footer locale={locale} />}
+    {!bare && <Footer locale={locale} path={seo.path} noTwin={seo.noAlternates} twinLocales={seo.alternateLocales} />}
     {!bare && <StickyCta locale={locale} signupQuery={signupQuery} />}
 
     {/* First touch (BHD-664): keep where this visitor first came from, once. The signup form sends it. */}

@@ -22,15 +22,14 @@
   ],
   "matrixCols": ["Paper & Pen", "Wafeq"],
   "matrix": [
-    { "feature": "Pelan percuma selamanya", "values": [true, "Terhad / percubaan"] },
-    { "feature": "Harga permulaan", "values": ["Percuma", "Pelan berbayar"] },
+    { "feature": "Pelan percuma selamanya", "values": [true, false] },
+    { "feature": "Harga permulaan", "values": ["Percuma", "OMR 12"] },
     { "feature": "Antara muka bahasa Arab RTL", "values": [true, true] },
     { "feature": "Pelbagai mata wang", "values": [true, true] },
     { "feature": "Antara muka pelbagai bahasa (5)", "values": [true, "AR / EN"] },
     { "feature": "Bayaran tempatan (Paymob)", "values": [true, "Berbeza-beza"] },
     { "feature": "Pratetap VAT boleh laras Teluk (GCC)", "values": [true, true] },
-    { "feature": "Inventori, HR & pembuatan", "values": [true, "Tertumpu pada perakaunan"] },
-    { "feature": "Kepantasan permulaan", "values": ["Beberapa minit", "Beberapa minit"] }
+    { "feature": "Inventori, HR & pembuatan", "values": [true, "Premium, OMR 25"] }
   ],
   "faqs": [
     { "q": "Adakah Paper & Pen alternatif Wafeq yang baik?", "a": "Ya. Ia menawarkan kekuatan bahasa Arab yang sama, tetapi bermula secara percuma dan berkembang menjadi ERP penuh dengan inventori, HR dan pembuatan, bukan perakaunan semata-mata. Wafeq kekal pilihan kukuh untuk perakaunan awan yang tertumpu." },

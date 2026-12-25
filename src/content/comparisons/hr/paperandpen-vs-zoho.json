@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "Paket zauvijek besplatno", "values": [true, "Ograničena besplatna razina"] },
-    { "feature": "Početna cijena", "values": ["Besplatno", "Plaćeni paketi"] },
-    { "feature": "Arapsko sučelje zdesna nalijevo", "values": [true, "Djelomično"] },
-    { "feature": "Više valuta", "values": [true, true] },
-    { "feature": "Sučelje na više jezika (5)", "values": [true, "Ograničeno"] },
-    { "feature": "Lokalna plaćanja (Paymob)", "values": [true, false] },
-    { "feature": "Unaprijed postavljen podesivi PDV za GCC", "values": [true, true] },
-    { "feature": "Brzina uvođenja", "values": ["Minute", "Potrebno postavljanje"] },
+    { "feature": "Početna cijena", "values": ["Besplatno", "$0"] },
+    { "feature": "Arapsko sučelje zdesna nalijevo", "values": [true, true] },
+    { "feature": "Više valuta", "values": [true, "Professional, $30"] },
+    { "feature": "Lokalna plaćanja (Paymob)", "values": [true, "PayTabs"] },
+    { "feature": "Unaprijed postavljen podesivi PDV za GCC", "values": [true, "Standard, $18"] },
     { "feature": "Moduli za zalihe, HR i proizvodnju", "values": [true, "Dodaci / više razine"] }
   ],
   "faqs": [
-    { "q": "Je li Paper & Pen dobra alternativa za Zoho Books?", "a": "Da, osobito ako želite besplatnu osnovu za fakturiranje, pravo arapsko sučelje i izvorne valute Zaljeva. Zoho Books je izvrstan, ali nema osnovu zauvijek besplatno, a podrška za arapski mu je djelomična." },
+    { "q": "Je li Paper & Pen dobra alternativa za Zoho Books?", "a": "Da, osobito ako želite besplatnu osnovu za fakturiranje, pravo arapsko sučelje i izvorne valute Zaljeva." },
     { "q": "Je li Paper & Pen stvarno besplatan?", "a": "Prodaja i fakturiranje zauvijek su besplatni, bez ograničenja broja računa ili kupaca. Plaćate samo ako dodate neobavezne module poput Zaliha, HR-a ili Računovodstva." },
     { "q": "Podržava li Paper & Pen više valuta kao Zoho?", "a": "Da. Možete fakturirati u OMR, AED, SAR, USD, EUR i drugim valutama, s ispravnim decimalama i valutom po dokumentu." },
     { "q": "Mogu li primati kartična plaćanja kao u Zohou?", "a": "Da. Paymob i regionalni pristupnici za plaćanje su ugrađeni, pa kupci u zemljama GCC-a i šire mogu platiti karticom s poveznice na računu." },

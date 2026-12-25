@@ -23,12 +23,10 @@
   "matrixCols": ["Paper & Pen", "Odoo"],
   "matrix": [
     { "feature": "Free forever plan", "values": [true, "One-app free tier"] },
-    { "feature": "Starting price", "values": ["Free", "Per-user paid"] },
-    { "feature": "Setup effort", "values": ["Minutes", "Implementation"] },
-    { "feature": "Arabic RTL interface", "values": [true, "Partial"] },
+    { "feature": "Starting price", "values": ["Free", "$0, 1 app"] },
     { "feature": "Multi-currency", "values": [true, true] },
     { "feature": "Local payments (Paymob)", "values": [true, "Via configuration"] },
-    { "feature": "GCC configurable VAT preset", "values": [true, "Configurable"] },
+    { "feature": "GCC configurable VAT preset", "values": [true, true] },
     { "feature": "Full ERP modules", "values": ["Modular add-ons", true] },
     { "feature": "Best fit", "values": ["SMBs wanting simple & free", "Complex, customised ops"] }
   ],
@@ -36,8 +34,7 @@
     { "q": "Is Paper & Pen a good Odoo alternative?", "a": "Yes, for small and medium businesses that want to start free, go live fast and work in Arabic. Odoo remains the stronger choice for highly complex, heavily customised operations with an implementation budget." },
     { "q": "Is Paper & Pen cheaper than Odoo?", "a": "The starting point is free for unlimited invoicing, with no per-user fee and no implementation cost. You only pay for optional modules you switch on." },
     { "q": "How long does setup take versus Odoo?", "a": "Minutes. You sign up, set your currency and tax, and send an invoice the same day, with no partner or implementation phase." },
-    { "q": "Does Paper & Pen have inventory and manufacturing like Odoo?", "a": "Yes, as optional modules. You can add Inventory, HR, Accounting and Manufacturing when you grow into them, rather than paying for everything up front." },
-    { "q": "Is the Arabic experience better?", "a": "Paper & Pen is Arabic-first with a full right-to-left interface and Arabic documents, where Odoo's Arabic support is partial and often depends on configuration." }
+    { "q": "Does Paper & Pen have inventory and manufacturing like Odoo?", "a": "Yes, as optional modules. You can add Inventory, HR, Accounting and Manufacturing when you grow into them, rather than paying for everything up front." }
   ],
   "related": ["/compare/paperandpen-vs-tally", "/compare/paperandpen-vs-zoho", "/free-invoicing-software", "/pricing", "/features/invoicing"],
   "ctaTitle": "Skip the implementation",

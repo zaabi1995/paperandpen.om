@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "Tarif für immer kostenlos", "values": [true, "Begrenzte Gratisstufe"] },
-    { "feature": "Einstiegspreis", "values": ["Kostenlos", "Bezahltarife"] },
-    { "feature": "Arabische Oberfläche von rechts nach links", "values": [true, "Teilweise"] },
-    { "feature": "Mehrere Währungen", "values": [true, true] },
-    { "feature": "Oberfläche in mehreren Sprachen (5)", "values": [true, "Eingeschränkt"] },
-    { "feature": "Lokale Zahlungen (Paymob)", "values": [true, false] },
-    { "feature": "Voreinstellung für einstellbare GCC-MwSt.", "values": [true, true] },
-    { "feature": "Dauer der Einrichtung", "values": ["Minuten", "Einrichtung nötig"] },
+    { "feature": "Einstiegspreis", "values": ["Kostenlos", "$0"] },
+    { "feature": "Arabische Oberfläche von rechts nach links", "values": [true, true] },
+    { "feature": "Mehrere Währungen", "values": [true, "Professional, $30"] },
+    { "feature": "Lokale Zahlungen (Paymob)", "values": [true, "PayTabs"] },
+    { "feature": "Voreinstellung für einstellbare GCC-MwSt.", "values": [true, "Standard, $18"] },
     { "feature": "Module für Lager, Personal & Fertigung", "values": [true, "Zusatzmodule / höhere Tarife"] }
   ],
   "faqs": [
-    { "q": "Ist Paper & Pen eine gute Alternative zu Zoho Books?", "a": "Ja, besonders wenn Sie einen kostenlosen Kern für Rechnungen, eine echte arabische Oberfläche und native Golfwährungen wollen. Zoho Books ist hervorragend, hat aber keinen für immer kostenlosen Kern, und die arabische Unterstützung ist nur teilweise vorhanden." },
+    { "q": "Ist Paper & Pen eine gute Alternative zu Zoho Books?", "a": "Ja, besonders wenn Sie einen kostenlosen Kern für Rechnungen, eine echte arabische Oberfläche und native Golfwährungen wollen." },
     { "q": "Ist Paper & Pen wirklich kostenlos?", "a": "Vertrieb und Rechnungen sind für immer kostenlos, ohne Begrenzung bei Rechnungen oder Kunden. Sie zahlen nur, wenn Sie optionale Module wie Lager, Personal oder Buchhaltung hinzufügen." },
     { "q": "Kann Paper & Pen mehrere Währungen wie Zoho?", "a": "Ja. Sie können in OMR, AED, SAR, USD, EUR und mehr abrechnen, mit den richtigen Dezimalstellen und einer Währung je Dokument." },
     { "q": "Kann ich Kartenzahlungen annehmen wie mit Zoho?", "a": "Ja. Paymob und regionale Zahlungsanbieter sind eingebaut, damit Kunden in den GCC-Staaten und darüber hinaus über den Rechnungslink per Karte zahlen." },

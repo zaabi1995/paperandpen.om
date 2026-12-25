@@ -23,17 +23,15 @@
   "matrixCols": ["Paper & Pen", "Zoho Books"],
   "matrix": [
     { "feature": "Tarif navždy zdarma", "values": [true, "Omezený bezplatný tarif"] },
-    { "feature": "Cena od", "values": ["Zdarma", "Placené tarify"] },
-    { "feature": "Arabské rozhraní zprava doleva", "values": [true, "Částečné"] },
-    { "feature": "Více měn", "values": [true, true] },
-    { "feature": "Vícejazyčné rozhraní (5)", "values": [true, "Omezené"] },
-    { "feature": "Místní platby (Paymob)", "values": [true, false] },
-    { "feature": "Předvolba nastavitelné DPH pro státy Zálivu", "values": [true, true] },
-    { "feature": "Rychlost zahájení", "values": ["Minuty", "Vyžaduje nastavení"] },
+    { "feature": "Cena od", "values": ["Zdarma", "$0"] },
+    { "feature": "Arabské rozhraní zprava doleva", "values": [true, true] },
+    { "feature": "Více měn", "values": [true, "Professional, $30"] },
+    { "feature": "Místní platby (Paymob)", "values": [true, "PayTabs"] },
+    { "feature": "Předvolba nastavitelné DPH pro státy Zálivu", "values": [true, "Standard, $18"] },
     { "feature": "Moduly Sklad, HR a výroba", "values": [true, "Doplňky / vyšší tarify"] }
   ],
   "faqs": [
-    { "q": "Je Paper & Pen dobrá alternativa k Zoho Books?", "a": "Ano, zvlášť pokud chcete bezplatné fakturační jádro, opravdové arabské rozhraní a nativní měny Zálivu. Zoho Books je výborné, ale nemá jádro navždy zdarma a arabskou podporu má částečnou." },
+    { "q": "Je Paper & Pen dobrá alternativa k Zoho Books?", "a": "Ano, zvlášť pokud chcete bezplatné fakturační jádro, opravdové arabské rozhraní a nativní měny Zálivu." },
     { "q": "Je Paper & Pen opravdu zdarma?", "a": "Prodej a fakturace jsou navždy zdarma bez omezení počtu faktur či zákazníků. Platíte jen tehdy, když přidáte volitelné moduly, jako je Sklad, HR nebo Účetnictví." },
     { "q": "Zvládá Paper & Pen více měn jako Zoho?", "a": "Ano. Můžete fakturovat v OMR, AED, SAR, USD, EUR a dalších, se správnými desetinnými místy a měnou u každého dokladu." },
     { "q": "Mohu přijímat platby kartou jako u Zoho?", "a": "Ano. Paymob a regionální brány jsou v ceně, takže zákazníci v zemích Zálivu i jinde mohou platit kartou z odkazu na fakturu." },

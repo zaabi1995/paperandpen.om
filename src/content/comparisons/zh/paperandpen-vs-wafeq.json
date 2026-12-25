@@ -22,15 +22,14 @@
   ],
   "matrixCols": ["Paper & Pen", "Wafeq"],
   "matrix": [
-    { "feature": "永久免费方案", "values": [true, "有限 / 试用"] },
-    { "feature": "起步价格", "values": ["免费", "付费方案"] },
+    { "feature": "永久免费方案", "values": [true, false] },
+    { "feature": "起步价格", "values": ["免费", "OMR 12"] },
     { "feature": "阿拉伯语从右到左界面", "values": [true, true] },
     { "feature": "多币种", "values": [true, true] },
     { "feature": "多语言界面（5 种）", "values": [true, "阿拉伯语 / 英语"] },
     { "feature": "本地收款（Paymob）", "values": [true, "视情况而定"] },
     { "feature": "海湾地区可配置增值税预设", "values": [true, true] },
-    { "feature": "库存、人事与生产制造", "values": [true, "侧重会计"] },
-    { "feature": "上手速度", "values": ["几分钟", "几分钟"] }
+    { "feature": "库存、人事与生产制造", "values": [true, "Premium, OMR 25"] }
   ],
   "faqs": [
     { "q": "Paper & Pen 是好的 Wafeq 替代方案吗？", "a": "是的。它提供同样阿拉伯语优先的优势，但免费起步，并能扩展为包含库存、人事和生产制造的完整 ERP，而不只是会计。对于专注的云端会计，Wafeq 仍是不错的选择。" },

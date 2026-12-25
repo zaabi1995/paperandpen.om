@@ -23,12 +23,10 @@
   "matrixCols": ["Paper & Pen", "Odoo"],
   "matrix": [
     { "feature": "Örökre ingyenes csomag", "values": [true, "Egyalkalmazásos ingyenes szint"] },
-    { "feature": "Kezdő ár", "values": ["Ingyenes", "Felhasználónként fizetős"] },
-    { "feature": "Bevezetési ráfordítás", "values": ["Percek", "Bevezetési projekt"] },
-    { "feature": "Arab, jobbról balra író felület", "values": [true, "Részleges"] },
+    { "feature": "Kezdő ár", "values": ["Ingyenes", "$0, 1 app"] },
     { "feature": "Több pénznem", "values": [true, true] },
     { "feature": "Helyi fizetés (Paymob)", "values": [true, "Beállítással"] },
-    { "feature": "Előre beállított, testre szabható Öböl menti ÁFA", "values": [true, "Beállítható"] },
+    { "feature": "Előre beállított, testre szabható Öböl menti ÁFA", "values": [true, true] },
     { "feature": "Teljes ERP-modulok", "values": ["Moduláris kiegészítők", true] },
     { "feature": "Kinek ideális", "values": ["Egyszerűséget és ingyenességet kereső kkv-knak", "Összetett, testreszabott működéshez"] }
   ],
@@ -36,8 +34,7 @@
     { "q": "Jó Odoo-alternatíva a Paper & Pen?", "a": "Igen, azoknak a kis- és középvállalkozásoknak, amelyek ingyen szeretnének kezdeni, gyorsan élesbe állni és arabul dolgozni. A nagyon összetett, erősen testreszabott, bevezetési kerettel rendelkező működéshez az Odoo marad az erősebb választás." },
     { "q": "Olcsóbb a Paper & Pen, mint az Odoo?", "a": "A kezdés ingyenes, korlátlan számlázással, felhasználónkénti díj és bevezetési költség nélkül. Csak a bekapcsolt választható modulokért fizet." },
     { "q": "Mennyi ideig tart a bevezetés az Odoo-hoz képest?", "a": "Perceket. Regisztrál, beállítja a pénznemet és az adót, és még aznap számlát küld, partner és bevezetési szakasz nélkül." },
-    { "q": "Van a Paper & Pen-ben készlet és gyártás, mint az Odoo-ban?", "a": "Igen, választható modulokként. A Készletet, a HR-t, a Könyvelést és a Gyártást akkor adhatja hozzá, amikor szüksége lesz rájuk, ahelyett hogy mindenért előre fizetne." },
-    { "q": "Jobb az arab nyelvű élmény?", "a": "A Paper & Pen arab nyelvre épül, teljes, jobbról balra író felülettel és arab nyelvű bizonylatokkal, míg az Odoo arab támogatása részleges, és gyakran a beállításoktól függ." }
+    { "q": "Van a Paper & Pen-ben készlet és gyártás, mint az Odoo-ban?", "a": "Igen, választható modulokként. A Készletet, a HR-t, a Könyvelést és a Gyártást akkor adhatja hozzá, amikor szüksége lesz rájuk, ahelyett hogy mindenért előre fizetne." }
   ],
   "related": ["/compare/paperandpen-vs-tally", "/compare/paperandpen-vs-zoho", "/free-invoicing-software", "/pricing", "/features/invoicing"],
   "ctaTitle": "Hagyja ki a bevezetési projektet",
