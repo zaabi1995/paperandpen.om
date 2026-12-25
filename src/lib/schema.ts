@@ -15,6 +15,8 @@ export function organization() {
     name: 'Paper and Pen Company LLC',
     url: `${SITE}/`,
     logo: `${SITE}/logo.svg`,
+    // From the CR certificate, valid to 22 July 2029.
+    identifier: { '@type': 'PropertyValue', name: 'Commercial Registration', value: '1564213' },
     // r372 / ledger llm20-13. schema.org telephone is a MACHINE field: keep it
     // E.164 ('+96891161761'), the form every other property publishes, so a
     // consumer comparing schema strings reads one BHD line as one. The human
