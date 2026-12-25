@@ -9,7 +9,7 @@
   "heroEyebrow": "Odobrenja",
   "heroTitle": "Izdajte <em class=\"text-copper-400 not-italic\">odobrenja</em> na ispravan način",
   "heroSubtitle": "Ispravite račun zbog povrata robe, povrata novca ili korekcije pravim odobrenjem, jasnim revizijskim tragom i automatskim knjiženjem. U bilo kojoj valuti.",
-  "heroBullets": ["Zauvijek besplatno", "Povezano s izvornim računom", "Knjiži ispravnu stavku"],
+  "heroBullets": ["{{price:accounting}}", "Povezano s izvornim računom", "Knjiži ispravnu stavku"],
   "features": [
     { "icon": "doc", "title": "Pravi dokument odobrenja", "desc": "Numerirano odobrenje povezano s izvornim računom, nikad tiha izmjena." },
     { "icon": "refresh", "title": "Ispravlja saldo", "desc": "Smanjuje saldo kupca i ispravno stornira porez na odobreni iznos." },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "Za što se koristi odobrenje?", "a": "Za smanjenje ili poništenje iznosa koji kupac duguje po računu, najčešće zbog povrata robe, povrata novca, preplate ili ispravka. Odobrenje umanjuje račun, a ne briše ga." },
-    { "q": "Je li izrada odobrenja besplatna?", "a": "Da. Izdavanje i praćenje odobrenja zauvijek je besplatno u Paper & Pen." },
+    { "q": "Je li izrada odobrenja besplatna?", "a": "To je neobavezan, plaćeni dodatni modul. {{price:accounting}}. Počnite s besplatnim fakturiranjem, a zalihe, plaće i računovodstvo dodajte tek kad vam zatrebaju." },
     { "q": "Stornira li odobrenje PDV?", "a": "Da. Paper & Pen automatski stornira porez na odobreni neto iznos, pa vaša pozicija PDV-a ili GST-a ostaje točna." },
     { "q": "Mogu li odobriti samo dio računa?", "a": "Da. Odobrite cijeli račun ili samo određene stavke i količine. Saldo kupca prilagođava se tome." },
     { "q": "Koja je razlika između odobrenja i terećenja?", "a": "Odobrenje izdaje prodavatelj kako bi smanjio ono što kupac duguje. Terećenje obično izdaje kupac (ili se izdaje radi povećanja duga), na primjer da bi se potraživala preplata ili naplatio dodatni iznos." }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "Izdajte odobrenje bez brige",
   "ctaSub": "Otvorite besplatan Paper & Pen radni prostor i ispravite bilo koji račun pravim, provjerljivim odobrenjem za nekoliko sekundi."
 }

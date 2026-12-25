@@ -27,9 +27,12 @@
     { "feature": "Arabic RTL na interface", "values": [true, true] },
     { "feature": "Multi-currency", "values": [true, true] },
     { "feature": "UI sa maraming wika (5)", "values": [true, "AR / EN"] },
-    { "feature": "Lokal na bayad (Paymob)", "values": [true, "Depende"] },
+    { "feature": "Lokal na bayad (Paymob)", "values": [true, "Stripe"] },
     { "feature": "Preset na naa-adjust na GCC VAT", "values": [true, true] },
     { "feature": "Imbentaryo, HR at manufacturing", "values": ["Modular na add-on", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Magandang alternatibo ba sa Wafeq ang Paper & Pen?", "a": "Oo. Nag-aalok ito ng parehong lakas sa pagiging Arabic-first, pero libre sa simula at lumalawak bilang buong ERP na may imbentaryo, HR at manufacturing, hindi accounting lang. Nananatiling malakas na pagpili ang Wafeq para sa nakatuong cloud accounting." },

@@ -9,7 +9,7 @@
   "heroEyebrow": "Dobavnice",
   "heroTitle": "Vsakič pošljite blago z jasno <em class=\"text-copper-400 not-italic\">dobavnico</em>",
   "heroSubtitle": "Navedite blago, ki ga dostavljate, ob prevzemu zabeležite potrdilo o dostavi, nato pa dobavnico z enim klikom pretvorite v račun. Deluje povsod.",
-  "heroBullets": ["Brezplačno za vedno", "Potrdilo o prevzemu", "Pretvorba v račun"],
+  "heroBullets": ["{{price:delivery}}", "Potrdilo o prevzemu", "Pretvorba v račun"],
   "features": [
     { "icon": "truck", "title": "Dokument za odpremo blaga", "desc": "Na čisti dobavnici z vašo blagovno znamko navedite poslane artikle in količine, s cenami ali brez." },
     { "icon": "check", "title": "Potrdilo o prevzemu", "desc": "Zabeležite, kdo je blago prevzel in kdaj, da dostave nikoli niso sporne." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Kakšna je razlika med dobavnico in računom?", "a": "Dobavnica navaja in potrjuje dostavljeno blago brez zahteve za plačilo. Račun zahteva plačilo. Dobavnico lahko z enim klikom pretvorite v račun." },
-    { "q": "Ali je izdelovalec dobavnic brezplačen?", "a": "Da. Ustvarjanje, pošiljanje in spremljanje dobavnic je v Paper & Pen brezplačno za vedno." },
+    { "q": "Ali je izdelovalec dobavnic brezplačen?", "a": "To je izbirni plačljivi dodatek. {{price:delivery}}. Začnite z brezplačnimi računi, nato dodajte zaloge, plače in računovodstvo šele, ko jih potrebujete." },
     { "q": "Ali lahko dobavnica skrije cene?", "a": "Da. Izberite prikaz cen ali le količin, kar je koristno, kadar skladišče ali kurir ne sme videti cen." },
     { "q": "Ali beleži potrdilo o prevzemu?", "a": "Da. Zabeležite, kdo je blago prevzel in kdaj, da dostava pozneje nikoli ni sporna." },
     { "q": "Ali dobavnica posodobi moje zaloge?", "a": "Z izbirnim modulom Zaloge lahko dobavnica samodejno zmanjša stanje zalog, ko blago odide." }

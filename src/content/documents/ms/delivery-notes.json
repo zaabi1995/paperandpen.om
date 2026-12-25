@@ -9,7 +9,7 @@
   "heroEyebrow": "Nota penghantaran",
   "heroTitle": "Hantar barang dengan <em class=\"text-copper-400 not-italic\">nota penghantaran</em> yang jelas setiap kali",
   "heroSubtitle": "Senaraikan barang yang anda hantar, rekod bukti penghantaran semasa diterima, kemudian tukar nota penghantaran kepada invois dengan satu klik. Berfungsi di mana-mana.",
-  "heroBullets": ["Percuma selamanya", "Bukti penghantaran", "Tukar kepada invois"],
+  "heroBullets": ["{{price:delivery}}", "Bukti penghantaran", "Tukar kepada invois"],
   "features": [
     { "icon": "truck", "title": "Dokumen penghantaran barang", "desc": "Senaraikan item dan kuantiti yang dihantar, dengan atau tanpa harga, pada nota berjenama yang kemas." },
     { "icon": "check", "title": "Bukti penghantaran", "desc": "Rekod siapa yang menerima barang dan bila, supaya penghantaran tidak dipertikaikan." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Apakah perbezaan antara nota penghantaran dan invois?", "a": "Nota penghantaran menyenaraikan dan mengesahkan barang yang dihantar, tanpa tuntutan bayaran. Invois meminta bayaran. Anda boleh menukar nota penghantaran kepada invois dengan satu klik." },
-    { "q": "Adakah pembuat nota penghantaran ini percuma?", "a": "Ya. Mencipta, menghantar dan menjejak nota penghantaran adalah percuma selamanya di Paper & Pen." },
+    { "q": "Adakah pembuat nota penghantaran ini percuma?", "a": "Ia ialah modul tambahan berbayar pilihan. {{price:delivery}}. Mula dengan invois percuma, kemudian tambah stok, gaji dan perakaunan hanya apabila anda memerlukannya." },
     { "q": "Bolehkah nota penghantaran menyembunyikan harga?", "a": "Ya. Pilih untuk memaparkan harga atau kuantiti sahaja, berguna apabila gudang atau kurier tidak sepatutnya melihat harga." },
     { "q": "Adakah ia merekod bukti penghantaran?", "a": "Ya. Rekod siapa yang menerima barang dan bila, supaya penghantaran tidak dipertikaikan kemudian." },
     { "q": "Adakah nota penghantaran mengemas kini stok saya?", "a": "Dengan modul Inventori pilihan, nota penghantaran boleh mengurangkan paras stok secara automatik apabila barang keluar." }

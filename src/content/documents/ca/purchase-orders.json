@@ -8,8 +8,8 @@
   "keywords": "ordre de compra, crear ordre de compra, oc, programari d'ordres de compra, ordre de compra gratis, comanda a proveïdor, de l'ordre de compra a la factura",
   "heroEyebrow": "Ordres de compra",
   "heroTitle": "Compra als proveïdors amb <em class=\"text-copper-400 not-italic\">ordres de compra</em> com cal",
-  "heroSubtitle": "Crea, aprova i envia ordres de compra als proveïdors en qualsevol moneda, i després quadra-les amb els lliuraments i les factures amb una traçabilitat neta. Gratis per sempre.",
-  "heroBullets": ["Gratis per sempre", "Aprova abans d'enviar", "Quadra-les amb les factures dels proveïdors"],
+  "heroSubtitle": "Crea, aprova i envia ordres de compra als proveïdors en qualsevol moneda, i després quadra-les amb els lliuraments i les factures amb una traçabilitat neta.",
+  "heroBullets": ["{{price:inventory}}", "Aprova abans d'enviar", "Quadra-les amb les factures dels proveïdors"],
   "features": [
     { "icon": "cart", "title": "Ordres de compra amb la teva marca", "desc": "Emet als proveïdors ordres de compra clares i numerades, amb les teves condicions i les dades de lliurament." },
     { "icon": "check", "title": "Aprovació abans d'enviar", "desc": "Fes passar les ordres per una aprovació interna perquè no es compri res sense vistiplau." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Per a què serveix una ordre de compra?", "a": "Per demanar formalment béns o serveis a un proveïdor a un preu pactat, controlar la despesa amb aprovacions i donar al proveïdor una referència per indicar a la factura." },
-    { "q": "El programari d'ordres de compra és gratuït?", "a": "Sí. Crear, aprovar i seguir ordres de compra és gratis per sempre a Paper & Pen." },
+    { "q": "El programari d'ordres de compra és gratuït?", "a": "És un complement opcional de pagament. {{price:inventory}}. Comença amb la facturació gratuïta i afegeix estoc, nòmines i comptabilitat només quan els necessitis." },
     { "q": "Puc aprovar una ordre de compra abans d'enviar-la?", "a": "Sí. Fes passar les ordres de compra per una aprovació interna perquè no es demani res sense el vistiplau adequat." },
     { "q": "Puc quadrar una ordre de compra amb la factura del proveïdor?", "a": "Sí. Converteix una ordre rebuda en factura de proveïdor i quadra-la a tres bandes amb l'ordre i la mercaderia rebuda per detectar diferències." },
     { "q": "Rebre una ordre de compra actualitza l'estoc?", "a": "Amb el mòdul opcional d'Inventari, rebre mercaderia contra una ordre augmenta els nivells d'estoc automàticament." }

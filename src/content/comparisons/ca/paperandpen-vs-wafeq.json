@@ -27,9 +27,12 @@
     { "feature": "Interfície en àrab de dreta a esquerra", "values": [true, true] },
     { "feature": "Multimoneda", "values": [true, true] },
     { "feature": "Interfície multilingüe (5)", "values": [true, "AR / EN"] },
-    { "feature": "Pagaments locals (Paymob)", "values": [true, "Variable"] },
+    { "feature": "Pagaments locals (Paymob)", "values": [true, "Stripe"] },
     { "feature": "IVA configurable del GCC predefinit", "values": [true, true] },
     { "feature": "Inventari, RH i producció", "values": ["Complements modulars", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen és una bona alternativa a Wafeq?", "a": "Sí. Ofereix la mateixa força en àrab, però comença gratis i s'amplia fins a un ERP complet amb inventari, RH i producció, no només comptabilitat. Wafeq continua sent una bona opció per a una comptabilitat al núvol centrada." },

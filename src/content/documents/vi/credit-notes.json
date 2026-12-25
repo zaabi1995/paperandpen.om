@@ -3,13 +3,13 @@
   "slug": "credit-notes",
   "order": 5,
   "title": "Giấy báo có",
-  "metaTitle": "Phần mềm lập giấy báo có miễn phí · Paper & Pen",
+  "metaTitle": "Phần mềm lập giấy báo có · Paper & Pen",
   "metaDescription": "Lập giấy báo có chuyên nghiệp online miễn phí, bằng mọi loại tiền tệ. Điều chỉnh hóa đơn khi có hàng trả lại, hoàn tiền hoặc sửa sai bằng một chứng từ đúng chuẩn.",
   "keywords": "giấy báo có, lập giấy báo có, credit note, hóa đơn hoàn tiền, hàng trả lại, phần mềm giấy báo có, giấy báo có thuế gtgt",
   "heroEyebrow": "Giấy báo có",
   "heroTitle": "Lập <em class=\"text-copper-400 not-italic\">giấy báo có</em> đúng cách",
   "heroSubtitle": "Điều chỉnh hóa đơn khi có hàng trả lại, hoàn tiền hoặc sửa sai bằng một giấy báo có đúng chuẩn, có dấu vết kiểm toán rõ ràng và bút toán kế toán tự động. Bằng mọi loại tiền tệ.",
-  "heroBullets": ["Miễn phí mãi mãi", "Liên kết với hóa đơn gốc", "Tự ghi đúng bút toán"],
+  "heroBullets": ["{{price:accounting}}", "Liên kết với hóa đơn gốc", "Tự ghi đúng bút toán"],
   "features": [
     { "icon": "doc", "title": "Chứng từ ghi có đúng chuẩn", "desc": "Giấy báo có có số thứ tự, liên kết với hóa đơn gốc, không bao giờ là một lần sửa âm thầm." },
     { "icon": "refresh", "title": "Điều chỉnh số dư", "desc": "Giảm số dư của khách hàng và hoàn thuế đúng trên phần giá trị được ghi có." },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "Giấy báo có dùng để làm gì?", "a": "Để giảm hoặc hủy số tiền khách hàng nợ trên một hóa đơn, thường là do hàng trả lại, hoàn tiền, thu dư hoặc sửa sai. Giấy báo có bù trừ hóa đơn chứ không xóa hóa đơn." },
-    { "q": "Lập giấy báo có có miễn phí không?", "a": "Có. Lập và theo dõi giấy báo có miễn phí mãi mãi trên Paper & Pen." },
+    { "q": "Lập giấy báo có có miễn phí không?", "a": "Đây là mô-đun bổ sung trả phí, tùy chọn. {{price:accounting}}. Bắt đầu với hóa đơn miễn phí, rồi chỉ thêm kho hàng, tiền lương và kế toán khi bạn cần." },
     { "q": "Giấy báo có có hoàn thuế GTGT không?", "a": "Có. Paper & Pen tự động hoàn thuế trên giá trị chưa thuế được ghi có, nên vị thế thuế GTGT hoặc GST của bạn luôn đúng." },
     { "q": "Tôi có thể chỉ ghi có một phần hóa đơn không?", "a": "Được. Bạn có thể ghi có toàn bộ hóa đơn hoặc chỉ một số dòng và số lượng nhất định. Số dư của khách hàng sẽ điều chỉnh theo." },
     { "q": "Giấy báo có khác giấy báo nợ thế nào?", "a": "Giấy báo có do người bán lập để giảm số tiền khách hàng nợ. Giấy báo nợ thường do người mua lập (hoặc dùng để tăng số tiền phải trả), ví dụ để đòi lại khoản thanh toán thừa hoặc tính thêm một khoản phí." }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "Lập giấy báo có một cách tự tin",
   "ctaSub": "Tạo không gian làm việc Paper & Pen miễn phí và điều chỉnh bất kỳ hóa đơn nào bằng một giấy báo có đúng chuẩn, dễ kiểm toán chỉ trong vài giây."
 }

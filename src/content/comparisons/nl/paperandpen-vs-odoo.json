@@ -25,10 +25,15 @@
     { "feature": "Gratis abonnement voor altijd", "values": [true, "Gratis niveau met één app"] },
     { "feature": "Startprijs", "values": ["Gratis", "$0, 1 app"] },
     { "feature": "Meerdere valuta", "values": [true, true] },
-    { "feature": "Lokale betalingen (Paymob)", "values": [true, "Via configuratie"] },
+    { "feature": "Lokale betalingen (Paymob)", "values": [true, true] },
     { "feature": "Instelbare btw voor de GCC als standaard", "values": [true, true] },
     { "feature": "Volledige ERP-modules", "values": ["Modulaire add-ons", true] },
     { "feature": "Past het best bij", "values": ["Mkb dat het eenvoudig en gratis wil", "Complexe, aangepaste bedrijfsvoering"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Is Paper & Pen een goed alternatief voor Odoo?", "a": "Ja, voor kleine en middelgrote bedrijven die gratis willen beginnen, snel live willen gaan en in het Arabisch willen werken. Odoo blijft de sterkere keuze voor zeer complexe, sterk aangepaste bedrijfsvoering met een implementatiebudget." },

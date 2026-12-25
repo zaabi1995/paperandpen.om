@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens on pätevä, ilmaiseksi aloitettava laskutus- ja liiketoimintapaketti. Paper & Pen on yhtä antelias ilmaisena ja lisää aidon arabiankielisen käyttöliittymän, Lahden alueen valuutat, GCC-maiden ALV:n ja paikalliset maksut. Rehellinen vertailu.",
   "heroBullets": ["Myynti ja laskutus ilmaiseksi ikuisesti", "Aito arabian RTL-käyttöliittymä", "OMR, AED, SAR ja Paymob valmiina"],
   "features": [
-    { "icon": "check", "title": "Ilmainen aloittaa", "desc": "Rajaton laskutus ilmaiseksi ikuisesti Refrensin tapaan, ja maksulliset moduulit vasta kasvaessasi." },
+    { "icon": "check", "title": "Ilmainen aloittaa", "desc": "Rajaton laskutus ilmaiseksi ikuisesti, ja maksulliset moduulit vasta kasvaessasi." },
     { "icon": "globe", "title": "Arabia edellä", "desc": "Täysi oikealta vasemmalle kirjoitettava arabiankielinen käyttöliittymä ja tositteet sekä englanti, hindi, bengali ja urdu." },
     { "icon": "card", "title": "Lahden alueelle valmiit maksut", "desc": "Paymob ja alueelliset maksunvälittäjät sisäänrakennettuina, OMR, AED ja SAR valmiina sekä GCC-maiden säädettävä ALV-esiasetus." }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "Ikuisesti ilmainen paketti", "values": [true, true] },
+    { "feature": "Ikuisesti ilmainen paketti", "values": [true, "15 asiakirjaa"] },
     { "feature": "Aloitushinta", "values": ["Ilmainen", "Ilmainen, maksulliset tasot"] },
-    { "feature": "Monivaluuttaisuus", "values": [true, true] },
-    { "feature": "Paikalliset maksut (Paymob)", "values": [true, "Vaihtelee alueittain"] },
-    { "feature": "GCC-maiden säädettävä ALV-esiasetus", "values": [true, "Määritettävissä"] },
-    { "feature": "OMR / AED / SAR valmiina", "values": [true, "Määritettävissä"] },
-    { "feature": "Varasto, HR ja tuotanto", "values": ["Modulaariset lisäosat", "Laskutuspainotteinen"] }
+    { "feature": "Monivaluuttaisuus", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Onko Paper & Pen hyvä vaihtoehto Refrensille?", "a": "Kyllä, erityisesti Lahden alueen ja arabiankielisille yrityksille. Molemmat alkavat ilmaisina, mutta Paper & Pen lisää aidon arabiankielisen käyttöliittymän, Lahden alueen valuutat valmiina, GCC-maiden säädettävän ALV-esiasetuksen ja Paymob-maksut." },

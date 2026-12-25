@@ -3,13 +3,13 @@
   "slug": "debit-notes",
   "order": 6,
   "title": "Terećenja",
-  "metaTitle": "Softver za terećenja · Izradite terećenja besplatno · Paper & Pen",
-  "metaDescription": "Izradite profesionalna terećenja online besplatno, u bilo kojoj valuti. Evidentirajte dodatne troškove ili ispravke prema dobavljaču pravim dokumentom.",
+  "metaTitle": "Softver za terećenja · Paper & Pen",
+  "metaDescription": "Izdajte terećenje kako biste povećali dugovani iznos ili potraživali od dobavljača, uz jasan revizijski trag i ispravno knjiženje.",
   "keywords": "terećenje, knjižno terećenje, izrada terećenja, debit note, terećenje dobavljača, povrat nabave, softver za terećenja, terećenje s pdv-om",
   "heroEyebrow": "Terećenja",
   "heroTitle": "Evidentirajte dodatne troškove pravim <em class=\"text-copper-400 not-italic\">terećenjem</em>",
   "heroSubtitle": "Izdajte terećenje kako biste povećali dugovani iznos ili potraživali od dobavljača, uz jasan revizijski trag i ispravno knjiženje. U bilo kojoj valuti.",
-  "heroBullets": ["Zauvijek besplatno", "Povezano s izvornim dokumentom", "Knjiži ispravnu stavku"],
+  "heroBullets": ["{{price:accounting}}", "Povezano s izvornim dokumentom", "Knjiži ispravnu stavku"],
   "features": [
     { "icon": "doc", "title": "Pravi dokument terećenja", "desc": "Numerirano terećenje povezano s izvornim računom ili ulaznim računom, potpuno dokumentirano." },
     { "icon": "refresh", "title": "Ispravlja saldo", "desc": "Ispravno povećava dugovani iznos ili bilježi potraživanje prema dobavljaču." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Za što se koristi terećenje?", "a": "Za evidentiranje povećanja dugovanog iznosa, poput dodatnog troška na računu ili potraživanja kupca prema dobavljaču zbog povrata ili preplate." },
-    { "q": "Je li izrada terećenja besplatna?", "a": "Da. Izdavanje i praćenje terećenja zauvijek je besplatno u Paper & Pen." },
+    { "q": "Je li izrada terećenja besplatna?", "a": "To je neobavezan, plaćeni dodatni modul. {{price:accounting}}. Počnite s besplatnim fakturiranjem, a zalihe, plaće i računovodstvo dodajte tek kad vam zatrebaju." },
     { "q": "Koja je razlika između terećenja i odobrenja?", "a": "Terećenje povećava dugovani iznos ili bilježi potraživanje, a često ga izdaje kupac. Odobrenje smanjuje ono što kupac duguje, a izdaje ga prodavatelj." },
     { "q": "Utječe li terećenje na porez?", "a": "Da. Paper & Pen automatski obračunava ili vraća porez na točan neto iznos, pa vaša evidencija PDV-a ili GST-a ostaje točna." },
     { "q": "Mogu li povezati terećenje s ulaznim računom dobavljača?", "a": "Da. Izdajte terećenje na izvorni račun ili ulazni račun dobavljača kako bi se oba salda uskladila uz jasan revizijski trag." }

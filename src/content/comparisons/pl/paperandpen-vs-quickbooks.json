@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Plan darmowy na zawsze", "values": [true, false] },
-    { "feature": "Cena początkowa", "values": ["Za darmo", "Subskrypcja miesięczna"] },
-    { "feature": "Interfejs arabski RTL", "values": [true, "Ograniczony"] },
-    { "feature": "Wiele walut", "values": [true, "Wyższe plany"] },
-    { "feature": "Interfejs w 5 językach", "values": [true, "Ograniczony"] },
-    { "feature": "Płatności lokalne (Paymob)", "values": [true, "Różnie"] },
-    { "feature": "Gotowy konfigurowalny VAT dla krajów Zatoki", "values": [true, "Do skonfigurowania"] },
-    { "feature": "Magazyn, HR i produkcja", "values": ["Modułowe dodatki", "Dodatki / wyższe plany"] }
+    { "feature": "Cena początkowa", "values": ["Za darmo", "OMR 8.843"] },
+    { "feature": "Interfejs arabski RTL", "values": [true, true] },
+    { "feature": "Wiele walut", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Interfejs w 5 językach", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Czy Paper & Pen to dobra alternatywa dla QuickBooks?", "a": "Tak, zwłaszcza w regionie Zatoki i dla zespołów arabskojęzycznych, które chcą darmowego rdzenia fakturowania i natywnych walut Zatoki. QuickBooks jest świetny na swoich głównych rynkach, ale nie ma planu darmowego na zawsze i ma ograniczone wsparcie arabskiego." },
+    { "q": "Czy Paper & Pen to dobra alternatywa dla QuickBooks?", "a": "Tak, zwłaszcza w regionie Zatoki i dla zespołów arabskojęzycznych, które chcą darmowego rdzenia fakturowania i natywnych walut Zatoki. QuickBooks jest świetny na swoich głównych rynkach, ale nie ma planu darmowego na zawsze." },
     { "q": "Czy Paper & Pen jest darmowy, w przeciwieństwie do QuickBooks?", "a": "Sprzedaż i fakturowanie są darmowe na zawsze, bez miesięcznej subskrypcji. Płacisz tylko za opcjonalne moduły, takie jak Magazyn, HR czy Księgowość." },
     { "q": "Czy Paper & Pen obsługuje wiele walut?", "a": "Tak, już w darmowym rdzeniu. Możesz fakturować w OMR, AED, SAR, USD, EUR i innych, z poprawną liczbą miejsc po przecinku w każdym dokumencie." },
     { "q": "Czy klienci mogą płacić faktury kartą?", "a": "Tak. Paymob i regionalne bramki są wbudowane, więc klienci w krajach Zatoki i poza nimi płacą z linku do faktury." },

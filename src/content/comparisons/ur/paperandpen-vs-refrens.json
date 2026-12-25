@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens ایک قابل، مفت سے شروع ہونے والا انوائسنگ اور کاروباری سویٹ ہے۔ Paper & Pen مفت کی فراخدلی سے ہم آہنگ ہے اور ایک حقیقی عربی انٹرفیس، خلیجی کرنسیاں، GCC VAT اور مقامی ادائیگیاں شامل کرتا ہے۔ ایک ایماندارانہ موازنہ۔",
   "heroBullets": ["سیلز اور انوائسنگ کے لیے ہمیشہ مفت", "حقیقی عربی RTL انٹرفیس", "مقامی OMR، AED، SAR اور Paymob"],
   "features": [
-    { "icon": "check", "title": "مفت سے شروع", "desc": "Refrens کی طرح لامحدود انوائسنگ ہمیشہ کے لیے مفت، ادائیگی والے ماڈیولز صرف آپ کی ترقی کے ساتھ۔" },
+    { "icon": "check", "title": "مفت سے شروع", "desc": "لامحدود انوائسنگ ہمیشہ کے لیے مفت، ادائیگی والے ماڈیولز صرف آپ کی ترقی کے ساتھ۔" },
     { "icon": "globe", "title": "عربی کو ترجیح", "desc": "مکمل دائیں سے بائیں عربی انٹرفیس اور دستاویزات، انگریزی، ہندی، بنگالی اور اردو کے علاوہ۔" },
     { "icon": "card", "title": "خلیج کے لیے تیار ادائیگیاں", "desc": "Paymob اور علاقائی گیٹ ویز بلٹ ان، مقامی OMR، AED اور SAR اور قابل ترتیب GCC VAT پری سیٹ کے ساتھ۔" }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "ہمیشہ مفت پلان", "values": [true, true] },
+    { "feature": "ہمیشہ مفت پلان", "values": [true, "15 دستاویزات"] },
     { "feature": "ابتدائی قیمت", "values": ["مفت", "مفت، ادائیگی والے درجے"] },
-    { "feature": "کثیر کرنسی", "values": [true, true] },
-    { "feature": "مقامی ادائیگیاں (Paymob)", "values": [true, "خطے کے لحاظ سے مختلف"] },
-    { "feature": "GCC قابل ترتیب VAT پری سیٹ", "values": [true, "قابل ترتیب"] },
-    { "feature": "مقامی OMR / AED / SAR", "values": [true, "قابل ترتیب"] },
-    { "feature": "انوینٹری، HR اور مینوفیکچرنگ", "values": ["ماڈیولر ایڈ آنز", "انوائسنگ پر مرکوز"] }
+    { "feature": "کثیر کرنسی", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "کیا Paper & Pen ایک اچھا Refrens متبادل ہے؟", "a": "جی ہاں، خاص طور پر خلیجی اور عربی بولنے والے کاروباروں کے لیے۔ دونوں مفت شروع ہوتے ہیں، لیکن Paper & Pen ایک حقیقی عربی انٹرفیس، مقامی خلیجی کرنسیاں، GCC قابل ترتیب VAT پری سیٹ اور Paymob ادائیگیاں شامل کرتا ہے۔" },

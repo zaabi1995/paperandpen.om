@@ -25,8 +25,10 @@
     { "feature": "Paket brezplačno za vedno", "values": [true, false] },
     { "feature": "Začetna cena", "values": ["Brezplačno", "AED 78"] },
     { "feature": "Dostop v oblaku / brskalniku", "values": [true, "Dodatek"] },
-    { "feature": "Več valut", "values": [true, true] },
-    { "feature": "Moduli za zaloge in kadre", "values": ["Modularni dodatki", "Zaloge da, kadri omejeno"] }
+    { "feature": "Več valut", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "tallysolutions.com/mena/buy-tally", "url": "https://tallysolutions.com/mena/buy-tally/", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Ali je Paper & Pen dobra alternativa za Tally?", "a": "Da, če želite dostop v oblaku, spletna plačila in arabski vmesnik, ne da bi kupili licenco. Tally ostaja močan za zakonsko predpisano knjigovodstvo brez povezave, ki ga vodi usposobljen operater." },

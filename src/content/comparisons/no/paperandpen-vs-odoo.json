@@ -25,10 +25,15 @@
     { "feature": "Plan som er gratis for alltid", "values": [true, "Gratisnivå med én app"] },
     { "feature": "Startpris", "values": ["Gratis", "$0, 1 app"] },
     { "feature": "Flere valutaer", "values": [true, true] },
-    { "feature": "Lokale betalinger (Paymob)", "values": [true, "Via konfigurasjon"] },
+    { "feature": "Lokale betalinger (Paymob)", "values": [true, true] },
     { "feature": "Justerbar MVA for Gulfstatene ferdig innstilt", "values": [true, true] },
     { "feature": "Komplette ERP-moduler", "values": ["Modulære tillegg", true] },
     { "feature": "Passer best for", "values": ["SMB-er som vil ha enkelt og gratis", "Kompleks, tilpasset drift"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Er Paper & Pen et godt alternativ til Odoo?", "a": "Ja, for små og mellomstore bedrifter som vil starte gratis, komme raskt i drift og jobbe på arabisk. Odoo er fortsatt det sterkeste valget for svært kompleks, sterkt tilpasset drift med et budsjett for implementering." },

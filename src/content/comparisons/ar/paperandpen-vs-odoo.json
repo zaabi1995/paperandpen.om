@@ -25,10 +25,15 @@
     { "feature": "خطة مجانية للأبد", "values": [true, "خطة مجانية لتطبيق واحد"] },
     { "feature": "السعر الابتدائي", "values": ["مجاني", "$0, 1 app"] },
     { "feature": "تعدد العملات", "values": [true, true] },
-    { "feature": "مدفوعات محلية (Paymob)", "values": [true, "عبر الإعداد"] },
+    { "feature": "مدفوعات محلية (Paymob)", "values": [true, true] },
     { "feature": "ضريبة الخليج قابلة للضبط معدّة مسبقاً", "values": [true, true] },
     { "feature": "وحدات ERP كاملة", "values": ["إضافات وحدات", true] },
     { "feature": "الأنسب لـ", "values": ["المنشآت الراغبة بالبساطة والمجانية", "العمليات المعقّدة المخصصة"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "هل Paper & Pen بديل جيد لـ Odoo؟", "a": "نعم، للمنشآت الصغيرة والمتوسطة التي تريد بداية مجانية وانطلاقاً سريعاً وعملاً بالعربية. يبقى Odoo الخيار الأقوى للعمليات شديدة التعقيد والمخصصة ذات ميزانية التطبيق." },

@@ -9,7 +9,7 @@
   "heroEyebrow": "Pavadzīmes",
   "heroTitle": "Sūti preces ar skaidru <em class=\"text-copper-400 not-italic\">pavadzīmi</em> katru reizi",
   "heroSubtitle": "Uzskaiti preces, ko piegādā, fiksē piegādes apstiprinājumu saņemšanas brīdī un pārvērt pavadzīmi rēķinā ar vienu klikšķi. Darbojas jebkur.",
-  "heroBullets": ["Bez maksas uz visiem laikiem", "Piegādes apstiprinājums", "Pārvērš rēķinā"],
+  "heroBullets": ["{{price:delivery}}", "Piegādes apstiprinājums", "Pārvērš rēķinā"],
   "features": [
     { "icon": "truck", "title": "Preču nosūtīšanas dokuments", "desc": "Uzskaiti nosūtītās pozīcijas un daudzumus, ar cenām vai bez tām, tīrā dokumentā ar tavu zīmolu." },
     { "icon": "check", "title": "Piegādes apstiprinājums", "desc": "Fiksē, kas un kad saņēma preces, lai par piegādēm nekad nebūtu strīdu." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Kāda ir atšķirība starp pavadzīmi un rēķinu?", "a": "Pavadzīme uzskaita un apstiprina piegādātās preces bez maksājuma pieprasījuma. Rēķins pieprasa samaksu. Pavadzīmi vari pārvērst rēķinā ar vienu klikšķi." },
-    { "q": "Vai pavadzīmju veidotājs ir bez maksas?", "a": "Jā. Pavadzīmju veidošana, sūtīšana un uzskaite Paper & Pen ir bez maksas uz visiem laikiem." },
+    { "q": "Vai pavadzīmju veidotājs ir bez maksas?", "a": "Tas ir izvēles maksas papildmodulis. {{price:delivery}}. Sāc ar bezmaksas rēķiniem, tad pievieno noliktavu, algas un grāmatvedību tikai tad, kad tie vajadzīgi." },
     { "q": "Vai pavadzīmē var paslēpt cenas?", "a": "Jā. Izvēlies rādīt cenas vai tikai daudzumus, kas noder, ja noliktavai vai kurjeram nav jāredz cenas." },
     { "q": "Vai tā fiksē piegādes apstiprinājumu?", "a": "Jā. Reģistrē, kas un kad saņēma preces, lai par piegādi vēlāk nekad nebūtu strīdu." },
     { "q": "Vai pavadzīme atjaunina manus krājumus?", "a": "Ar izvēles Noliktavas moduli pavadzīme var automātiski samazināt krājumu atlikumus, kad preces tiek nosūtītas." }

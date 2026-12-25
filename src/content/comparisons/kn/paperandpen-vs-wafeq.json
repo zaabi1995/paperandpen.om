@@ -27,9 +27,12 @@
     { "feature": "ಅರೇಬಿಕ್ RTL ಇಂಟರ್‌ಫೇಸ್", "values": [true, true] },
     { "feature": "ಬಹು ಕರೆನ್ಸಿ", "values": [true, true] },
     { "feature": "ಬಹುಭಾಷಾ ಇಂಟರ್‌ಫೇಸ್ (5)", "values": [true, "AR / EN"] },
-    { "feature": "ಸ್ಥಳೀಯ ಪಾವತಿಗಳು (Paymob)", "values": [true, "ಬದಲಾಗುತ್ತದೆ"] },
+    { "feature": "ಸ್ಥಳೀಯ ಪಾವತಿಗಳು (Paymob)", "values": [true, "Stripe"] },
     { "feature": "GCC ಹೊಂದಿಸಬಹುದಾದ ವ್ಯಾಟ್ ಪ್ರೀಸೆಟ್", "values": [true, true] },
     { "feature": "ಇನ್ವೆಂಟರಿ, HR & ಉತ್ಪಾದನೆ", "values": ["ಮಾಡ್ಯುಲರ್ ಆಡ್-ಆನ್‌ಗಳು", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen ಉತ್ತಮ Wafeq ಪರ್ಯಾಯವೇ?", "a": "ಹೌದು. ಇದು ಅದೇ ಅರೇಬಿಕ್-ಮೊದಲ ಬಲ ನೀಡುತ್ತದೆ, ಆದರೆ ಉಚಿತವಾಗಿ ಆರಂಭವಾಗಿ ಇನ್ವೆಂಟರಿ, HR ಮತ್ತು ಉತ್ಪಾದನೆಯೊಂದಿಗೆ ಪೂರ್ಣ ERP ಆಗಿ ವಿಸ್ತರಿಸುತ್ತದೆ, ಕೇವಲ ಲೆಕ್ಕಪತ್ರವಲ್ಲ. ಕೇಂದ್ರೀಕೃತ ಕ್ಲೌಡ್ ಲೆಕ್ಕಪತ್ರಕ್ಕೆ Wafeq ಈಗಲೂ ಬಲಿಷ್ಠ ಆಯ್ಕೆ." },

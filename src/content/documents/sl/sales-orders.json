@@ -4,12 +4,12 @@
   "order": 9,
   "title": "Prodajna naročila",
   "metaTitle": "Program za prodajna naročila · Paper & Pen",
-  "metaDescription": "Brezplačno ustvarjajte urejena prodajna naročila prek spleta v kateri koli valuti. Potrdite naročilo stranke, spremljajte izpolnitev in varščine.",
+  "metaDescription": "Zabeležite, kar je stranka potrdila, spremljajte varščine in izpolnitev, nato pa z enim klikom pretvorite v dobavnico ali račun.",
   "keywords": "prodajno naročilo, ustvari prodajno naročilo, program za prodajna naročila, brezplačno prodajno naročilo, naročilo stranke, upravljanje naročil, prodajno naročilo v račun",
   "heroEyebrow": "Prodajna naročila",
   "heroTitle": "Naročila strank potrdite in izpolnite s <em class=\"text-copper-400 not-italic\">prodajnim naročilom</em>",
   "heroSubtitle": "Zabeležite, kar je stranka potrdila, spremljajte varščine in izpolnitev, nato pa z enim klikom pretvorite v dobavnico ali račun. V kateri koli valuti, kjer koli.",
-  "heroBullets": ["Brezplačno za vedno", "Spremljanje varščin in izpolnitve", "Pretvorba v dobavnico ali račun"],
+  "heroBullets": ["{{price:delivery}}", "Spremljanje varščin in izpolnitve", "Pretvorba v dobavnico ali račun"],
   "features": [
     { "icon": "cart", "title": "Zapis potrjenega naročila", "desc": "Oštevilčeno prodajno naročilo, ki natančno zabeleži, kaj je stranka potrdila za nakup." },
     { "icon": "card", "title": "Varščine", "desc": "Zberite varščino za naročilo in spremljajte odprti znesek." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Kakšna je razlika med prodajnim naročilom in računom?", "a": "Prodajno naročilo potrdi, kaj je stranka potrdila za nakup, in je navodilo za izpolnitev. Račun zahteva plačilo, ko je blago ali storitev dobavljena. Eno v drugo pretvorite z enim klikom." },
-    { "q": "Ali je program za prodajna naročila brezplačen?", "a": "Da. Ustvarjanje, spremljanje in izpolnjevanje prodajnih naročil je v Paper & Pen brezplačno za vedno." },
+    { "q": "Ali je program za prodajna naročila brezplačen?", "a": "To je izbirni plačljivi dodatek. {{price:delivery}}. Začnite z brezplačnimi računi, nato dodajte zaloge, plače in računovodstvo šele, ko jih potrebujete." },
     { "q": "Ali lahko za prodajno naročilo prejmem varščino?", "a": "Da. Zberite varščino za naročilo in spremljajte odprti znesek, dokler ni zaračunan in poravnan." },
     { "q": "Ali lahko ponudbo pretvorim v prodajno naročilo?", "a": "Da. Sprejeta ponudba se z enim klikom pretvori v prodajno naročilo in prenese vse postavke, popuste in davke." },
     { "q": "Kako izpolnim prodajno naročilo?", "a": "Iz prodajnega naročila ustvarite dobavnico za odpremo blaga, nato pa ga pretvorite v račun. Stanje izpolnitve se sproti posodablja." }

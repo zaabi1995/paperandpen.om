@@ -27,9 +27,12 @@
     { "feature": "ממשק בערבית מימין לשמאל", "values": [true, true] },
     { "feature": "רב-מטבעיות", "values": [true, true] },
     { "feature": "ממשק רב-לשוני (5)", "values": [true, "ערבית / אנגלית"] },
-    { "feature": "תשלומים מקומיים (Paymob)", "values": [true, "משתנה"] },
+    { "feature": "תשלומים מקומיים (Paymob)", "values": [true, "Stripe"] },
     { "feature": "הגדרת מע״מ במפרץ הניתנת לשינוי", "values": [true, true] },
     { "feature": "מלאי, משאבי אנוש וייצור", "values": ["תוספות מודולריות", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "האם Paper & Pen היא חלופה טובה ל-Wafeq?", "a": "כן. היא מציעה את אותה חוזק של ערבית תחילה, אבל מתחילה בחינם ומתרחבת למערכת ERP מלאה עם מלאי, משאבי אנוש וייצור, ולא רק הנהלת חשבונות. Wafeq נשארת בחירה חזקה להנהלת חשבונות ממוקדת בענן." },

@@ -25,10 +25,15 @@
     { "feature": "চিরকাল ফ্রি প্ল্যান", "values": [true, "ওয়ান-অ্যাপ ফ্রি টিয়ার"] },
     { "feature": "শুরুর দাম", "values": ["ফ্রি", "$0, 1 app"] },
     { "feature": "মাল্টি-কারেন্সি", "values": [true, true] },
-    { "feature": "স্থানীয় পেমেন্ট (Paymob)", "values": [true, "কনফিগারেশনের মাধ্যমে"] },
+    { "feature": "স্থানীয় পেমেন্ট (Paymob)", "values": [true, true] },
     { "feature": "GCC কনফিগারযোগ্য VAT প্রিসেট", "values": [true, true] },
     { "feature": "পূর্ণাঙ্গ ERP মডিউল", "values": ["মডিউলার অ্যাড-অন", true] },
     { "feature": "সবচেয়ে উপযুক্ত", "values": ["সহজ ও ফ্রি চাওয়া SMB", "জটিল, কাস্টমাইজড অপারেশন"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen কি একটি ভালো Odoo বিকল্প?", "a": "হ্যাঁ, ছোট ও মাঝারি ব্যবসার জন্য যারা ফ্রিতে শুরু করতে, দ্রুত চালু হতে এবং আরবিতে কাজ করতে চায়। ইমপ্লিমেন্টেশন বাজেট সহ অত্যন্ত জটিল, ভারীভাবে কাস্টমাইজড অপারেশনের জন্য Odoo শক্তিশালী পছন্দ হিসেবেই থাকে।" },

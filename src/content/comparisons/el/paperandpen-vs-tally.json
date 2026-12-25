@@ -25,8 +25,10 @@
     { "feature": "Δωρεάν για πάντα πρόγραμμα", "values": [true, false] },
     { "feature": "Αρχική τιμή", "values": ["Δωρεάν", "AED 78"] },
     { "feature": "Πρόσβαση cloud / browser", "values": [true, "Πρόσθετο"] },
-    { "feature": "Πολλά νομίσματα", "values": [true, true] },
-    { "feature": "Ενότητες Αποθήκης και HR", "values": ["Αρθρωτά πρόσθετα", "Αποθήκη ναι, HR περιορισμένο"] }
+    { "feature": "Πολλά νομίσματα", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "tallysolutions.com/mena/buy-tally", "url": "https://tallysolutions.com/mena/buy-tally/", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Είναι το Paper & Pen καλή εναλλακτική του Tally;", "a": "Ναι, αν θέλετε πρόσβαση cloud, online πληρωμές και αραβικό περιβάλλον χωρίς να αγοράσετε άδεια. Το Tally παραμένει δυνατό για νόμιμη τήρηση βιβλίων εκτός σύνδεσης από εκπαιδευμένο χειριστή." },

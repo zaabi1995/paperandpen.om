@@ -25,10 +25,15 @@
     { "feature": "Mpango wa bure milele", "values": [true, "Kiwango cha bure cha programu moja"] },
     { "feature": "Bei ya kuanzia", "values": ["Bure", "$0, 1 app"] },
     { "feature": "Sarafu nyingi", "values": [true, true] },
-    { "feature": "Malipo ya ndani (Paymob)", "values": [true, "Kupitia usanidi"] },
+    { "feature": "Malipo ya ndani (Paymob)", "values": [true, true] },
     { "feature": "Mpangilio wa VAT ya Ghuba unaorekebishwa", "values": [true, true] },
     { "feature": "Moduli kamili za ERP", "values": ["Nyongeza za moduli", true] },
     { "feature": "Inafaa zaidi kwa", "values": ["Biashara ndogo na za kati zinazotaka urahisi na bure", "Shughuli tata zilizobinafsishwa"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Je, Paper & Pen ni mbadala mzuri wa Odoo?", "a": "Ndiyo, kwa biashara ndogo na za kati zinazotaka kuanza bure, kuwa tayari haraka na kufanya kazi kwa Kiarabu. Odoo inabaki chaguo imara zaidi kwa shughuli tata sana zilizobinafsishwa kwa kiasi kikubwa zenye bajeti ya utekelezaji." },

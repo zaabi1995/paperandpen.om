@@ -9,7 +9,7 @@
   "heroEyebrow": "Avoirs",
   "heroTitle": "Émettez vos <em class=\"text-copper-400 not-italic\">avoirs</em> dans les règles",
   "heroSubtitle": "Corrigez une facture pour un retour, un remboursement ou une erreur avec un vrai avoir, une piste d'audit claire et une écriture comptable automatique. Dans toutes les devises.",
-  "heroBullets": ["Gratuit pour toujours", "Lié à la facture d'origine", "Passe la bonne écriture"],
+  "heroBullets": ["{{price:accounting}}", "Lié à la facture d'origine", "Passe la bonne écriture"],
   "features": [
     { "icon": "doc", "title": "Un vrai document d'avoir", "desc": "Un avoir numéroté et lié à la facture d'origine, jamais une modification discrète." },
     { "icon": "refresh", "title": "Ajuste le solde", "desc": "Réduit le solde du client et annule correctement la taxe sur le montant crédité." },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "À quoi sert un avoir ?", "a": "À réduire ou annuler un montant qu'un client doit sur une facture, en général pour un retour, un remboursement, une surfacturation ou une correction. Il compense la facture au lieu de la supprimer." },
-    { "q": "La création d'avoirs est-elle gratuite ?", "a": "Oui. Émettre et suivre des avoirs est gratuit pour toujours sur Paper & Pen." },
+    { "q": "La création d'avoirs est-elle gratuite ?", "a": "C'est un module complémentaire payant et optionnel. {{price:accounting}}. Commencez avec la facturation gratuite, puis ajoutez les stocks, la paie et la comptabilité seulement quand vous en avez besoin." },
     { "q": "Un avoir annule-t-il la TVA ?", "a": "Oui. Paper & Pen annule automatiquement la taxe sur le montant net crédité, pour que votre position de TVA ou de GST reste exacte." },
     { "q": "Puis-je créditer une partie seulement d'une facture ?", "a": "Oui. Créditez toute la facture ou seulement certaines lignes et quantités. Le solde du client s'ajuste en conséquence." },
     { "q": "Quelle différence entre un avoir et une note de débit ?", "a": "Un avoir est émis par le vendeur pour réduire ce que doit un client. Une note de débit est en général émise par l'acheteur (ou pour augmenter un montant dû), par exemple pour réclamer un trop-perçu ou facturer un supplément." }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "Émettez un avoir en toute confiance",
   "ctaSub": "Créez un espace Paper & Pen gratuit et corrigez n'importe quelle facture avec un avoir en bonne et due forme, en quelques secondes."
 }

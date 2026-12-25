@@ -25,10 +25,15 @@
     { "feature": "Pla gratuït per sempre", "values": [true, "Nivell gratuït d'una aplicació"] },
     { "feature": "Preu inicial", "values": ["Gratis", "$0, 1 app"] },
     { "feature": "Multimoneda", "values": [true, true] },
-    { "feature": "Pagaments locals (Paymob)", "values": [true, "Amb configuració"] },
+    { "feature": "Pagaments locals (Paymob)", "values": [true, true] },
     { "feature": "IVA configurable del GCC predefinit", "values": [true, true] },
     { "feature": "Mòduls d'ERP complet", "values": ["Complements modulars", true] },
     { "feature": "Ideal per a", "values": ["Pimes que volen senzillesa i gratuïtat", "Operacions complexes i personalitzades"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen és una bona alternativa a Odoo?", "a": "Sí, per a petites i mitjanes empreses que volen començar gratis, arrencar de pressa i treballar en àrab. Odoo continua sent l'opció més forta per a operacions molt complexes i molt personalitzades amb pressupost d'implantació." },

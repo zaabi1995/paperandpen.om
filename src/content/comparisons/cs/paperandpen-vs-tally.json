@@ -25,8 +25,10 @@
     { "feature": "Tarif navždy zdarma", "values": [true, false] },
     { "feature": "Cena od", "values": ["Zdarma", "AED 78"] },
     { "feature": "Přístup z cloudu / prohlížeče", "values": [true, "Doplněk"] },
-    { "feature": "Více měn", "values": [true, true] },
-    { "feature": "Moduly Sklad a HR", "values": ["Modulární doplňky", "Sklad ano, HR omezené"] }
+    { "feature": "Více měn", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "tallysolutions.com/mena/buy-tally", "url": "https://tallysolutions.com/mena/buy-tally/", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Je Paper & Pen dobrá alternativa k Tally?", "a": "Ano, pokud chcete přístup z cloudu, platby online a arabské rozhraní bez nákupu licence. Tally zůstává silný pro zákonné vedení účetnictví offline školeným operátorem." },

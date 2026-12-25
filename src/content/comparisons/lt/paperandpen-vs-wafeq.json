@@ -27,9 +27,12 @@
     { "feature": "Arabų kalbos sąsaja iš dešinės į kairę", "values": [true, true] },
     { "feature": "Kelios valiutos", "values": [true, true] },
     { "feature": "Daugiakalbė sąsaja (5)", "values": [true, "AR / EN"] },
-    { "feature": "Vietiniai mokėjimai (Paymob)", "values": [true, "Priklauso"] },
+    { "feature": "Vietiniai mokėjimai (Paymob)", "values": [true, "Stripe"] },
     { "feature": "Reguliuojamas Įlankos šalių PVM nustatymas", "values": [true, true] },
     { "feature": "Atsargos, personalas ir gamyba", "values": ["Moduliniai priedai", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Ar Paper & Pen yra gera Wafeq alternatyva?", "a": "Taip. Ji siūlo tą pačią stiprybę su arabų kalba pirmoje vietoje, bet prasideda nemokamai ir išsiplečia į pilną ERP su atsargomis, personalu ir gamyba, ne vien apskaita. Wafeq lieka stiprus pasirinkimas koncentruotai apskaitai debesyje." },

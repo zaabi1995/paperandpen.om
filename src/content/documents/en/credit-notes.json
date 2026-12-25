@@ -9,7 +9,7 @@
   "heroEyebrow": "Credit notes",
   "heroTitle": "Issue <em class=\"text-copper-400 not-italic\">credit notes</em> the right way",
   "heroSubtitle": "Adjust an invoice for a return, refund or correction with a proper credit note, a clear audit trail and an automatic accounting entry. In any currency.",
-  "heroBullets": ["Free forever", "Linked to the original invoice", "Posts the correct entry"],
+  "heroBullets": ["{{price:accounting}}", "Linked to the original invoice", "Posts the correct entry"],
   "features": [
     { "icon": "doc", "title": "Proper credit document", "desc": "A numbered credit note linked to the original invoice, never a silent edit." },
     { "icon": "refresh", "title": "Adjusts the balance", "desc": "Reduces the customer balance and reverses the tax correctly on the credited amount." },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "What is a credit note used for?", "a": "To reduce or cancel an amount a customer owes on an invoice, typically for returns, refunds, overcharges or corrections. It offsets the invoice rather than deleting it." },
-    { "q": "Is creating credit notes free?", "a": "Yes. Issuing and tracking credit notes is free forever on Paper & Pen." },
+    { "q": "Is creating credit notes free?", "a": "It's an optional paid add-on. {{price:accounting}}. Start with free invoicing, then add stock, payroll and accounting only when you need them." },
     { "q": "Does a credit note reverse VAT?", "a": "Yes. Paper & Pen reverses tax on the credited net amount automatically, so your VAT or GST position stays correct." },
     { "q": "Can I credit just part of an invoice?", "a": "Yes. Credit the full invoice or only specific lines and quantities. The customer balance adjusts to match." },
     { "q": "What is the difference between a credit note and a debit note?", "a": "A credit note is issued by the seller to reduce what a customer owes. A debit note is typically issued by the buyer (or to increase an amount owed), for example to claim back an overpayment or charge an extra amount." }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "Issue a credit note with confidence",
   "ctaSub": "Create a free Paper & Pen workspace and adjust any invoice with a proper, auditable credit note in seconds."
 }

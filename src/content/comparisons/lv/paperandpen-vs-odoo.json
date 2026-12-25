@@ -25,10 +25,15 @@
     { "feature": "Bezmaksas plāns uz visiem laikiem", "values": [true, "Bezmaksas līmenis vienai lietotnei"] },
     { "feature": "Sākuma cena", "values": ["Bez maksas", "$0, 1 app"] },
     { "feature": "Vairākas valūtas", "values": [true, true] },
-    { "feature": "Vietējie maksājumi (Paymob)", "values": [true, "Ar konfigurāciju"] },
+    { "feature": "Vietējie maksājumi (Paymob)", "values": [true, true] },
     { "feature": "Iestatīts pielāgojams Līča valstu PVN", "values": [true, true] },
     { "feature": "Pilni ERP moduļi", "values": ["Modulāri papildinājumi", true] },
     { "feature": "Kam vislabāk der", "values": ["MVU, kas vēlas vienkāršu un bezmaksas", "Sarežģītām, pielāgotām darbībām"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Vai Paper & Pen ir laba Odoo alternatīva?", "a": "Jā, maziem un vidējiem uzņēmumiem, kas vēlas sākt bez maksas, ātri sākt darbu un strādāt arābu valodā. Odoo joprojām ir spēcīgāka izvēle ļoti sarežģītām, stipri pielāgotām darbībām ar ieviešanas budžetu." },

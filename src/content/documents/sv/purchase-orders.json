@@ -8,8 +8,8 @@
   "keywords": "inköpsorder, skapa inköpsorder, beställning, program för inköpsorder, gratis inköpsorder, leverantörsorder, inköpsorder till leverantörsfaktura",
   "heroEyebrow": "Inköpsorder",
   "heroTitle": "Beställ från leverantörer med riktiga <em class=\"text-copper-400 not-italic\">inköpsorder</em>",
-  "heroSubtitle": "Skapa, godkänn och skicka inköpsorder till leverantörer i valfri valuta, och matcha dem sedan mot leveranser och leverantörsfakturor med en tydlig verifieringskedja. Gratis för alltid.",
-  "heroBullets": ["Gratis för alltid", "Godkänn innan du skickar", "Matcha mot leverantörsfakturor"],
+  "heroSubtitle": "Skapa, godkänn och skicka inköpsorder till leverantörer i valfri valuta, och matcha dem sedan mot leveranser och leverantörsfakturor med en tydlig verifieringskedja.",
+  "heroBullets": ["{{price:inventory}}", "Godkänn innan du skickar", "Matcha mot leverantörsfakturor"],
   "features": [
     { "icon": "cart", "title": "Inköpsorder med din profil", "desc": "Utfärda tydliga, numrerade inköpsorder till leverantörer med dina villkor och leveransuppgifter." },
     { "icon": "check", "title": "Godkännande före utskick", "desc": "Skicka inköpsorder för internt godkännande så att inget beställs utan klartecken." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Vad används en inköpsorder till?", "a": "Den beställer formellt varor eller tjänster från en leverantör till ett överenskommet pris, styr kostnaderna genom godkännande och ger leverantören en referens att ange på sin faktura." },
-    { "q": "Är programmet för inköpsorder gratis?", "a": "Ja. Att skapa, godkänna och följa upp inköpsorder är gratis för alltid i Paper & Pen." },
+    { "q": "Är programmet för inköpsorder gratis?", "a": "Det är ett valfritt betalt tillägg. {{price:inventory}}. Börja med gratis fakturering och lägg till lager, lön och redovisning först när du behöver dem." },
     { "q": "Kan jag godkänna en inköpsorder innan den skickas?", "a": "Ja. Skicka inköpsorder för internt godkännande så att inget beställs utan rätt klartecken." },
     { "q": "Kan jag matcha en inköpsorder mot en leverantörsfaktura?", "a": "Ja. Gör om en mottagen inköpsorder till en leverantörsfaktura och gör en trevägsmatchning mot ordern och de mottagna varorna för att hitta avvikelser." },
     { "q": "Uppdaterar mottagandet av en inköpsorder mitt lager?", "a": "Med den valfria lagermodulen ökar lagersaldot automatiskt när du tar emot varor mot en inköpsorder." }

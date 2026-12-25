@@ -25,10 +25,15 @@
     { "feature": "ਹਮੇਸ਼ਾ ਮੁਫ਼ਤ ਪਲਾਨ", "values": [true, "ਇੱਕ ਐਪ ਵਾਲਾ ਮੁਫ਼ਤ ਪੱਧਰ"] },
     { "feature": "ਸ਼ੁਰੂਆਤੀ ਕੀਮਤ", "values": ["ਮੁਫ਼ਤ", "$0, 1 app"] },
     { "feature": "ਕਈ ਕਰੰਸੀਆਂ", "values": [true, true] },
-    { "feature": "ਸਥਾਨਕ ਭੁਗਤਾਨ (Paymob)", "values": [true, "ਸੰਰਚਨਾ ਰਾਹੀਂ"] },
+    { "feature": "ਸਥਾਨਕ ਭੁਗਤਾਨ (Paymob)", "values": [true, true] },
     { "feature": "GCC ਬਦਲਣਯੋਗ VAT ਪ੍ਰੀਸੈੱਟ", "values": [true, true] },
     { "feature": "ਪੂਰੇ ERP ਮੌਡਿਊਲ", "values": ["ਮੌਡਿਊਲਰ ਐਡ-ਆਨ", true] },
     { "feature": "ਸਭ ਤੋਂ ਢੁਕਵਾਂ", "values": ["ਸੌਖਾ ਅਤੇ ਮੁਫ਼ਤ ਚਾਹੁਣ ਵਾਲੇ ਛੋਟੇ-ਦਰਮਿਆਨੇ ਕਾਰੋਬਾਰ", "ਗੁੰਝਲਦਾਰ, ਕਸਟਮ ਕੰਮਕਾਜ"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "ਕੀ Paper & Pen ਇੱਕ ਚੰਗਾ Odoo ਬਦਲ ਹੈ?", "a": "ਹਾਂ, ਉਨ੍ਹਾਂ ਛੋਟੇ ਅਤੇ ਦਰਮਿਆਨੇ ਕਾਰੋਬਾਰਾਂ ਲਈ ਜੋ ਮੁਫ਼ਤ ਸ਼ੁਰੂ ਕਰਨਾ, ਜਲਦੀ ਚਾਲੂ ਹੋਣਾ ਅਤੇ ਅਰਬੀ ਵਿੱਚ ਕੰਮ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹਨ। ਲਾਗੂਕਰਨ ਬਜਟ ਵਾਲੇ ਬਹੁਤ ਗੁੰਝਲਦਾਰ, ਭਾਰੀ ਕਸਟਮ ਕੰਮਕਾਜ ਲਈ Odoo ਅਜੇ ਵੀ ਮਜ਼ਬੂਤ ਚੋਣ ਹੈ।" },

@@ -25,10 +25,15 @@
     { "feature": "Offre gratuite pour toujours", "values": [true, "Offre gratuite pour une application"] },
     { "feature": "Prix de départ", "values": ["Gratuit", "$0, 1 app"] },
     { "feature": "Multidevise", "values": [true, true] },
-    { "feature": "Paiements locaux (Paymob)", "values": [true, "Par paramétrage"] },
+    { "feature": "Paiements locaux (Paymob)", "values": [true, true] },
     { "feature": "Préréglage TVA configurable du Golfe", "values": [true, true] },
     { "feature": "Modules ERP complets", "values": ["Modules optionnels", true] },
     { "feature": "Idéal pour", "values": ["PME qui veulent simple et gratuit", "Opérations complexes et sur mesure"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen est-il une bonne alternative à Odoo ?", "a": "Oui, pour les petites et moyennes entreprises qui veulent démarrer gratuitement, être opérationnelles vite et travailler en arabe. Odoo reste le meilleur choix pour des opérations très complexes et fortement personnalisées, avec un budget de déploiement." },

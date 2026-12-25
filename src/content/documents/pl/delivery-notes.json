@@ -9,7 +9,7 @@
   "heroEyebrow": "Dokumenty dostawy",
   "heroTitle": "Wysyłaj z czytelnym <em class=\"text-copper-400 not-italic\">dokumentem dostawy</em> za każdym razem",
   "heroSubtitle": "Wypisz dostarczany towar, zapisz potwierdzenie odbioru, a potem zamień dokument dostawy w fakturę jednym kliknięciem. Działa wszędzie.",
-  "heroBullets": ["Za darmo na zawsze", "Potwierdzenie odbioru", "Zamiana w fakturę"],
+  "heroBullets": ["{{price:delivery}}", "Potwierdzenie odbioru", "Zamiana w fakturę"],
   "features": [
     { "icon": "truck", "title": "Dokument wysyłki towaru", "desc": "Wypisz wysłane pozycje i ilości, z cenami lub bez, na czystym dokumencie z Twoim logo." },
     { "icon": "check", "title": "Potwierdzenie odbioru", "desc": "Zapisz, kto i kiedy odebrał towar, by żadna dostawa nie była kwestionowana." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Czym różni się dokument dostawy od faktury?", "a": "Dokument dostawy wymienia i potwierdza dostarczony towar, bez żądania zapłaty. Faktura żąda zapłaty. Dokument dostawy zamienisz w fakturę jednym kliknięciem." },
-    { "q": "Czy kreator dokumentów dostawy jest darmowy?", "a": "Tak. Tworzenie, wysyłanie i śledzenie dokumentów dostawy jest w Paper & Pen bezpłatne na zawsze." },
+    { "q": "Czy kreator dokumentów dostawy jest darmowy?", "a": "To opcjonalny, płatny moduł dodatkowy. {{price:delivery}}. Zacznij od darmowych faktur, a magazyn, płace i księgowość dodawaj dopiero, gdy ich potrzebujesz." },
     { "q": "Czy dokument dostawy może ukryć ceny?", "a": "Tak. Wybierz, czy pokazać ceny, czy tylko ilości, co przydaje się, gdy magazyn lub kurier nie powinien widzieć cen." },
     { "q": "Czy zapisuje potwierdzenie odbioru?", "a": "Tak. Zapisz, kto i kiedy odebrał towar, by później nikt nie kwestionował dostawy." },
     { "q": "Czy dokument dostawy aktualizuje mój magazyn?", "a": "Z opcjonalnym modułem Magazyn dokument dostawy może automatycznie zmniejszać stany, gdy towar wyjeżdża." }

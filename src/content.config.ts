@@ -157,7 +157,7 @@ const comparisons = defineCollection({
     ),
     /* Under the table: when and where the prices of the others were read. */
     note: z.string().optional(),
-    sources: z.array(z.object({ label: z.string(), url: z.string() })).optional(),
+    sources: z.array(z.object({ label: z.string(), url: z.string(), read: z.string().optional() })).optional(),
   }),
 });
 

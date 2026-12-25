@@ -9,7 +9,7 @@
   "heroEyebrow": "Nota kredit",
   "heroTitle": "Keluarkan <em class=\"text-copper-400 not-italic\">nota kredit</em> dengan cara yang betul",
   "heroSubtitle": "Laraskan invois untuk pemulangan, bayaran balik atau pembetulan dengan nota kredit yang sah, jejak audit yang jelas dan catatan perakaunan automatik. Dalam sebarang mata wang.",
-  "heroBullets": ["Percuma selamanya", "Dipautkan kepada invois asal", "Merekod catatan yang betul"],
+  "heroBullets": ["{{price:accounting}}", "Dipautkan kepada invois asal", "Merekod catatan yang betul"],
   "features": [
     { "icon": "doc", "title": "Dokumen kredit yang sah", "desc": "Nota kredit bernombor yang dipautkan kepada invois asal, bukan suntingan senyap." },
     { "icon": "refresh", "title": "Melaraskan baki", "desc": "Mengurangkan baki pelanggan dan membalikkan cukai dengan betul atas amaun yang dikreditkan." },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "Untuk apa nota kredit digunakan?", "a": "Untuk mengurangkan atau membatalkan amaun yang terhutang oleh pelanggan atas sesuatu invois, biasanya untuk pemulangan, bayaran balik, caj berlebihan atau pembetulan. Ia mengimbangi invois, bukan memadamnya." },
-    { "q": "Adakah mencipta nota kredit percuma?", "a": "Ya. Mengeluarkan dan menjejak nota kredit adalah percuma selamanya di Paper & Pen." },
+    { "q": "Adakah mencipta nota kredit percuma?", "a": "Ia ialah modul tambahan berbayar pilihan. {{price:accounting}}. Mula dengan invois percuma, kemudian tambah stok, gaji dan perakaunan hanya apabila anda memerlukannya." },
     { "q": "Adakah nota kredit membalikkan VAT?", "a": "Ya. Paper & Pen membalikkan cukai atas amaun bersih yang dikreditkan secara automatik, jadi kedudukan VAT atau GST anda kekal betul." },
     { "q": "Bolehkah saya kreditkan sebahagian invois sahaja?", "a": "Ya. Kreditkan keseluruhan invois atau hanya baris dan kuantiti tertentu. Baki pelanggan dilaraskan mengikutnya." },
     { "q": "Apakah perbezaan antara nota kredit dan nota debit?", "a": "Nota kredit dikeluarkan oleh penjual untuk mengurangkan amaun yang terhutang oleh pelanggan. Nota debit biasanya dikeluarkan oleh pembeli (atau untuk menambah amaun terhutang), contohnya untuk menuntut balik bayaran berlebihan atau mengenakan caj tambahan." }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "Keluarkan nota kredit dengan yakin",
   "ctaSub": "Cipta ruang kerja Paper & Pen percuma dan laraskan sebarang invois dengan nota kredit yang sah dan boleh diaudit dalam beberapa saat."
 }

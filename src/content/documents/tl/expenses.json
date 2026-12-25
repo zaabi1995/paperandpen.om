@@ -4,12 +4,12 @@
   "order": 13,
   "title": "Mga Gastos",
   "metaTitle": "Software para sa Pagsubaybay ng Gastos · Paper & Pen",
-  "metaDescription": "Subaybayan ang gastos ng negosyo online nang libre, sa kahit anong currency. Kunin ang resibo, i-kategorya ang gastos, bawiin ang VAT at makita ang tunay na kita.",
+  "metaDescription": "Kunin ang resibo, i-kategorya ang gastos, bawiin ang VAT at makita ang tunay na kita, sa kahit anong currency.",
   "keywords": "pagsubaybay ng gastos, itala ang gastos, gastos ng negosyo, expense software, libreng expense tracker, kunin ang resibo, VAT sa gastos",
   "heroEyebrow": "Mga gastos",
   "heroTitle": "Subaybayan ang bawat <em class=\"text-copper-400 not-italic\">gastos</em> ng negosyo sa iisang lugar",
-  "heroSubtitle": "Kunin ang resibo, i-kategorya ang gastos, bawiin ang VAT at makita ang tunay na kita, sa kahit anong currency. Diretsong naka-link sa accounts mo ang mga gastos. Libre habambuhay.",
-  "heroBullets": ["Libre habambuhay", "Kunin ang resibo", "Makita ang tunay na kita"],
+  "heroSubtitle": "Kunin ang resibo, i-kategorya ang gastos, bawiin ang VAT at makita ang tunay na kita, sa kahit anong currency. Diretsong naka-link sa accounts mo ang mga gastos.",
+  "heroBullets": ["{{price:accounting}}", "Kunin ang resibo", "Makita ang tunay na kita"],
   "features": [
     { "icon": "accounting", "title": "Itala ang kahit anong gastos", "desc": "Itala ang bill, cash na gastos o bayad sa supplier sa loob ng ilang segundo, kasama ang kategorya at tax." },
     { "icon": "doc", "title": "Ilakip ang resibo", "desc": "Kunan ng litrato o i-upload ang resibo at itago ito kasama ng gastos para sa malinis na tala at audit." },
@@ -24,7 +24,7 @@
     { "eyebrow": "Bakit ito mahalaga", "title": "Kitang mapagkakatiwalaan mo", "body": "Hindi mo mapapamahalaan ang hindi mo sinusukat. Kapag naitala ang bawat gastos laban sa kita, tama ang profit and loss mo, tama ang VAT return mo, at nakikita mo kung aling gastos ang dahan-dahang tumataas bago pa ito makasakit. Pumapasok ang mga gastos sa Paper & Pen sa parehong ledger ng benta mo, kaya buo, pare-pareho at reconciled ang larawan." }
   ],
   "faqs": [
-    { "q": "Libre ba ang pagsubaybay ng gastos?", "a": "Oo. Libre habambuhay sa Paper & Pen ang pagtatala, pag-kategorya at paglakip ng resibo sa mga gastos." },
+    { "q": "Libre ba ang pagsubaybay ng gastos?", "a": "Opsyonal itong bayad na add-on. {{price:accounting}}. Magsimula sa libreng invoicing, saka idagdag ang stock, payroll at accounting kapag kailangan mo na lang." },
     { "q": "Puwede ko bang ilakip ang resibo sa gastos?", "a": "Oo. Kunan ng litrato o i-upload ang resibo at mananatili ito kasama ng gastos, kaya malinis ang audit trail mo." },
     { "q": "Puwede ko bang bawiin ang VAT sa mga gastos?", "a": "Oo. Itala ang input VAT o GST sa bawat gastos para eksaktong makita sa tax return mo ang mababawi mo." },
     { "q": "Puwede ko bang subaybayan ang gastos sa iba't ibang currency?", "a": "Oo. Itala ang gastos sa kahit anong currency, kasama ang USD, EUR, AED, SAR at OMR, may tamang decimal." },

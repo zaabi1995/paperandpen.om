@@ -3,13 +3,13 @@
   "slug": "expenses",
   "order": 13,
   "title": "Chi phí",
-  "metaTitle": "Phần mềm theo dõi chi phí kinh doanh miễn phí · Paper & Pen",
-  "metaDescription": "Theo dõi chi phí kinh doanh online miễn phí, bằng mọi loại tiền tệ. Lưu biên lai, phân loại khoản chi, khấu trừ thuế GTGT và xem lợi nhuận thực của bạn.",
+  "metaTitle": "Phần mềm theo dõi chi phí kinh doanh · Paper & Pen",
+  "metaDescription": "Lưu biên lai, phân loại khoản chi, khấu trừ thuế GTGT và xem lợi nhuận thực, tất cả bằng mọi loại tiền tệ. Chi phí liên kết thẳng với sổ kế toán của bạn.",
   "keywords": "theo dõi chi phí, ghi chi phí, chi phí kinh doanh, phần mềm quản lý chi phí, theo dõi chi phí miễn phí, lưu biên lai, thuế gtgt đầu vào",
   "heroEyebrow": "Chi phí",
   "heroTitle": "Theo dõi mọi <em class=\"text-copper-400 not-italic\">khoản chi</em> kinh doanh ở một nơi",
-  "heroSubtitle": "Lưu biên lai, phân loại khoản chi, khấu trừ thuế GTGT và xem lợi nhuận thực, tất cả bằng mọi loại tiền tệ. Chi phí liên kết thẳng với sổ kế toán của bạn. Miễn phí mãi mãi.",
-  "heroBullets": ["Miễn phí mãi mãi", "Lưu biên lai", "Thấy lợi nhuận thực"],
+  "heroSubtitle": "Lưu biên lai, phân loại khoản chi, khấu trừ thuế GTGT và xem lợi nhuận thực, tất cả bằng mọi loại tiền tệ. Chi phí liên kết thẳng với sổ kế toán của bạn.",
+  "heroBullets": ["{{price:accounting}}", "Lưu biên lai", "Thấy lợi nhuận thực"],
   "features": [
     { "icon": "accounting", "title": "Ghi mọi khoản chi", "desc": "Ghi một hóa đơn mua, khoản chi tiền mặt hoặc khoản trả nhà cung cấp trong vài giây, kèm danh mục và thuế." },
     { "icon": "doc", "title": "Đính kèm biên lai", "desc": "Chụp hoặc tải biên lai lên và lưu cùng khoản chi để hồ sơ gọn gàng và sẵn sàng kiểm toán." },
@@ -24,7 +24,7 @@
     { "eyebrow": "Vì sao quan trọng", "title": "Lợi nhuận bạn có thể tin cậy", "body": "Bạn không thể quản lý những gì bạn không đo lường. Khi mọi khoản chi được ghi nhận đối ứng với thu nhập, báo cáo lãi lỗ của bạn chính xác, tờ khai thuế GTGT đúng, và bạn thấy được khoản chi nào đang tăng dần trước khi nó gây thiệt hại. Chi phí trong Paper & Pen đổ về cùng một sổ cái với doanh thu, nên bức tranh tổng thể luôn nhất quán và được đối chiếu." }
   ],
   "faqs": [
-    { "q": "Theo dõi chi phí có miễn phí không?", "a": "Có. Ghi nhận, phân loại và đính kèm biên lai cho chi phí miễn phí mãi mãi trên Paper & Pen." },
+    { "q": "Theo dõi chi phí có miễn phí không?", "a": "Đây là mô-đun bổ sung trả phí, tùy chọn. {{price:accounting}}. Bắt đầu với hóa đơn miễn phí, rồi chỉ thêm kho hàng, tiền lương và kế toán khi bạn cần." },
     { "q": "Tôi có thể đính kèm biên lai vào khoản chi không?", "a": "Có. Chụp hoặc tải biên lai lên và nó được lưu cùng khoản chi, cho bạn dấu vết kiểm toán gọn gàng." },
     { "q": "Tôi có thể khấu trừ thuế GTGT trên chi phí không?", "a": "Có. Ghi nhận thuế GTGT hoặc GST đầu vào trên từng khoản chi để tờ khai phản ánh chính xác số thuế bạn được khấu trừ." },
     { "q": "Tôi có thể theo dõi chi phí bằng các loại tiền tệ khác nhau không?", "a": "Có. Ghi khoản chi bằng mọi loại tiền tệ, gồm USD, EUR, AED, SAR và OMR, với số lẻ thập phân chính xác." },

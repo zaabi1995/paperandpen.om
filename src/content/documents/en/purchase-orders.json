@@ -8,8 +8,8 @@
   "keywords": "purchase order, create purchase order, po, purchase order software, free purchase order, supplier order, po to bill",
   "heroEyebrow": "Purchase orders",
   "heroTitle": "Order from suppliers with proper <em class=\"text-copper-400 not-italic\">purchase orders</em>",
-  "heroSubtitle": "Raise, approve and send purchase orders to suppliers in any currency, then match them to deliveries and bills with a clean audit trail. Free forever.",
-  "heroBullets": ["Free forever", "Approve before you send", "Match to supplier bills"],
+  "heroSubtitle": "Raise, approve and send purchase orders to suppliers in any currency, then match them to deliveries and bills with a clean audit trail.",
+  "heroBullets": ["{{price:inventory}}", "Approve before you send", "Match to supplier bills"],
   "features": [
     { "icon": "cart", "title": "Branded purchase orders", "desc": "Issue clear, numbered POs to suppliers with your terms and delivery details." },
     { "icon": "check", "title": "Approval before sending", "desc": "Route POs for internal approval so nothing is ordered without sign-off." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "What is a purchase order for?", "a": "It formally requests goods or services from a supplier at an agreed price, controls spend through approval, and gives the supplier a reference to quote on their invoice." },
-    { "q": "Is purchase order software free?", "a": "Yes. Creating, approving and tracking purchase orders is free forever on Paper & Pen." },
+    { "q": "Is purchase order software free?", "a": "It's an optional paid add-on. {{price:inventory}}. Start with free invoicing, then add stock, payroll and accounting only when you need them." },
     { "q": "Can I approve a PO before it is sent?", "a": "Yes. Route purchase orders for internal approval so nothing is ordered without the right sign-off." },
     { "q": "Can I match a PO to a supplier bill?", "a": "Yes. Convert a received PO into a supplier bill and match it three-way against the order and the goods received to catch discrepancies." },
     { "q": "Does receiving a PO update my stock?", "a": "With the optional Inventory module, receiving goods against a PO increases stock levels automatically." }

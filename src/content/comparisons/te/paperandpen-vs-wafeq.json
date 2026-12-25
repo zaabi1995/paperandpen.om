@@ -27,9 +27,12 @@
     { "feature": "అరబిక్ RTL ఇంటర్‌ఫేస్", "values": [true, true] },
     { "feature": "బహుళ కరెన్సీ", "values": [true, true] },
     { "feature": "బహుభాషా UI (5)", "values": [true, "AR / EN"] },
-    { "feature": "స్థానిక చెల్లింపులు (Paymob)", "values": [true, "మారుతుంది"] },
+    { "feature": "స్థానిక చెల్లింపులు (Paymob)", "values": [true, "Stripe"] },
     { "feature": "GCC కాన్ఫిగర్ చేయగల వ్యాట్ ప్రీసెట్", "values": [true, true] },
     { "feature": "ఇన్వెంటరీ, HR & తయారీ", "values": ["మాడ్యులర్ యాడ్-ఆన్‌లు", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen మంచి Wafeq ప్రత్యామ్నాయమా?", "a": "అవును. ఇది అదే అరబిక్‌కు ప్రాధాన్యం ఇచ్చే బలాన్ని అందిస్తుంది, కానీ ఉచితంగా ప్రారంభమై, కేవలం అకౌంటింగ్ కాకుండా ఇన్వెంటరీ, HR, తయారీతో పూర్తి ERP గా విస్తరిస్తుంది. కేంద్రీకృత క్లౌడ్ అకౌంటింగ్‌కు Wafeq బలమైన ఎంపికగా ఉంటుంది." },

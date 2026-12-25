@@ -4,12 +4,12 @@
   "order": 9,
   "title": "Mga Sales Order",
   "metaTitle": "Software para sa Sales Order · Paper & Pen",
-  "metaDescription": "Gumawa ng maayos na sales order online nang libre, sa kahit anong currency. Kumpirmahin ang order ng customer, subaybayan ang fulfilment at deposito.",
+  "metaDescription": "Itala ang napagkasunduan ng customer, subaybayan ang deposito at fulfilment, saka gawing delivery note o invoice sa isang click.",
   "keywords": "sales order, gumawa ng sales order, sales order software, libreng sales order, order ng customer, pamamahala ng order, sales order papuntang invoice",
   "heroEyebrow": "Mga sales order",
   "heroTitle": "Kumpirmahin at tuparin ang order ng customer gamit ang <em class=\"text-copper-400 not-italic\">sales order</em>",
   "heroSubtitle": "Itala ang napagkasunduan ng customer, subaybayan ang deposito at fulfilment, saka gawing delivery note o invoice sa isang click. Sa kahit anong currency, kahit saan.",
-  "heroBullets": ["Libre habambuhay", "Subaybayan ang deposito at fulfilment", "Gawing delivery note o invoice"],
+  "heroBullets": ["{{price:delivery}}", "Subaybayan ang deposito at fulfilment", "Gawing delivery note o invoice"],
   "features": [
     { "icon": "cart", "title": "Tala ng kumpirmadong order", "desc": "May numerong sales order na eksaktong nagtatala ng napagkasunduang bilhin ng customer." },
     { "icon": "card", "title": "Mga deposito", "desc": "Maningil ng deposito laban sa order at subaybayan ang natitirang balanse." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Ano ang pagkakaiba ng sales order at invoice?", "a": "Kinukumpirma ng sales order kung ano ang napagkasunduang bilhin ng customer at ito ang utos para tuparin ito. Humihingi ng bayad ang invoice kapag naihatid na ang produkto o serbisyo. Ginagawa mong isa ang isa pa sa isang click." },
-    { "q": "Libre ba ang sales order software?", "a": "Oo. Libre habambuhay sa Paper & Pen ang paggawa, pagsubaybay at pagtupad ng mga sales order." },
+    { "q": "Libre ba ang sales order software?", "a": "Opsyonal itong bayad na add-on. {{price:delivery}}. Magsimula sa libreng invoicing, saka idagdag ang stock, payroll at accounting kapag kailangan mo na lang." },
     { "q": "Puwede ba akong kumuha ng deposito sa sales order?", "a": "Oo. Maningil ng deposito laban sa order at subaybayan ang natitirang balanse hanggang ma-invoice at mabayaran ito." },
     { "q": "Puwede ko bang gawing sales order ang quote?", "a": "Oo. Nagiging sales order ang tinanggap na quotation sa isang click, dala ang bawat linya, discount at tax." },
     { "q": "Paano ko tutuparin ang sales order?", "a": "Gumawa ng delivery note mula sa sales order para ipadala ang produkto, saka gawin itong invoice. Nag-a-update ang status ng fulfilment habang umuusad ka." }

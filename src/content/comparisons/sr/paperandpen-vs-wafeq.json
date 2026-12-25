@@ -27,9 +27,12 @@
     { "feature": "Арапски интерфејс здесна налево", "values": [true, true] },
     { "feature": "Више валута", "values": [true, true] },
     { "feature": "Интерфејс на више језика (5)", "values": [true, "AR / EN"] },
-    { "feature": "Локална плаћања (Paymob)", "values": [true, "Зависи"] },
+    { "feature": "Локална плаћања (Paymob)", "values": [true, "Stripe"] },
     { "feature": "Подесив ПДВ шаблон за GCC", "values": [true, true] },
     { "feature": "Залихе, HR и производња", "values": ["Модуларни додаци", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Да ли је Paper & Pen добра алтернатива за Wafeq?", "a": "Да. Нуди исту снагу арапског на првом месту, али почиње бесплатно и шири се у потпун ERP са залихама, HR-ом и производњом, а не само рачуноводством. Wafeq остаје добар избор за усмерено рачуноводство у облаку." },

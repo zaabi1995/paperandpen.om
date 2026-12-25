@@ -9,7 +9,7 @@
   "heroEyebrow": "折讓單",
   "heroTitle": "用正確的方式開立<em class=\"text-copper-400 not-italic\">折讓單</em>",
   "heroSubtitle": "用正式的折讓單處理退貨、退款或更正，調整原發票，留下清楚的稽核軌跡，並自動產生會計分錄。支援任何幣別。",
-  "heroBullets": ["永久免費", "與原發票連結", "自動過帳正確分錄"],
+  "heroBullets": ["{{price:accounting}}", "與原發票連結", "自動過帳正確分錄"],
   "features": [
     { "icon": "doc", "title": "正式的折讓單據", "desc": "一張有編號、與原發票連結的折讓單，而不是悄悄修改發票。" },
     { "icon": "refresh", "title": "自動調整餘額", "desc": "減少客戶的欠款餘額，並依折讓金額正確沖回稅額。" },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "折讓單有什麼用途？", "a": "用來減少或取消客戶在某張發票上的欠款，通常因退貨、退款、溢收或更正而開立。它沖抵發票，而不是刪除發票。" },
-    { "q": "開立折讓單免費嗎？", "a": "免費。在 Paper & Pen 開立和追蹤折讓單永久免費。" },
+    { "q": "開立折讓單免費嗎？", "a": "它是選購的付費附加模組。{{price:accounting}}。從免費開立發票開始，需要時再加入庫存、薪資和會計。" },
     { "q": "折讓單會沖回營業稅嗎？", "a": "會。Paper & Pen 會依折讓淨額自動沖回稅額，讓您的營業稅或商品及服務稅狀況保持正確。" },
     { "q": "可以只折讓發票的一部分嗎？", "a": "可以。您可以折讓整張發票，也可以只折讓特定明細和數量，客戶餘額會隨之調整。" },
     { "q": "折讓單和借項通知單有什麼不同？", "a": "折讓單由賣方開立，用來減少客戶的欠款。借項通知單通常由買方開立（或用於增加欠款金額），例如追回溢付款項或收取額外費用。" }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "放心開立折讓單",
   "ctaSub": "建立免費的 Paper & Pen 工作區，幾秒內就能用正式、可查核的折讓單調整任何發票。"
 }

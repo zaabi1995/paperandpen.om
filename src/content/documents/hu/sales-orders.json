@@ -4,12 +4,12 @@
   "order": 9,
   "title": "Vevői rendelések",
   "metaTitle": "Vevői rendelés program · Paper & Pen",
-  "metaDescription": "Készítsen igényes vevői rendelést online, ingyen, bármilyen pénznemben. Erősítse meg az ügyfél rendelését, és kövesse a teljesítést és az előlegeket.",
+  "metaDescription": "Rögzítse, miben állapodott meg az ügyfél, kövesse az előlegeket és a teljesítést, majd egy kattintással alakítsa szállítólevéllé vagy számlává.",
   "keywords": "vevői rendelés, vevői rendelés készítése, rendeléskezelő program, ingyenes vevői rendelés, ügyfélrendelés, rendeléskezelés, rendelésből számla",
   "heroEyebrow": "Vevői rendelések",
   "heroTitle": "Erősítse meg és teljesítse az ügyfélrendeléseket <em class=\"text-copper-400 not-italic\">vevői rendeléssel</em>",
   "heroSubtitle": "Rögzítse, miben állapodott meg az ügyfél, kövesse az előlegeket és a teljesítést, majd egy kattintással alakítsa szállítólevéllé vagy számlává. Bármilyen pénznemben, bárhol.",
-  "heroBullets": ["Örökre ingyenes", "Előlegek és teljesítés követése", "Átalakítás szállítólevéllé vagy számlává"],
+  "heroBullets": ["{{price:delivery}}", "Előlegek és teljesítés követése", "Átalakítás szállítólevéllé vagy számlává"],
   "features": [
     { "icon": "cart", "title": "Megerősített rendelés", "desc": "Sorszámozott vevői rendelés, amely pontosan rögzíti, mit vállalt megvenni az ügyfél." },
     { "icon": "card", "title": "Előlegek", "desc": "Szedjen be előleget a rendelésre, és kövesse a fennmaradó egyenleget." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Mi a különbség a vevői rendelés és a számla között?", "a": "A vevői rendelés megerősíti, mit vállalt megvenni az ügyfél, és ez az utasítás a teljesítésre. A számla az áruk vagy szolgáltatások teljesítése után kér fizetést. Az egyiket egy kattintással alakítja a másikká." },
-    { "q": "Ingyenes a vevői rendelés program?", "a": "Igen. A vevői rendelések készítése, követése és teljesítése örökre ingyenes a Paper & Pen-ben." },
+    { "q": "Ingyenes a vevői rendelés program?", "a": "Ez egy választható, fizetős kiegészítő modul. {{price:delivery}}. Kezdje ingyenes számlázással, majd csak akkor adjon hozzá készletet, bérszámfejtést és könyvelést, amikor szüksége van rájuk." },
     { "q": "Kérhetek előleget egy vevői rendelésre?", "a": "Igen. Szedjen be előleget a rendelésre, és kövesse a fennmaradó egyenleget, amíg ki nem számlázzák és nem rendezik." },
     { "q": "Alakíthatok árajánlatot vevői rendeléssé?", "a": "Igen. Az elfogadott árajánlat egy kattintással vevői rendeléssé alakul, minden sorral, kedvezménnyel és adóval együtt." },
     { "q": "Hogyan teljesítek egy vevői rendelést?", "a": "Készítsen szállítólevelet a vevői rendelésből az áru kiszállításához, majd alakítsa számlává. A teljesítés állapota menet közben frissül." }

@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens 是一款能力不錯、可免費起步的開立發票和商務套件。Paper & Pen 同樣大方免費，還加上真正的阿拉伯語介面、海灣地區幣別、海灣地區營業稅和在地收款。這是一份客觀的比較。",
   "heroBullets": ["銷售與開立發票永久免費", "真正的阿拉伯語由右至左介面", "原生 OMR、AED、SAR 和 Paymob"],
   "features": [
-    { "icon": "check", "title": "免費起步", "desc": "和 Refrens 一樣，無限開立發票永久免費，只在業務成長時為付費模組付費。" },
+    { "icon": "check", "title": "免費起步", "desc": "無限開立發票永久免費，只在業務成長時為付費模組付費。" },
     { "icon": "globe", "title": "阿拉伯語優先", "desc": "完整的由右至左阿拉伯語介面和單據，另有英語、印地語、孟加拉語和烏爾都語。" },
     { "icon": "card", "title": "適合海灣地區的收款", "desc": "內建 Paymob 和區域金流閘道，原生支援 OMR、AED 和 SAR，並預設海灣地區可設定的營業稅。" }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "永久免費方案", "values": [true, true] },
+    { "feature": "永久免費方案", "values": [true, "15 份單據"] },
     { "feature": "起始價格", "values": ["免費", "免費，另有付費方案"] },
-    { "feature": "多幣別", "values": [true, true] },
-    { "feature": "在地收款（Paymob）", "values": [true, "因地區而異"] },
-    { "feature": "海灣地區可設定營業稅預設值", "values": [true, "可設定"] },
-    { "feature": "原生 OMR / AED / SAR", "values": [true, "可設定"] },
-    { "feature": "庫存、人資與生產製造", "values": ["模組化附加元件", "偏重開立發票"] }
+    { "feature": "多幣別", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen 是好的 Refrens 替代方案嗎？", "a": "是的，尤其適合海灣地區和使用阿拉伯語的企業。兩者都能免費起步，但 Paper & Pen 還提供真正的阿拉伯語介面、原生海灣地區幣別、海灣地區可設定的營業稅預設值和 Paymob 收款。" },

@@ -8,8 +8,8 @@
   "keywords": "purchase order, pesanan pembelian, buat purchase order, PO, software purchase order, purchase order gratis, pesanan ke pemasok, PO ke tagihan",
   "heroEyebrow": "Purchase order",
   "heroTitle": "Pesan dari pemasok dengan <em class=\"text-copper-400 not-italic\">purchase order</em> yang benar",
-  "heroSubtitle": "Buat, setujui dan kirim purchase order ke pemasok dalam mata uang apa pun, lalu cocokkan dengan penerimaan barang dan tagihan dengan jejak audit yang rapi. Gratis selamanya.",
-  "heroBullets": ["Gratis selamanya", "Setujui sebelum dikirim", "Cocokkan dengan tagihan pemasok"],
+  "heroSubtitle": "Buat, setujui dan kirim purchase order ke pemasok dalam mata uang apa pun, lalu cocokkan dengan penerimaan barang dan tagihan dengan jejak audit yang rapi.",
+  "heroBullets": ["{{price:inventory}}", "Setujui sebelum dikirim", "Cocokkan dengan tagihan pemasok"],
   "features": [
     { "icon": "cart", "title": "Purchase order bermerek", "desc": "Terbitkan PO bernomor yang jelas ke pemasok dengan ketentuan dan detail pengiriman Anda." },
     { "icon": "check", "title": "Persetujuan sebelum dikirim", "desc": "Alirkan PO untuk persetujuan internal agar tidak ada yang dipesan tanpa izin." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Untuk apa purchase order?", "a": "Untuk secara resmi meminta barang atau jasa dari pemasok dengan harga yang disepakati, mengendalikan belanja lewat persetujuan, dan memberi pemasok referensi untuk dicantumkan di fakturnya." },
-    { "q": "Apakah software purchase order ini gratis?", "a": "Ya. Membuat, menyetujui dan memantau purchase order gratis selamanya di Paper & Pen." },
+    { "q": "Apakah software purchase order ini gratis?", "a": "Ini adalah modul tambahan berbayar yang opsional. {{price:inventory}}. Mulai dengan faktur gratis, lalu tambahkan stok, penggajian dan akuntansi hanya saat Anda membutuhkannya." },
     { "q": "Bisakah saya menyetujui PO sebelum dikirim?", "a": "Bisa. Alirkan purchase order untuk persetujuan internal agar tidak ada yang dipesan tanpa izin yang tepat." },
     { "q": "Bisakah saya mencocokkan PO dengan tagihan pemasok?", "a": "Bisa. Ubah PO yang sudah diterima menjadi tagihan pemasok dan cocokkan tiga arah dengan pesanan dan barang yang diterima untuk menemukan selisih." },
     { "q": "Apakah penerimaan PO memperbarui stok saya?", "a": "Dengan modul Inventaris opsional, penerimaan barang terhadap PO menambah tingkat stok secara otomatis." }

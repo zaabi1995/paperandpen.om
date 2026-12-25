@@ -8,8 +8,8 @@
   "keywords": "pedido de compra, criar pedido de compra, ordem de compra, software de pedido de compra, pedido de compra grátis, pedido ao fornecedor, pedido de compra para conta",
   "heroEyebrow": "Pedidos de compra",
   "heroTitle": "Compre dos fornecedores com <em class=\"text-copper-400 not-italic\">pedidos de compra</em> formais",
-  "heroSubtitle": "Emita, aprove e envie pedidos de compra aos fornecedores em qualquer moeda e depois confronte-os com entregas e contas, com uma trilha de auditoria limpa. Grátis para sempre.",
-  "heroBullets": ["Grátis para sempre", "Aprove antes de enviar", "Confronte com as contas do fornecedor"],
+  "heroSubtitle": "Emita, aprove e envie pedidos de compra aos fornecedores em qualquer moeda e depois confronte-os com entregas e contas, com uma trilha de auditoria limpa.",
+  "heroBullets": ["{{price:inventory}}", "Aprove antes de enviar", "Confronte com as contas do fornecedor"],
   "features": [
     { "icon": "cart", "title": "Pedidos de compra com a sua marca", "desc": "Emita pedidos claros e numerados aos fornecedores, com suas condições e dados de entrega." },
     { "icon": "check", "title": "Aprovação antes do envio", "desc": "Envie os pedidos para aprovação interna, para que nada seja comprado sem autorização." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Para que serve um pedido de compra?", "a": "Ele solicita formalmente mercadorias ou serviços a um fornecedor por um preço combinado, controla os gastos por meio de aprovação e dá ao fornecedor uma referência para citar na fatura." },
-    { "q": "O software de pedidos de compra é grátis?", "a": "Sim. Criar, aprovar e acompanhar pedidos de compra é grátis para sempre no Paper & Pen." },
+    { "q": "O software de pedidos de compra é grátis?", "a": "É um complemento pago opcional. {{price:inventory}}. Comece com faturamento grátis e adicione estoque, folha de pagamento e contabilidade só quando precisar." },
     { "q": "Posso aprovar um pedido antes de enviá-lo?", "a": "Sim. Envie os pedidos de compra para aprovação interna, para que nada seja comprado sem a autorização certa." },
     { "q": "Posso conferir um pedido com a conta do fornecedor?", "a": "Sim. Converta um pedido recebido em conta de fornecedor e faça a conferência tripla com o pedido e a mercadoria recebida para pegar divergências." },
     { "q": "Receber um pedido atualiza meu estoque?", "a": "Com o módulo opcional de Estoque, receber mercadorias contra um pedido aumenta os níveis de estoque automaticamente." }

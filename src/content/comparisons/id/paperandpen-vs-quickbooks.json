@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Paket gratis selamanya", "values": [true, false] },
-    { "feature": "Harga awal", "values": ["Gratis", "Langganan bulanan"] },
-    { "feature": "Antarmuka Arab RTL", "values": [true, "Terbatas"] },
-    { "feature": "Multimata uang", "values": [true, "Paket lebih tinggi"] },
-    { "feature": "Antarmuka multibahasa (5)", "values": [true, "Terbatas"] },
-    { "feature": "Pembayaran lokal (Paymob)", "values": [true, "Bervariasi"] },
-    { "feature": "Preset PPN GCC yang bisa diatur", "values": [true, "Bisa diatur"] },
-    { "feature": "Inventaris, SDM & manufaktur", "values": ["Add-on modular", "Add-on / paket lebih tinggi"] }
+    { "feature": "Harga awal", "values": ["Gratis", "OMR 8.843"] },
+    { "feature": "Antarmuka Arab RTL", "values": [true, true] },
+    { "feature": "Multimata uang", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Antarmuka multibahasa (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Apakah Paper & Pen alternatif QuickBooks yang baik?", "a": "Ya, terutama di GCC dan untuk tim berbahasa Arab yang menginginkan inti faktur gratis dan mata uang Teluk bawaan. QuickBooks sangat baik di pasar utamanya, tetapi tidak punya paket gratis selamanya dan dukungan bahasa Arabnya terbatas." },
+    { "q": "Apakah Paper & Pen alternatif QuickBooks yang baik?", "a": "Ya, terutama di GCC dan untuk tim berbahasa Arab yang menginginkan inti faktur gratis dan mata uang Teluk bawaan. QuickBooks sangat baik di pasar utamanya, tetapi tidak punya paket gratis selamanya." },
     { "q": "Apakah Paper & Pen gratis, tidak seperti QuickBooks?", "a": "Penjualan dan faktur gratis selamanya tanpa langganan bulanan. Anda hanya membayar modul opsional seperti Inventaris, SDM & Penggajian atau Akuntansi." },
     { "q": "Apakah Paper & Pen mendukung multimata uang?", "a": "Ya, di inti yang gratis. Anda bisa menagih dalam OMR, AED, SAR, USD, EUR dan lainnya, dengan desimal yang benar per dokumen." },
     { "q": "Bisakah pelanggan membayar faktur dengan kartu?", "a": "Bisa. Paymob dan gateway regional sudah terpasang, jadi pelanggan di seluruh GCC dan di luarnya membayar dari tautan faktur." },

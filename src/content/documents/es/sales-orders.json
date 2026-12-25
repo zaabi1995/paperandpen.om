@@ -4,12 +4,12 @@
   "order": 9,
   "title": "Pedidos de venta",
   "metaTitle": "Programa de pedidos de venta · Paper & Pen",
-  "metaDescription": "Crea pedidos de venta profesionales online, gratis y en cualquier moneda. Confirma el pedido de un cliente y controla la preparación y los anticipos.",
+  "metaDescription": "Fija lo que el cliente ha acordado, controla anticipos y preparación, y conviértelo en albarán o factura con un clic.",
   "keywords": "pedido de venta, crear pedido de venta, programa de pedidos de venta, pedido de venta gratis, pedido de cliente, gestión de pedidos, de pedido de venta a factura",
   "heroEyebrow": "Pedidos de venta",
   "heroTitle": "Confirma y prepara los pedidos de tus clientes con un <em class=\"text-copper-400 not-italic\">pedido de venta</em>",
   "heroSubtitle": "Fija lo que el cliente ha acordado, controla anticipos y preparación, y conviértelo en albarán o factura con un clic. En cualquier moneda y en cualquier lugar.",
-  "heroBullets": ["Gratis para siempre", "Control de anticipos y preparación", "Conviértelo en albarán o factura"],
+  "heroBullets": ["{{price:delivery}}", "Control de anticipos y preparación", "Conviértelo en albarán o factura"],
   "features": [
     { "icon": "cart", "title": "Registro del pedido confirmado", "desc": "Un pedido de venta numerado que recoge exactamente lo que el cliente acordó comprar." },
     { "icon": "card", "title": "Anticipos", "desc": "Cobra un anticipo contra el pedido y controla el saldo pendiente." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "¿Qué diferencia hay entre un pedido de venta y una factura?", "a": "Un pedido de venta confirma lo que el cliente acordó comprar y es la instrucción para prepararlo. Una factura solicita el pago una vez entregados los bienes o servicios. Conviertes uno en la otra con un clic." },
-    { "q": "¿El programa de pedidos de venta es gratis?", "a": "Sí. Crear, controlar y preparar pedidos de venta es gratis para siempre en Paper & Pen." },
+    { "q": "¿El programa de pedidos de venta es gratis?", "a": "Es un complemento de pago opcional. {{price:delivery}}. Empieza con la facturación gratis y añade stock, nóminas y contabilidad solo cuando los necesites." },
     { "q": "¿Puedo cobrar un anticipo en un pedido de venta?", "a": "Sí. Cobra un anticipo contra el pedido y controla el saldo pendiente hasta que se facture y se liquide." },
     { "q": "¿Puedo convertir una cotización en pedido de venta?", "a": "Sí. Una cotización aceptada se convierte en pedido de venta con un clic, con todas las líneas, descuentos e impuestos." },
     { "q": "¿Cómo preparo un pedido de venta?", "a": "Crea un albarán de entrega desde el pedido de venta para enviar la mercancía y después conviértelo en factura. El estado de preparación se actualiza sobre la marcha." }

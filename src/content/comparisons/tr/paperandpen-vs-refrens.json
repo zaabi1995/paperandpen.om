@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens ücretsiz başlanabilen, yetkin bir faturalama ve iş paketidir. Paper & Pen aynı cömertliği sunar, üstüne gerçek bir Arapça arayüz, Körfez para birimleri, Körfez KDV'si ve yerel ödemeler ekler. Dürüst bir karşılaştırma.",
   "heroBullets": ["Satış ve Faturalama sonsuza dek ücretsiz", "Gerçek Arapça sağdan sola arayüz", "Yerel OMR, AED, SAR ve Paymob"],
   "features": [
-    { "icon": "check", "title": "Ücretsiz başlangıç", "desc": "Refrens gibi sonsuza dek ücretsiz sınırsız faturalama. Ücretli modüller yalnızca büyüdükçe." },
+    { "icon": "check", "title": "Ücretsiz başlangıç", "desc": "Sonsuza dek ücretsiz sınırsız faturalama. Ücretli modüller yalnızca büyüdükçe." },
     { "icon": "globe", "title": "Önce Arapça", "desc": "Tam sağdan sola Arapça arayüz ve belgeler, ayrıca İngilizce, Hintçe, Bengalce ve Urduca." },
     { "icon": "card", "title": "Körfez'e hazır ödemeler", "desc": "Paymob ve bölgesel ödeme geçitleri hazır gelir. Yerel OMR, AED ve SAR ile yapılandırılabilir Körfez KDV ön ayarı da dahildir." }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "Sonsuza dek ücretsiz plan", "values": [true, true] },
+    { "feature": "Sonsuza dek ücretsiz plan", "values": [true, "15 belge"] },
     { "feature": "Başlangıç fiyatı", "values": ["Ücretsiz", "Ücretsiz, ücretli planlar"] },
-    { "feature": "Çoklu para birimi", "values": [true, true] },
-    { "feature": "Yerel ödemeler (Paymob)", "values": [true, "Bölgeye göre değişir"] },
-    { "feature": "Yapılandırılabilir Körfez KDV ön ayarı", "values": [true, "Yapılandırılabilir"] },
-    { "feature": "Yerel OMR / AED / SAR", "values": [true, "Yapılandırılabilir"] },
-    { "feature": "Stok, İK ve üretim", "values": ["Modüler eklentiler", "Faturalama odaklı"] }
+    { "feature": "Çoklu para birimi", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen iyi bir Refrens alternatifi mi?", "a": "Evet, özellikle Körfez ve Arapça konuşan işletmeler için. İkisi de ücretsiz başlar ama Paper & Pen gerçek bir Arapça arayüz, yerel Körfez para birimleri, yapılandırılabilir Körfez KDV ön ayarı ve Paymob ödemeleri ekler." },

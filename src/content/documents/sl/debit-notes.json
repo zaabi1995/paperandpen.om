@@ -3,13 +3,13 @@
   "slug": "debit-notes",
   "order": 6,
   "title": "Bremepisi",
-  "metaTitle": "Program za bremepise · Brezplačni bremepisi · Paper & Pen",
-  "metaDescription": "Brezplačno ustvarjajte urejene bremepise prek spleta v kateri koli valuti. Dodatne stroške ali popravke pri dobaviteljih zabeležite s pravim dokumentom.",
+  "metaTitle": "Program za bremepise · Paper & Pen",
+  "metaDescription": "Izdajte bremepis, da povečate dolgovani znesek ali uveljavite zahtevek do dobavitelja, z jasno revizijsko sledjo in pravilno knjižbo.",
   "keywords": "bremepis, ustvari bremepis, knjižna obremenitev, bremepis dobavitelju, vračilo nabave, program za bremepise, bremepis z ddv",
   "heroEyebrow": "Bremepisi",
   "heroTitle": "Dodatne stroške zabeležite s pravim <em class=\"text-copper-400 not-italic\">bremepisom</em>",
   "heroSubtitle": "Izdajte bremepis, da povečate dolgovani znesek ali uveljavite zahtevek do dobavitelja, z jasno revizijsko sledjo in pravilno knjižbo. V kateri koli valuti.",
-  "heroBullets": ["Brezplačno za vedno", "Povezan z izvirnim dokumentom", "Knjiži pravilno postavko"],
+  "heroBullets": ["{{price:accounting}}", "Povezan z izvirnim dokumentom", "Knjiži pravilno postavko"],
   "features": [
     { "icon": "doc", "title": "Pravi dokument o obremenitvi", "desc": "Oštevilčen bremepis, povezan z izvirnim računom ali prejetim računom, v celoti dokumentiran." },
     { "icon": "refresh", "title": "Popravi stanje", "desc": "Pravilno poveča dolgovani znesek ali zabeleži zahtevek do dobavitelja." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Za kaj se uporablja bremepis?", "a": "Za evidentiranje povečanja dolgovanega zneska, na primer dodatnega stroška na računu ali zahtevka kupca do dobavitelja zaradi vračila ali preveč zaračunanega zneska." },
-    { "q": "Ali je izdajanje bremepisov brezplačno?", "a": "Da. Izdajanje in spremljanje bremepisov je v Paper & Pen brezplačno za vedno." },
+    { "q": "Ali je izdajanje bremepisov brezplačno?", "a": "To je izbirni plačljivi dodatek. {{price:accounting}}. Začnite z brezplačnimi računi, nato dodajte zaloge, plače in računovodstvo šele, ko jih potrebujete." },
     { "q": "Kakšna je razlika med bremepisom in dobropisom?", "a": "Bremepis poveča dolgovani znesek ali zabeleži zahtevek in ga pogosto izda kupec. Dobropis zmanjša znesek, ki ga stranka dolguje, izda pa ga prodajalec." },
     { "q": "Ali bremepis vpliva na davek?", "a": "Da. Paper & Pen samodejno obračuna ali povrne davek na pravilen neto znesek, zato so vaše evidence DDV ali GST točne." },
     { "q": "Ali lahko bremepis povežem s prejetim računom dobavitelja?", "a": "Da. Bremepis izdajte na podlagi izvirnega računa ali prejetega računa dobavitelja, da se obe stanji uskladita z jasno revizijsko sledjo." }

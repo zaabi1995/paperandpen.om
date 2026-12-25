@@ -27,9 +27,12 @@
     { "feature": "Arabian RTL-käyttöliittymä", "values": [true, true] },
     { "feature": "Monivaluuttaisuus", "values": [true, true] },
     { "feature": "Monikielinen käyttöliittymä (5)", "values": [true, "AR / EN"] },
-    { "feature": "Paikalliset maksut (Paymob)", "values": [true, "Vaihtelee"] },
+    { "feature": "Paikalliset maksut (Paymob)", "values": [true, "Stripe"] },
     { "feature": "GCC-maiden säädettävä ALV-esiasetus", "values": [true, true] },
     { "feature": "Varasto, HR ja tuotanto", "values": ["Modulaariset lisäosat", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Onko Paper & Pen hyvä vaihtoehto Wafeqille?", "a": "Kyllä. Siinä on sama arabia edellä -vahvuus, mutta se alkaa ilmaisena ja laajenee täydeksi ERP:ksi varastoineen, HR:ineen ja tuotantoineen, ei pelkäksi kirjanpidoksi. Wafeq on edelleen vahva valinta keskittyneeseen pilvikirjanpitoon." },

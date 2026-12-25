@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Nemokamas planas visam laikui", "values": [true, false] },
-    { "feature": "Pradinė kaina", "values": ["Nemokamai", "Mėnesinė prenumerata"] },
-    { "feature": "Arabų kalbos sąsaja iš dešinės į kairę", "values": [true, "Ribota"] },
-    { "feature": "Kelios valiutos", "values": [true, "Aukštesni planai"] },
-    { "feature": "Daugiakalbė sąsaja (5)", "values": [true, "Ribota"] },
-    { "feature": "Vietiniai mokėjimai (Paymob)", "values": [true, "Priklauso"] },
-    { "feature": "Reguliuojamas Įlankos šalių PVM nustatymas", "values": [true, "Reguliuojama"] },
-    { "feature": "Atsargos, personalas ir gamyba", "values": ["Moduliniai priedai", "Priedai / aukštesni planai"] }
+    { "feature": "Pradinė kaina", "values": ["Nemokamai", "OMR 8.843"] },
+    { "feature": "Arabų kalbos sąsaja iš dešinės į kairę", "values": [true, true] },
+    { "feature": "Kelios valiutos", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Daugiakalbė sąsaja (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Ar Paper & Pen yra gera QuickBooks alternatyva?", "a": "Taip, ypač Įlankos šalyse ir arabiškai kalbančioms komandoms, norinčioms nemokamo sąskaitų pagrindo ir natūralių Įlankos valiutų. QuickBooks puikus savo pagrindinėse rinkose, bet neturi nemokamo visam laikui plano ir arabų kalbos palaikymas ribotas." },
+    { "q": "Ar Paper & Pen yra gera QuickBooks alternatyva?", "a": "Taip, ypač Įlankos šalyse ir arabiškai kalbančioms komandoms, norinčioms nemokamo sąskaitų pagrindo ir natūralių Įlankos valiutų. QuickBooks puikus savo pagrindinėse rinkose, bet neturi nemokamo visam laikui plano." },
     { "q": "Ar Paper & Pen nemokama, kitaip nei QuickBooks?", "a": "Pardavimai ir sąskaitos nemokami visam laikui be mėnesinės prenumeratos. Mokate tik už papildomus modulius, pavyzdžiui, atsargų, personalo ar apskaitos." },
     { "q": "Ar Paper & Pen palaiko kelias valiutas?", "a": "Taip, nemokamame pagrinde. Galite išrašyti sąskaitas OMR, AED, SAR, USD, EUR ir kitomis valiutomis, su teisingais skaitmenimis po kablelio kiekviename dokumente." },
     { "q": "Ar klientai gali apmokėti sąskaitas kortele?", "a": "Taip. Paymob ir regioniniai mokėjimų šliuzai integruoti, todėl klientai visose Įlankos šalyse ir už jų ribų moka iš sąskaitos nuorodos." },

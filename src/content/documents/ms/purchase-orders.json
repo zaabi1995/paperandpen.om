@@ -8,8 +8,8 @@
   "keywords": "pesanan belian, cipta pesanan belian, po, perisian pesanan belian, pesanan belian percuma, pesanan pembekal, po ke bil",
   "heroEyebrow": "Pesanan belian",
   "heroTitle": "Buat pesanan daripada pembekal dengan <em class=\"text-copper-400 not-italic\">pesanan belian</em> yang sah",
-  "heroSubtitle": "Keluarkan, luluskan dan hantar pesanan belian kepada pembekal dalam sebarang mata wang, kemudian padankan dengan penghantaran dan bil bersama jejak audit yang jelas. Percuma selamanya.",
-  "heroBullets": ["Percuma selamanya", "Luluskan sebelum dihantar", "Padankan dengan bil pembekal"],
+  "heroSubtitle": "Keluarkan, luluskan dan hantar pesanan belian kepada pembekal dalam sebarang mata wang, kemudian padankan dengan penghantaran dan bil bersama jejak audit yang jelas.",
+  "heroBullets": ["{{price:inventory}}", "Luluskan sebelum dihantar", "Padankan dengan bil pembekal"],
   "features": [
     { "icon": "cart", "title": "Pesanan belian berjenama", "desc": "Keluarkan PO bernombor yang jelas kepada pembekal dengan terma dan butiran penghantaran anda." },
     { "icon": "check", "title": "Kelulusan sebelum dihantar", "desc": "Hantar PO untuk kelulusan dalaman supaya tiada apa dipesan tanpa kebenaran." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Untuk apa pesanan belian digunakan?", "a": "Ia meminta barang atau perkhidmatan daripada pembekal secara rasmi pada harga yang dipersetujui, mengawal perbelanjaan melalui kelulusan dan memberi pembekal rujukan untuk dinyatakan pada invois mereka." },
-    { "q": "Adakah perisian pesanan belian ini percuma?", "a": "Ya. Mencipta, meluluskan dan menjejak pesanan belian adalah percuma selamanya di Paper & Pen." },
+    { "q": "Adakah perisian pesanan belian ini percuma?", "a": "Ia ialah modul tambahan berbayar pilihan. {{price:inventory}}. Mula dengan invois percuma, kemudian tambah stok, gaji dan perakaunan hanya apabila anda memerlukannya." },
     { "q": "Bolehkah saya luluskan PO sebelum ia dihantar?", "a": "Ya. Hantar pesanan belian untuk kelulusan dalaman supaya tiada apa dipesan tanpa kebenaran yang betul." },
     { "q": "Bolehkah saya padankan PO dengan bil pembekal?", "a": "Ya. Tukar PO yang diterima kepada bil pembekal dan padankan secara tiga hala dengan pesanan dan barang yang diterima untuk mengesan percanggahan." },
     { "q": "Adakah penerimaan PO mengemas kini stok saya?", "a": "Dengan modul Inventori pilihan, penerimaan barang terhadap PO menambah paras stok secara automatik." }

@@ -12,7 +12,7 @@
   "heroSubtitle": "A Refrens ingyenesen indítható, képes számlázó és üzleti csomag. A Paper & Pen ugyanolyan nagyvonalúan ingyenes, és ehhez valódi arab felületet, Öböl menti pénznemeket, Öböl menti ÁFA-t és helyi fizetést ad. Őszinte összehasonlítás.",
   "heroBullets": ["Az Értékesítés és Számlázás örökre ingyenes", "Valódi arab, jobbról balra író felület", "Natív OMR, AED, SAR és Paymob"],
   "features": [
-    { "icon": "check", "title": "Ingyenes kezdés", "desc": "Korlátlan számlázás örökre ingyen, akárcsak a Refrensnél, fizetős modulokkal csak a növekedéssel párhuzamosan." },
+    { "icon": "check", "title": "Ingyenes kezdés", "desc": "Korlátlan számlázás örökre ingyen, fizetős modulokkal csak a növekedéssel párhuzamosan." },
     { "icon": "globe", "title": "Arab nyelvre épül", "desc": "Teljes, jobbról balra író arab felület és bizonylatok, továbbá angol, hindi, bengáli és urdu." },
     { "icon": "card", "title": "Öböl menti fizetésekre kész", "desc": "Beépített Paymob és regionális fizetési szolgáltatók, natív OMR, AED és SAR, valamint előre beállított, testre szabható Öböl menti ÁFA." }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "Örökre ingyenes csomag", "values": [true, true] },
+    { "feature": "Örökre ingyenes csomag", "values": [true, "15 dokumentum"] },
     { "feature": "Kezdő ár", "values": ["Ingyenes", "Ingyenes, fizetős szintek"] },
-    { "feature": "Több pénznem", "values": [true, true] },
-    { "feature": "Helyi fizetés (Paymob)", "values": [true, "Régiónként változó"] },
-    { "feature": "Előre beállított, testre szabható Öböl menti ÁFA", "values": [true, "Beállítható"] },
-    { "feature": "Natív OMR / AED / SAR", "values": [true, "Beállítható"] },
-    { "feature": "Készlet, HR és gyártás", "values": ["Moduláris kiegészítők", "Számlázásközpontú"] }
+    { "feature": "Több pénznem", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Jó Refrens-alternatíva a Paper & Pen?", "a": "Igen, különösen az Öböl menti és arabul beszélő vállalkozásoknak. Mindkettő ingyenesen indul, de a Paper & Pen ehhez valódi arab felületet, natív Öböl menti pénznemeket, előre beállított, testre szabható Öböl menti ÁFA-t és Paymob fizetést ad." },

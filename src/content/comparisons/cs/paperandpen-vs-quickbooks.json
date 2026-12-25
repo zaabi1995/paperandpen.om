@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Tarif navždy zdarma", "values": [true, false] },
-    { "feature": "Cena od", "values": ["Zdarma", "Měsíční předplatné"] },
-    { "feature": "Arabské rozhraní zprava doleva", "values": [true, "Omezené"] },
-    { "feature": "Více měn", "values": [true, "Vyšší tarify"] },
-    { "feature": "Vícejazyčné rozhraní (5)", "values": [true, "Omezené"] },
-    { "feature": "Místní platby (Paymob)", "values": [true, "Různé"] },
-    { "feature": "Předvolba nastavitelné DPH pro státy Zálivu", "values": [true, "Nastavitelné"] },
-    { "feature": "Sklad, HR a výroba", "values": ["Modulární doplňky", "Doplňky / vyšší tarify"] }
+    { "feature": "Cena od", "values": ["Zdarma", "OMR 8.843"] },
+    { "feature": "Arabské rozhraní zprava doleva", "values": [true, true] },
+    { "feature": "Více měn", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Vícejazyčné rozhraní (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Je Paper & Pen dobrá alternativa k QuickBooks?", "a": "Ano, zvlášť v zemích Zálivu a pro arabsky mluvící týmy, které chtějí bezplatné fakturační jádro a nativní měny Zálivu. QuickBooks je výborný na svých hlavních trzích, ale nemá tarif navždy zdarma a arabskou podporu má omezenou." },
+    { "q": "Je Paper & Pen dobrá alternativa k QuickBooks?", "a": "Ano, zvlášť v zemích Zálivu a pro arabsky mluvící týmy, které chtějí bezplatné fakturační jádro a nativní měny Zálivu. QuickBooks je výborný na svých hlavních trzích, ale nemá tarif navždy zdarma." },
     { "q": "Je Paper & Pen na rozdíl od QuickBooks zdarma?", "a": "Prodej a fakturace jsou navždy zdarma bez měsíčního předplatného. Platíte jen za volitelné moduly, jako je Sklad, HR nebo Účetnictví." },
     { "q": "Umí Paper & Pen více měn?", "a": "Ano, už v bezplatném jádru. Můžete fakturovat v OMR, AED, SAR, USD, EUR a dalších, se správnými desetinnými místy u každého dokladu." },
     { "q": "Mohou zákazníci platit faktury kartou?", "a": "Ano. Paymob a regionální brány jsou v ceně, takže zákazníci v zemích Zálivu i jinde platí z odkazu na fakturu." },

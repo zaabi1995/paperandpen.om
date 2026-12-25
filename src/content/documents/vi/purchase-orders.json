@@ -3,13 +3,13 @@
   "slug": "purchase-orders",
   "order": 8,
   "title": "Đơn mua hàng",
-  "metaTitle": "Phần mềm lập đơn mua hàng miễn phí · Paper & Pen",
+  "metaTitle": "Phần mềm lập đơn mua hàng · Paper & Pen",
   "metaDescription": "Lập đơn mua hàng chuyên nghiệp online miễn phí, bằng mọi loại tiền tệ. Gửi đơn cho nhà cung cấp, theo dõi việc phê duyệt và giao hàng.",
   "keywords": "đơn mua hàng, lập đơn mua hàng, po, phần mềm đơn mua hàng, đơn mua hàng miễn phí, đơn đặt hàng nhà cung cấp, từ đơn mua hàng thành hóa đơn mua",
   "heroEyebrow": "Đơn mua hàng",
   "heroTitle": "Đặt hàng nhà cung cấp bằng <em class=\"text-copper-400 not-italic\">đơn mua hàng</em> bài bản",
-  "heroSubtitle": "Lập, phê duyệt và gửi đơn mua hàng cho nhà cung cấp bằng mọi loại tiền tệ, rồi đối chiếu với hàng nhận và hóa đơn mua, với dấu vết kiểm toán rõ ràng. Miễn phí mãi mãi.",
-  "heroBullets": ["Miễn phí mãi mãi", "Phê duyệt trước khi gửi", "Đối chiếu với hóa đơn nhà cung cấp"],
+  "heroSubtitle": "Lập, phê duyệt và gửi đơn mua hàng cho nhà cung cấp bằng mọi loại tiền tệ, rồi đối chiếu với hàng nhận và hóa đơn mua, với dấu vết kiểm toán rõ ràng.",
+  "heroBullets": ["{{price:inventory}}", "Phê duyệt trước khi gửi", "Đối chiếu với hóa đơn nhà cung cấp"],
   "features": [
     { "icon": "cart", "title": "Đơn mua hàng mang thương hiệu", "desc": "Phát hành đơn mua hàng (PO) rõ ràng, có số thứ tự cho nhà cung cấp, kèm điều khoản và chi tiết giao hàng." },
     { "icon": "check", "title": "Phê duyệt trước khi gửi", "desc": "Chuyển đơn mua hàng để phê duyệt nội bộ, để không có gì được đặt mua khi chưa có chữ ký duyệt." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Đơn mua hàng dùng để làm gì?", "a": "Để chính thức yêu cầu hàng hóa hoặc dịch vụ từ nhà cung cấp theo giá đã thỏa thuận, kiểm soát chi tiêu qua phê duyệt, và cho nhà cung cấp một mã tham chiếu để ghi trên hóa đơn của họ." },
-    { "q": "Phần mềm lập đơn mua hàng có miễn phí không?", "a": "Có. Lập, phê duyệt và theo dõi đơn mua hàng miễn phí mãi mãi trên Paper & Pen." },
+    { "q": "Phần mềm lập đơn mua hàng có miễn phí không?", "a": "Đây là mô-đun bổ sung trả phí, tùy chọn. {{price:inventory}}. Bắt đầu với hóa đơn miễn phí, rồi chỉ thêm kho hàng, tiền lương và kế toán khi bạn cần." },
     { "q": "Tôi có thể phê duyệt PO trước khi gửi không?", "a": "Được. Chuyển đơn mua hàng để phê duyệt nội bộ, để không có gì được đặt mua khi chưa có sự đồng ý của đúng người." },
     { "q": "Tôi có thể đối chiếu PO với hóa đơn nhà cung cấp không?", "a": "Có. Chuyển PO đã nhận thành hóa đơn mua và đối chiếu ba bên với đơn đặt hàng và hàng đã nhận để phát hiện chênh lệch." },
     { "q": "Nhận hàng theo PO có cập nhật tồn kho không?", "a": "Với mô-đun Kho hàng tùy chọn, việc nhận hàng theo PO sẽ tự động tăng tồn kho." }

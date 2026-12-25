@@ -4,12 +4,12 @@
   "order": 13,
   "title": "Kulut",
   "metaTitle": "Kuluseurantaohjelma · Paper & Pen",
-  "metaDescription": "Seuraa yrityksen kuluja verkossa ilmaiseksi millä tahansa valuutalla. Tallenna kuitit, luokittele menot, vähennä ALV ja näe todellinen tuloksesi.",
+  "metaDescription": "Tallenna kuitit, luokittele menot, vähennä ALV ja näe todellinen tulos, millä tahansa valuutalla. Kulut linkittyvät suoraan kirjanpitoosi.",
   "keywords": "kuluseuranta, kulujen kirjaaminen, yrityksen kulut, kuluohjelma, ilmainen kuluseuranta, kuittien tallennus, kulujen alv",
   "heroEyebrow": "Kulut",
   "heroTitle": "Seuraa jokaista yrityksen <em class=\"text-copper-400 not-italic\">kulua</em> yhdessä paikassa",
-  "heroSubtitle": "Tallenna kuitit, luokittele menot, vähennä ALV ja näe todellinen tulos, millä tahansa valuutalla. Kulut linkittyvät suoraan kirjanpitoosi. Ilmainen ikuisesti.",
-  "heroBullets": ["Ilmainen ikuisesti", "Tallenna kuitit", "Näe todellinen tulos"],
+  "heroSubtitle": "Tallenna kuitit, luokittele menot, vähennä ALV ja näe todellinen tulos, millä tahansa valuutalla. Kulut linkittyvät suoraan kirjanpitoosi.",
+  "heroBullets": ["{{price:accounting}}", "Tallenna kuitit", "Näe todellinen tulos"],
   "features": [
     { "icon": "accounting", "title": "Kirjaa mikä tahansa kulu", "desc": "Kirjaa lasku, käteismeno tai toimittajamaksu sekunneissa luokan ja veron kanssa." },
     { "icon": "doc", "title": "Liitä kuitit", "desc": "Kuvaa tai lataa kuitti ja säilytä se kulun yhteydessä siistiä kirjanpitoa ja tarkastuksia varten." },
@@ -24,7 +24,7 @@
     { "eyebrow": "Miksi sillä on väliä", "title": "Tulos, johon voit luottaa", "body": "Et voi johtaa sitä, mitä et mittaa. Kun jokainen kulu kirjataan tuloja vasten, tuloslaskelmasi on tarkka, ALV-ilmoituksesi oikein ja näet, mitkä kulut hiipivät ylöspäin ennen kuin ne alkavat haitata. Paper & Penissä kulut syöttävät samaa pääkirjaa kuin myyntisi, joten kokonaiskuva pysyy yhtenäisenä ja täsmäytettynä." }
   ],
   "faqs": [
-    { "q": "Onko kuluseuranta ilmaista?", "a": "Kyllä. Kulujen kirjaaminen, luokittelu ja kuittien liittäminen on Paper & Penissä ilmaista ikuisesti." },
+    { "q": "Onko kuluseuranta ilmaista?", "a": "Se on valinnainen maksullinen lisäosa. {{price:accounting}}. Aloita ilmaisella laskutuksella ja lisää varasto, palkat ja kirjanpito vasta, kun tarvitset niitä." },
     { "q": "Voinko liittää kuitin kuluun?", "a": "Kyllä. Kuvaa tai lataa kuitti, niin se pysyy kulun yhteydessä ja saat siistin kirjausketjun." },
     { "q": "Voinko vähentää kulujen ALV:n?", "a": "Kyllä. Kirjaa jokaisen kulun ostojen ALV tai GST, niin veroilmoituksesi näyttää tarkalleen, mitä voit vähentää." },
     { "q": "Voinko seurata kuluja eri valuutoissa?", "a": "Kyllä. Kirjaa menot millä tahansa valuutalla, kuten USD, EUR, AED, SAR ja OMR, oikeilla desimaaleilla." },

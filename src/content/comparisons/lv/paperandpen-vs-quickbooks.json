@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Bezmaksas plāns uz visiem laikiem", "values": [true, false] },
-    { "feature": "Sākuma cena", "values": ["Bez maksas", "Ikmēneša abonements"] },
-    { "feature": "Arābu RTL saskarne", "values": [true, "Ierobežoti"] },
-    { "feature": "Vairākas valūtas", "values": [true, "Augstākos plānos"] },
-    { "feature": "Daudzvalodu saskarne (5)", "values": [true, "Ierobežoti"] },
-    { "feature": "Vietējie maksājumi (Paymob)", "values": [true, "Atkarīgs"] },
-    { "feature": "Iestatīts pielāgojams Līča valstu PVN", "values": [true, "Iestatāms"] },
-    { "feature": "Noliktava, personāls un ražošana", "values": ["Modulāri papildinājumi", "Papildmoduļi / augstāki plāni"] }
+    { "feature": "Sākuma cena", "values": ["Bez maksas", "OMR 8.843"] },
+    { "feature": "Arābu RTL saskarne", "values": [true, true] },
+    { "feature": "Vairākas valūtas", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Daudzvalodu saskarne (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Vai Paper & Pen ir laba QuickBooks alternatīva?", "a": "Jā, it īpaši Līča valstīs un arābu valodā runājošām komandām, kas vēlas bezmaksas rēķinu pamatu un Līča valstu valūtas. QuickBooks ir lielisks savos galvenajos tirgos, taču tam nav bezmaksas plāna uz visiem laikiem un arābu valodas atbalsts ir ierobežots." },
+    { "q": "Vai Paper & Pen ir laba QuickBooks alternatīva?", "a": "Jā, it īpaši Līča valstīs un arābu valodā runājošām komandām, kas vēlas bezmaksas rēķinu pamatu un Līča valstu valūtas. QuickBooks ir lielisks savos galvenajos tirgos, taču tam nav bezmaksas plāna uz visiem laikiem." },
     { "q": "Vai Paper & Pen ir bez maksas atšķirībā no QuickBooks?", "a": "Pārdošana un rēķini ir bez maksas uz visiem laikiem bez ikmēneša abonementa. Maksā tikai par izvēles moduļiem, piemēram, Noliktavu, Personālu vai Grāmatvedību." },
     { "q": "Vai Paper & Pen atbalsta vairākas valūtas?", "a": "Jā, bezmaksas pamatā. Vari izrakstīt rēķinus OMR, AED, SAR, USD, EUR un citās valūtās ar pareizām decimālzīmēm katrā dokumentā." },
     { "q": "Vai klienti var apmaksāt rēķinus ar karti?", "a": "Jā. Paymob un reģionālās maksājumu vārtejas ir iebūvētas, tāpēc klienti Līča valstīs un citur maksā no rēķina saites." },

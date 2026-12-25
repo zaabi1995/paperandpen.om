@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Libreng-habambuhay na plan", "values": [true, false] },
-    { "feature": "Panimulang presyo", "values": ["Libre", "Buwanang subscription"] },
-    { "feature": "Arabic RTL na interface", "values": [true, "Limitado"] },
-    { "feature": "Multi-currency", "values": [true, "Mas mataas na tier"] },
-    { "feature": "UI sa maraming wika (5)", "values": [true, "Limitado"] },
-    { "feature": "Lokal na bayad (Paymob)", "values": [true, "Depende"] },
-    { "feature": "Preset na naa-adjust na GCC VAT", "values": [true, "Naa-adjust"] },
-    { "feature": "Imbentaryo, HR at manufacturing", "values": ["Modular na add-on", "Add-on / mas mataas na tier"] }
+    { "feature": "Panimulang presyo", "values": ["Libre", "OMR 8.843"] },
+    { "feature": "Arabic RTL na interface", "values": [true, true] },
+    { "feature": "Multi-currency", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "UI sa maraming wika (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Magandang alternatibo ba sa QuickBooks ang Paper & Pen?", "a": "Oo, lalo na sa GCC at para sa mga team na nagsasalita ng Arabic na gusto ng libreng invoicing core at native na Gulf currency. Mahusay ang QuickBooks sa mga pangunahing merkado nito, pero wala itong libreng-habambuhay na plan at limitado ang suporta sa Arabic." },
+    { "q": "Magandang alternatibo ba sa QuickBooks ang Paper & Pen?", "a": "Oo, lalo na sa GCC at para sa mga team na nagsasalita ng Arabic na gusto ng libreng invoicing core at native na Gulf currency. Mahusay ang QuickBooks sa mga pangunahing merkado nito, pero wala itong libreng-habambuhay na plan." },
     { "q": "Libre ba ang Paper & Pen, hindi tulad ng QuickBooks?", "a": "Libre habambuhay ang benta at invoicing, walang buwanang subscription. Magbabayad ka lang para sa opsyonal na module tulad ng Imbentaryo, HR o Accounting." },
     { "q": "Kaya ba ng Paper & Pen ang multi-currency?", "a": "Oo, sa libreng core. Puwede kang mag-invoice sa OMR, AED, SAR, USD, EUR at iba pa, may tamang decimal bawat dokumento." },
     { "q": "Puwede bang magbayad ng invoice ang customer gamit ang card?", "a": "Oo. Kasama na ang Paymob at mga regional na gateway, kaya nakakabayad ang mga customer sa buong GCC at higit pa mula sa link ng invoice." },

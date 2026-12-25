@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens ni mfumo wenye uwezo wa ankara na biashara unaoanza bure. Paper & Pen inalingana na ukarimu huo wa bure na kuongeza kiolesura halisi cha Kiarabu, sarafu za Ghuba, VAT ya Ghuba na malipo ya ndani. Ulinganisho wa kweli.",
   "heroBullets": ["Mauzo na Ankara bure milele", "Kiolesura halisi cha Kiarabu RTL", "OMR, AED, SAR asilia na Paymob"],
   "features": [
-    { "icon": "check", "title": "Bure kuanza", "desc": "Ankara bila kikomo bure milele, kama Refrens, ukiwa na moduli za kulipia tu unapokua." },
+    { "icon": "check", "title": "Bure kuanza", "desc": "Ankara bila kikomo bure milele, ukiwa na moduli za kulipia tu unapokua." },
     { "icon": "globe", "title": "Kiarabu kwanza", "desc": "Kiolesura na hati kamili za Kiarabu kutoka kulia kwenda kushoto, pamoja na Kiingereza, Kihindi, Kibengali na Kiurdu." },
     { "icon": "card", "title": "Malipo tayari kwa Ghuba", "desc": "Paymob na lango za malipo za kikanda zimejengwa ndani, pamoja na OMR, AED na SAR asilia na mpangilio wa VAT ya Ghuba unaorekebishwa." }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "Mpango wa bure milele", "values": [true, true] },
+    { "feature": "Mpango wa bure milele", "values": [true, "Hati 15"] },
     { "feature": "Bei ya kuanzia", "values": ["Bure", "Bure, viwango vya kulipia"] },
-    { "feature": "Sarafu nyingi", "values": [true, true] },
-    { "feature": "Malipo ya ndani (Paymob)", "values": [true, "Inategemea kanda"] },
-    { "feature": "Mpangilio wa VAT ya Ghuba unaorekebishwa", "values": [true, "Inarekebishwa"] },
-    { "feature": "OMR / AED / SAR asilia", "values": [true, "Inarekebishwa"] },
-    { "feature": "Hesabu ya bidhaa, rasilimali watu na uzalishaji", "values": ["Nyongeza za moduli", "Inalenga ankara"] }
+    { "feature": "Sarafu nyingi", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Je, Paper & Pen ni mbadala mzuri wa Refrens?", "a": "Ndiyo, hasa kwa biashara za Ghuba na zinazozungumza Kiarabu. Zote mbili zinaanza bure, lakini Paper & Pen inaongeza kiolesura halisi cha Kiarabu, sarafu asilia za Ghuba, mpangilio wa VAT ya Ghuba unaorekebishwa na malipo ya Paymob." },

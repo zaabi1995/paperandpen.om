@@ -25,8 +25,10 @@
     { "feature": "Gratisplan för alltid", "values": [true, false] },
     { "feature": "Startpris", "values": ["Gratis", "AED 78"] },
     { "feature": "Moln / åtkomst via webbläsare", "values": [true, "Tillägg"] },
-    { "feature": "Flera valutor", "values": [true, true] },
-    { "feature": "Moduler för lager och HR", "values": ["Modulära tillägg", "Lager ja, HR begränsat"] }
+    { "feature": "Flera valutor", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "tallysolutions.com/mena/buy-tally", "url": "https://tallysolutions.com/mena/buy-tally/", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Är Paper & Pen ett bra alternativ till Tally?", "a": "Ja, om du vill ha molnåtkomst, onlinebetalningar och ett arabiskt gränssnitt utan att köpa en licens. Tally är fortsatt starkt för lagstadgad bokföring offline som görs av en utbildad användare." },

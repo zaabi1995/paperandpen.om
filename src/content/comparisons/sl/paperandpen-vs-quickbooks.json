@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Paket brezplačno za vedno", "values": [true, false] },
-    { "feature": "Začetna cena", "values": ["Brezplačno", "Mesečna naročnina"] },
-    { "feature": "Arabski vmesnik RTL", "values": [true, "Omejeno"] },
-    { "feature": "Več valut", "values": [true, "Višji paketi"] },
-    { "feature": "Vmesnik v več jezikih (5)", "values": [true, "Omejeno"] },
-    { "feature": "Lokalna plačila (Paymob)", "values": [true, "Odvisno"] },
-    { "feature": "Prednastavljen nastavljiv DDV za Zaliv", "values": [true, "Nastavljivo"] },
-    { "feature": "Zaloge, kadri in proizvodnja", "values": ["Modularni dodatki", "Dodatki / višji paketi"] }
+    { "feature": "Začetna cena", "values": ["Brezplačno", "OMR 8.843"] },
+    { "feature": "Arabski vmesnik RTL", "values": [true, true] },
+    { "feature": "Več valut", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Vmesnik v več jezikih (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Ali je Paper & Pen dobra alternativa za QuickBooks?", "a": "Da, zlasti v Zalivu in za arabsko govoreče ekipe, ki želijo brezplačno jedro za račune in izvorne valute Zaliva. QuickBooks je odličen na svojih glavnih trgih, vendar nima paketa brezplačno za vedno in le omejeno podpira arabščino." },
+    { "q": "Ali je Paper & Pen dobra alternativa za QuickBooks?", "a": "Da, zlasti v Zalivu in za arabsko govoreče ekipe, ki želijo brezplačno jedro za račune in izvorne valute Zaliva. QuickBooks je odličen na svojih glavnih trgih, vendar nima paketa brezplačno za vedno." },
     { "q": "Ali je Paper & Pen za razliko od QuickBooks brezplačen?", "a": "Prodaja in računi so brezplačni za vedno, brez mesečne naročnine. Plačate le izbirne module, kot so Zaloge, Kadri ali Računovodstvo." },
     { "q": "Ali Paper & Pen podpira več valut?", "a": "Da, že v brezplačnem jedru. Zaračunavate lahko v OMR, AED, SAR, USD, EUR in drugih valutah, s pravilnimi decimalkami na vsakem dokumentu." },
     { "q": "Ali lahko stranke račune plačajo s kartico?", "a": "Da. Paymob in regionalni plačilni prehodi so vgrajeni, zato stranke po vsem Zalivu in drugod plačajo prek povezave na računu." },

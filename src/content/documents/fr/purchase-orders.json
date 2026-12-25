@@ -8,8 +8,8 @@
   "keywords": "bon de commande, créer un bon de commande, BC, logiciel de bons de commande, bon de commande gratuit, commande fournisseur, bon de commande en facture",
   "heroEyebrow": "Bons de commande",
   "heroTitle": "Commandez auprès de vos fournisseurs avec de vrais <em class=\"text-copper-400 not-italic\">bons de commande</em>",
-  "heroSubtitle": "Créez, validez et envoyez des bons de commande à vos fournisseurs dans toutes les devises, puis rapprochez-les des livraisons et des factures avec une piste d'audit claire. Gratuit pour toujours.",
-  "heroBullets": ["Gratuit pour toujours", "Validation avant envoi", "Rapprochement avec les factures fournisseurs"],
+  "heroSubtitle": "Créez, validez et envoyez des bons de commande à vos fournisseurs dans toutes les devises, puis rapprochez-les des livraisons et des factures avec une piste d'audit claire.",
+  "heroBullets": ["{{price:inventory}}", "Validation avant envoi", "Rapprochement avec les factures fournisseurs"],
   "features": [
     { "icon": "cart", "title": "Bons de commande à vos couleurs", "desc": "Émettez des bons de commande clairs et numérotés, avec vos conditions et les détails de livraison." },
     { "icon": "check", "title": "Validation avant envoi", "desc": "Soumettez les bons de commande à une validation interne : rien n'est commandé sans accord." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "À quoi sert un bon de commande ?", "a": "Il demande officiellement des biens ou des services à un fournisseur à un prix convenu, maîtrise les dépenses grâce à la validation et donne au fournisseur une référence à reprendre sur sa facture." },
-    { "q": "Le logiciel de bons de commande est-il gratuit ?", "a": "Oui. Créer, valider et suivre des bons de commande est gratuit pour toujours sur Paper & Pen." },
+    { "q": "Le logiciel de bons de commande est-il gratuit ?", "a": "C'est un module complémentaire payant et optionnel. {{price:inventory}}. Commencez avec la facturation gratuite, puis ajoutez les stocks, la paie et la comptabilité seulement quand vous en avez besoin." },
     { "q": "Puis-je valider un bon de commande avant de l'envoyer ?", "a": "Oui. Soumettez les bons de commande à une validation interne pour que rien ne soit commandé sans le bon accord." },
     { "q": "Puis-je rapprocher un bon de commande d'une facture fournisseur ?", "a": "Oui. Transformez un bon de commande reçu en facture fournisseur et rapprochez-la à trois voies avec la commande et les marchandises reçues pour repérer les écarts." },
     { "q": "La réception d'un bon de commande met-elle à jour mon stock ?", "a": "Avec le module optionnel Stocks, la réception des marchandises sur un bon de commande augmente automatiquement les niveaux de stock." }

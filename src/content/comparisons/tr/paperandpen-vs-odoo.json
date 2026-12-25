@@ -25,10 +25,15 @@
     { "feature": "Sonsuza dek ücretsiz plan", "values": [true, "Tek uygulamalık ücretsiz plan"] },
     { "feature": "Başlangıç fiyatı", "values": ["Ücretsiz", "$0, 1 app"] },
     { "feature": "Çoklu para birimi", "values": [true, true] },
-    { "feature": "Yerel ödemeler (Paymob)", "values": [true, "Yapılandırma ile"] },
+    { "feature": "Yerel ödemeler (Paymob)", "values": [true, true] },
     { "feature": "Yapılandırılabilir Körfez KDV ön ayarı", "values": [true, true] },
     { "feature": "Tam ERP modülleri", "values": ["Modüler eklentiler", true] },
     { "feature": "En uygun kullanım", "values": ["Basit ve ücretsiz isteyen KOBİ'ler", "Karmaşık, özelleştirilmiş operasyonlar"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen iyi bir Odoo alternatifi mi?", "a": "Evet, ücretsiz başlamak, hızla yayına girmek ve Arapça çalışmak isteyen küçük ve orta ölçekli işletmeler için. Uygulama bütçesi olan, çok karmaşık ve yoğun biçimde özelleştirilmiş operasyonlar için Odoo daha güçlü seçim olmaya devam eder." },

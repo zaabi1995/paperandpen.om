@@ -25,10 +25,15 @@
     { "feature": "Ikuisesti ilmainen paketti", "values": [true, "Yhden sovelluksen ilmaistaso"] },
     { "feature": "Aloitushinta", "values": ["Ilmainen", "$0, 1 app"] },
     { "feature": "Monivaluuttaisuus", "values": [true, true] },
-    { "feature": "Paikalliset maksut (Paymob)", "values": [true, "Määrityksen kautta"] },
+    { "feature": "Paikalliset maksut (Paymob)", "values": [true, true] },
     { "feature": "GCC-maiden säädettävä ALV-esiasetus", "values": [true, true] },
     { "feature": "Täydet ERP-moduulit", "values": ["Modulaariset lisäosat", true] },
     { "feature": "Sopii parhaiten", "values": ["Pk-yrityksille, jotka haluavat yksinkertaista ja ilmaista", "Monimutkaiseen, räätälöityyn toimintaan"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Onko Paper & Pen hyvä vaihtoehto Odoolle?", "a": "Kyllä, pienille ja keskisuurille yrityksille, jotka haluavat aloittaa ilmaiseksi, päästä käyttöön nopeasti ja työskennellä arabiaksi. Odoo on edelleen vahvempi valinta hyvin monimutkaiseen, voimakkaasti räätälöityyn toimintaan, jolla on käyttöönottobudjetti." },

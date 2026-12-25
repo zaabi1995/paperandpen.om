@@ -3,13 +3,13 @@
   "slug": "credit-notes",
   "order": 5,
   "title": "Dobropisy",
-  "metaTitle": "Software pro dobropisy online zdarma · Paper & Pen",
+  "metaTitle": "Software pro dobropisy · Paper & Pen",
   "metaDescription": "Vystavujte profesionální dobropisy online zdarma v jakékoli měně. Upravte fakturu při vrácení zboží, vrácení peněz nebo opravě řádným dokladem.",
   "keywords": "dobropis, vytvořit dobropis, opravný daňový doklad, vrácení peněz, dobropis při vrácení zboží, software pro dobropisy, dobropis a dph",
   "heroEyebrow": "Dobropisy",
   "heroTitle": "Vystavujte <em class=\"text-copper-400 not-italic\">dobropisy</em> správným způsobem",
   "heroSubtitle": "Upravte fakturu při vrácení zboží, vrácení peněz nebo opravě řádným dobropisem, přehlednou auditní stopou a automatickým účetním zápisem. V jakékoli měně.",
-  "heroBullets": ["Navždy zdarma", "Navázáno na původní fakturu", "Zaúčtuje správný zápis"],
+  "heroBullets": ["{{price:accounting}}", "Navázáno na původní fakturu", "Zaúčtuje správný zápis"],
   "features": [
     { "icon": "doc", "title": "Řádný opravný doklad", "desc": "Číslovaný dobropis navázaný na původní fakturu, nikdy tichá úprava." },
     { "icon": "refresh", "title": "Upraví zůstatek", "desc": "Sníží zůstatek zákazníka a u dobropisované částky správně stornuje daň." },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "K čemu se dobropis používá?", "a": "Ke snížení nebo zrušení částky, kterou zákazník dluží na faktuře, obvykle při vrácení zboží, vrácení peněz, přeúčtování nebo opravě. Fakturu vyrovná, nesmaže ji." },
-    { "q": "Je vystavování dobropisů zdarma?", "a": "Ano. Vystavování a sledování dobropisů je v Paper & Pen navždy zdarma." },
+    { "q": "Je vystavování dobropisů zdarma?", "a": "Je to volitelný placený doplněk. {{price:accounting}}. Začněte bezplatnou fakturací a sklad, mzdy a účetnictví přidejte, až je budete potřebovat." },
     { "q": "Stornuje dobropis i DPH?", "a": "Ano. Paper & Pen stornuje daň z dobropisované čisté částky automaticky, takže vaše pozice u DPH nebo GST zůstává správná." },
     { "q": "Mohu dobropisovat jen část faktury?", "a": "Ano. Dobropisujte celou fakturu, nebo jen vybrané řádky a množství. Zůstatek zákazníka se podle toho upraví." },
     { "q": "Jaký je rozdíl mezi dobropisem a vrubopisem?", "a": "Dobropis vystavuje prodávající, aby snížil, kolik mu zákazník dluží. Vrubopis obvykle vystavuje kupující (nebo se vystavuje ke zvýšení dlužné částky), například k vymáhání přeplatku nebo k doúčtování další částky." }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "Vystavte dobropis s jistotou",
   "ctaSub": "Vytvořte si bezplatný pracovní prostor Paper & Pen a během pár vteřin upravte jakoukoli fakturu řádným a ověřitelným dobropisem."
 }

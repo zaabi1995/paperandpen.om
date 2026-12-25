@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Gratis plan for altid", "values": [true, false] },
-    { "feature": "Startpris", "values": ["Gratis", "Månedligt abonnement"] },
-    { "feature": "Arabisk brugerflade fra højre mod venstre", "values": [true, "Begrænset"] },
-    { "feature": "Flere valutaer", "values": [true, "Højere planer"] },
-    { "feature": "Brugerflade på flere sprog (5)", "values": [true, "Begrænset"] },
-    { "feature": "Lokale betalinger (Paymob)", "values": [true, "Varierer"] },
-    { "feature": "Indstillelig momsskabelon for Golfstaterne", "values": [true, "Kan indstilles"] },
-    { "feature": "Lager, HR og produktion", "values": ["Modulære tilvalg", "Tilvalg / højere planer"] }
+    { "feature": "Startpris", "values": ["Gratis", "OMR 8.843"] },
+    { "feature": "Arabisk brugerflade fra højre mod venstre", "values": [true, true] },
+    { "feature": "Flere valutaer", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Brugerflade på flere sprog (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Er Paper & Pen et godt alternativ til QuickBooks?", "a": "Ja, især i Golfstaterne og for arabisktalende teams, der vil have en gratis faktureringskerne og indbyggede Golf-valutaer. QuickBooks er fremragende på sine kernemarkeder, men har ingen plan, der er gratis for altid, og begrænset understøttelse af arabisk." },
+    { "q": "Er Paper & Pen et godt alternativ til QuickBooks?", "a": "Ja, især i Golfstaterne og for arabisktalende teams, der vil have en gratis faktureringskerne og indbyggede Golf-valutaer. QuickBooks er fremragende på sine kernemarkeder, men har ingen plan, der er gratis for altid." },
     { "q": "Er Paper & Pen gratis i modsætning til QuickBooks?", "a": "Salg og fakturering er gratis for altid uden månedligt abonnement. Du betaler kun for valgfrie moduler som Lager, HR eller Regnskab." },
     { "q": "Håndterer Paper & Pen flere valutaer?", "a": "Ja, i den gratis kerne. Du kan fakturere i OMR, AED, SAR, USD, EUR og flere, med de rigtige decimaler pr. dokument." },
     { "q": "Kan kunderne betale fakturaer med kort?", "a": "Ja. Paymob og regionale betalingsløsninger er indbygget, så kunder i hele Golfstaterne og andre steder betaler fra fakturalinket." },

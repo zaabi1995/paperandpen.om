@@ -8,8 +8,8 @@
   "keywords": "ordine di acquisto, creare ordine di acquisto, oda, software ordini di acquisto, ordine di acquisto gratis, ordine a fornitore, da ordine a fattura fornitore",
   "heroEyebrow": "Ordini di acquisto",
   "heroTitle": "Ordina ai fornitori con veri <em class=\"text-copper-400 not-italic\">ordini di acquisto</em>",
-  "heroSubtitle": "Crea, approva e invia ordini di acquisto ai fornitori in qualsiasi valuta, poi abbinali a consegne e fatture passive con una traccia di controllo pulita. Gratis per sempre.",
-  "heroBullets": ["Gratis per sempre", "Approvazione prima dell'invio", "Abbinamento alle fatture fornitore"],
+  "heroSubtitle": "Crea, approva e invia ordini di acquisto ai fornitori in qualsiasi valuta, poi abbinali a consegne e fatture passive con una traccia di controllo pulita.",
+  "heroBullets": ["{{price:inventory}}", "Approvazione prima dell'invio", "Abbinamento alle fatture fornitore"],
   "features": [
     { "icon": "cart", "title": "Ordini con il tuo marchio", "desc": "Emetti ordini chiari e numerati ai fornitori, con le tue condizioni e i dettagli di consegna." },
     { "icon": "check", "title": "Approvazione prima dell'invio", "desc": "Fai approvare gli ordini internamente, così nulla viene ordinato senza autorizzazione." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "A cosa serve un ordine di acquisto?", "a": "A richiedere formalmente beni o servizi a un fornitore a un prezzo concordato, a controllare la spesa con un'approvazione e a dare al fornitore un riferimento da riportare sulla sua fattura." },
-    { "q": "Il software per ordini di acquisto è gratis?", "a": "Sì. Creare, approvare e monitorare ordini di acquisto è gratis per sempre su Paper & Pen." },
+    { "q": "Il software per ordini di acquisto è gratis?", "a": "È un modulo aggiuntivo a pagamento e facoltativo. {{price:inventory}}. Inizia con la fatturazione gratuita, poi aggiungi magazzino, paghe e contabilità solo quando ti servono." },
     { "q": "Posso approvare un ordine prima di inviarlo?", "a": "Sì. Manda gli ordini di acquisto in approvazione interna, così nulla viene ordinato senza l'autorizzazione giusta." },
     { "q": "Posso abbinare un ordine a una fattura fornitore?", "a": "Sì. Trasforma un ordine ricevuto in fattura fornitore e fai l'abbinamento a tre vie con l'ordine e la merce ricevuta per scoprire le differenze." },
     { "q": "Ricevere un ordine aggiorna il magazzino?", "a": "Con il modulo facoltativo Magazzino, ricevere merce su un ordine di acquisto aumenta le giacenze in automatico." }

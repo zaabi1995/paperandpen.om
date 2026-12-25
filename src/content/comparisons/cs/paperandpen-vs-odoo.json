@@ -25,10 +25,15 @@
     { "feature": "Tarif navždy zdarma", "values": [true, "Bezplatný tarif s jednou aplikací"] },
     { "feature": "Cena od", "values": ["Zdarma", "$0, 1 app"] },
     { "feature": "Více měn", "values": [true, true] },
-    { "feature": "Místní platby (Paymob)", "values": [true, "Přes konfiguraci"] },
+    { "feature": "Místní platby (Paymob)", "values": [true, true] },
     { "feature": "Předvolba nastavitelné DPH pro státy Zálivu", "values": [true, true] },
     { "feature": "Plné moduly ERP", "values": ["Modulární doplňky", true] },
     { "feature": "Nejlépe se hodí", "values": ["Malé a střední firmy, které chtějí jednoduché a zdarma", "Složité, přizpůsobené provozy"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Je Paper & Pen dobrá alternativa k Odoo?", "a": "Ano, pro malé a střední firmy, které chtějí začít zdarma, rychle se rozběhnout a pracovat v arabštině. Odoo zůstává silnější volbou pro velmi složité, silně přizpůsobené provozy s rozpočtem na zavedení." },

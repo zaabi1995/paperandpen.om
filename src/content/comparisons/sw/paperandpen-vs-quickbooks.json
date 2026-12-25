@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Mpango wa bure milele", "values": [true, false] },
-    { "feature": "Bei ya kuanzia", "values": ["Bure", "Usajili wa kila mwezi"] },
-    { "feature": "Kiolesura cha Kiarabu RTL", "values": [true, "Kidogo"] },
-    { "feature": "Sarafu nyingi", "values": [true, "Viwango vya juu"] },
-    { "feature": "Kiolesura cha lugha nyingi (5)", "values": [true, "Kidogo"] },
-    { "feature": "Malipo ya ndani (Paymob)", "values": [true, "Inatofautiana"] },
-    { "feature": "Mpangilio wa VAT ya Ghuba unaorekebishwa", "values": [true, "Inarekebishwa"] },
-    { "feature": "Hesabu ya bidhaa, rasilimali watu na uzalishaji", "values": ["Nyongeza za moduli", "Nyongeza / viwango vya juu"] }
+    { "feature": "Bei ya kuanzia", "values": ["Bure", "OMR 8.843"] },
+    { "feature": "Kiolesura cha Kiarabu RTL", "values": [true, true] },
+    { "feature": "Sarafu nyingi", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Kiolesura cha lugha nyingi (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Je, Paper & Pen ni mbadala mzuri wa QuickBooks?", "a": "Ndiyo, hasa katika nchi za Ghuba na kwa timu zinazozungumza Kiarabu zinazotaka msingi wa ankara wa bure na sarafu asilia za Ghuba. QuickBooks ni bora sana katika masoko yake makuu, lakini haina mpango wa bure milele na msaada wake wa Kiarabu ni mdogo." },
+    { "q": "Je, Paper & Pen ni mbadala mzuri wa QuickBooks?", "a": "Ndiyo, hasa katika nchi za Ghuba na kwa timu zinazozungumza Kiarabu zinazotaka msingi wa ankara wa bure na sarafu asilia za Ghuba. QuickBooks ni bora sana katika masoko yake makuu, lakini haina mpango wa bure milele." },
     { "q": "Je, Paper & Pen ni bure tofauti na QuickBooks?", "a": "Mauzo na ankara ni bure milele bila usajili wa kila mwezi. Unalipia tu moduli za hiari kama Hesabu ya Bidhaa, Rasilimali Watu au Uhasibu." },
     { "q": "Je, Paper & Pen inashughulikia sarafu nyingi?", "a": "Ndiyo, kwenye msingi wa bure. Unaweza kutoa ankara kwa OMR, AED, SAR, USD, EUR na zaidi, zenye desimali sahihi kwa kila hati." },
     { "q": "Je, wateja wanaweza kulipa ankara kwa kadi?", "a": "Ndiyo. Paymob na lango za malipo za kikanda zimejengwa ndani, ili wateja katika nchi za Ghuba na kwingineko walipe kutoka kiungo cha ankara." },

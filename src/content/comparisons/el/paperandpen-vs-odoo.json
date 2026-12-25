@@ -25,10 +25,15 @@
     { "feature": "Δωρεάν για πάντα πρόγραμμα", "values": [true, "Δωρεάν επίπεδο για μία εφαρμογή"] },
     { "feature": "Αρχική τιμή", "values": ["Δωρεάν", "$0, 1 app"] },
     { "feature": "Πολλά νομίσματα", "values": [true, true] },
-    { "feature": "Τοπικές πληρωμές (Paymob)", "values": [true, "Μέσω ρύθμισης"] },
+    { "feature": "Τοπικές πληρωμές (Paymob)", "values": [true, true] },
     { "feature": "Προρύθμιση ρυθμιζόμενου ΦΠΑ του Κόλπου", "values": [true, true] },
     { "feature": "Πλήρεις ενότητες ERP", "values": ["Αρθρωτά πρόσθετα", true] },
     { "feature": "Ιδανικό για", "values": ["ΜμΕ που θέλουν απλό και δωρεάν", "Σύνθετες, προσαρμοσμένες λειτουργίες"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Είναι το Paper & Pen καλή εναλλακτική του Odoo;", "a": "Ναι, για μικρές και μεσαίες επιχειρήσεις που θέλουν να ξεκινήσουν δωρεάν, να μπουν γρήγορα σε λειτουργία και να δουλεύουν στα αραβικά. Το Odoo παραμένει η πιο δυνατή επιλογή για πολύ σύνθετες, εκτενώς προσαρμοσμένες λειτουργίες με προϋπολογισμό υλοποίησης." },

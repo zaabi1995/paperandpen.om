@@ -9,7 +9,7 @@
   "heroEyebrow": "Bons de livraison",
   "heroTitle": "Livrez à chaque fois avec un <em class=\"text-copper-400 not-italic\">bon de livraison</em> clair",
   "heroSubtitle": "Listez les marchandises que vous livrez, obtenez une preuve de livraison à la réception, puis transformez le bon de livraison en facture en un clic. Partout dans le monde.",
-  "heroBullets": ["Gratuit pour toujours", "Preuve de livraison", "Transformation en facture"],
+  "heroBullets": ["{{price:delivery}}", "Preuve de livraison", "Transformation en facture"],
   "features": [
     { "icon": "truck", "title": "Document d'expédition", "desc": "Listez les articles et quantités expédiés, avec ou sans prix, sur un bon soigné à vos couleurs." },
     { "icon": "check", "title": "Preuve de livraison", "desc": "Notez qui a reçu les marchandises et quand, pour qu'aucune livraison ne soit contestée." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Quelle différence entre un bon de livraison et une facture ?", "a": "Un bon de livraison liste et confirme les marchandises livrées, sans demande de paiement. Une facture demande le paiement. Vous pouvez transformer un bon de livraison en facture en un clic." },
-    { "q": "Le créateur de bons de livraison est-il gratuit ?", "a": "Oui. Créer, envoyer et suivre des bons de livraison est gratuit pour toujours sur Paper & Pen." },
+    { "q": "Le créateur de bons de livraison est-il gratuit ?", "a": "C'est un module complémentaire payant et optionnel. {{price:delivery}}. Commencez avec la facturation gratuite, puis ajoutez les stocks, la paie et la comptabilité seulement quand vous en avez besoin." },
     { "q": "Un bon de livraison peut-il masquer les prix ?", "a": "Oui. Choisissez d'afficher les prix ou seulement les quantités, ce qui est utile quand l'entrepôt ou le transporteur ne doit pas voir les tarifs." },
     { "q": "Obtient-on une preuve de livraison ?", "a": "Oui. Notez qui a reçu les marchandises et quand, pour qu'une livraison ne soit jamais contestée plus tard." },
     { "q": "Un bon de livraison met-il à jour mon stock ?", "a": "Avec le module optionnel Stocks, un bon de livraison peut réduire automatiquement les niveaux de stock à la sortie des marchandises." }

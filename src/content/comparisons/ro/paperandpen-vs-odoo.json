@@ -25,10 +25,15 @@
     { "feature": "Plan gratuit pentru totdeauna", "values": [true, "Nivel gratuit pentru o aplicație"] },
     { "feature": "Preț de pornire", "values": ["Gratuit", "$0, 1 app"] },
     { "feature": "Multivalută", "values": [true, true] },
-    { "feature": "Plăți locale (Paymob)", "values": [true, "Prin configurare"] },
+    { "feature": "Plăți locale (Paymob)", "values": [true, true] },
     { "feature": "Presetare TVA configurabil pentru țările din Golf", "values": [true, true] },
     { "feature": "Module ERP complete", "values": ["Suplimente modulare", true] },
     { "feature": "Cel mai potrivit pentru", "values": ["IMM-uri care vor simplu și gratuit", "Operațiuni complexe, personalizate"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen este o alternativă bună la Odoo?", "a": "Da, pentru întreprinderile mici și mijlocii care vor să înceapă gratuit, să pornească repede și să lucreze în arabă. Odoo rămâne alegerea mai puternică pentru operațiuni foarte complexe și intens personalizate, cu buget de implementare." },

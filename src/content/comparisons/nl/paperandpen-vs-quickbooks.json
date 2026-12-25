@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Gratis abonnement voor altijd", "values": [true, false] },
-    { "feature": "Startprijs", "values": ["Gratis", "Maandabonnement"] },
-    { "feature": "Arabische RTL-interface", "values": [true, "Beperkt"] },
-    { "feature": "Meerdere valuta", "values": [true, "Hogere niveaus"] },
-    { "feature": "Interface in meerdere talen (5)", "values": [true, "Beperkt"] },
-    { "feature": "Lokale betalingen (Paymob)", "values": [true, "Wisselend"] },
-    { "feature": "Instelbare btw voor de GCC als standaard", "values": [true, "Instelbaar"] },
-    { "feature": "Voorraad, HR en productie", "values": ["Modulaire add-ons", "Add-ons / hogere niveaus"] }
+    { "feature": "Startprijs", "values": ["Gratis", "OMR 8.843"] },
+    { "feature": "Arabische RTL-interface", "values": [true, true] },
+    { "feature": "Meerdere valuta", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Interface in meerdere talen (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Is Paper & Pen een goed alternatief voor QuickBooks?", "a": "Ja, vooral in de GCC en voor Arabischsprekende teams die een gratis facturatiebasis en valuta's uit de Golfregio willen. QuickBooks is uitstekend in zijn kernmarkten, maar heeft geen gratis abonnement voor altijd en beperkte Arabische ondersteuning." },
+    { "q": "Is Paper & Pen een goed alternatief voor QuickBooks?", "a": "Ja, vooral in de GCC en voor Arabischsprekende teams die een gratis facturatiebasis en valuta's uit de Golfregio willen. QuickBooks is uitstekend in zijn kernmarkten, maar heeft geen gratis abonnement voor altijd." },
     { "q": "Is Paper & Pen gratis, anders dan QuickBooks?", "a": "Verkoop en facturatie zijn voor altijd gratis, zonder maandabonnement. Je betaalt alleen voor optionele modules zoals Voorraad, HR of Boekhouding." },
     { "q": "Kan Paper & Pen met meerdere valuta werken?", "a": "Ja, al in de gratis basis. Je kunt factureren in OMR, AED, SAR, USD, EUR en meer, met de juiste decimalen per document." },
     { "q": "Kunnen klanten facturen met een kaart betalen?", "a": "Ja. Paymob en regionale betaalproviders zijn ingebouwd, zodat klanten in de hele GCC en daarbuiten via de factuurlink betalen." },

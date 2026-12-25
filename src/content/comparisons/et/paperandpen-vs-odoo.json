@@ -25,10 +25,15 @@
     { "feature": "Igavesti tasuta pakett", "values": [true, "Ühe rakenduse tasuta pakett"] },
     { "feature": "Alghind", "values": ["Tasuta", "$0, 1 app"] },
     { "feature": "Mitu valuutat", "values": [true, true] },
-    { "feature": "Kohalikud maksed (Paymob)", "values": [true, "Seadistamise kaudu"] },
+    { "feature": "Kohalikud maksed (Paymob)", "values": [true, true] },
     { "feature": "Lahe riikide seadistatava käibemaksu eelseade", "values": [true, true] },
     { "feature": "Täielikud ERP moodulid", "values": ["Moodulilised lisad", true] },
     { "feature": "Kellele sobib", "values": ["Väikesed ja keskmised ettevõtted, kes soovivad lihtsat ja tasuta lahendust", "Keerukad, kohandatud tegevused"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Kas Paper & Pen on hea Odoo alternatiiv?", "a": "Jah, väikestele ja keskmistele ettevõtetele, kes soovivad alustada tasuta, kiiresti käivituda ja töötada araabia keeles. Odoo jääb tugevamaks valikuks väga keerukate ja tugevalt kohandatud tegevuste puhul, millel on juurutuseelarve." },

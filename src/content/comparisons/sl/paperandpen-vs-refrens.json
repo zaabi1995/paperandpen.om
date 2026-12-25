@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens je zmogljiv paket za račune in poslovanje, ki ga začnete brezplačno. Paper & Pen je enako radodaren, dodaja pa pravi arabski vmesnik, valute Zaliva, DDV za Zaliv in lokalna plačila. Iskrena primerjava.",
   "heroBullets": ["Prodaja in računi brezplačno za vedno", "Pravi arabski vmesnik RTL", "Izvorni OMR, AED, SAR in Paymob"],
   "features": [
-    { "icon": "check", "title": "Brezplačen začetek", "desc": "Neomejeno izdajanje računov brezplačno za vedno, kot pri Refrens, s plačljivimi moduli šele, ko rastete." },
+    { "icon": "check", "title": "Brezplačen začetek", "desc": "Neomejeno izdajanje računov brezplačno za vedno, s plačljivimi moduli šele, ko rastete." },
     { "icon": "globe", "title": "Arabščina na prvem mestu", "desc": "Celoten arabski vmesnik in dokumenti od desne proti levi, poleg angleščine, hindijščine, bengalščine in urduja." },
     { "icon": "card", "title": "Plačila, pripravljena za Zaliv", "desc": "Vgrajeni Paymob in regionalni plačilni prehodi, z izvornimi OMR, AED in SAR ter prednastavljenim nastavljivim DDV za Zaliv." }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "Paket brezplačno za vedno", "values": [true, true] },
+    { "feature": "Paket brezplačno za vedno", "values": [true, "15 dokumentov"] },
     { "feature": "Začetna cena", "values": ["Brezplačno", "Brezplačno, plačljivi paketi"] },
-    { "feature": "Več valut", "values": [true, true] },
-    { "feature": "Lokalna plačila (Paymob)", "values": [true, "Odvisno od regije"] },
-    { "feature": "Prednastavljen nastavljiv DDV za Zaliv", "values": [true, "Nastavljivo"] },
-    { "feature": "Izvorni OMR / AED / SAR", "values": [true, "Nastavljivo"] },
-    { "feature": "Zaloge, kadri in proizvodnja", "values": ["Modularni dodatki", "Usmerjen v račune"] }
+    { "feature": "Več valut", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Ali je Paper & Pen dobra alternativa za Refrens?", "a": "Da, zlasti za podjetja v Zalivu in arabsko govoreča podjetja. Oba se začneta brezplačno, Paper & Pen pa dodaja pravi arabski vmesnik, izvorne valute Zaliva, prednastavljen nastavljiv DDV za Zaliv in plačila Paymob." },

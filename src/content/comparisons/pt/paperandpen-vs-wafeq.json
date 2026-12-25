@@ -27,9 +27,12 @@
     { "feature": "Interface em árabe RTL", "values": [true, true] },
     { "feature": "Multimoeda", "values": [true, true] },
     { "feature": "Interface multilíngue (5)", "values": [true, "AR / EN"] },
-    { "feature": "Pagamentos locais (Paymob)", "values": [true, "Varia"] },
+    { "feature": "Pagamentos locais (Paymob)", "values": [true, "Stripe"] },
     { "feature": "Predefinição de IVA do GCC configurável", "values": [true, true] },
     { "feature": "Estoque, RH e produção", "values": ["Complementos modulares", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "O Paper & Pen é uma boa alternativa ao Wafeq?", "a": "Sim. Ele oferece a mesma força de ser pensado primeiro em árabe, mas começa grátis e se estende até um ERP completo, com estoque, RH e produção, não só contabilidade. O Wafeq continua sendo uma boa escolha para quem quer uma contabilidade em nuvem focada." },

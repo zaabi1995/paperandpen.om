@@ -9,7 +9,7 @@
   "heroEyebrow": "Notas de crédito",
   "heroTitle": "Emita <em class=\"text-copper-400 not-italic\">notas de crédito</em> do jeito certo",
   "heroSubtitle": "Ajuste uma fatura por devolução, reembolso ou correção com uma nota de crédito formal, uma trilha de auditoria clara e um lançamento contábil automático. Em qualquer moeda.",
-  "heroBullets": ["Grátis para sempre", "Vinculada à fatura original", "Gera o lançamento correto"],
+  "heroBullets": ["{{price:accounting}}", "Vinculada à fatura original", "Gera o lançamento correto"],
   "features": [
     { "icon": "doc", "title": "Documento de crédito formal", "desc": "Uma nota de crédito numerada e vinculada à fatura original, nunca uma edição silenciosa." },
     { "icon": "refresh", "title": "Ajusta o saldo", "desc": "Reduz o saldo do cliente e estorna o imposto corretamente sobre o valor creditado." },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "Para que serve uma nota de crédito?", "a": "Para reduzir ou cancelar um valor que o cliente deve em uma fatura, normalmente em devoluções, reembolsos, cobranças a mais ou correções. Ela compensa a fatura em vez de apagá-la." },
-    { "q": "Criar notas de crédito é grátis?", "a": "Sim. Emitir e acompanhar notas de crédito é grátis para sempre no Paper & Pen." },
+    { "q": "Criar notas de crédito é grátis?", "a": "É um complemento pago opcional. {{price:accounting}}. Comece com faturamento grátis e adicione estoque, folha de pagamento e contabilidade só quando precisar." },
     { "q": "A nota de crédito estorna o IVA?", "a": "Sim. O Paper & Pen estorna o imposto sobre o valor líquido creditado automaticamente, para sua posição de IVA ou GST continuar correta." },
     { "q": "Posso creditar só parte de uma fatura?", "a": "Sim. Credite a fatura inteira ou apenas linhas e quantidades específicas. O saldo do cliente se ajusta de acordo." },
     { "q": "Qual é a diferença entre nota de crédito e nota de débito?", "a": "A nota de crédito é emitida pelo vendedor para reduzir o que o cliente deve. A nota de débito normalmente é emitida pelo comprador (ou para aumentar um valor devido), por exemplo para recuperar um pagamento a maior ou cobrar um valor extra." }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "Emita uma nota de crédito com segurança",
   "ctaSub": "Crie um espaço de trabalho grátis no Paper & Pen e ajuste qualquer fatura com uma nota de crédito formal e auditável em segundos."
 }

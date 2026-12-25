@@ -25,8 +25,10 @@
     { "feature": "خطة مجانية للأبد", "values": [true, false] },
     { "feature": "السعر الابتدائي", "values": ["مجاني", "AED 78"] },
     { "feature": "وصول سحابي عبر المتصفح", "values": [true, "إضافة"] },
-    { "feature": "تعدد العملات", "values": [true, true] },
-    { "feature": "وحدات المخزون والموارد البشرية", "values": ["إضافات وحدات", "المخزون نعم، الموارد البشرية محدودة"] }
+    { "feature": "تعدد العملات", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "tallysolutions.com/mena/buy-tally", "url": "https://tallysolutions.com/mena/buy-tally/", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "هل Paper & Pen بديل جيد لـ Tally؟", "a": "نعم، إن أردت وصولاً سحابياً ومدفوعات إلكترونية وواجهة عربية دون شراء ترخيص. يبقى Tally قوياً للمسك النظامي للدفاتر دون اتصال على يد مشغّل مدرّب." },

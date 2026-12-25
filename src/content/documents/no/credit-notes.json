@@ -9,7 +9,7 @@
   "heroEyebrow": "Kreditnotaer",
   "heroTitle": "Utsted <em class=\"text-copper-400 not-italic\">kreditnotaer</em> på riktig måte",
   "heroSubtitle": "Juster en faktura for retur, refusjon eller rettelse med en ordentlig kreditnota, et tydelig revisjonsspor og en automatisk regnskapsføring. I hvilken som helst valuta.",
-  "heroBullets": ["Gratis for alltid", "Knyttet til den opprinnelige fakturaen", "Fører riktig postering"],
+  "heroBullets": ["{{price:accounting}}", "Knyttet til den opprinnelige fakturaen", "Fører riktig postering"],
   "features": [
     { "icon": "doc", "title": "Et ordentlig kreditdokument", "desc": "En nummerert kreditnota knyttet til den opprinnelige fakturaen, aldri en stille endring." },
     { "icon": "refresh", "title": "Justerer saldoen", "desc": "Reduserer kundens saldo og reverserer skatten riktig på det krediterte beløpet." },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "Hva brukes en kreditnota til?", "a": "Til å redusere eller kansellere et beløp en kunde skylder på en faktura, vanligvis ved retur, refusjon, for høy fakturering eller rettelser. Den motregner fakturaen i stedet for å slette den." },
-    { "q": "Er det gratis å lage kreditnotaer?", "a": "Ja. Å utstede og følge opp kreditnotaer er gratis for alltid i Paper & Pen." },
+    { "q": "Er det gratis å lage kreditnotaer?", "a": "Det er et valgfritt betalt tillegg. {{price:accounting}}. Start med gratis fakturering, og legg til lager, lønn og regnskap først når du trenger det." },
     { "q": "Reverserer en kreditnota MVA?", "a": "Ja. Paper & Pen reverserer skatten automatisk på det krediterte nettobeløpet, så MVA- eller GST-posisjonen din forblir riktig." },
     { "q": "Kan jeg kreditere bare en del av en faktura?", "a": "Ja. Krediter hele fakturaen eller bare enkelte linjer og antall. Kundens saldo justeres tilsvarende." },
     { "q": "Hva er forskjellen på en kreditnota og en debetnota?", "a": "En kreditnota utstedes av selgeren for å redusere det kunden skylder. En debetnota utstedes vanligvis av kjøperen (eller for å øke et skyldig beløp), for eksempel for å kreve tilbake en overbetaling eller belaste et ekstra beløp." }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "Utsted en kreditnota med trygghet",
   "ctaSub": "Opprett et gratis Paper & Pen-arbeidsområde og juster hvilken som helst faktura med en ordentlig, reviderbar kreditnota på sekunder."
 }

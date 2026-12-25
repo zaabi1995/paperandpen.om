@@ -27,9 +27,12 @@
     { "feature": "Arābu RTL saskarne", "values": [true, true] },
     { "feature": "Vairākas valūtas", "values": [true, true] },
     { "feature": "Daudzvalodu saskarne (5)", "values": [true, "AR / EN"] },
-    { "feature": "Vietējie maksājumi (Paymob)", "values": [true, "Atkarīgs"] },
+    { "feature": "Vietējie maksājumi (Paymob)", "values": [true, "Stripe"] },
     { "feature": "Iestatīts pielāgojams Līča valstu PVN", "values": [true, true] },
     { "feature": "Noliktava, personāls un ražošana", "values": ["Modulāri papildinājumi", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Vai Paper & Pen ir laba Wafeq alternatīva?", "a": "Jā. Tā piedāvā tādu pašu stiprumu arābu valodā, bet sākas bez maksas un izaug līdz pilnai ERP ar noliktavu, personālu un ražošanu, ne tikai grāmatvedību. Wafeq joprojām ir spēcīga izvēle mērķtiecīgai grāmatvedībai mākonī." },

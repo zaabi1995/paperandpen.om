@@ -9,7 +9,7 @@
   "heroEyebrow": "Kreditinės sąskaitos",
   "heroTitle": "Išrašykite <em class=\"text-copper-400 not-italic\">kreditines sąskaitas</em> teisingai",
   "heroSubtitle": "Koreguokite sąskaitą dėl grąžinimo, kompensacijos ar klaidos tinkama kreditine sąskaita, su aiškiu audito pėdsaku ir automatiniu apskaitos įrašu. Bet kokia valiuta.",
-  "heroBullets": ["Nemokamai visam laikui", "Susieta su pradine sąskaita", "Užregistruoja teisingą įrašą"],
+  "heroBullets": ["{{price:accounting}}", "Susieta su pradine sąskaita", "Užregistruoja teisingą įrašą"],
   "features": [
     { "icon": "doc", "title": "Tinkamas kreditinis dokumentas", "desc": "Sunumeruota kreditinė sąskaita, susieta su pradine sąskaita, o ne tylus taisymas." },
     { "icon": "refresh", "title": "Pakoreguoja likutį", "desc": "Sumažina kliento skolą ir teisingai atstato mokestį nuo kredituojamos sumos." },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "Kam naudojama kreditinė sąskaita?", "a": "Norint sumažinti ar panaikinti sumą, kurią klientas skolingas pagal sąskaitą, dažniausiai dėl grąžinimų, kompensacijų, permokų ar pataisų. Ji sudengia sąskaitą, o ne ją ištrina." },
-    { "q": "Ar kreditinių sąskaitų kūrimas nemokamas?", "a": "Taip. Kreditinių sąskaitų išrašymas ir sekimas Paper & Pen sistemoje nemokamas visam laikui." },
+    { "q": "Ar kreditinių sąskaitų kūrimas nemokamas?", "a": "Tai pasirenkamas mokamas priedas. {{price:accounting}}. Pradėkite nuo nemokamų sąskaitų, tada pridėkite atsargas, darbo užmokestį ir apskaitą tik tada, kai jų prireiks." },
     { "q": "Ar kreditinė sąskaita atstato PVM?", "a": "Taip. Paper & Pen automatiškai atstato mokestį nuo kredituojamos grynosios sumos, todėl jūsų PVM ar GST pozicija lieka teisinga." },
     { "q": "Ar galiu kredituoti tik dalį sąskaitos?", "a": "Taip. Kredituokite visą sąskaitą arba tik konkrečias eilutes ir kiekius. Kliento likutis atitinkamai pasikoreguoja." },
     { "q": "Kuo skiriasi kreditinė ir debetinė sąskaita?", "a": "Kreditinę sąskaitą išrašo pardavėjas, kad sumažintų kliento skolą. Debetinę sąskaitą paprastai išrašo pirkėjas (arba ji naudojama skolai padidinti), pavyzdžiui, norint susigrąžinti permoką ar pridėti papildomą sumą." }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "Išrašykite kreditinę sąskaitą užtikrintai",
   "ctaSub": "Susikurkite nemokamą Paper & Pen darbo erdvę ir per kelias sekundes pakoreguokite bet kurią sąskaitą tinkama, patikrinama kreditine sąskaita."
 }

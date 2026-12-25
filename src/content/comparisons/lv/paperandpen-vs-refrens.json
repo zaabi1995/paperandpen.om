@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens ir spējīgs rēķinu un biznesa rīku komplekts, ko var sākt lietot bez maksas. Paper & Pen ir tikpat dāsns bezmaksas piedāvājumā un pievieno īstu arābu saskarni, Līča valstu valūtas, Līča valstu PVN un vietējos maksājumus. Godīgs salīdzinājums.",
   "heroBullets": ["Pārdošana un rēķini bez maksas uz visiem laikiem", "Īsta arābu RTL saskarne", "OMR, AED, SAR un Paymob"],
   "features": [
-    { "icon": "check", "title": "Bez maksas sākumam", "desc": "Neierobežoti rēķini bez maksas uz visiem laikiem, tāpat kā Refrens, ar maksas moduļiem tikai augot." },
+    { "icon": "check", "title": "Bez maksas sākumam", "desc": "Neierobežoti rēķini bez maksas uz visiem laikiem, ar maksas moduļiem tikai augot." },
     { "icon": "globe", "title": "Arābu valoda pirmajā vietā", "desc": "Pilna arābu saskarne un dokumenti no labās uz kreiso, kā arī angļu, hindi, bengāļu un urdu valoda." },
     { "icon": "card", "title": "Līča reģionam gatavi maksājumi", "desc": "Iebūvētas Paymob un reģionālās maksājumu vārtejas, ar OMR, AED un SAR atbalstu un iestatītu pielāgojamu Līča valstu PVN." }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "Bezmaksas plāns uz visiem laikiem", "values": [true, true] },
+    { "feature": "Bezmaksas plāns uz visiem laikiem", "values": [true, "15 dokumenti"] },
     { "feature": "Sākuma cena", "values": ["Bez maksas", "Bez maksas, maksas līmeņi"] },
-    { "feature": "Vairākas valūtas", "values": [true, true] },
-    { "feature": "Vietējie maksājumi (Paymob)", "values": [true, "Atkarīgs no reģiona"] },
-    { "feature": "Iestatīts pielāgojams Līča valstu PVN", "values": [true, "Iestatāms"] },
-    { "feature": "OMR / AED / SAR atbalsts", "values": [true, "Iestatāms"] },
-    { "feature": "Noliktava, personāls un ražošana", "values": ["Modulāri papildinājumi", "Orientēts uz rēķiniem"] }
+    { "feature": "Vairākas valūtas", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Vai Paper & Pen ir laba Refrens alternatīva?", "a": "Jā, it īpaši Līča reģiona un arābu valodā runājošiem uzņēmumiem. Abus var sākt lietot bez maksas, taču Paper & Pen pievieno īstu arābu saskarni, Līča valstu valūtas, iestatītu pielāgojamu Līča valstu PVN un Paymob maksājumus." },

@@ -4,12 +4,12 @@
   "order": 9,
   "title": "Pesanan Penjualan",
   "metaTitle": "Software Pesanan Penjualan · Paper & Pen",
-  "metaDescription": "Buat pesanan penjualan profesional secara online, gratis, dalam mata uang apa pun. Konfirmasi pesanan pelanggan, pantau pemenuhan dan uang muka.",
+  "metaDescription": "Kunci apa yang disepakati pelanggan, pantau uang muka dan pemenuhan, lalu ubah menjadi surat jalan atau faktur dalam satu klik.",
   "keywords": "pesanan penjualan, sales order, buat pesanan penjualan, software pesanan penjualan, sales order gratis, pesanan pelanggan, manajemen pesanan, pesanan penjualan ke faktur",
   "heroEyebrow": "Pesanan penjualan",
   "heroTitle": "Konfirmasi dan penuhi pesanan pelanggan dengan <em class=\"text-copper-400 not-italic\">pesanan penjualan</em>",
   "heroSubtitle": "Kunci apa yang disepakati pelanggan, pantau uang muka dan pemenuhan, lalu ubah menjadi surat jalan atau faktur dalam satu klik. Dalam mata uang apa pun, di mana saja.",
-  "heroBullets": ["Gratis selamanya", "Pantau uang muka dan pemenuhan", "Ubah menjadi surat jalan atau faktur"],
+  "heroBullets": ["{{price:delivery}}", "Pantau uang muka dan pemenuhan", "Ubah menjadi surat jalan atau faktur"],
   "features": [
     { "icon": "cart", "title": "Catatan pesanan terkonfirmasi", "desc": "Pesanan penjualan bernomor yang mencatat persis apa yang disepakati pelanggan untuk dibeli." },
     { "icon": "card", "title": "Uang muka", "desc": "Terima uang muka terhadap pesanan dan pantau sisa saldonya." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Apa bedanya pesanan penjualan dan faktur?", "a": "Pesanan penjualan mengonfirmasi apa yang disepakati pelanggan untuk dibeli dan menjadi instruksi untuk memenuhinya. Faktur meminta pembayaran setelah barang atau jasa diserahkan. Anda mengubah yang satu menjadi yang lain dalam satu klik." },
-    { "q": "Apakah software pesanan penjualan ini gratis?", "a": "Ya. Membuat, memantau dan memenuhi pesanan penjualan gratis selamanya di Paper & Pen." },
+    { "q": "Apakah software pesanan penjualan ini gratis?", "a": "Ini adalah modul tambahan berbayar yang opsional. {{price:delivery}}. Mulai dengan faktur gratis, lalu tambahkan stok, penggajian dan akuntansi hanya saat Anda membutuhkannya." },
     { "q": "Bisakah saya menerima uang muka untuk pesanan penjualan?", "a": "Bisa. Terima uang muka terhadap pesanan dan pantau sisa saldonya sampai ditagih dan dilunasi." },
     { "q": "Bisakah saya mengubah penawaran menjadi pesanan penjualan?", "a": "Bisa. Penawaran yang diterima berubah menjadi pesanan penjualan dalam satu klik, lengkap dengan setiap baris, diskon dan pajaknya." },
     { "q": "Bagaimana cara memenuhi pesanan penjualan?", "a": "Buat surat jalan dari pesanan penjualan untuk mengirim barang, lalu ubah menjadi faktur. Status pemenuhan diperbarui seiring prosesnya." }

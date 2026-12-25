@@ -25,8 +25,10 @@
     { "feature": "Offre gratuite pour toujours", "values": [true, false] },
     { "feature": "Prix de départ", "values": ["Gratuit", "AED 78"] },
     { "feature": "Accès cloud / navigateur", "values": [true, "Module complémentaire"] },
-    { "feature": "Multidevise", "values": [true, true] },
-    { "feature": "Modules Stocks et RH", "values": ["Modules optionnels", "Stocks oui, RH limités"] }
+    { "feature": "Multidevise", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "tallysolutions.com/mena/buy-tally", "url": "https://tallysolutions.com/mena/buy-tally/", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen est-il une bonne alternative à Tally ?", "a": "Oui, si vous voulez l'accès cloud, le paiement en ligne et une interface en arabe sans acheter de licence. Tally reste solide pour une comptabilité réglementaire tenue hors ligne par un opérateur formé." },

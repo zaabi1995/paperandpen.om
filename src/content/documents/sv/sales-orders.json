@@ -4,12 +4,12 @@
   "order": 9,
   "title": "Försäljningsorder",
   "metaTitle": "Program för försäljningsorder · Paper & Pen",
-  "metaDescription": "Skapa proffsiga försäljningsorder online gratis i valfri valuta. Bekräfta en kundorder och följ leverans och handpenning.",
+  "metaDescription": "Lås det kunden har gått med på, följ handpenning och leverans, och gör sedan om ordern till en följesedel eller faktura med ett klick.",
   "keywords": "försäljningsorder, skapa försäljningsorder, program för försäljningsorder, gratis försäljningsorder, kundorder, orderhantering, försäljningsorder till faktura",
   "heroEyebrow": "Försäljningsorder",
   "heroTitle": "Bekräfta och leverera kundorder med en <em class=\"text-copper-400 not-italic\">försäljningsorder</em>",
   "heroSubtitle": "Lås det kunden har gått med på, följ handpenning och leverans, och gör sedan om ordern till en följesedel eller faktura med ett klick. I valfri valuta, var som helst.",
-  "heroBullets": ["Gratis för alltid", "Följ handpenning och leverans", "Gör om till följesedel eller faktura"],
+  "heroBullets": ["{{price:delivery}}", "Följ handpenning och leverans", "Gör om till följesedel eller faktura"],
   "features": [
     { "icon": "cart", "title": "Bekräftad order", "desc": "En numrerad försäljningsorder som visar exakt vad kunden har gått med på att köpa." },
     { "icon": "card", "title": "Handpenning", "desc": "Ta in en handpenning mot ordern och följ det utestående saldot." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Vad är skillnaden mellan en försäljningsorder och en faktura?", "a": "En försäljningsorder bekräftar vad kunden har gått med på att köpa och är instruktionen att leverera. En faktura begär betalning när varorna eller tjänsterna har levererats. Du gör om den ena till den andra med ett klick." },
-    { "q": "Är programmet för försäljningsorder gratis?", "a": "Ja. Att skapa, följa upp och leverera försäljningsorder är gratis för alltid i Paper & Pen." },
+    { "q": "Är programmet för försäljningsorder gratis?", "a": "Det är ett valfritt betalt tillägg. {{price:delivery}}. Börja med gratis fakturering och lägg till lager, lön och redovisning först när du behöver dem." },
     { "q": "Kan jag ta handpenning på en försäljningsorder?", "a": "Ja. Ta in en handpenning mot ordern och följ det utestående saldot tills det är fakturerat och betalt." },
     { "q": "Kan jag göra om en offert till en försäljningsorder?", "a": "Ja. En accepterad offert blir en försäljningsorder med ett klick, med alla rader, rabatter och all skatt överförda." },
     { "q": "Hur levererar jag en försäljningsorder?", "a": "Skapa en följesedel från försäljningsordern för att skicka varorna och gör sedan om den till en faktura. Leveransstatusen uppdateras allt eftersom." }

@@ -9,7 +9,7 @@
   "heroEyebrow": "贷项通知单",
   "heroTitle": "用正确的方式开具<em class=\"text-copper-400 not-italic\">贷项通知单</em>",
   "heroSubtitle": "用规范的贷项通知单为退货、退款或更正调整发票，留下清晰的审计轨迹，并自动生成会计分录。支持任意货币。",
-  "heroBullets": ["永久免费", "与原发票关联", "自动过账正确分录"],
+  "heroBullets": ["{{price:accounting}}", "与原发票关联", "自动过账正确分录"],
   "features": [
     { "icon": "doc", "title": "规范的贷项单据", "desc": "一张带编号、与原发票关联的贷项通知单，而不是悄悄修改发票。" },
     { "icon": "refresh", "title": "自动调整余额", "desc": "减少客户欠款余额，并对贷项金额正确冲回税额。" },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "贷项通知单有什么用途？", "a": "用于减少或取消客户在某张发票上的欠款，通常因退货、退款、多收费用或更正而开具。它冲抵发票，而不是删除发票。" },
-    { "q": "开具贷项通知单免费吗？", "a": "免费。在 Paper & Pen 上开具和跟踪贷项通知单永久免费。" },
+    { "q": "开具贷项通知单免费吗？", "a": "它是可选的付费附加模块。{{price:accounting}}。从免费开票开始，需要时再添加库存、薪资和会计。" },
     { "q": "贷项通知单会冲回增值税吗？", "a": "会。Paper & Pen 会按贷项净额自动冲回税额，让您的增值税或商品及服务税状况保持正确。" },
     { "q": "可以只贷记发票的一部分吗？", "a": "可以。您可以贷记整张发票，也可以只贷记特定的行和数量，客户余额会随之调整。" },
     { "q": "贷项通知单和借项通知单有什么区别？", "a": "贷项通知单由卖方开具，用于减少客户的欠款。借项通知单通常由买方开具（或用于增加欠款金额），例如追回多付的款项或收取额外费用。" }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "放心开具贷项通知单",
   "ctaSub": "创建免费的 Paper & Pen 工作区，几秒内用规范、可审计的贷项通知单调整任意发票。"
 }

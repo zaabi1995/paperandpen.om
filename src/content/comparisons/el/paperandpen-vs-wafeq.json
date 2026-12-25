@@ -27,9 +27,12 @@
     { "feature": "Αραβικό περιβάλλον RTL", "values": [true, true] },
     { "feature": "Πολλά νομίσματα", "values": [true, true] },
     { "feature": "Πολυγλωσσικό περιβάλλον (5)", "values": [true, "AR / EN"] },
-    { "feature": "Τοπικές πληρωμές (Paymob)", "values": [true, "Ποικίλλει"] },
+    { "feature": "Τοπικές πληρωμές (Paymob)", "values": [true, "Stripe"] },
     { "feature": "Προρύθμιση ρυθμιζόμενου ΦΠΑ του Κόλπου", "values": [true, true] },
     { "feature": "Αποθήκη, HR και παραγωγή", "values": ["Αρθρωτά πρόσθετα", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Είναι το Paper & Pen καλή εναλλακτική του Wafeq;", "a": "Ναι. Έχει την ίδια δύναμη στα αραβικά, αλλά ξεκινά δωρεάν και επεκτείνεται σε πλήρες ERP με αποθήκη, HR και παραγωγή, όχι μόνο λογιστική. Το Wafeq παραμένει δυνατή επιλογή για εστιασμένη λογιστική στο cloud." },

@@ -8,8 +8,8 @@
   "keywords": "innkjøpsordre, lage innkjøpsordre, bestilling, program for innkjøpsordre, gratis innkjøpsordre, leverandørbestilling, innkjøpsordre til faktura",
   "heroEyebrow": "Innkjøpsordrer",
   "heroTitle": "Bestill fra leverandører med ordentlige <em class=\"text-copper-400 not-italic\">innkjøpsordrer</em>",
-  "heroSubtitle": "Opprett, godkjenn og send innkjøpsordrer til leverandører i hvilken som helst valuta, og match dem mot leveranser og leverandørfakturaer med et ryddig revisjonsspor. Gratis for alltid.",
-  "heroBullets": ["Gratis for alltid", "Godkjenn før du sender", "Match mot leverandørfakturaer"],
+  "heroSubtitle": "Opprett, godkjenn og send innkjøpsordrer til leverandører i hvilken som helst valuta, og match dem mot leveranser og leverandørfakturaer med et ryddig revisjonsspor.",
+  "heroBullets": ["{{price:inventory}}", "Godkjenn før du sender", "Match mot leverandørfakturaer"],
   "features": [
     { "icon": "cart", "title": "Innkjøpsordrer med din profil", "desc": "Utsted tydelige, nummererte innkjøpsordrer til leverandører med dine vilkår og leveringsdetaljer." },
     { "icon": "check", "title": "Godkjenning før sending", "desc": "Send innkjøpsordrer til intern godkjenning, så ingenting bestilles uten klarsignal." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Hva brukes en innkjøpsordre til?", "a": "Den bestiller formelt varer eller tjenester fra en leverandør til en avtalt pris, styrer kostnadene gjennom godkjenning og gir leverandøren en referanse å oppgi på fakturaen." },
-    { "q": "Er programmet for innkjøpsordrer gratis?", "a": "Ja. Å lage, godkjenne og følge opp innkjøpsordrer er gratis for alltid i Paper & Pen." },
+    { "q": "Er programmet for innkjøpsordrer gratis?", "a": "Det er et valgfritt betalt tillegg. {{price:inventory}}. Start med gratis fakturering, og legg til lager, lønn og regnskap først når du trenger det." },
     { "q": "Kan jeg godkjenne en innkjøpsordre før den sendes?", "a": "Ja. Send innkjøpsordrer til intern godkjenning, så ingenting bestilles uten riktig klarsignal." },
     { "q": "Kan jeg matche en innkjøpsordre mot en leverandørfaktura?", "a": "Ja. Gjør en mottatt innkjøpsordre om til en leverandørfaktura og gjør en treveis kontroll mot ordren og mottatte varer for å fange opp avvik." },
     { "q": "Oppdaterer mottak på en innkjøpsordre lageret?", "a": "Med den valgfrie Lager-modulen øker lagerbeholdningen automatisk når du tar imot varer mot en innkjøpsordre." }

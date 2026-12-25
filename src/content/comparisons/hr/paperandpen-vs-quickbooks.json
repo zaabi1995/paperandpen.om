@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Paket zauvijek besplatno", "values": [true, false] },
-    { "feature": "Početna cijena", "values": ["Besplatno", "Mjesečna pretplata"] },
-    { "feature": "Arapsko sučelje zdesna nalijevo", "values": [true, "Ograničeno"] },
-    { "feature": "Više valuta", "values": [true, "Više razine"] },
-    { "feature": "Sučelje na više jezika (5)", "values": [true, "Ograničeno"] },
-    { "feature": "Lokalna plaćanja (Paymob)", "values": [true, "Ovisi"] },
-    { "feature": "Unaprijed postavljen podesivi PDV za GCC", "values": [true, "Podesivo"] },
-    { "feature": "Zalihe, HR i proizvodnja", "values": ["Modularni dodaci", "Dodaci / više razine"] }
+    { "feature": "Početna cijena", "values": ["Besplatno", "OMR 8.843"] },
+    { "feature": "Arapsko sučelje zdesna nalijevo", "values": [true, true] },
+    { "feature": "Više valuta", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Sučelje na više jezika (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Je li Paper & Pen dobra alternativa za QuickBooks?", "a": "Da, osobito u zemljama GCC-a i za timove koji govore arapski, a žele besplatnu osnovu za fakturiranje i izvorne valute Zaljeva. QuickBooks je izvrstan na svojim glavnim tržištima, ali nema paket zauvijek besplatno i ima ograničenu podršku za arapski." },
+    { "q": "Je li Paper & Pen dobra alternativa za QuickBooks?", "a": "Da, osobito u zemljama GCC-a i za timove koji govore arapski, a žele besplatnu osnovu za fakturiranje i izvorne valute Zaljeva. QuickBooks je izvrstan na svojim glavnim tržištima, ali nema paket zauvijek besplatno." },
     { "q": "Je li Paper & Pen besplatan, za razliku od QuickBooksa?", "a": "Prodaja i fakturiranje zauvijek su besplatni, bez mjesečne pretplate. Plaćate samo neobavezne module poput Zaliha, HR-a ili Računovodstva." },
     { "q": "Podržava li Paper & Pen više valuta?", "a": "Da, u besplatnoj osnovi. Možete fakturirati u OMR, AED, SAR, USD, EUR i drugim valutama, s ispravnim decimalama na svakom dokumentu." },
     { "q": "Mogu li kupci plaćati račune karticom?", "a": "Da. Paymob i regionalni pristupnici za plaćanje su ugrađeni, pa kupci u zemljama GCC-a i šire plaćaju s poveznice na računu." },

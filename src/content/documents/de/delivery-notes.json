@@ -9,7 +9,7 @@
   "heroEyebrow": "Lieferscheine",
   "heroTitle": "Liefern Sie immer mit einem klaren <em class=\"text-copper-400 not-italic\">Lieferschein</em>",
   "heroSubtitle": "Listen Sie die Ware auf, die Sie liefern, halten Sie bei Empfang den Liefernachweis fest und machen Sie aus dem Lieferschein mit einem Klick eine Rechnung. Funktioniert überall.",
-  "heroBullets": ["Für immer kostenlos", "Liefernachweis", "In Rechnung umwandeln"],
+  "heroBullets": ["{{price:delivery}}", "Liefernachweis", "In Rechnung umwandeln"],
   "features": [
     { "icon": "truck", "title": "Beleg für den Warenversand", "desc": "Listen Sie gelieferte Artikel und Mengen auf, mit oder ohne Preise, auf einem sauberen Beleg mit Ihrem Logo." },
     { "icon": "check", "title": "Liefernachweis", "desc": "Halten Sie fest, wer die Ware wann erhalten hat, damit keine Lieferung strittig wird." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Was ist der Unterschied zwischen Lieferschein und Rechnung?", "a": "Ein Lieferschein listet gelieferte Ware auf und bestätigt sie, ohne Zahlungsaufforderung. Eine Rechnung fordert die Zahlung. Sie können einen Lieferschein mit einem Klick in eine Rechnung umwandeln." },
-    { "q": "Ist das Erstellen von Lieferscheinen kostenlos?", "a": "Ja. Lieferscheine erstellen, senden und verfolgen ist in Paper & Pen für immer kostenlos." },
+    { "q": "Ist das Erstellen von Lieferscheinen kostenlos?", "a": "Es ist ein optionales, kostenpflichtiges Zusatzmodul. {{price:delivery}}. Starten Sie mit kostenlosen Rechnungen und fügen Sie Lager, Lohn und Buchhaltung erst hinzu, wenn Sie sie brauchen." },
     { "q": "Kann ein Lieferschein die Preise ausblenden?", "a": "Ja. Zeigen Sie Preise oder nur Mengen. Das hilft, wenn Lager oder Kurier die Preise nicht sehen sollen." },
     { "q": "Wird ein Liefernachweis festgehalten?", "a": "Ja. Erfassen Sie, wer die Ware wann erhalten hat, damit eine Lieferung später nie strittig wird." },
     { "q": "Aktualisiert ein Lieferschein meinen Bestand?", "a": "Mit dem optionalen Modul Lager kann ein Lieferschein den Bestand automatisch senken, sobald die Ware das Haus verlässt." }

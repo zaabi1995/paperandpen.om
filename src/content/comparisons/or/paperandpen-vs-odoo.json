@@ -84,7 +84,7 @@
       "feature": "ସ୍ଥାନୀୟ ପେମେଣ୍ଟ (Paymob)",
       "values": [
         true,
-        "କନଫିଗରେସନ୍ ମାଧ୍ୟମରେ"
+        true
       ]
     },
     {
@@ -108,6 +108,11 @@
         "ଜଟିଳ, କଷ୍ଟମାଇଜଡ୍ କାର୍ଯ୍ୟ"
       ]
     }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     {

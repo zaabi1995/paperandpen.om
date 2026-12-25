@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens היא חבילת חשבוניות ועסקים מוכשרת שאפשר להתחיל בה בחינם. Paper & Pen משתווה לנדיבות החינמית ומוסיפה ממשק ערבי אמיתי, מטבעות המפרץ, מע״מ במפרץ ותשלומים מקומיים. השוואה כנה.",
   "heroBullets": ["מכירות וחשבוניות בחינם לתמיד", "ממשק ערבי אמיתי מימין לשמאל", "OMR, AED, SAR ו-Paymob מקוריים"],
   "features": [
-    { "icon": "check", "title": "חינם להתחלה", "desc": "חשבוניות ללא הגבלה בחינם לתמיד, כמו ב-Refrens, עם מודולים בתשלום רק ככל שגדלים." },
+    { "icon": "check", "title": "חינם להתחלה", "desc": "חשבוניות ללא הגבלה בחינם לתמיד, עם מודולים בתשלום רק ככל שגדלים." },
     { "icon": "globe", "title": "ערבית תחילה", "desc": "ממשק ומסמכים בערבית מימין לשמאל במלואם, וגם אנגלית, הינדי, בנגלית ואורדו." },
     { "icon": "card", "title": "תשלומים מוכנים למפרץ", "desc": "Paymob ושערי תשלום אזוריים מובנים, עם OMR, AED ו-SAR מקוריים והגדרת מע״מ מוכנה לשינוי במפרץ." }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "תוכנית חינמית לתמיד", "values": [true, true] },
+    { "feature": "תוכנית חינמית לתמיד", "values": [true, "15 מסמכים"] },
     { "feature": "מחיר התחלתי", "values": ["חינם", "חינם, מסלולים בתשלום"] },
-    { "feature": "רב-מטבעיות", "values": [true, true] },
-    { "feature": "תשלומים מקומיים (Paymob)", "values": [true, "משתנה לפי אזור"] },
-    { "feature": "הגדרת מע״מ במפרץ הניתנת לשינוי", "values": [true, "ניתן להגדרה"] },
-    { "feature": "OMR / AED / SAR מקוריים", "values": [true, "ניתן להגדרה"] },
-    { "feature": "מלאי, משאבי אנוש וייצור", "values": ["תוספות מודולריות", "ממוקדת בחשבוניות"] }
+    { "feature": "רב-מטבעיות", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "האם Paper & Pen היא חלופה טובה ל-Refrens?", "a": "כן, במיוחד לעסקים במפרץ ולדוברי ערבית. שתיהן מתחילות בחינם, אבל Paper & Pen מוסיפה ממשק ערבי אמיתי, מטבעות מקומיים של המפרץ, הגדרת מע״מ מוכנה לשינוי במפרץ ותשלומי Paymob." },

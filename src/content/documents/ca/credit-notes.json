@@ -9,7 +9,7 @@
   "heroEyebrow": "Factures rectificatives",
   "heroTitle": "Emet <em class=\"text-copper-400 not-italic\">factures rectificatives</em> com cal",
   "heroSubtitle": "Ajusta una factura per una devolució, un reemborsament o una correcció amb una factura rectificativa correcta, una traçabilitat clara i un assentament comptable automàtic. En qualsevol moneda.",
-  "heroBullets": ["Gratis per sempre", "Vinculada a la factura original", "Registra l'assentament correcte"],
+  "heroBullets": ["{{price:accounting}}", "Vinculada a la factura original", "Registra l'assentament correcte"],
   "features": [
     { "icon": "doc", "title": "Un document rectificatiu de veritat", "desc": "Una factura rectificativa numerada i vinculada a la factura original, mai una edició silenciosa." },
     { "icon": "refresh", "title": "Ajusta el saldo", "desc": "Redueix el saldo del client i reverteix correctament l'impost sobre l'import abonat." },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "Per a què serveix una factura rectificativa?", "a": "Per reduir o anul·lar un import que un client deu d'una factura, normalment per devolucions, reemborsaments, cobraments en excés o correccions. Compensa la factura en lloc d'esborrar-la." },
-    { "q": "Crear factures rectificatives és gratis?", "a": "Sí. Emetre i seguir factures rectificatives és gratis per sempre a Paper & Pen." },
+    { "q": "Crear factures rectificatives és gratis?", "a": "És un complement opcional de pagament. {{price:accounting}}. Comença amb la facturació gratuïta i afegeix estoc, nòmines i comptabilitat només quan els necessitis." },
     { "q": "Una factura rectificativa reverteix l'IVA?", "a": "Sí. Paper & Pen reverteix sol l'impost sobre la base abonada, perquè la teva posició d'IVA o GST sigui correcta." },
     { "q": "Puc abonar només una part d'una factura?", "a": "Sí. Abona tota la factura o només unes línies i quantitats concretes. El saldo del client s'ajusta en conseqüència." },
     { "q": "Quina diferència hi ha entre una factura rectificativa i una nota de càrrec?", "a": "La factura rectificativa l'emet el venedor per reduir el que deu un client. La nota de càrrec normalment l'emet el comprador (o serveix per augmentar un import degut), per exemple per reclamar un pagament en excés o cobrar un import addicional." }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "Emet una factura rectificativa amb tota confiança",
   "ctaSub": "Crea un espai de treball gratuït de Paper & Pen i ajusta qualsevol factura amb una rectificativa correcta i auditable en segons."
 }

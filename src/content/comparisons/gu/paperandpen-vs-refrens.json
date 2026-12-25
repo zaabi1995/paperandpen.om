@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens મફતમાં શરૂ થતો સક્ષમ ઇન્વૉઇસિંગ અને બિઝનેસ સ્યૂટ છે. Paper & Pen એટલી જ મફત ઉદારતા આપે છે અને સાથે સાચું અરબી ઇન્ટરફેસ, ગલ્ફ ચલણો, GCC VAT અને સ્થાનિક પેમેન્ટ્સ ઉમેરે છે. એક પ્રામાણિક સરખામણી.",
   "heroBullets": ["સેલ્સ અને ઇન્વૉઇસિંગ માટે હંમેશા મફત", "સાચું અરબી RTL ઇન્ટરફેસ", "મૂળ OMR, AED, SAR અને Paymob"],
   "features": [
-    { "icon": "check", "title": "શરૂ કરવા મફત", "desc": "Refrens ની જેમ અમર્યાદિત ઇન્વૉઇસિંગ હંમેશા મફત, વિકસો તેમ જ પેઇડ મોડ્યુલ્સ." },
+    { "icon": "check", "title": "શરૂ કરવા મફત", "desc": "અમર્યાદિત ઇન્વૉઇસિંગ હંમેશા મફત, વિકસો તેમ જ પેઇડ મોડ્યુલ્સ." },
     { "icon": "globe", "title": "અરબી-પ્રથમ", "desc": "સંપૂર્ણ જમણેથી ડાબે અરબી ઇન્ટરફેસ અને દસ્તાવેજો, ઉપરાંત અંગ્રેજી, હિન્દી, બંગાળી અને ઉર્દૂ." },
     { "icon": "card", "title": "ગલ્ફ માટે તૈયાર પેમેન્ટ્સ", "desc": "Paymob અને પ્રાદેશિક ગેટવે અંદર જ, મૂળ OMR, AED અને SAR અને કૉન્ફિગર કરી શકાય તેવા GCC VAT પ્રીસેટ સાથે." }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "હંમેશા મફત પ્લાન", "values": [true, true] },
+    { "feature": "હંમેશા મફત પ્લાન", "values": [true, "15 દસ્તાવેજો"] },
     { "feature": "શરૂઆતની કિંમત", "values": ["મફત", "મફત, પેઇડ સ્તર"] },
-    { "feature": "બહુ-ચલણ", "values": [true, true] },
-    { "feature": "સ્થાનિક પેમેન્ટ્સ (Paymob)", "values": [true, "પ્રદેશ પ્રમાણે બદલાય"] },
-    { "feature": "GCC કૉન્ફિગર કરી શકાય તેવો VAT પ્રીસેટ", "values": [true, "કૉન્ફિગર કરી શકાય"] },
-    { "feature": "મૂળ OMR / AED / SAR", "values": [true, "કૉન્ફિગર કરી શકાય"] },
-    { "feature": "ઇન્વેન્ટરી, HR અને મેન્યુફેક્ચરિંગ", "values": ["મૉડ્યુલર ઍડ-ઑન્સ", "ઇન્વૉઇસિંગ-કેન્દ્રિત"] }
+    { "feature": "બહુ-ચલણ", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "શું Paper & Pen Refrens નો સારો વિકલ્પ છે?", "a": "હા, ખાસ કરીને ગલ્ફ અને અરબીભાષી બિઝનેસ માટે. બંને મફત શરૂ થાય છે, પણ Paper & Pen સાચું અરબી ઇન્ટરફેસ, મૂળ ગલ્ફ ચલણો, GCC કૉન્ફિગર કરી શકાય તેવો VAT પ્રીસેટ અને Paymob પેમેન્ટ્સ ઉમેરે છે." },

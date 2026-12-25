@@ -25,10 +25,15 @@
     { "feature": "永久免费方案", "values": [true, "单应用免费版"] },
     { "feature": "起步价格", "values": ["免费", "$0, 1 app"] },
     { "feature": "多币种", "values": [true, true] },
-    { "feature": "本地收款（Paymob）", "values": [true, "需通过配置"] },
+    { "feature": "本地收款（Paymob）", "values": [true, true] },
     { "feature": "海湾地区可配置增值税预设", "values": [true, true] },
     { "feature": "完整 ERP 模块", "values": ["模块化附加组件", true] },
     { "feature": "最适合", "values": ["想要简单和免费的中小企业", "复杂、定制化的运营"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen 是好的 Odoo 替代方案吗？", "a": "是的，适合想免费起步、快速上线并用阿拉伯语工作的中小企业。对于高度复杂、大量定制且有实施预算的运营，Odoo 仍是更强的选择。" },

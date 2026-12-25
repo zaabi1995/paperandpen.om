@@ -25,10 +25,15 @@
     { "feature": "Örökre ingyenes csomag", "values": [true, "Egyalkalmazásos ingyenes szint"] },
     { "feature": "Kezdő ár", "values": ["Ingyenes", "$0, 1 app"] },
     { "feature": "Több pénznem", "values": [true, true] },
-    { "feature": "Helyi fizetés (Paymob)", "values": [true, "Beállítással"] },
+    { "feature": "Helyi fizetés (Paymob)", "values": [true, true] },
     { "feature": "Előre beállított, testre szabható Öböl menti ÁFA", "values": [true, true] },
     { "feature": "Teljes ERP-modulok", "values": ["Moduláris kiegészítők", true] },
     { "feature": "Kinek ideális", "values": ["Egyszerűséget és ingyenességet kereső kkv-knak", "Összetett, testreszabott működéshez"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Jó Odoo-alternatíva a Paper & Pen?", "a": "Igen, azoknak a kis- és középvállalkozásoknak, amelyek ingyen szeretnének kezdeni, gyorsan élesbe állni és arabul dolgozni. A nagyon összetett, erősen testreszabott, bevezetési kerettel rendelkező működéshez az Odoo marad az erősebb választás." },

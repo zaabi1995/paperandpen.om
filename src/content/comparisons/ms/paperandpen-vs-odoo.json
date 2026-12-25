@@ -25,10 +25,15 @@
     { "feature": "Pelan percuma selamanya", "values": [true, "Peringkat percuma satu aplikasi"] },
     { "feature": "Harga permulaan", "values": ["Percuma", "$0, 1 app"] },
     { "feature": "Pelbagai mata wang", "values": [true, true] },
-    { "feature": "Bayaran tempatan (Paymob)", "values": [true, "Melalui konfigurasi"] },
+    { "feature": "Bayaran tempatan (Paymob)", "values": [true, true] },
     { "feature": "Pratetap VAT boleh laras Teluk (GCC)", "values": [true, true] },
     { "feature": "Modul ERP penuh", "values": ["Tambahan modular", true] },
     { "feature": "Paling sesuai untuk", "values": ["PKS yang mahukan mudah & percuma", "Operasi kompleks dan tersuai"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Adakah Paper & Pen alternatif Odoo yang baik?", "a": "Ya, untuk perniagaan kecil dan sederhana yang mahu bermula secara percuma, sedia dengan cepat dan bekerja dalam bahasa Arab. Odoo kekal pilihan lebih kukuh untuk operasi yang sangat kompleks dan banyak disesuaikan dengan bajet pelaksanaan." },

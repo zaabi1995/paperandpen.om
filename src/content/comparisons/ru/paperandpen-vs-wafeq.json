@@ -27,9 +27,12 @@
     { "feature": "Арабский интерфейс справа налево", "values": [true, true] },
     { "feature": "Мультивалютность", "values": [true, true] },
     { "feature": "Многоязычный интерфейс (5)", "values": [true, "AR / EN"] },
-    { "feature": "Местные платежи (Paymob)", "values": [true, "По-разному"] },
+    { "feature": "Местные платежи (Paymob)", "values": [true, "Stripe"] },
     { "feature": "Готовый настраиваемый НДС стран Залива", "values": [true, true] },
     { "feature": "Склад, HR и производство", "values": ["Модульные дополнения", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen хорошая альтернатива Wafeq?", "a": "Да. Он даёт ту же силу в арабском, но начинается бесплатно и вырастает в полноценную ERP со складом, HR и производством, а не только бухгалтерией. Wafeq остаётся сильным выбором для сфокусированной облачной бухгалтерии." },

@@ -9,7 +9,7 @@
   "heroEyebrow": "Važtaraščiai",
   "heroTitle": "Siųskite prekes su aiškiu <em class=\"text-copper-400 not-italic\">važtaraščiu</em> kiekvieną kartą",
   "heroSubtitle": "Išvardykite pristatomas prekes, užfiksuokite pristatymo įrodymą jas gavus, tada vienu paspaudimu paverskite važtaraštį sąskaita. Veikia bet kur.",
-  "heroBullets": ["Nemokamai visam laikui", "Pristatymo įrodymas", "Pavertimas sąskaita"],
+  "heroBullets": ["{{price:delivery}}", "Pristatymo įrodymas", "Pavertimas sąskaita"],
   "features": [
     { "icon": "truck", "title": "Prekių išsiuntimo dokumentas", "desc": "Išvardykite išsiųstas prekes ir kiekius, su kainomis ar be jų, tvarkingame firminiame dokumente." },
     { "icon": "check", "title": "Pristatymo įrodymas", "desc": "Užfiksuokite, kas ir kada priėmė prekes, kad dėl pristatymų niekada nekiltų ginčų." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Kuo skiriasi važtaraštis ir sąskaita?", "a": "Važtaraštis išvardija ir patvirtina pristatytas prekes, be mokėjimo reikalavimo. Sąskaita prašo apmokėti. Važtaraštį galite paversti sąskaita vienu paspaudimu." },
-    { "q": "Ar važtaraščių kūrėjas nemokamas?", "a": "Taip. Važtaraščių kūrimas, siuntimas ir sekimas Paper & Pen sistemoje nemokamas visam laikui." },
+    { "q": "Ar važtaraščių kūrėjas nemokamas?", "a": "Tai pasirenkamas mokamas priedas. {{price:delivery}}. Pradėkite nuo nemokamų sąskaitų, tada pridėkite atsargas, darbo užmokestį ir apskaitą tik tada, kai jų prireiks." },
     { "q": "Ar važtaraštyje galima paslėpti kainas?", "a": "Taip. Pasirinkite rodyti kainas arba tik kiekius, tai naudinga, kai sandėlis ar kurjeris neturėtų matyti kainų." },
     { "q": "Ar užfiksuojamas pristatymo įrodymas?", "a": "Taip. Užfiksuokite, kas ir kada priėmė prekes, kad vėliau dėl pristatymo niekada nekiltų ginčų." },
     { "q": "Ar važtaraštis atnaujina mano atsargas?", "a": "Su papildomu atsargų moduliu važtaraštis gali automatiškai sumažinti atsargų likučius, kai prekės išvyksta." }

@@ -25,10 +25,15 @@
     { "feature": "طرح رایگان همیشگی", "values": [true, "طرح رایگان یک برنامه"] },
     { "feature": "قیمت شروع", "values": ["رایگان", "$0, 1 app"] },
     { "feature": "چندارزی", "values": [true, true] },
-    { "feature": "پرداخت محلی (Paymob)", "values": [true, "با پیکربندی"] },
+    { "feature": "پرداخت محلی (Paymob)", "values": [true, true] },
     { "feature": "نرخ آماده مالیات بر ارزش افزوده خلیج (قابل تنظیم)", "values": [true, true] },
     { "feature": "ماژول‌های کامل ERP", "values": ["افزونه‌های ماژولار", true] },
     { "feature": "مناسب برای", "values": ["کسب‌وکارهای کوچک و متوسط که ساده و رایگان می‌خواهند", "عملیات پیچیده و سفارشی"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "آیا Paper & Pen جایگزین خوبی برای Odoo است؟", "a": "بله، برای کسب‌وکارهای کوچک و متوسطی که می‌خواهند رایگان شروع کنند، سریع آماده شوند و به عربی کار کنند. Odoo همچنان برای عملیات بسیار پیچیده و بسیار سفارشی با بودجه پیاده‌سازی انتخاب قوی‌تری است." },

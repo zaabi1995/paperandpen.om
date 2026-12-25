@@ -3,13 +3,13 @@
   "slug": "debit-notes",
   "order": 6,
   "title": "Mga Debit Note",
-  "metaTitle": "Software para sa Debit Note · Gumawa nang Libre · Paper & Pen",
-  "metaDescription": "Gumawa ng maayos na debit note online nang libre, sa kahit anong currency. Itala ang dagdag na singil o adjustment sa supplier gamit ang tamang dokumento.",
+  "metaTitle": "Software para sa Debit Note · Paper & Pen",
+  "metaDescription": "Gumawa ng debit note para dagdagan ang utang o maningil pabalik sa supplier, may malinaw na audit trail at tamang accounting entry.",
   "keywords": "debit note, gumawa ng debit note, debit memo, debit note sa supplier, purchase return, debit note software, VAT debit note",
   "heroEyebrow": "Mga debit note",
   "heroTitle": "Itala ang dagdag na singil gamit ang tamang <em class=\"text-copper-400 not-italic\">debit note</em>",
   "heroSubtitle": "Gumawa ng debit note para dagdagan ang utang o maningil pabalik sa supplier, may malinaw na audit trail at tamang accounting entry. Sa kahit anong currency.",
-  "heroBullets": ["Libre habambuhay", "Naka-link sa orihinal na dokumento", "Tamang entry ang naipo-post"],
+  "heroBullets": ["{{price:accounting}}", "Naka-link sa orihinal na dokumento", "Tamang entry ang naipo-post"],
   "features": [
     { "icon": "doc", "title": "Tamang dokumento ng debit", "desc": "May numerong debit note na naka-link sa orihinal na invoice o bill, kumpleto ang dokumentasyon." },
     { "icon": "refresh", "title": "Inaayos ang balanse", "desc": "Tamang dinadagdagan ang utang o itinatala ang claim laban sa supplier." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Para saan ginagamit ang debit note?", "a": "Para itala ang pagtaas ng utang, tulad ng dagdag na singil sa invoice o claim ng bumibili laban sa supplier para sa return o sobrang singil." },
-    { "q": "Libre ba ang paggawa ng debit note?", "a": "Oo. Libre habambuhay sa Paper & Pen ang pag-isyu at pagsubaybay ng mga debit note." },
+    { "q": "Libre ba ang paggawa ng debit note?", "a": "Opsyonal itong bayad na add-on. {{price:accounting}}. Magsimula sa libreng invoicing, saka idagdag ang stock, payroll at accounting kapag kailangan mo na lang." },
     { "q": "Ano ang pagkakaiba ng debit note at credit note?", "a": "Dinadagdagan ng debit note ang utang o nagtatala ito ng claim, kadalasang mula sa bumibili. Binabawasan ng credit note ang utang ng customer, at mula ito sa nagbebenta." },
     { "q": "Naaapektuhan ba ng debit note ang tax?", "a": "Oo. Kusang inilalapat o binabawi ng Paper & Pen ang tax sa tamang net na halaga, kaya tama pa rin ang VAT o GST records mo." },
     { "q": "Puwede ko bang i-link ang debit note sa bill ng supplier?", "a": "Oo. Gawin ang debit note laban sa orihinal na invoice o bill ng supplier para mag-reconcile ang dalawang balanse na may malinaw na audit trail." }

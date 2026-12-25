@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "خطة مجانية للأبد", "values": [true, false] },
-    { "feature": "السعر الابتدائي", "values": ["مجاني", "اشتراك شهري"] },
-    { "feature": "واجهة عربية من اليمين إلى اليسار", "values": [true, "محدودة"] },
-    { "feature": "تعدد العملات", "values": [true, "خطط أعلى"] },
-    { "feature": "واجهة متعددة اللغات (5)", "values": [true, "محدودة"] },
-    { "feature": "مدفوعات محلية (Paymob)", "values": [true, "يختلف"] },
-    { "feature": "ضريبة الخليج قابلة للضبط معدّة مسبقاً", "values": [true, "قابلة للضبط"] },
-    { "feature": "المخزون والموارد البشرية والتصنيع", "values": ["إضافات وحدات", "إضافات أو خطط أعلى"] }
+    { "feature": "السعر الابتدائي", "values": ["مجاني", "OMR 8.843"] },
+    { "feature": "واجهة عربية من اليمين إلى اليسار", "values": [true, true] },
+    { "feature": "تعدد العملات", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "واجهة متعددة اللغات (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "هل Paper & Pen بديل جيد لـ QuickBooks؟", "a": "نعم، خاصة في الخليج وللفرق الناطقة بالعربية التي تريد نواة فوترة مجانية وعملات خليجية أصيلة. QuickBooks ممتاز في أسواقه الأساسية، لكن لا خطة مجانية دائمة لديه ودعمه العربي محدود." },
+    { "q": "هل Paper & Pen بديل جيد لـ QuickBooks؟", "a": "نعم، خاصة في الخليج وللفرق الناطقة بالعربية التي تريد نواة فوترة مجانية وعملات خليجية أصيلة. QuickBooks ممتاز في أسواقه الأساسية، لكن لا خطة مجانية دائمة لديه." },
     { "q": "هل Paper & Pen مجاني بخلاف QuickBooks؟", "a": "المبيعات والفوترة مجانية للأبد دون اشتراك شهري. تدفع فقط مقابل وحدات اختيارية كالمخزون أو الموارد البشرية أو المحاسبة." },
     { "q": "هل يدعم Paper & Pen تعدد العملات؟", "a": "نعم، على النواة المجانية. تصدر الفواتير بالريال العماني والدرهم والريال السعودي والدولار واليورو وغيرها، بكسورها الصحيحة لكل مستند." },
     { "q": "هل يستطيع العملاء دفع الفواتير بالبطاقة؟", "a": "نعم. Paymob وبوابات إقليمية مدمجة، فيدفع العملاء في الخليج وخارجه من رابط الفاتورة." },

@@ -27,9 +27,12 @@
     { "feature": "Arabski vmesnik RTL", "values": [true, true] },
     { "feature": "Več valut", "values": [true, true] },
     { "feature": "Vmesnik v več jezikih (5)", "values": [true, "AR / EN"] },
-    { "feature": "Lokalna plačila (Paymob)", "values": [true, "Odvisno"] },
+    { "feature": "Lokalna plačila (Paymob)", "values": [true, "Stripe"] },
     { "feature": "Prednastavljen nastavljiv DDV za Zaliv", "values": [true, true] },
     { "feature": "Zaloge, kadri in proizvodnja", "values": ["Modularni dodatki", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Ali je Paper & Pen dobra alternativa za Wafeq?", "a": "Da. Ponuja enako moč z arabščino na prvem mestu, vendar se začne brezplačno in se razširi v celovit ERP z zalogami, kadri in proizvodnjo, ne le z računovodstvom. Wafeq ostaja močna izbira za osredotočeno računovodstvo v oblaku." },

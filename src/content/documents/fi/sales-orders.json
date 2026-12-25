@@ -4,12 +4,12 @@
   "order": 9,
   "title": "Myyntitilaukset",
   "metaTitle": "Myyntitilausohjelma · Paper & Pen",
-  "metaDescription": "Laadi ammattimaisia myyntitilauksia verkossa ilmaiseksi millä tahansa valuutalla. Vahvista asiakkaan tilaus ja seuraa toimitusta ja talletuksia.",
+  "metaDescription": "Lukitse se, mistä asiakas sopi, seuraa talletuksia ja toimitusta ja muuta lähetteeksi tai laskuksi yhdellä klikkauksella.",
   "keywords": "myyntitilaus, myyntitilauksen tekeminen, myyntitilausohjelma, ilmainen myyntitilaus, asiakastilaus, tilausten hallinta, myyntitilauksesta lasku",
   "heroEyebrow": "Myyntitilaukset",
   "heroTitle": "Vahvista ja toimita asiakastilaukset <em class=\"text-copper-400 not-italic\">myyntitilauksella</em>",
   "heroSubtitle": "Lukitse se, mistä asiakas sopi, seuraa talletuksia ja toimitusta ja muuta lähetteeksi tai laskuksi yhdellä klikkauksella. Millä tahansa valuutalla, missä tahansa.",
-  "heroBullets": ["Ilmainen ikuisesti", "Seuraa talletuksia ja toimitusta", "Muuta lähetteeksi tai laskuksi"],
+  "heroBullets": ["{{price:delivery}}", "Seuraa talletuksia ja toimitusta", "Muuta lähetteeksi tai laskuksi"],
   "features": [
     { "icon": "cart", "title": "Vahvistettu tilaustieto", "desc": "Numeroitu myyntitilaus, joka tallentaa tarkalleen sen, mitä asiakas sopi ostavansa." },
     { "icon": "card", "title": "Talletukset", "desc": "Peri talletus tilausta vasten ja seuraa avointa saldoa." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Mitä eroa on myyntitilauksella ja laskulla?", "a": "Myyntitilaus vahvistaa, mitä asiakas sopi ostavansa, ja on ohje sen toimittamiseen. Lasku pyytää maksua, kun tavarat tai palvelut on toimitettu. Muutat toisen toiseksi yhdellä klikkauksella." },
-    { "q": "Onko myyntitilausohjelma ilmainen?", "a": "Kyllä. Myyntitilausten laatiminen, seuranta ja toimittaminen on Paper & Penissä ilmaista ikuisesti." },
+    { "q": "Onko myyntitilausohjelma ilmainen?", "a": "Se on valinnainen maksullinen lisäosa. {{price:delivery}}. Aloita ilmaisella laskutuksella ja lisää varasto, palkat ja kirjanpito vasta, kun tarvitset niitä." },
     { "q": "Voinko ottaa talletuksen myyntitilaukselle?", "a": "Kyllä. Peri talletus tilausta vasten ja seuraa avointa saldoa, kunnes se on laskutettu ja maksettu." },
     { "q": "Voinko muuttaa tarjouksen myyntitilaukseksi?", "a": "Kyllä. Hyväksytty tarjous muuttuu myyntitilaukseksi yhdellä klikkauksella, ja jokainen rivi, alennus ja vero siirtyvät mukana." },
     { "q": "Miten toimitan myyntitilauksen?", "a": "Luo myyntitilauksesta lähete tavaroiden toimittamista varten ja muuta se sitten laskuksi. Toimituksen tila päivittyy samalla." }

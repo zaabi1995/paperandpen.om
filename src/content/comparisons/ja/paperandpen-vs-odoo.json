@@ -84,7 +84,7 @@
       "feature": "地域の決済（Paymob）",
       "values": [
         true,
-        "設定で対応"
+        true
       ]
     },
     {
@@ -108,6 +108,11 @@
         "複雑でカスタマイズされた業務"
       ]
     }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     {

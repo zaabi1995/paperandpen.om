@@ -4,12 +4,12 @@
   "order": 13,
   "title": "Kulud",
   "metaTitle": "Kulude jälgimise tarkvara · Paper & Pen",
-  "metaDescription": "Jälgi ettevõtte kulusid veebis tasuta ja mis tahes valuutas. Salvesta tšekid, liigita kulutused, nõua käibemaks tagasi ja näe oma tegelikku kasumit.",
+  "metaDescription": "Salvesta tšekid, liigita kulutused, nõua käibemaks tagasi ja näe tegelikku kasumit, kõik mis tahes valuutas. Kulud seotakse otse sinu raamatupidamisega.",
   "keywords": "kulude jälgimine, kulude salvestamine, ettevõtte kulud, kulude tarkvara, tasuta kulude jälgija, tšekkide salvestamine, kulude käibemaks",
   "heroEyebrow": "Kulud",
   "heroTitle": "Jälgi kõiki ettevõtte <em class=\"text-copper-400 not-italic\">kulusid</em> ühes kohas",
-  "heroSubtitle": "Salvesta tšekid, liigita kulutused, nõua käibemaks tagasi ja näe tegelikku kasumit, kõik mis tahes valuutas. Kulud seotakse otse sinu raamatupidamisega. Igavesti tasuta.",
-  "heroBullets": ["Igavesti tasuta", "Salvesta tšekid", "Näe tegelikku kasumit"],
+  "heroSubtitle": "Salvesta tšekid, liigita kulutused, nõua käibemaks tagasi ja näe tegelikku kasumit, kõik mis tahes valuutas. Kulud seotakse otse sinu raamatupidamisega.",
+  "heroBullets": ["{{price:accounting}}", "Salvesta tšekid", "Näe tegelikku kasumit"],
   "features": [
     { "icon": "accounting", "title": "Salvesta iga kulu", "desc": "Sisesta ostuarve, sularahakulu või tarnija makse sekunditega koos kategooria ja maksuga." },
     { "icon": "doc", "title": "Lisa tšekid", "desc": "Pildista või laadi tšekk üles ja hoia see kuluga koos, et andmed ja audit oleksid korras." },
@@ -24,7 +24,7 @@
     { "eyebrow": "Miks see on oluline", "title": "Kasum, mida saad usaldada", "body": "Sa ei saa juhtida seda, mida sa ei mõõda. Kui iga kulu on tulude vastu salvestatud, on kasumiaruanne täpne, käibedeklaratsioon õige ja näed, millised kulud kasvavad, enne kui need haiget teevad. Paper & Penis toidavad kulud sama pearaamatut nagu müük, nii et kogu pilt jääb ühtseks ja kooskõlas." }
   ],
   "faqs": [
-    { "q": "Kas kulude jälgimine on tasuta?", "a": "Jah. Kulude salvestamine, liigitamine ja tšekkide lisamine on Paper & Penis igavesti tasuta." },
+    { "q": "Kas kulude jälgimine on tasuta?", "a": "See on valikuline tasuline lisamoodul. {{price:accounting}}. Alusta tasuta arveldamisega ning lisa laohaldus, palgaarvestus ja raamatupidamine alles siis, kui neid vajad." },
     { "q": "Kas saan kulule tšeki lisada?", "a": "Jah. Pildista või laadi tšekk üles ja see jääb kuluga kokku, andes sulle selge muudatuste ajaloo." },
     { "q": "Kas saan kuludelt käibemaksu tagasi nõuda?", "a": "Jah. Salvesta igalt kulult sisendkäibemaks või GST, et maksudeklaratsioon näitaks täpselt, mida saad tagasi nõuda." },
     { "q": "Kas saan jälgida kulusid eri valuutades?", "a": "Jah. Salvesta kulutused mis tahes valuutas, sealhulgas USD, EUR, AED, SAR ja OMR, õigete kümnendkohtadega." },

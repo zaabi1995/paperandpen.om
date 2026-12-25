@@ -8,8 +8,8 @@
   "keywords": "narudžbenica, izrada narudžbenice, nabavna narudžba, softver za narudžbenice, besplatna narudžbenica, narudžba dobavljaču, narudžbenica u ulazni račun",
   "heroEyebrow": "Narudžbenice",
   "heroTitle": "Naručujte od dobavljača pravim <em class=\"text-copper-400 not-italic\">narudžbenicama</em>",
-  "heroSubtitle": "Izradite, odobrite i pošaljite narudžbenice dobavljačima u bilo kojoj valuti, a zatim ih uparite s isporukama i ulaznim računima uz jasan revizijski trag. Zauvijek besplatno.",
-  "heroBullets": ["Zauvijek besplatno", "Odobrenje prije slanja", "Uparivanje s ulaznim računima"],
+  "heroSubtitle": "Izradite, odobrite i pošaljite narudžbenice dobavljačima u bilo kojoj valuti, a zatim ih uparite s isporukama i ulaznim računima uz jasan revizijski trag.",
+  "heroBullets": ["{{price:inventory}}", "Odobrenje prije slanja", "Uparivanje s ulaznim računima"],
   "features": [
     { "icon": "cart", "title": "Narudžbenice s vašim brendom", "desc": "Izdajte jasne, numerirane narudžbenice dobavljačima s vašim uvjetima i podacima o isporuci." },
     { "icon": "check", "title": "Odobrenje prije slanja", "desc": "Pošaljite narudžbenice na interno odobrenje, pa se ništa ne naručuje bez potpisa." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Čemu služi narudžbenica?", "a": "Službeno traži robu ili usluge od dobavljača po dogovorenoj cijeni, kontrolira troškove kroz odobrenje i daje dobavljaču broj koji navodi na svom računu." },
-    { "q": "Je li softver za narudžbenice besplatan?", "a": "Da. Izrada, odobravanje i praćenje narudžbenica zauvijek je besplatno u Paper & Pen." },
+    { "q": "Je li softver za narudžbenice besplatan?", "a": "To je neobavezan, plaćeni dodatni modul. {{price:inventory}}. Počnite s besplatnim fakturiranjem, a zalihe, plaće i računovodstvo dodajte tek kad vam zatrebaju." },
     { "q": "Mogu li odobriti narudžbenicu prije slanja?", "a": "Da. Pošaljite narudžbenice na interno odobrenje, pa se ništa ne naručuje bez odgovarajućeg potpisa." },
     { "q": "Mogu li upariti narudžbenicu s ulaznim računom dobavljača?", "a": "Da. Pretvorite primljenu narudžbenicu u ulazni račun i trostruko je uparite s narudžbom i primljenom robom kako biste otkrili odstupanja." },
     { "q": "Ažurira li primitak po narudžbenici moje zalihe?", "a": "Uz neobavezni modul Zalihe, primitak robe po narudžbenici automatski povećava stanje zaliha." }

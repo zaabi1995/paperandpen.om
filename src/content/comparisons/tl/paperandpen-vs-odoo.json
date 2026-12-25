@@ -25,10 +25,15 @@
     { "feature": "Libreng-habambuhay na plan", "values": [true, "Libreng tier na iisang app"] },
     { "feature": "Panimulang presyo", "values": ["Libre", "$0, 1 app"] },
     { "feature": "Multi-currency", "values": [true, true] },
-    { "feature": "Lokal na bayad (Paymob)", "values": [true, "Sa pamamagitan ng configuration"] },
+    { "feature": "Lokal na bayad (Paymob)", "values": [true, true] },
     { "feature": "Preset na naa-adjust na GCC VAT", "values": [true, true] },
     { "feature": "Buong ERP module", "values": ["Modular na add-on", true] },
     { "feature": "Pinakabagay para sa", "values": ["SMB na gusto ng simple at libre", "Masalimuot at customised na operasyon"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Magandang alternatibo ba sa Odoo ang Paper & Pen?", "a": "Oo, para sa maliliit at katamtamang negosyo na gustong magsimula nang libre, mabilis maging live at magtrabaho sa Arabic. Nananatiling mas malakas na pagpili ang Odoo para sa napakasalimuot at mabigat na customised na operasyon na may budget sa implementation." },

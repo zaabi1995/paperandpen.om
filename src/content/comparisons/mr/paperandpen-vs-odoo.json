@@ -25,10 +25,15 @@
     { "feature": "कायम मोफत प्लॅन", "values": [true, "एका ॲपचा मोफत स्तर"] },
     { "feature": "सुरुवातीची किंमत", "values": ["मोफत", "$0, 1 app"] },
     { "feature": "बहु-चलन", "values": [true, true] },
-    { "feature": "स्थानिक पेमेंट्स (Paymob)", "values": [true, "कॉन्फिगरेशनद्वारे"] },
+    { "feature": "स्थानिक पेमेंट्स (Paymob)", "values": [true, true] },
     { "feature": "आखाती देशांसाठी हवा तसा VAT प्रीसेट", "values": [true, true] },
     { "feature": "संपूर्ण ERP मॉड्यूल्स", "values": ["मॉड्यूलर ॲड-ऑन्स", true] },
     { "feature": "सर्वात योग्य कोणासाठी", "values": ["सोपे आणि मोफत हवे असलेले SMBs", "गुंतागुंतीचे, कस्टमाइझ्ड कामकाज"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen हा Odoo चा चांगला पर्याय आहे का?", "a": "हो, मोफत सुरुवात करू इच्छिणाऱ्या, लवकर सुरू होऊ इच्छिणाऱ्या आणि अरबीत काम करू इच्छिणाऱ्या लहान आणि मध्यम व्यवसायांसाठी. इम्प्लिमेंटेशन बजेट असलेल्या, अतिशय गुंतागुंतीच्या, मोठ्या प्रमाणात कस्टमाइझ्ड कामकाजासाठी Odoo अधिक बळकट पर्याय राहतो." },

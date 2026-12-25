@@ -25,8 +25,10 @@
     { "feature": "Pelan percuma selamanya", "values": [true, false] },
     { "feature": "Harga permulaan", "values": ["Percuma", "AED 78"] },
     { "feature": "Akses awan / pelayar", "values": [true, "Tambahan"] },
-    { "feature": "Pelbagai mata wang", "values": [true, true] },
-    { "feature": "Modul Inventori & HR", "values": ["Tambahan modular", "Inventori ya, HR terhad"] }
+    { "feature": "Pelbagai mata wang", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "tallysolutions.com/mena/buy-tally", "url": "https://tallysolutions.com/mena/buy-tally/", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Adakah Paper & Pen alternatif Tally yang baik?", "a": "Ya, jika anda mahukan akses awan, bayaran dalam talian dan antara muka bahasa Arab tanpa membeli lesen. Tally kekal kukuh untuk simpan kira berkanun di luar talian oleh operator terlatih." },

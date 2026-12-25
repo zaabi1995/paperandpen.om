@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "ਹਮੇਸ਼ਾ ਮੁਫ਼ਤ ਪਲਾਨ", "values": [true, false] },
-    { "feature": "ਸ਼ੁਰੂਆਤੀ ਕੀਮਤ", "values": ["ਮੁਫ਼ਤ", "ਮਹੀਨਾਵਾਰ ਸਬਸਕ੍ਰਿਪਸ਼ਨ"] },
-    { "feature": "ਅਰਬੀ RTL ਇੰਟਰਫੇਸ", "values": [true, "ਸੀਮਤ"] },
-    { "feature": "ਕਈ ਕਰੰਸੀਆਂ", "values": [true, "ਉੱਚੇ ਪਲਾਨ"] },
-    { "feature": "ਕਈ ਭਾਸ਼ਾਵਾਂ ਵਾਲਾ ਇੰਟਰਫੇਸ (5)", "values": [true, "ਸੀਮਤ"] },
-    { "feature": "ਸਥਾਨਕ ਭੁਗਤਾਨ (Paymob)", "values": [true, "ਵੱਖ-ਵੱਖ"] },
-    { "feature": "GCC ਬਦਲਣਯੋਗ VAT ਪ੍ਰੀਸੈੱਟ", "values": [true, "ਬਦਲਣਯੋਗ"] },
-    { "feature": "ਇਨਵੈਂਟਰੀ, HR ਅਤੇ ਮੈਨੂਫੈਕਚਰਿੰਗ", "values": ["ਮੌਡਿਊਲਰ ਐਡ-ਆਨ", "ਐਡ-ਆਨ / ਉੱਚੇ ਪਲਾਨ"] }
+    { "feature": "ਸ਼ੁਰੂਆਤੀ ਕੀਮਤ", "values": ["ਮੁਫ਼ਤ", "OMR 8.843"] },
+    { "feature": "ਅਰਬੀ RTL ਇੰਟਰਫੇਸ", "values": [true, true] },
+    { "feature": "ਕਈ ਕਰੰਸੀਆਂ", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "ਕਈ ਭਾਸ਼ਾਵਾਂ ਵਾਲਾ ਇੰਟਰਫੇਸ (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "ਕੀ Paper & Pen ਇੱਕ ਚੰਗਾ QuickBooks ਬਦਲ ਹੈ?", "a": "ਹਾਂ, ਖ਼ਾਸ ਕਰਕੇ GCC ਵਿੱਚ ਅਤੇ ਅਰਬੀ ਬੋਲਣ ਵਾਲੀਆਂ ਉਨ੍ਹਾਂ ਟੀਮਾਂ ਲਈ ਜੋ ਮੁਫ਼ਤ ਇਨਵੌਇਸਿੰਗ ਮੁੱਖ ਹਿੱਸਾ ਅਤੇ ਮੂਲ ਖਾੜੀ ਕਰੰਸੀਆਂ ਚਾਹੁੰਦੀਆਂ ਹਨ। QuickBooks ਆਪਣੇ ਮੁੱਖ ਬਾਜ਼ਾਰਾਂ ਵਿੱਚ ਸ਼ਾਨਦਾਰ ਹੈ, ਪਰ ਇਸ ਵਿੱਚ ਹਮੇਸ਼ਾ ਮੁਫ਼ਤ ਪਲਾਨ ਨਹੀਂ ਅਤੇ ਅਰਬੀ ਸਹਾਇਤਾ ਸੀਮਤ ਹੈ।" },
+    { "q": "ਕੀ Paper & Pen ਇੱਕ ਚੰਗਾ QuickBooks ਬਦਲ ਹੈ?", "a": "ਹਾਂ, ਖ਼ਾਸ ਕਰਕੇ GCC ਵਿੱਚ ਅਤੇ ਅਰਬੀ ਬੋਲਣ ਵਾਲੀਆਂ ਉਨ੍ਹਾਂ ਟੀਮਾਂ ਲਈ ਜੋ ਮੁਫ਼ਤ ਇਨਵੌਇਸਿੰਗ ਮੁੱਖ ਹਿੱਸਾ ਅਤੇ ਮੂਲ ਖਾੜੀ ਕਰੰਸੀਆਂ ਚਾਹੁੰਦੀਆਂ ਹਨ। QuickBooks ਆਪਣੇ ਮੁੱਖ ਬਾਜ਼ਾਰਾਂ ਵਿੱਚ ਸ਼ਾਨਦਾਰ ਹੈ, ਪਰ ਇਸ ਵਿੱਚ ਹਮੇਸ਼ਾ ਮੁਫ਼ਤ ਪਲਾਨ ਨਹੀਂ ਹੈ।" },
     { "q": "ਕੀ Paper & Pen QuickBooks ਦੇ ਉਲਟ ਮੁਫ਼ਤ ਹੈ?", "a": "ਸੇਲਜ਼ ਅਤੇ ਇਨਵੌਇਸਿੰਗ ਬਿਨਾਂ ਮਹੀਨਾਵਾਰ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਦੇ ਹਮੇਸ਼ਾ ਮੁਫ਼ਤ ਹਨ। ਤੁਸੀਂ ਸਿਰਫ਼ ਇਨਵੈਂਟਰੀ, HR ਜਾਂ ਅਕਾਊਂਟਿੰਗ ਵਰਗੇ ਵਿਕਲਪਿਕ ਮੌਡਿਊਲਾਂ ਲਈ ਭੁਗਤਾਨ ਕਰਦੇ ਹੋ।" },
     { "q": "ਕੀ Paper & Pen ਕਈ ਕਰੰਸੀਆਂ ਸੰਭਾਲਦਾ ਹੈ?", "a": "ਹਾਂ, ਮੁਫ਼ਤ ਮੁੱਖ ਹਿੱਸੇ ਵਿੱਚ ਹੀ। ਤੁਸੀਂ ਹਰ ਦਸਤਾਵੇਜ਼ ਤੇ ਸਹੀ ਦਸ਼ਮਲਵਾਂ ਨਾਲ OMR, AED, SAR, USD, EUR ਅਤੇ ਹੋਰ ਵਿੱਚ ਇਨਵੌਇਸ ਬਣਾ ਸਕਦੇ ਹੋ।" },
     { "q": "ਕੀ ਗਾਹਕ ਇਨਵੌਇਸਾਂ ਦਾ ਭੁਗਤਾਨ ਕਾਰਡ ਨਾਲ ਕਰ ਸਕਦੇ ਹਨ?", "a": "ਹਾਂ। Paymob ਅਤੇ ਖੇਤਰੀ ਗੇਟਵੇ ਅੰਦਰ ਹੀ ਬਣੇ ਹਨ, ਇਸ ਲਈ GCC ਅਤੇ ਉਸ ਤੋਂ ਬਾਹਰ ਦੇ ਗਾਹਕ ਇਨਵੌਇਸ ਲਿੰਕ ਤੋਂ ਭੁਗਤਾਨ ਕਰਦੇ ਹਨ।" },

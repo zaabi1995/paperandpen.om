@@ -27,9 +27,12 @@
     { "feature": "Araabia paremalt vasakule liides", "values": [true, true] },
     { "feature": "Mitu valuutat", "values": [true, true] },
     { "feature": "Mitmekeelne liides (5)", "values": [true, "AR / EN"] },
-    { "feature": "Kohalikud maksed (Paymob)", "values": [true, "Erineb"] },
+    { "feature": "Kohalikud maksed (Paymob)", "values": [true, "Stripe"] },
     { "feature": "Lahe riikide seadistatava käibemaksu eelseade", "values": [true, true] },
     { "feature": "Laohaldus, personal ja tootmine", "values": ["Moodulilised lisad", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Kas Paper & Pen on hea Wafeqi alternatiiv?", "a": "Jah. See pakub sama araabia keelt esikohale seadvat tugevust, kuid on alustamiseks tasuta ja laieneb täisväärtuslikuks ERP-ks koos laohalduse, personali ja tootmisega, mitte ainult raamatupidamiseks. Wafeq jääb tugevaks valikuks keskendunud pilveraamatupidamise jaoks." },

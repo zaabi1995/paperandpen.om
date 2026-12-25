@@ -3,13 +3,13 @@
   "slug": "debit-notes",
   "order": 6,
   "title": "Veloituslaskut",
-  "metaTitle": "Veloituslasku-ohjelma · Tee veloituslaskut ilmaiseksi · Paper & Pen",
-  "metaDescription": "Laadi ammattimaisia veloituslaskuja verkossa ilmaiseksi millä tahansa valuutalla. Kirjaa lisäveloitukset tai toimittajaoikaisut oikealla tositteella.",
+  "metaTitle": "Veloituslasku-ohjelma · Paper & Pen",
+  "metaDescription": "Laadi veloituslasku kasvattaaksesi velkaa tai periäksesi takaisin toimittajalta, selkeällä kirjausketjulla ja oikealla kirjanpitoviennillä.",
   "keywords": "veloituslasku, veloituslaskun tekeminen, veloitustosite, toimittajan veloituslasku, ostopalautus, veloituslasku-ohjelma, alv veloituslasku",
   "heroEyebrow": "Veloituslaskut",
   "heroTitle": "Kirjaa lisäveloitukset oikealla <em class=\"text-copper-400 not-italic\">veloituslaskulla</em>",
   "heroSubtitle": "Laadi veloituslasku kasvattaaksesi velkaa tai periäksesi takaisin toimittajalta, selkeällä kirjausketjulla ja oikealla kirjanpitoviennillä. Millä tahansa valuutalla.",
-  "heroBullets": ["Ilmainen ikuisesti", "Linkitetty alkuperäiseen tositteeseen", "Kirjaa oikean viennin"],
+  "heroBullets": ["{{price:accounting}}", "Linkitetty alkuperäiseen tositteeseen", "Kirjaa oikean viennin"],
   "features": [
     { "icon": "doc", "title": "Oikea veloitustosite", "desc": "Numeroitu veloituslasku, joka on linkitetty alkuperäiseen myynti- tai ostolaskuun ja täysin dokumentoitu." },
     { "icon": "refresh", "title": "Oikaisee saldon", "desc": "Kasvattaa velkaa tai kirjaa vaateen toimittajaa kohtaan oikein." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Mihin veloituslaskua käytetään?", "a": "Velan kasvun kirjaamiseen, kuten laskun lisäveloitukseen tai ostajan vaateeseen toimittajaa kohtaan palautusten tai ylilaskutuksen vuoksi." },
-    { "q": "Onko veloituslaskujen tekeminen ilmaista?", "a": "Kyllä. Veloituslaskujen laatiminen ja seuranta on Paper & Penissä ilmaista ikuisesti." },
+    { "q": "Onko veloituslaskujen tekeminen ilmaista?", "a": "Se on valinnainen maksullinen lisäosa. {{price:accounting}}. Aloita ilmaisella laskutuksella ja lisää varasto, palkat ja kirjanpito vasta, kun tarvitset niitä." },
     { "q": "Mitä eroa on veloituslaskulla ja hyvityslaskulla?", "a": "Veloituslasku kasvattaa velkaa tai kirjaa vaateen, ja sen laatii usein ostaja. Hyvityslasku pienentää asiakkaan velkaa, ja sen laatii myyjä." },
     { "q": "Vaikuttaako veloituslasku veroon?", "a": "Kyllä. Paper & Pen lisää tai palauttaa veron oikeasta verottomasta summasta automaattisesti, joten ALV- tai GST-tietosi pysyvät tarkkoina." },
     { "q": "Voinko linkittää veloituslaskun ostolaskuun?", "a": "Kyllä. Laadi veloituslasku alkuperäiselle myynti- tai ostolaskulle, niin molemmat saldot täsmäävät selkeällä kirjausketjulla." }

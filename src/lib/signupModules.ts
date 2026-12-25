@@ -43,6 +43,16 @@ export function withLivePrices(live: PricedModule[]) {
   return priced(live, SIGNUP_MODULES);
 }
 
+/** "{{price:accounting}}" in a content file becomes "Accounting: 8.000 OMR/mo". The price is the one of the billing engine. */
+export function fillPrices<T>(data: T, t: (key: string) => string): T {
+  const text = JSON.stringify(data).replace(/\{\{price:(\w+)\}\}/g, (_, key) => {
+    const price = SIGNUP_MODULES.find((m) => m.key === key)?.price;
+    if (price === undefined) throw new Error(`No price for the module "${key}"`);
+    return JSON.stringify(`${t(`modules.${key}.title`)}: ${price.toFixed(3)} ${t('modules.omrPerMonth')}`).slice(1, -1);
+  });
+  return JSON.parse(text);
+}
+
 /** A pack id from ?template=: lowercase letters, digits and hyphens. The backend checks it is real. */
 export function parseTemplate(value: string | null) {
   const v = (value || '').trim().toLowerCase();

@@ -9,7 +9,7 @@
   "heroEyebrow": "Delivery notes",
   "heroTitle": "Ship with a clear <em class=\"text-copper-400 not-italic\">delivery note</em> every time",
   "heroSubtitle": "List the goods you are delivering, capture proof of delivery on receipt, then convert the delivery note to an invoice in one click. Works anywhere.",
-  "heroBullets": ["Free forever", "Proof of delivery", "Convert to invoice"],
+  "heroBullets": ["{{price:delivery}}", "Proof of delivery", "Convert to invoice"],
   "features": [
     { "icon": "truck", "title": "Goods dispatch document", "desc": "List items and quantities shipped, with or without prices, on a clean branded note." },
     { "icon": "check", "title": "Proof of delivery", "desc": "Capture who received the goods and when, so deliveries are never disputed." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "What is the difference between a delivery note and an invoice?", "a": "A delivery note lists and confirms goods delivered, with no payment demand. An invoice requests payment. You can convert a delivery note to an invoice in one click." },
-    { "q": "Is the delivery note maker free?", "a": "Yes. Creating, sending and tracking delivery notes is free forever on Paper & Pen." },
+    { "q": "Is the delivery note maker free?", "a": "It's an optional paid add-on. {{price:delivery}}. Start with free invoicing, then add stock, payroll and accounting only when you need them." },
     { "q": "Can a delivery note hide prices?", "a": "Yes. Choose to show prices or quantities only, which is useful when the warehouse or courier should not see pricing." },
     { "q": "Does it capture proof of delivery?", "a": "Yes. Record who received the goods and when, so a delivery is never disputed later." },
     { "q": "Does a delivery note update my stock?", "a": "With the optional Inventory module, a delivery note can reduce stock levels automatically as goods leave." }

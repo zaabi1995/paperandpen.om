@@ -25,8 +25,10 @@
     { "feature": "Tarif für immer kostenlos", "values": [true, false] },
     { "feature": "Einstiegspreis", "values": ["Kostenlos", "AED 78"] },
     { "feature": "Zugang über Cloud / Browser", "values": [true, "Zusatzmodul"] },
-    { "feature": "Mehrere Währungen", "values": [true, true] },
-    { "feature": "Module für Lager & Personal", "values": ["Modulare Zusätze", "Lager ja, Personal eingeschränkt"] }
+    { "feature": "Mehrere Währungen", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "tallysolutions.com/mena/buy-tally", "url": "https://tallysolutions.com/mena/buy-tally/", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Ist Paper & Pen eine gute Alternative zu Tally?", "a": "Ja, wenn Sie Cloud-Zugang, Online-Zahlung und eine arabische Oberfläche wollen, ohne eine Lizenz zu kaufen. Tally bleibt stark für gesetzliche Buchhaltung, die ein geschulter Bediener offline erledigt." },

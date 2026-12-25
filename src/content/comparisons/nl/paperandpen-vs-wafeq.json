@@ -27,9 +27,12 @@
     { "feature": "Arabische RTL-interface", "values": [true, true] },
     { "feature": "Meerdere valuta", "values": [true, true] },
     { "feature": "Interface in meerdere talen (5)", "values": [true, "AR / EN"] },
-    { "feature": "Lokale betalingen (Paymob)", "values": [true, "Wisselend"] },
+    { "feature": "Lokale betalingen (Paymob)", "values": [true, "Stripe"] },
     { "feature": "Instelbare btw voor de GCC als standaard", "values": [true, true] },
     { "feature": "Voorraad, HR en productie", "values": ["Modulaire add-ons", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Is Paper & Pen een goed alternatief voor Wafeq?", "a": "Ja. Het biedt dezelfde Arabische kracht, maar begint gratis en reikt door naar een volledig ERP met voorraad, HR en productie, niet alleen boekhouding. Wafeq blijft een sterke keuze voor gerichte cloudboekhouding." },

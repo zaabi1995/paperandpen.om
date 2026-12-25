@@ -3,13 +3,13 @@
   "slug": "purchase-orders",
   "order": 8,
   "title": "Objednávky dodavatelům",
-  "metaTitle": "Software pro objednávky dodavatelům online zdarma · Paper & Pen",
+  "metaTitle": "Software pro objednávky dodavatelům · Paper & Pen",
   "metaDescription": "Vytvářejte profesionální objednávky dodavatelům online zdarma v jakékoli měně. Odesílejte objednávky dodavatelům, sledujte schvalování a dodávky.",
   "keywords": "objednávka dodavateli, vytvořit objednávku, po, software pro objednávky, objednávka zdarma, objednávka dodavateli, objednávka na účet",
   "heroEyebrow": "Objednávky dodavatelům",
   "heroTitle": "Objednávejte od dodavatelů řádnými <em class=\"text-copper-400 not-italic\">objednávkami</em>",
-  "heroSubtitle": "Vystavujte, schvalujte a odesílejte objednávky dodavatelům v jakékoli měně, pak je párujte s dodávkami a účty s přehlednou auditní stopou. Navždy zdarma.",
-  "heroBullets": ["Navždy zdarma", "Schválení před odesláním", "Párování s účty dodavatelů"],
+  "heroSubtitle": "Vystavujte, schvalujte a odesílejte objednávky dodavatelům v jakékoli měně, pak je párujte s dodávkami a účty s přehlednou auditní stopou.",
+  "heroBullets": ["{{price:inventory}}", "Schválení před odesláním", "Párování s účty dodavatelů"],
   "features": [
     { "icon": "cart", "title": "Objednávky s vaší značkou", "desc": "Vystavujte dodavatelům přehledné, číslované objednávky s vašimi podmínkami a údaji o dodání." },
     { "icon": "check", "title": "Schválení před odesláním", "desc": "Pošlete objednávky k vnitřnímu schválení, aby se nic neobjednalo bez podpisu." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "K čemu je objednávka dodavateli?", "a": "Formálně žádá dodavatele o zboží nebo služby za dohodnutou cenu, řídí výdaje schvalováním a dává dodavateli referenci, kterou uvede na faktuře." },
-    { "q": "Je software pro objednávky zdarma?", "a": "Ano. Vytváření, schvalování a sledování objednávek je v Paper & Pen navždy zdarma." },
+    { "q": "Je software pro objednávky zdarma?", "a": "Je to volitelný placený doplněk. {{price:inventory}}. Začněte bezplatnou fakturací a sklad, mzdy a účetnictví přidejte, až je budete potřebovat." },
     { "q": "Mohu objednávku před odesláním schválit?", "a": "Ano. Pošlete objednávky k vnitřnímu schválení, aby se nic neobjednalo bez správného podpisu." },
     { "q": "Mohu objednávku spárovat s účtem dodavatele?", "a": "Ano. Přijatou objednávku převeďte na účet dodavatele a spárujte třícestně s objednávkou a přijatým zbožím, abyste odhalili nesrovnalosti." },
     { "q": "Aktualizuje příjem objednávky můj sklad?", "a": "S volitelným modulem Sklad příjem zboží k objednávce automaticky zvyšuje stav zásob." }

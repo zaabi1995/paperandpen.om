@@ -8,8 +8,8 @@
   "keywords": "comandă de achiziție, creare comandă de achiziție, comandă furnizor, program comenzi de achiziție, comandă de achiziție gratuită, din comandă în factură de furnizor",
   "heroEyebrow": "Comenzi de achiziție",
   "heroTitle": "Comandă de la furnizori cu <em class=\"text-copper-400 not-italic\">comenzi de achiziție</em> corecte",
-  "heroSubtitle": "Emiți, aprobi și trimiți comenzi de achiziție către furnizori, în orice monedă, apoi le potrivești cu livrările și facturile, cu un istoric clar de audit. Gratuit pentru totdeauna.",
-  "heroBullets": ["Gratuit pentru totdeauna", "Aprobare înainte de trimitere", "Potrivire cu facturile furnizorilor"],
+  "heroSubtitle": "Emiți, aprobi și trimiți comenzi de achiziție către furnizori, în orice monedă, apoi le potrivești cu livrările și facturile, cu un istoric clar de audit.",
+  "heroBullets": ["{{price:inventory}}", "Aprobare înainte de trimitere", "Potrivire cu facturile furnizorilor"],
   "features": [
     { "icon": "cart", "title": "Comenzi cu marca ta", "desc": "Emiți comenzi clare și numerotate către furnizori, cu condițiile și detaliile de livrare." },
     { "icon": "check", "title": "Aprobare înainte de trimitere", "desc": "Trimiți comenzile la aprobare internă, ca nimic să nu se comande fără acord." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "La ce folosește o comandă de achiziție?", "a": "Cere formal bunuri sau servicii de la un furnizor la un preț convenit, controlează cheltuielile prin aprobare și îi dă furnizorului o referință pe care o trece pe factură." },
-    { "q": "Programul pentru comenzi de achiziție este gratuit?", "a": "Da. Crearea, aprobarea și urmărirea comenzilor de achiziție sunt gratuite pentru totdeauna în Paper & Pen." },
+    { "q": "Programul pentru comenzi de achiziție este gratuit?", "a": "Este un modul suplimentar opțional, cu plată. {{price:inventory}}. Începi cu facturarea gratuită, apoi adaugi stocuri, salarizare și contabilitate doar când ai nevoie de ele." },
     { "q": "Pot aproba o comandă înainte să fie trimisă?", "a": "Da. Trimiți comenzile de achiziție la aprobare internă, ca nimic să nu se comande fără acordul potrivit." },
     { "q": "Pot potrivi o comandă cu factura furnizorului?", "a": "Da. Transformi o comandă recepționată în factură de furnizor și o potrivești în trei puncte cu comanda și cu marfa primită, ca să prinzi diferențele." },
     { "q": "Recepția unei comenzi îmi actualizează stocul?", "a": "Cu modulul opțional Stocuri, recepția mărfii pe o comandă crește automat nivelul stocului." }

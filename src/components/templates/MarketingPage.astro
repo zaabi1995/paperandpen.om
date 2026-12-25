@@ -27,6 +27,7 @@ import { graph, organization, softwareApplication, faqPage, breadcrumbList } fro
 import { labelFor } from '@/lib/links';
 import { allTerms } from '@/lib/glossary';
 import { signupQuery } from '@/lib/signupLink';
+import { fillPrices } from '@/lib/signupModules';
 
 interface Props {
   locale: Locale;
@@ -34,8 +35,9 @@ interface Props {
   basePath: string; // e.g. "/features"
   section: { label: string; href: string }; // breadcrumb section
 }
-const { locale, data, basePath, section } = Astro.props;
+const { locale, basePath, section } = Astro.props;
 const t = useTranslations(locale);
+const data = fillPrices(Astro.props.data, t);
 
 const path = `${basePath}/${data.slug}`;
 const signupQ = signupQuery(data.signupTemplate, data.signupModules);

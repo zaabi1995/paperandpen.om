@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens is een capabele facturatie- en bedrijfssuite die gratis begint. Paper & Pen evenaart die gulle gratis start en voegt een echte Arabische interface, valuta's uit de Golfregio, btw voor de GCC en lokale betalingen toe. Een eerlijke vergelijking.",
   "heroBullets": ["Gratis voor altijd voor Verkoop en facturatie", "Echte Arabische RTL-interface", "OMR, AED, SAR en Paymob als standaard"],
   "features": [
-    { "icon": "check", "title": "Gratis om te beginnen", "desc": "Onbeperkt factureren voor altijd gratis, net als bij Refrens, met betaalde modules pas als je groeit." },
+    { "icon": "check", "title": "Gratis om te beginnen", "desc": "Onbeperkt factureren voor altijd gratis, met betaalde modules pas als je groeit." },
     { "icon": "globe", "title": "Arabisch eerst", "desc": "Een volledige Arabische interface en documenten van rechts naar links, plus Engels, Hindi, Bengaals en Urdu." },
     { "icon": "card", "title": "Betalingen voor de Golfregio", "desc": "Paymob en regionale betaalproviders ingebouwd, met OMR, AED en SAR en de instelbare btw voor de GCC als standaard." }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "Gratis abonnement voor altijd", "values": [true, true] },
+    { "feature": "Gratis abonnement voor altijd", "values": [true, "15 documenten"] },
     { "feature": "Startprijs", "values": ["Gratis", "Gratis, betaalde niveaus"] },
-    { "feature": "Meerdere valuta", "values": [true, true] },
-    { "feature": "Lokale betalingen (Paymob)", "values": [true, "Verschilt per regio"] },
-    { "feature": "Instelbare btw voor de GCC als standaard", "values": [true, "Instelbaar"] },
-    { "feature": "OMR / AED / SAR", "values": [true, "Instelbaar"] },
-    { "feature": "Voorraad, HR en productie", "values": ["Modulaire add-ons", "Gericht op facturatie"] }
+    { "feature": "Meerdere valuta", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Is Paper & Pen een goed alternatief voor Refrens?", "a": "Ja, vooral voor bedrijven in de Golfregio en Arabischsprekende bedrijven. Beide beginnen gratis, maar Paper & Pen voegt een echte Arabische interface, valuta's uit de Golfregio, de instelbare btw voor de GCC als standaard en Paymob-betalingen toe." },

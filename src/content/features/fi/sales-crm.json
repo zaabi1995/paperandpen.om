@@ -3,13 +3,13 @@
   "slug": "sales-crm",
   "order": 3,
   "title": "Myynti ja CRM",
-  "metaTitle": "Ilmainen myynnin CRM-ohjelma · Paper & Pen",
-  "metaDescription": "Seuraa asiakkaita, kauppoja ja yhteydenottoja ilmaisessa CRM:ssä, joka kulkee suoraan laskutukseen. Tiliotteet, luottorajat, monivaluuttaisuus ja WhatsApp.",
+  "metaTitle": "Myynti ja CRM · Paper & Pen",
+  "metaDescription": "Seuraa liidejä ensimmäisestä tarjouksesta allekirjoitettuun kauppaan, ettei mikään lipsu.",
   "keywords": "myynnin crm, ilmainen crm, asiakkuudenhallinta, myyntiputki, asiakkaan tiliote, liidien seuranta, crm laskutuksella",
-  "heroEyebrow": "Ilmainen ikuisesti",
+  "heroEyebrow": "Lisämoduuli",
   "heroTitle": "Tunne jokainen asiakas, vie jokainen <em class=\"text-copper-400 not-italic\">kauppa</em> maaliin",
   "heroSubtitle": "Yksinkertainen ja nopea CRM, joka pitää jokaisen asiakkaan, tarjouksen, laskun ja keskustelun yhdessä paikassa ja muuttaa asiakassuhteet myynniksi poistumatta työtilasta.",
-  "heroBullets": ["Asiakkaat, kaupat ja historia yhdessä näkymässä", "Osa laskutusta", "Ilmainen ikuisesti"],
+  "heroBullets": ["Asiakkaat, kaupat ja historia yhdessä näkymässä", "Osa laskutusta", "{{price:crm}}"],
   "features": [
     { "icon": "users", "title": "Yhtenäiset asiakastiedot", "desc": "Yhteystiedot, kaupat, asiakirjat ja koko maksuhistoria yhdellä näytöllä." },
     { "icon": "chart", "title": "Myyntiputki", "desc": "Seuraa liidejä ensimmäisestä tarjouksesta allekirjoitettuun kauppaan, ettei mikään lipsu." },
@@ -23,7 +23,7 @@
     { "eyebrow": "CRM, joka kannattaa", "title": "Missä asiakassuhteista tulee myyntiä", "body": "CRM on hyödyllinen vain, jos se tuo sinulle rahaa. Koska Paper & Pen yhdistää yhteystiedot suoraan tarjouksiin, laskuihin ja maksuihin, myyntiputkesi kuvaa oikeaa rahaa. Lähetä tiliote, aseta luottoraja ja muuta kiinnostunut liidi maksetuksi laskuksi vaihtamatta työkalua.", "items": ["Myyntiputki sidottuna oikeisiin laskuihin", "Luottorajat ja maksuehdot asiakaskohtaisesti", "Monivaluuttainen asiakaskunta"] }
   ],
   "faqs": [
-    { "q": "Onko CRM ilmainen?", "a": "Kyllä. Asiakkuudenhallinta ja myyntiputki kuuluvat ikuisesti ilmaiseen Myynti ja laskutus -moduuliin." },
+    { "q": "Onko CRM ilmainen?", "a": "Se on valinnainen maksullinen lisäosa. {{price:crm}}. Aloita ilmaisella laskutuksella ja lisää varasto, palkat ja kirjanpito vasta, kun tarvitset niitä." },
     { "q": "Onko CRM yhteydessä laskutukseen?", "a": "Kyllä, suoraan. Jokainen tarjous, lasku ja maksu on linkitetty asiakastietueeseen, joten näet aina asiakassuhteen todellisen arvon ja saldon." },
     { "q": "Voinko asettaa luottorajat asiakaskohtaisesti?", "a": "Kyllä. Määritä luottorajat ja maksuehdot jokaiselle asiakkaalle ja saat merkinnän, kun saldo erääntyy." },
     { "q": "Voinko lähettää asiakkaille viestejä WhatsAppissa?", "a": "Kyllä. Jaa tarjoukset, laskut ja tiliotteet WhatsAppissa suoraan asiakastietueesta." },

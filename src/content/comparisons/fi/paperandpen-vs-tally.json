@@ -25,8 +25,10 @@
     { "feature": "Ikuisesti ilmainen paketti", "values": [true, false] },
     { "feature": "Aloitushinta", "values": ["Ilmainen", "AED 78"] },
     { "feature": "Pilvi- / selainkäyttö", "values": [true, "Lisäosa"] },
-    { "feature": "Monivaluuttaisuus", "values": [true, true] },
-    { "feature": "Varasto- ja HR-moduulit", "values": ["Modulaariset lisäosat", "Varasto kyllä, HR rajoitettu"] }
+    { "feature": "Monivaluuttaisuus", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "tallysolutions.com/mena/buy-tally", "url": "https://tallysolutions.com/mena/buy-tally/", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Onko Paper & Pen hyvä vaihtoehto Tallylle?", "a": "Kyllä, jos haluat pilvikäytön, verkkomaksut ja arabiankielisen käyttöliittymän ostamatta lisenssiä. Tally on edelleen vahva koulutetun käyttäjän offline-tilassa tekemässä lakisääteisessä kirjanpidossa." },

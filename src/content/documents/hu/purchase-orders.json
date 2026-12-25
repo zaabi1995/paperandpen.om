@@ -8,8 +8,8 @@
   "keywords": "beszerzési rendelés, beszerzési rendelés készítése, megrendelő, beszerzési program, ingyenes beszerzési rendelés, szállítói rendelés, rendelésből szállítói számla",
   "heroEyebrow": "Beszerzési rendelések",
   "heroTitle": "Rendeljen a szállítóktól szabályos <em class=\"text-copper-400 not-italic\">beszerzési rendelésekkel</em>",
-  "heroSubtitle": "Készítsen, hagyjon jóvá és küldjön beszerzési rendeléseket a szállítóknak bármilyen pénznemben, majd párosítsa őket a szállításokkal és a szállítói számlákkal, átlátható ellenőrzési nyomvonallal. Örökre ingyenes.",
-  "heroBullets": ["Örökre ingyenes", "Jóváhagyás küldés előtt", "Párosítás a szállítói számlákkal"],
+  "heroSubtitle": "Készítsen, hagyjon jóvá és küldjön beszerzési rendeléseket a szállítóknak bármilyen pénznemben, majd párosítsa őket a szállításokkal és a szállítói számlákkal, átlátható ellenőrzési nyomvonallal.",
+  "heroBullets": ["{{price:inventory}}", "Jóváhagyás küldés előtt", "Párosítás a szállítói számlákkal"],
   "features": [
     { "icon": "cart", "title": "Saját arculatú beszerzési rendelések", "desc": "Állítson ki átlátható, sorszámozott rendeléseket a szállítóknak, az Ön feltételeivel és szállítási adataival." },
     { "icon": "check", "title": "Jóváhagyás küldés előtt", "desc": "Küldje a rendeléseket belső jóváhagyásra, így semmit nem rendelnek meg jóváhagyás nélkül." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Mire való a beszerzési rendelés?", "a": "Hivatalosan, megállapodott áron kér árut vagy szolgáltatást a szállítótól, jóváhagyással szabályozza a kiadást, és hivatkozási számot ad a szállítónak a számlájához." },
-    { "q": "Ingyenes a beszerzési rendelés program?", "a": "Igen. A beszerzési rendelések készítése, jóváhagyása és követése örökre ingyenes a Paper & Pen-ben." },
+    { "q": "Ingyenes a beszerzési rendelés program?", "a": "Ez egy választható, fizetős kiegészítő modul. {{price:inventory}}. Kezdje ingyenes számlázással, majd csak akkor adjon hozzá készletet, bérszámfejtést és könyvelést, amikor szüksége van rájuk." },
     { "q": "Jóváhagyhatok egy rendelést elküldés előtt?", "a": "Igen. Küldje a beszerzési rendeléseket belső jóváhagyásra, így semmit nem rendelnek meg a megfelelő jóváhagyás nélkül." },
     { "q": "Párosíthatok egy rendelést szállítói számlával?", "a": "Igen. Alakítsa a beérkezett rendelést szállítói számlává, és párosítsa háromirányúan a rendeléssel és az átvett áruval, hogy kiszűrje az eltéréseket." },
     { "q": "Frissíti a rendelés átvétele a készletemet?", "a": "A választható Készlet modullal az áru rendelés alapján történő átvétele automatikusan növeli a készletszintet." }

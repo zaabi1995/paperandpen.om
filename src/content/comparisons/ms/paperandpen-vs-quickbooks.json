@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Pelan percuma selamanya", "values": [true, false] },
-    { "feature": "Harga permulaan", "values": ["Percuma", "Langganan bulanan"] },
-    { "feature": "Antara muka bahasa Arab RTL", "values": [true, "Terhad"] },
-    { "feature": "Pelbagai mata wang", "values": [true, "Peringkat lebih tinggi"] },
-    { "feature": "Antara muka pelbagai bahasa (5)", "values": [true, "Terhad"] },
-    { "feature": "Bayaran tempatan (Paymob)", "values": [true, "Berbeza-beza"] },
-    { "feature": "Pratetap VAT boleh laras Teluk (GCC)", "values": [true, "Boleh dikonfigurasi"] },
-    { "feature": "Inventori, HR & pembuatan", "values": ["Tambahan modular", "Tambahan / peringkat lebih tinggi"] }
+    { "feature": "Harga permulaan", "values": ["Percuma", "OMR 8.843"] },
+    { "feature": "Antara muka bahasa Arab RTL", "values": [true, true] },
+    { "feature": "Pelbagai mata wang", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Antara muka pelbagai bahasa (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Adakah Paper & Pen alternatif QuickBooks yang baik?", "a": "Ya, terutamanya di negara Teluk (GCC) dan untuk pasukan berbahasa Arab yang mahukan teras invois percuma dan mata wang Teluk asli. QuickBooks sangat baik di pasaran terasnya, tetapi ia tiada pelan percuma selamanya dan sokongan bahasa Arabnya terhad." },
+    { "q": "Adakah Paper & Pen alternatif QuickBooks yang baik?", "a": "Ya, terutamanya di negara Teluk (GCC) dan untuk pasukan berbahasa Arab yang mahukan teras invois percuma dan mata wang Teluk asli. QuickBooks sangat baik di pasaran terasnya, tetapi ia tiada pelan percuma selamanya." },
     { "q": "Adakah Paper & Pen percuma, tidak seperti QuickBooks?", "a": "Jualan dan invois percuma selamanya tanpa langganan bulanan. Anda hanya membayar untuk modul pilihan seperti Inventori, HR atau Perakaunan." },
     { "q": "Adakah Paper & Pen menyokong pelbagai mata wang?", "a": "Ya, pada teras percuma. Anda boleh membuat invois dalam OMR, AED, SAR, USD, EUR dan banyak lagi, dengan titik perpuluhan yang betul bagi setiap dokumen." },
     { "q": "Bolehkah pelanggan membayar invois dengan kad?", "a": "Ya. Paymob dan get laluan serantau terbina dalam, jadi pelanggan di seluruh negara Teluk (GCC) dan di luar membayar daripada pautan invois." },

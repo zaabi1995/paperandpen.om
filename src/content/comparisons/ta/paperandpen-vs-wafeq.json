@@ -27,9 +27,12 @@
     { "feature": "அரபு RTL இடைமுகம்", "values": [true, true] },
     { "feature": "பல நாணயம்", "values": [true, true] },
     { "feature": "பல மொழி இடைமுகம் (5)", "values": [true, "AR / EN"] },
-    { "feature": "உள்ளூர் கட்டணங்கள் (Paymob)", "values": [true, "மாறுபடும்"] },
+    { "feature": "உள்ளூர் கட்டணங்கள் (Paymob)", "values": [true, "Stripe"] },
     { "feature": "GCC அமைக்கக்கூடிய வாட் முன்னமைவு", "values": [true, true] },
     { "feature": "சரக்கு, HR & உற்பத்தி", "values": ["மாட்யூலர் கூடுதல் இணைப்புகள்", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen நல்ல Wafeq மாற்றா?", "a": "ஆம். அது அதே அரபு முதன்மை வலிமையைத் தருகிறது, ஆனால் இலவசமாகத் தொடங்கி, கணக்கியல் மட்டுமின்றிச் சரக்கு, HR, உற்பத்தியுடன் முழு ERP-ஆக விரிவடைகிறது. கவனம் செலுத்திய கிளவுட் கணக்கியலுக்கு Wafeq வலுவான தேர்வாகவே உள்ளது." },

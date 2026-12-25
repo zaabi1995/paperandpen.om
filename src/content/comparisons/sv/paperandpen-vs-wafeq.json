@@ -27,9 +27,12 @@
     { "feature": "Arabiskt gränssnitt (RTL)", "values": [true, true] },
     { "feature": "Flera valutor", "values": [true, true] },
     { "feature": "Gränssnitt på flera språk (5)", "values": [true, "AR / EN"] },
-    { "feature": "Lokala betalningar (Paymob)", "values": [true, "Varierar"] },
+    { "feature": "Lokala betalningar (Paymob)", "values": [true, "Stripe"] },
     { "feature": "Inställbar moms för Gulfen som standard", "values": [true, true] },
     { "feature": "Lager, HR och tillverkning", "values": ["Modulära tillägg", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Är Paper & Pen ett bra alternativ till Wafeq?", "a": "Ja. Det ger samma arabiska styrka, men börjar gratis och växer till ett fullständigt ERP med lager, HR och tillverkning, inte bara redovisning. Wafeq är fortsatt ett starkt val för fokuserad molnredovisning." },

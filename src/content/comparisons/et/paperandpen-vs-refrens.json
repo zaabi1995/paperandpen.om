@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens on võimekas arveldus- ja äritarkvara, millega saab tasuta alustada. Paper & Pen on sama helde tasuta osaga ja lisab tõelise araabiakeelse liidese, Lahe riikide valuutad, Lahe riikide käibemaksu ja kohalikud maksed. Aus võrdlus.",
   "heroBullets": ["Müük ja arveldamine igavesti tasuta", "Tõeline araabia paremalt vasakule liides", "OMR, AED, SAR ja Paymob sisse ehitatud"],
   "features": [
-    { "icon": "check", "title": "Tasuta alustamiseks", "desc": "Piiramatu arveldamine igavesti tasuta, nagu Refrensil, ja tasulised moodulid alles kasvades." },
+    { "icon": "check", "title": "Tasuta alustamiseks", "desc": "Piiramatu arveldamine igavesti tasuta ja tasulised moodulid alles kasvades." },
     { "icon": "globe", "title": "Araabia keel esikohal", "desc": "Täielikult paremalt vasakule araabiakeelne liides ja dokumendid, lisaks inglise, hindi, bengali ja urdu keel." },
     { "icon": "card", "title": "Lahe riikideks valmis maksed", "desc": "Paymob ja piirkondlikud makseväravad sisse ehitatud, koos OMR-i, AED, SAR-i ja Lahe riikide seadistatava käibemaksu eelseadega." }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "Igavesti tasuta pakett", "values": [true, true] },
+    { "feature": "Igavesti tasuta pakett", "values": [true, "15 dokumenti"] },
     { "feature": "Alghind", "values": ["Tasuta", "Tasuta, tasulised paketid"] },
-    { "feature": "Mitu valuutat", "values": [true, true] },
-    { "feature": "Kohalikud maksed (Paymob)", "values": [true, "Sõltub piirkonnast"] },
-    { "feature": "Lahe riikide seadistatava käibemaksu eelseade", "values": [true, "Seadistatav"] },
-    { "feature": "OMR / AED / SAR sisse ehitatud", "values": [true, "Seadistatav"] },
-    { "feature": "Laohaldus, personal ja tootmine", "values": ["Moodulilised lisad", "Arveldusele keskendunud"] }
+    { "feature": "Mitu valuutat", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Kas Paper & Pen on hea Refrensi alternatiiv?", "a": "Jah, eriti Lahe piirkonna ja araabia keelt kõnelevatele ettevõtetele. Mõlemaga saab alustada tasuta, kuid Paper & Pen lisab tõelise araabiakeelse liidese, Lahe riikide valuutad, Lahe riikide seadistatava käibemaksu eelseade ja Paymobi maksed." },

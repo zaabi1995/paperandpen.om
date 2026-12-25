@@ -27,9 +27,12 @@
     { "feature": "Giao diện tiếng Ả Rập RTL", "values": [true, true] },
     { "feature": "Đa tiền tệ", "values": [true, true] },
     { "feature": "Giao diện đa ngôn ngữ (5)", "values": [true, "Ả Rập / Anh"] },
-    { "feature": "Thanh toán tại địa phương (Paymob)", "values": [true, "Tùy trường hợp"] },
+    { "feature": "Thanh toán tại địa phương (Paymob)", "values": [true, "Stripe"] },
     { "feature": "Mẫu thuế GTGT GCC có thể cấu hình", "values": [true, true] },
     { "feature": "Kho hàng, nhân sự và sản xuất", "values": ["Mô-đun bổ sung", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen có phải là lựa chọn thay thế Wafeq tốt không?", "a": "Có. Phần mềm có cùng thế mạnh ưu tiên tiếng Ả Rập, nhưng bắt đầu miễn phí và mở rộng thành ERP đầy đủ với kho hàng, nhân sự và sản xuất, không chỉ kế toán. Wafeq vẫn là lựa chọn mạnh cho kế toán đám mây tập trung." },

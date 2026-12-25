@@ -9,7 +9,7 @@
   "heroEyebrow": "대변표",
   "heroTitle": "<em class=\"text-copper-400 not-italic\">대변표</em>를 올바르게 발행하세요",
   "heroSubtitle": "반품, 환불, 정정이 생기면 제대로 된 대변표로 인보이스를 조정하세요. 감사 추적이 명확하고 회계 분개가 자동으로 기록됩니다. 모든 통화를 지원합니다.",
-  "heroBullets": ["평생 무료", "원래 인보이스와 연결", "올바른 분개 기록"],
+  "heroBullets": ["{{price:accounting}}", "원래 인보이스와 연결", "올바른 분개 기록"],
   "features": [
     { "icon": "doc", "title": "제대로 된 대변 문서", "desc": "원래 인보이스와 연결된 번호 있는 대변표입니다. 몰래 고치는 일은 없습니다." },
     { "icon": "refresh", "title": "잔액 조정", "desc": "고객 잔액을 줄이고 대변 금액에 대한 세금을 올바르게 되돌립니다." },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "대변표는 어디에 쓰나요?", "a": "인보이스에서 고객이 지급할 금액을 줄이거나 취소할 때 씁니다. 주로 반품, 환불, 과다 청구, 정정에 쓰입니다. 인보이스를 지우지 않고 상계합니다." },
-    { "q": "대변표 발행은 무료인가요?", "a": "네. Paper & Pen에서 대변표를 발행하고 추적하는 것은 평생 무료입니다." },
+    { "q": "대변표 발행은 무료인가요?", "a": "선택형 유료 추가 모듈입니다. {{price:accounting}}. 무료 인보이스로 시작하고, 재고, 급여, 회계는 필요할 때만 추가하세요." },
     { "q": "대변표가 부가가치세를 되돌리나요?", "a": "네. Paper & Pen은 대변 순액에 대한 세금을 자동으로 되돌리므로 부가가치세나 GST 상태가 정확하게 유지됩니다." },
     { "q": "인보이스 일부만 대변 처리할 수 있나요?", "a": "네. 인보이스 전체나 특정 품목과 수량만 대변 처리할 수 있습니다. 고객 잔액도 그에 맞게 조정됩니다." },
     { "q": "대변표와 차변표는 어떻게 다른가요?", "a": "대변표는 고객이 지급할 금액을 줄이기 위해 판매자가 발행합니다. 차변표는 보통 구매자가 발행하거나 지급할 금액을 늘릴 때 쓰며, 예를 들어 과다 지급액을 돌려받거나 추가 금액을 청구할 때 씁니다." }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "자신 있게 대변표를 발행하세요",
   "ctaSub": "무료 Paper & Pen 워크스페이스를 만들고, 제대로 된 감사 가능한 대변표로 어떤 인보이스든 몇 초 만에 조정하세요."
 }

@@ -9,7 +9,7 @@
   "heroEyebrow": "İrsaliyeler",
   "heroTitle": "Her seferinde net bir <em class=\"text-copper-400 not-italic\">irsaliyeyle</em> gönderin",
   "heroSubtitle": "Teslim ettiğiniz malları listeleyin, teslimde teslim kanıtını alın, ardından irsaliyeyi tek tıkla faturaya dönüştürün. Her yerde çalışır.",
-  "heroBullets": ["Sonsuza kadar ücretsiz", "Teslim kanıtı", "Faturaya dönüştürün"],
+  "heroBullets": ["{{price:delivery}}", "Teslim kanıtı", "Faturaya dönüştürün"],
   "features": [
     { "icon": "truck", "title": "Mal sevk belgesi", "desc": "Gönderilen kalemleri ve miktarları, fiyatlı veya fiyatsız, temiz ve markalı bir belgede listeleyin." },
     { "icon": "check", "title": "Teslim kanıtı", "desc": "Malları kimin ve ne zaman teslim aldığını kaydedin, teslimatlar asla tartışma konusu olmasın." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "İrsaliye ile fatura arasındaki fark nedir?", "a": "İrsaliye teslim edilen malları listeler ve onaylar, ödeme talebi içermez. Fatura ödeme talep eder. Bir irsaliyeyi tek tıkla faturaya dönüştürebilirsiniz." },
-    { "q": "İrsaliye oluşturucu ücretsiz mi?", "a": "Evet. Paper & Pen'de irsaliye oluşturmak, göndermek ve takip etmek sonsuza kadar ücretsizdir." },
+    { "q": "İrsaliye oluşturucu ücretsiz mi?", "a": "İsteğe bağlı ücretli bir eklentidir. {{price:delivery}}. Ücretsiz faturalama ile başlayın, stok, bordro ve muhasebeyi yalnızca ihtiyaç duyduğunuzda ekleyin." },
     { "q": "İrsaliyede fiyatlar gizlenebilir mi?", "a": "Evet. Fiyatları göstermeyi veya yalnızca miktarları seçin. Depo veya kurye fiyatları görmemesi gerektiğinde işe yarar." },
     { "q": "Teslim kanıtı alınıyor mu?", "a": "Evet. Malları kimin ve ne zaman teslim aldığını kaydedin, böylece bir teslimat daha sonra asla tartışılmaz." },
     { "q": "İrsaliye stoğumu günceller mi?", "a": "İsteğe bağlı Stok modülüyle, mallar çıktıkça irsaliye stok seviyelerini otomatik olarak düşürebilir." }

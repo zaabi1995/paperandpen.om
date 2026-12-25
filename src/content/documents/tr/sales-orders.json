@@ -4,12 +4,12 @@
   "order": 9,
   "title": "Satış Siparişleri",
   "metaTitle": "Satış Siparişi Programı · Paper & Pen",
-  "metaDescription": "Her para biriminde profesyonel satış siparişlerini online ve ücretsiz oluşturun. Müşteri siparişini onaylayın, sevkiyatı ve kaparoları takip edin.",
+  "metaDescription": "Müşterinin kabul ettiklerini kesinleştirin, kaparoları ve sevkiyatı takip edin, ardından tek tıkla irsaliyeye veya faturaya dönüştürün.",
   "keywords": "satış siparişi, satış siparişi oluşturma, satış siparişi programı, ücretsiz satış siparişi, müşteri siparişi, sipariş yönetimi, siparişten faturaya",
   "heroEyebrow": "Satış siparişleri",
   "heroTitle": "Müşteri siparişlerini bir <em class=\"text-copper-400 not-italic\">satış siparişiyle</em> onaylayın ve karşılayın",
   "heroSubtitle": "Müşterinin kabul ettiklerini kesinleştirin, kaparoları ve sevkiyatı takip edin, ardından tek tıkla irsaliyeye veya faturaya dönüştürün. Her para biriminde, her yerde.",
-  "heroBullets": ["Sonsuza kadar ücretsiz", "Kaparo ve sevkiyat takibi", "İrsaliyeye veya faturaya dönüştürün"],
+  "heroBullets": ["{{price:delivery}}", "Kaparo ve sevkiyat takibi", "İrsaliyeye veya faturaya dönüştürün"],
   "features": [
     { "icon": "cart", "title": "Onaylı sipariş kaydı", "desc": "Müşterinin satın almayı kabul ettiği şeyi tam olarak kaydeden numaralı bir satış siparişi." },
     { "icon": "card", "title": "Kaparolar", "desc": "Siparişe karşı kaparo tahsil edin ve kalan bakiyeyi takip edin." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Satış siparişi ile fatura arasındaki fark nedir?", "a": "Satış siparişi müşterinin satın almayı kabul ettiği şeyi onaylar ve onu karşılama talimatıdır. Fatura ise mal veya hizmetler teslim edildikten sonra ödeme talep eder. Birini diğerine tek tıkla dönüştürürsünüz." },
-    { "q": "Satış siparişi programı ücretsiz mi?", "a": "Evet. Paper & Pen'de satış siparişi oluşturmak, takip etmek ve karşılamak sonsuza kadar ücretsizdir." },
+    { "q": "Satış siparişi programı ücretsiz mi?", "a": "İsteğe bağlı ücretli bir eklentidir. {{price:delivery}}. Ücretsiz faturalama ile başlayın, stok, bordro ve muhasebeyi yalnızca ihtiyaç duyduğunuzda ekleyin." },
     { "q": "Bir satış siparişinde kaparo alabilir miyim?", "a": "Evet. Siparişe karşı kaparo tahsil edin ve faturalanıp kapanana kadar kalan bakiyeyi takip edin." },
     { "q": "Bir teklifi satış siparişine dönüştürebilir miyim?", "a": "Evet. Kabul edilen bir teklif; her satırı, indirimi ve vergiyi taşıyarak tek tıkla satış siparişine dönüşür." },
     { "q": "Bir satış siparişini nasıl karşılarım?", "a": "Malları göndermek için satış siparişinden bir irsaliye oluşturun, ardından faturaya dönüştürün. Sevkiyat durumu siz ilerledikçe güncellenir." }

@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Gói miễn phí mãi mãi", "values": [true, false] },
-    { "feature": "Giá khởi điểm", "values": ["Miễn phí", "Thuê bao hằng tháng"] },
-    { "feature": "Giao diện tiếng Ả Rập RTL", "values": [true, "Hạn chế"] },
-    { "feature": "Đa tiền tệ", "values": [true, "Gói cao hơn"] },
-    { "feature": "Giao diện đa ngôn ngữ (5)", "values": [true, "Hạn chế"] },
-    { "feature": "Thanh toán tại địa phương (Paymob)", "values": [true, "Tùy trường hợp"] },
-    { "feature": "Mẫu thuế GTGT GCC có thể cấu hình", "values": [true, "Có thể cấu hình"] },
-    { "feature": "Kho hàng, nhân sự và sản xuất", "values": ["Mô-đun bổ sung", "Mô-đun bổ sung / gói cao hơn"] }
+    { "feature": "Giá khởi điểm", "values": ["Miễn phí", "OMR 8.843"] },
+    { "feature": "Giao diện tiếng Ả Rập RTL", "values": [true, true] },
+    { "feature": "Đa tiền tệ", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Giao diện đa ngôn ngữ (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Paper & Pen có phải là lựa chọn thay thế QuickBooks tốt không?", "a": "Có, đặc biệt ở vùng GCC và với các đội nói tiếng Ả Rập muốn có phần lõi hóa đơn miễn phí và tiền tệ vùng Vịnh gốc. QuickBooks rất tốt ở các thị trường chính, nhưng không có gói miễn phí mãi mãi và hỗ trợ tiếng Ả Rập hạn chế." },
+    { "q": "Paper & Pen có phải là lựa chọn thay thế QuickBooks tốt không?", "a": "Có, đặc biệt ở vùng GCC và với các đội nói tiếng Ả Rập muốn có phần lõi hóa đơn miễn phí và tiền tệ vùng Vịnh gốc. QuickBooks rất tốt ở các thị trường chính, nhưng không có gói miễn phí mãi mãi." },
     { "q": "Paper & Pen miễn phí, khác với QuickBooks phải không?", "a": "Bán hàng và hóa đơn miễn phí mãi mãi, không có thuê bao hằng tháng. Bạn chỉ trả phí cho các mô-đun tùy chọn như Kho hàng, Nhân sự hoặc Kế toán." },
     { "q": "Paper & Pen có hỗ trợ đa tiền tệ không?", "a": "Có, ngay trong phần lõi miễn phí. Bạn có thể lập hóa đơn bằng OMR, AED, SAR, USD, EUR và nhiều loại khác, với số lẻ thập phân đúng cho từng chứng từ." },
     { "q": "Khách hàng có thể thanh toán hóa đơn bằng thẻ không?", "a": "Có. Paymob và các cổng thanh toán khu vực được tích hợp sẵn, nên khách hàng khắp vùng GCC và xa hơn thanh toán ngay từ liên kết hóa đơn." },

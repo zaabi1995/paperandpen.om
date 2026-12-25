@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "תוכנית חינמית לתמיד", "values": [true, false] },
-    { "feature": "מחיר התחלתי", "values": ["חינם", "מנוי חודשי"] },
-    { "feature": "ממשק בערבית מימין לשמאל", "values": [true, "מוגבל"] },
-    { "feature": "רב-מטבעיות", "values": [true, "מסלולים גבוהים יותר"] },
-    { "feature": "ממשק רב-לשוני (5)", "values": [true, "מוגבל"] },
-    { "feature": "תשלומים מקומיים (Paymob)", "values": [true, "משתנה"] },
-    { "feature": "הגדרת מע״מ במפרץ הניתנת לשינוי", "values": [true, "ניתן להגדרה"] },
-    { "feature": "מלאי, משאבי אנוש וייצור", "values": ["תוספות מודולריות", "תוספות / מסלולים גבוהים יותר"] }
+    { "feature": "מחיר התחלתי", "values": ["חינם", "OMR 8.843"] },
+    { "feature": "ממשק בערבית מימין לשמאל", "values": [true, true] },
+    { "feature": "רב-מטבעיות", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "ממשק רב-לשוני (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "האם Paper & Pen היא חלופה טובה ל-QuickBooks?", "a": "כן, במיוחד במפרץ ולצוותים דוברי ערבית שרוצים ליבת חשבוניות חינמית ומטבעות מקומיים של המפרץ. QuickBooks מצוין בשווקי הליבה שלו, אבל אין לו תוכנית חינמית לתמיד והתמיכה שלו בערבית מוגבלת." },
+    { "q": "האם Paper & Pen היא חלופה טובה ל-QuickBooks?", "a": "כן, במיוחד במפרץ ולצוותים דוברי ערבית שרוצים ליבת חשבוניות חינמית ומטבעות מקומיים של המפרץ. QuickBooks מצוין בשווקי הליבה שלו, אבל אין לו תוכנית חינמית לתמיד." },
     { "q": "האם Paper & Pen חינמית, בניגוד ל-QuickBooks?", "a": "מכירות וחשבוניות הן בחינם לתמיד, בלי מנוי חודשי. משלמים רק על מודולים אופציונליים כמו מלאי, משאבי אנוש או הנהלת חשבונות." },
     { "q": "האם Paper & Pen תומכת ברב-מטבעיות?", "a": "כן, כבר בליבה החינמית. אפשר להפיק חשבוניות ב-OMR, AED, SAR, USD, EUR ועוד, עם הספרות העשרוניות הנכונות לכל מסמך." },
     { "q": "האם לקוחות יכולים לשלם חשבוניות בכרטיס?", "a": "כן. Paymob ושערי תשלום אזוריים מובנים, כך שלקוחות ברחבי המפרץ ומחוצה לו משלמים מקישור החשבונית." },

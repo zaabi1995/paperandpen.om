@@ -25,8 +25,10 @@
     { "feature": "Örökre ingyenes csomag", "values": [true, false] },
     { "feature": "Kezdő ár", "values": ["Ingyenes", "AED 78"] },
     { "feature": "Felhő / böngészős hozzáférés", "values": [true, "Kiegészítő"] },
-    { "feature": "Több pénznem", "values": [true, true] },
-    { "feature": "Készlet- és HR-modulok", "values": ["Moduláris kiegészítők", "Készlet igen, HR korlátozott"] }
+    { "feature": "Több pénznem", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "tallysolutions.com/mena/buy-tally", "url": "https://tallysolutions.com/mena/buy-tally/", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Jó Tally-alternatíva a Paper & Pen?", "a": "Igen, ha felhőalapú hozzáférést, online fizetést és arab felületet szeretne licencvásárlás nélkül. Képzett kezelő által offline végzett jogszabályi könyveléshez a Tally továbbra is erős." },

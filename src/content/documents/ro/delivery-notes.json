@@ -9,7 +9,7 @@
   "heroEyebrow": "Avize de însoțire",
   "heroTitle": "Livrează de fiecare dată cu un <em class=\"text-copper-400 not-italic\">aviz de însoțire</em> clar",
   "heroSubtitle": "Listează mărfurile pe care le livrezi, confirmă primirea la destinație, apoi transformă avizul în factură cu un singur clic. Funcționează oriunde.",
-  "heroBullets": ["Gratuit pentru totdeauna", "Dovadă de livrare", "Transformare în factură"],
+  "heroBullets": ["{{price:delivery}}", "Dovadă de livrare", "Transformare în factură"],
   "features": [
     { "icon": "truck", "title": "Document de expediere", "desc": "Listează articolele și cantitățile livrate, cu sau fără prețuri, pe un aviz curat, cu marca ta." },
     { "icon": "check", "title": "Dovadă de livrare", "desc": "Înregistrează cine a primit marfa și când, ca livrările să nu mai fie contestate." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Care este diferența dintre un aviz de însoțire și o factură?", "a": "Avizul listează și confirmă mărfurile livrate, fără cerere de plată. Factura cere plata. Poți transforma avizul în factură cu un singur clic." },
-    { "q": "Generatorul de avize este gratuit?", "a": "Da. Crearea, trimiterea și urmărirea avizelor de însoțire sunt gratuite pentru totdeauna în Paper & Pen." },
+    { "q": "Generatorul de avize este gratuit?", "a": "Este un modul suplimentar opțional, cu plată. {{price:delivery}}. Începi cu facturarea gratuită, apoi adaugi stocuri, salarizare și contabilitate doar când ai nevoie de ele." },
     { "q": "Poate un aviz să ascundă prețurile?", "a": "Da. Alegi să afișezi prețurile sau doar cantitățile, util când depozitul sau curierul nu trebuie să vadă prețurile." },
     { "q": "Înregistrează dovada de livrare?", "a": "Da. Înregistrezi cine a primit marfa și când, ca o livrare să nu fie contestată mai târziu." },
     { "q": "Avizul îmi actualizează stocul?", "a": "Cu modulul opțional Stocuri, avizul poate scădea automat nivelul stocului pe măsură ce marfa pleacă." }

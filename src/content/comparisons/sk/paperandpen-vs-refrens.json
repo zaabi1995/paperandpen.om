@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens je schopná fakturačná a podniková sada, s ktorou môžete začať zadarmo. Paper & Pen je rovnako štedrý a pridáva skutočné arabské rozhranie, meny Zálivu, DPH pre Záliv a miestne platby. Úprimné porovnanie.",
   "heroBullets": ["Predaj a fakturácia navždy zadarmo", "Skutočné arabské rozhranie sprava doľava", "Natívny OMR, AED, SAR a Paymob"],
   "features": [
-    { "icon": "check", "title": "Začiatok zadarmo", "desc": "Neobmedzená fakturácia navždy zadarmo, podobne ako Refrens, s platenými modulmi až vtedy, keď rastiete." },
+    { "icon": "check", "title": "Začiatok zadarmo", "desc": "Neobmedzená fakturácia navždy zadarmo, s platenými modulmi až vtedy, keď rastiete." },
     { "icon": "globe", "title": "Najmä pre arabčinu", "desc": "Plne arabské rozhranie a doklady sprava doľava, plus angličtina, hindčina, bengálčina a urdčina." },
     { "icon": "card", "title": "Platby pripravené pre Záliv", "desc": "Paymob a regionálne platobné brány zabudované, s natívnym OMR, AED a SAR a predvoľbou nastaviteľnej DPH pre Záliv." }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "Plán navždy zadarmo", "values": [true, true] },
+    { "feature": "Plán navždy zadarmo", "values": [true, "15 dokladov"] },
     { "feature": "Počiatočná cena", "values": ["Zadarmo", "Zadarmo, platené úrovne"] },
-    { "feature": "Viac mien", "values": [true, true] },
-    { "feature": "Miestne platby (Paymob)", "values": [true, "Podľa regiónu"] },
-    { "feature": "Predvoľba nastaviteľnej DPH pre Záliv", "values": [true, "Nastaviteľné"] },
-    { "feature": "Natívny OMR / AED / SAR", "values": [true, "Nastaviteľné"] },
-    { "feature": "Sklad, HR a výroba", "values": ["Modulárne doplnky", "Zameraný na fakturáciu"] }
+    { "feature": "Viac mien", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Je Paper & Pen dobrou alternatívou k Refrens?", "a": "Áno, najmä pre firmy v Zálive a arabsky hovoriace firmy. Obe riešenia začínajú zadarmo, no Paper & Pen pridáva skutočné arabské rozhranie, natívne meny Zálivu, predvoľbu nastaviteľnej DPH pre Záliv a platby cez Paymob." },

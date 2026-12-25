@@ -25,8 +25,10 @@
     { "feature": "Paket gratis selamanya", "values": [true, false] },
     { "feature": "Harga awal", "values": ["Gratis", "AED 78"] },
     { "feature": "Akses cloud / peramban", "values": [true, "Add-on"] },
-    { "feature": "Multimata uang", "values": [true, true] },
-    { "feature": "Modul inventaris & SDM", "values": ["Add-on modular", "Inventaris ya, SDM terbatas"] }
+    { "feature": "Multimata uang", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "tallysolutions.com/mena/buy-tally", "url": "https://tallysolutions.com/mena/buy-tally/", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Apakah Paper & Pen alternatif Tally yang baik?", "a": "Ya, jika Anda menginginkan akses cloud, pembayaran online dan antarmuka bahasa Arab tanpa membeli lisensi. Tally tetap kuat untuk pembukuan statutori offline oleh operator terlatih." },

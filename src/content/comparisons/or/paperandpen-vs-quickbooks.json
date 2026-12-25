@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "ସବୁଦିନ ପାଇଁ ମାଗଣା ପ୍ଲାନ୍", "values": [true, false] },
-    { "feature": "ଆରମ୍ଭିକ ଦର", "values": ["ମାଗଣା", "ମାସିକ ସବସ୍କ୍ରିପସନ୍"] },
-    { "feature": "ଆରବୀ RTL ଇଣ୍ଟରଫେସ୍", "values": [true, "ସୀମିତ"] },
-    { "feature": "ବହୁ ମୁଦ୍ରା", "values": [true, "ଉଚ୍ଚ ସ୍ତରରେ"] },
-    { "feature": "ବହୁଭାଷୀ UI (5)", "values": [true, "ସୀମିତ"] },
-    { "feature": "ସ୍ଥାନୀୟ ପେମେଣ୍ଟ (Paymob)", "values": [true, "ଭିନ୍ନ ଭିନ୍ନ"] },
-    { "feature": "GCC କନଫିଗର୍ ଯୋଗ୍ୟ VAT ପ୍ରିସେଟ୍", "values": [true, "କନଫିଗର୍ ଯୋଗ୍ୟ"] },
-    { "feature": "ଇନଭେଣ୍ଟୋରି, HR ଓ ଉତ୍ପାଦନ", "values": ["ମଡ୍ୟୁଲାର୍ ଆଡ୍-ଅନ୍", "ଆଡ୍-ଅନ୍ / ଉଚ୍ଚ ସ୍ତର"] }
+    { "feature": "ଆରମ୍ଭିକ ଦର", "values": ["ମାଗଣା", "OMR 8.843"] },
+    { "feature": "ଆରବୀ RTL ଇଣ୍ଟରଫେସ୍", "values": [true, true] },
+    { "feature": "ବହୁ ମୁଦ୍ରା", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "ବହୁଭାଷୀ UI (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Paper & Pen କ'ଣ QuickBooks ର ଏକ ଭଲ ବିକଳ୍ପ?", "a": "ହଁ, ବିଶେଷକରି GCC ରେ ଓ ମାଗଣା ଇନଭଏସିଂ ମୂଳ ଓ ସ୍ୱଦେଶୀ Gulf ମୁଦ୍ରା ଚାହୁଁଥିବା ଆରବୀଭାଷୀ ଟିମ୍ ପାଇଁ। QuickBooks ଏହାର ମୁଖ୍ୟ ବଜାରରେ ଉତ୍କୃଷ୍ଟ, କିନ୍ତୁ ଏହାର ସବୁଦିନ ପାଇଁ ମାଗଣା ପ୍ଲାନ୍ ନାହିଁ ଓ ଆରବୀ ସହାୟତା ସୀମିତ।" },
+    { "q": "Paper & Pen କ'ଣ QuickBooks ର ଏକ ଭଲ ବିକଳ୍ପ?", "a": "ହଁ, ବିଶେଷକରି GCC ରେ ଓ ମାଗଣା ଇନଭଏସିଂ ମୂଳ ଓ ସ୍ୱଦେଶୀ Gulf ମୁଦ୍ରା ଚାହୁଁଥିବା ଆରବୀଭାଷୀ ଟିମ୍ ପାଇଁ। QuickBooks ଏହାର ମୁଖ୍ୟ ବଜାରରେ ଉତ୍କୃଷ୍ଟ, କିନ୍ତୁ ଏହାର ସବୁଦିନ ପାଇଁ ମାଗଣା ପ୍ଲାନ୍ ନାହିଁ।" },
     { "q": "QuickBooks ପରି ନୁହେଁ, Paper & Pen କ'ଣ ମାଗଣା?", "a": "ସେଲ୍ସ ଓ ଇନଭଏସିଂ କୌଣସି ମାସିକ ସବସ୍କ୍ରିପସନ୍ ବିନା ସବୁଦିନ ପାଇଁ ମାଗଣା। ଆପଣ କେବଳ ଇନଭେଣ୍ଟୋରି, HR କିମ୍ବା ଆକାଉଣ୍ଟିଂ ପରି ଇଚ୍ଛାଧୀନ ମଡ୍ୟୁଲ୍ ପାଇଁ ଦିଅନ୍ତି।" },
     { "q": "Paper & Pen କ'ଣ ବହୁ ମୁଦ୍ରା ସମ୍ଭାଳେ?", "a": "ହଁ, ମାଗଣା ମୂଳରେ। ଆପଣ ପ୍ରତି ଡକ୍ୟୁମେଣ୍ଟରେ ଠିକ୍ ଦଶମିକ ସହ OMR, AED, SAR, USD, EUR ଓ ଅଧିକ ମୁଦ୍ରାରେ ଇନଭଏସ୍ କରିପାରିବେ।" },
     { "q": "ଗ୍ରାହକ କ'ଣ କାର୍ଡରେ ଇନଭଏସ୍ ଦେଇପାରିବେ?", "a": "ହଁ। Paymob ଓ ଆଞ୍ଚଳିକ ଗେଟୱେ ଅନ୍ତର୍ନିର୍ମିତ, ତେଣୁ GCC ଓ ତା' ବାହାରର ଗ୍ରାହକ ଇନଭଏସ୍ ଲିଙ୍କରୁ ଦିଅନ୍ତି।" },

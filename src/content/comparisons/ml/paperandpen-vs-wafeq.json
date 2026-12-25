@@ -98,7 +98,7 @@
       "feature": "പ്രാദേശിക പേയ്മെന്റുകൾ (Paymob)",
       "values": [
         true,
-        "വ്യത്യാസപ്പെടും"
+        "Stripe"
       ]
     },
     {
@@ -115,6 +115,9 @@
         "Premium, OMR 25"
       ]
     }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     {

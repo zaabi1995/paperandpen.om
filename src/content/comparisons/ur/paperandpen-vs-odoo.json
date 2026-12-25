@@ -25,10 +25,15 @@
     { "feature": "ہمیشہ مفت پلان", "values": [true, "ایک ایپ مفت درجہ"] },
     { "feature": "ابتدائی قیمت", "values": ["مفت", "$0, 1 app"] },
     { "feature": "کثیر کرنسی", "values": [true, true] },
-    { "feature": "مقامی ادائیگیاں (Paymob)", "values": [true, "ترتیب کے ذریعے"] },
+    { "feature": "مقامی ادائیگیاں (Paymob)", "values": [true, true] },
     { "feature": "GCC قابل ترتیب VAT پری سیٹ", "values": [true, true] },
     { "feature": "مکمل ERP ماڈیولز", "values": ["ماڈیولر ایڈ آنز", true] },
     { "feature": "بہترین موزونیت", "values": ["سادہ اور مفت چاہنے والے SMBs", "پیچیدہ، حسب ضرورت آپریشنز"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "کیا Paper & Pen ایک اچھا Odoo متبادل ہے؟", "a": "جی ہاں، چھوٹے اور درمیانے کاروباروں کے لیے جو مفت شروع کرنا، تیزی سے فعال ہونا اور عربی میں کام کرنا چاہتے ہیں۔ Odoo اب بھی نفاذ کے بجٹ کے ساتھ انتہائی پیچیدہ، بھاری حسب ضرورت آپریشنز کے لیے زیادہ مضبوط انتخاب ہے۔" },

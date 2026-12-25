@@ -8,8 +8,8 @@
   "keywords": "ostutellimus, ostutellimuse koostamine, PO, ostutellimuste tarkvara, tasuta ostutellimus, tarnija tellimus, tellimusest ostuarve",
   "heroEyebrow": "Ostutellimused",
   "heroTitle": "Telli tarnijatelt korralike <em class=\"text-copper-400 not-italic\">ostutellimustega</em>",
-  "heroSubtitle": "Koosta, kinnita ja saada ostutellimusi tarnijatele mis tahes valuutas, seejärel seo need tarnete ja ostuarvetega selge muudatuste ajalooga. Igavesti tasuta.",
-  "heroBullets": ["Igavesti tasuta", "Kinnita enne saatmist", "Seo tarnija ostuarvetega"],
+  "heroSubtitle": "Koosta, kinnita ja saada ostutellimusi tarnijatele mis tahes valuutas, seejärel seo need tarnete ja ostuarvetega selge muudatuste ajalooga.",
+  "heroBullets": ["{{price:inventory}}", "Kinnita enne saatmist", "Seo tarnija ostuarvetega"],
   "features": [
     { "icon": "cart", "title": "Brändiga ostutellimused", "desc": "Väljasta tarnijatele selged, nummerdatud tellimused oma tingimuste ja tarneandmetega." },
     { "icon": "check", "title": "Kinnitus enne saatmist", "desc": "Suuna tellimused sisemisele kinnitamisele, et midagi ei tellitaks ilma heakskiiduta." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Milleks ostutellimus on?", "a": "See tellib tarnijalt ametlikult kaupu või teenuseid kokkulepitud hinnaga, kontrollib kulutusi kinnituse kaudu ja annab tarnijale viite, mida oma arvel kasutada." },
-    { "q": "Kas ostutellimuste tarkvara on tasuta?", "a": "Jah. Ostutellimuste koostamine, kinnitamine ja jälgimine on Paper & Penis igavesti tasuta." },
+    { "q": "Kas ostutellimuste tarkvara on tasuta?", "a": "See on valikuline tasuline lisamoodul. {{price:inventory}}. Alusta tasuta arveldamisega ning lisa laohaldus, palgaarvestus ja raamatupidamine alles siis, kui neid vajad." },
     { "q": "Kas saan tellimuse enne saatmist kinnitada?", "a": "Jah. Suuna ostutellimused sisemisele kinnitamisele, et midagi ei tellitaks ilma õige heakskiiduta." },
     { "q": "Kas saan siduda tellimuse tarnija ostuarvega?", "a": "Jah. Muuda vastu võetud tellimus tarnija ostuarveks ja võrdle seda kolmepoolselt tellimuse ja vastu võetud kaubaga, et erinevused välja tulla." },
     { "q": "Kas tellimuse vastuvõtmine uuendab mu laoseisu?", "a": "Valikulise laohalduse mooduliga suurendab kauba vastuvõtmine tellimuse alusel laoseisu automaatselt." }

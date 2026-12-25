@@ -8,8 +8,8 @@
   "keywords": "naročilnica, ustvari naročilnico, nabavno naročilo, program za naročilnice, brezplačna naročilnica, naročilo dobavitelju, naročilnica v prejeti račun",
   "heroEyebrow": "Naročilnice",
   "heroTitle": "Pri dobaviteljih naročajte s pravimi <em class=\"text-copper-400 not-italic\">naročilnicami</em>",
-  "heroSubtitle": "Ustvarite, odobrite in pošljite naročilnice dobaviteljem v kateri koli valuti, nato pa jih z jasno revizijsko sledjo povežite z dobavami in prejetimi računi. Brezplačno za vedno.",
-  "heroBullets": ["Brezplačno za vedno", "Odobritev pred pošiljanjem", "Povezava s prejetimi računi"],
+  "heroSubtitle": "Ustvarite, odobrite in pošljite naročilnice dobaviteljem v kateri koli valuti, nato pa jih z jasno revizijsko sledjo povežite z dobavami in prejetimi računi.",
+  "heroBullets": ["{{price:inventory}}", "Odobritev pred pošiljanjem", "Povezava s prejetimi računi"],
   "features": [
     { "icon": "cart", "title": "Naročilnice z vašo znamko", "desc": "Dobaviteljem izdajte jasne, oštevilčene naročilnice z vašimi pogoji in podatki o dostavi." },
     { "icon": "check", "title": "Odobritev pred pošiljanjem", "desc": "Naročilnice pošljite v notranjo odobritev, da se nič ne naroči brez podpisa." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Čemu služi naročilnica?", "a": "Z njo formalno naročite blago ali storitve pri dobavitelju po dogovorjeni ceni, prek odobritve nadzorujete porabo, dobavitelj pa dobi sklic, ki ga navede na svojem računu." },
-    { "q": "Ali je program za naročilnice brezplačen?", "a": "Da. Ustvarjanje, odobravanje in spremljanje naročilnic je v Paper & Pen brezplačno za vedno." },
+    { "q": "Ali je program za naročilnice brezplačen?", "a": "To je izbirni plačljivi dodatek. {{price:inventory}}. Začnite z brezplačnimi računi, nato dodajte zaloge, plače in računovodstvo šele, ko jih potrebujete." },
     { "q": "Ali lahko naročilnico odobrim pred pošiljanjem?", "a": "Da. Naročilnice pošljite v notranjo odobritev, da se nič ne naroči brez ustreznega podpisa." },
     { "q": "Ali lahko naročilnico povežem s prejetim računom dobavitelja?", "a": "Da. Prejeto naročilnico pretvorite v prejeti račun dobavitelja in ga tristransko uskladite z naročilom in prejetim blagom, da odkrijete razlike." },
     { "q": "Ali prevzem po naročilnici posodobi moje zaloge?", "a": "Z izbirnim modulom Zaloge prevzem blaga po naročilnici samodejno poveča stanje zalog." }

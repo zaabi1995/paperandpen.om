@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens je sposoban paket za fakturiranje i poslovanje koji se može besplatno početi koristiti. Paper & Pen je jednako velikodušno besplatan, a dodaje pravo arapsko sučelje, valute Zaljeva, PDV za GCC i lokalna plaćanja. Iskrena usporedba.",
   "heroBullets": ["Prodaja i fakturiranje zauvijek besplatno", "Pravo arapsko sučelje zdesna nalijevo", "Izvorni OMR, AED, SAR i Paymob"],
   "features": [
-    { "icon": "check", "title": "Besplatno za početak", "desc": "Neograničeno fakturiranje zauvijek besplatno, kao i kod Refrensa, uz plaćene module tek kako rastete." },
+    { "icon": "check", "title": "Besplatno za početak", "desc": "Neograničeno fakturiranje zauvijek besplatno, uz plaćene module tek kako rastete." },
     { "icon": "globe", "title": "Arapski na prvom mjestu", "desc": "Potpuno sučelje i dokumenti na arapskom zdesna nalijevo, uz engleski, hindski, bengalski i urdu." },
     { "icon": "card", "title": "Plaćanja spremna za Zaljev", "desc": "Ugrađeni Paymob i regionalni pristupnici za plaćanje, uz izvorni OMR, AED i SAR te unaprijed postavljen podesivi PDV za GCC." }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "Paket zauvijek besplatno", "values": [true, true] },
+    { "feature": "Paket zauvijek besplatno", "values": [true, "15 dokumenata"] },
     { "feature": "Početna cijena", "values": ["Besplatno", "Besplatno, plaćene razine"] },
-    { "feature": "Više valuta", "values": [true, true] },
-    { "feature": "Lokalna plaćanja (Paymob)", "values": [true, "Ovisi o regiji"] },
-    { "feature": "Unaprijed postavljen podesivi PDV za GCC", "values": [true, "Podesivo"] },
-    { "feature": "Izvorni OMR / AED / SAR", "values": [true, "Podesivo"] },
-    { "feature": "Zalihe, HR i proizvodnja", "values": ["Modularni dodaci", "Usmjeren na fakturiranje"] }
+    { "feature": "Više valuta", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Je li Paper & Pen dobra alternativa za Refrens?", "a": "Da, osobito za tvrtke iz Zaljeva i one koje govore arapski. Oba počinju besplatno, ali Paper & Pen dodaje pravo arapsko sučelje, izvorne valute Zaljeva, unaprijed postavljen podesivi PDV za GCC i plaćanja putem Paymoba." },

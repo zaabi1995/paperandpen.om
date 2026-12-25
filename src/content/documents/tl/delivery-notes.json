@@ -9,7 +9,7 @@
   "heroEyebrow": "Mga delivery note",
   "heroTitle": "Magpadala na may malinaw na <em class=\"text-copper-400 not-italic\">delivery note</em> sa bawat pagkakataon",
   "heroSubtitle": "Ilista ang mga produktong ide-deliver, kunin ang proof of delivery pagkatanggap, at gawing invoice ang delivery note sa isang click. Gumagana kahit saan.",
-  "heroBullets": ["Libre habambuhay", "Proof of delivery", "Gawing invoice"],
+  "heroBullets": ["{{price:delivery}}", "Proof of delivery", "Gawing invoice"],
   "features": [
     { "icon": "truck", "title": "Dokumento ng dispatch", "desc": "Ilista ang mga item at dami na ipinadala, may presyo man o wala, sa malinis na branded na note." },
     { "icon": "check", "title": "Proof of delivery", "desc": "Itala kung sino ang tumanggap ng produkto at kailan, para hindi na pagtalunan ang delivery." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Ano ang pagkakaiba ng delivery note at invoice?", "a": "Inililista at kinukumpirma ng delivery note ang naihatid na produkto, walang paniningil. Ang invoice ang humihingi ng bayad. Puwede mong gawing invoice ang delivery note sa isang click." },
-    { "q": "Libre ba ang gawaan ng delivery note?", "a": "Oo. Libre habambuhay sa Paper & Pen ang paggawa, pagpapadala at pagsubaybay ng mga delivery note." },
+    { "q": "Libre ba ang gawaan ng delivery note?", "a": "Opsyonal itong bayad na add-on. {{price:delivery}}. Magsimula sa libreng invoicing, saka idagdag ang stock, payroll at accounting kapag kailangan mo na lang." },
     { "q": "Puwede bang itago ang presyo sa delivery note?", "a": "Oo. Piliing ipakita ang presyo o dami lang, na kapaki-pakinabang kapag hindi dapat makita ng warehouse o courier ang presyo." },
     { "q": "Nakukuha ba nito ang proof of delivery?", "a": "Oo. Itala kung sino ang tumanggap ng produkto at kailan, para hindi na mapagtalunan ang delivery sa ibang araw." },
     { "q": "Ina-update ba ng delivery note ang stock ko?", "a": "Gamit ang opsyonal na Inventory module, puwedeng kusang bawasan ng delivery note ang stock habang umaalis ang produkto." }

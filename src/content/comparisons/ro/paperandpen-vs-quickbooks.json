@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Plan gratuit pentru totdeauna", "values": [true, false] },
-    { "feature": "Preț de pornire", "values": ["Gratuit", "Abonament lunar"] },
-    { "feature": "Interfață în arabă RTL", "values": [true, "Limitat"] },
-    { "feature": "Multivalută", "values": [true, "Niveluri superioare"] },
-    { "feature": "Interfață în mai multe limbi (5)", "values": [true, "Limitat"] },
-    { "feature": "Plăți locale (Paymob)", "values": [true, "Variază"] },
-    { "feature": "Presetare TVA configurabil pentru țările din Golf", "values": [true, "Configurabil"] },
-    { "feature": "Stocuri, HR și producție", "values": ["Suplimente modulare", "Suplimente / niveluri superioare"] }
+    { "feature": "Preț de pornire", "values": ["Gratuit", "OMR 8.843"] },
+    { "feature": "Interfață în arabă RTL", "values": [true, true] },
+    { "feature": "Multivalută", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Interfață în mai multe limbi (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Paper & Pen este o alternativă bună la QuickBooks?", "a": "Da, mai ales în țările din Golf și pentru echipele vorbitoare de arabă care vor un nucleu de facturare gratuit și monedele Golfului native. QuickBooks este excelent pe piețele lui principale, dar nu are un plan gratuit pentru totdeauna și are suport limitat pentru arabă." },
+    { "q": "Paper & Pen este o alternativă bună la QuickBooks?", "a": "Da, mai ales în țările din Golf și pentru echipele vorbitoare de arabă care vor un nucleu de facturare gratuit și monedele Golfului native. QuickBooks este excelent pe piețele lui principale, dar nu are un plan gratuit pentru totdeauna." },
     { "q": "Paper & Pen este gratuit, spre deosebire de QuickBooks?", "a": "Vânzări și Facturare sunt gratuite pentru totdeauna, fără abonament lunar. Plătești doar modulele opționale, cum ar fi Stocuri, HR sau Contabilitate." },
     { "q": "Paper & Pen lucrează cu mai multe monede?", "a": "Da, chiar în nucleul gratuit. Poți factura în OMR, AED, SAR, USD, EUR și altele, cu zecimalele corecte pe fiecare document." },
     { "q": "Clienții pot plăti facturile cu cardul?", "a": "Da. Paymob și procesatorii regionali sunt incluși, așa că clienții din țările din Golf și din alte părți plătesc direct din linkul facturii." },

@@ -3,13 +3,13 @@
   "slug": "sales-orders",
   "order": 9,
   "title": "Đơn bán hàng",
-  "metaTitle": "Phần mềm lập đơn bán hàng miễn phí · Paper & Pen",
-  "metaDescription": "Lập đơn bán hàng chuyên nghiệp online miễn phí, bằng mọi loại tiền tệ. Xác nhận đơn của khách, theo dõi việc giao hàng và tiền đặt cọc.",
+  "metaTitle": "Phần mềm lập đơn bán hàng · Paper & Pen",
+  "metaDescription": "Chốt những gì khách đã đồng ý, theo dõi tiền đặt cọc và việc giao hàng, rồi chuyển thành phiếu giao hàng hoặc hóa đơn chỉ với một cú nhấp.",
   "keywords": "đơn bán hàng, lập đơn bán hàng, phần mềm đơn bán hàng, đơn bán hàng miễn phí, đơn hàng khách hàng, quản lý đơn hàng, từ đơn bán hàng thành hóa đơn",
   "heroEyebrow": "Đơn bán hàng",
   "heroTitle": "Xác nhận và thực hiện đơn của khách bằng <em class=\"text-copper-400 not-italic\">đơn bán hàng</em>",
   "heroSubtitle": "Chốt những gì khách đã đồng ý, theo dõi tiền đặt cọc và việc giao hàng, rồi chuyển thành phiếu giao hàng hoặc hóa đơn chỉ với một cú nhấp. Bằng mọi loại tiền tệ, ở bất cứ đâu.",
-  "heroBullets": ["Miễn phí mãi mãi", "Theo dõi đặt cọc và giao hàng", "Chuyển thành phiếu giao hàng hoặc hóa đơn"],
+  "heroBullets": ["{{price:delivery}}", "Theo dõi đặt cọc và giao hàng", "Chuyển thành phiếu giao hàng hoặc hóa đơn"],
   "features": [
     { "icon": "cart", "title": "Hồ sơ đơn hàng đã xác nhận", "desc": "Đơn bán hàng có số thứ tự, ghi lại chính xác những gì khách đồng ý mua." },
     { "icon": "card", "title": "Tiền đặt cọc", "desc": "Thu tiền đặt cọc theo đơn hàng và theo dõi số dư còn lại." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Đơn bán hàng khác hóa đơn thế nào?", "a": "Đơn bán hàng xác nhận những gì khách đã đồng ý mua và là chỉ dẫn để thực hiện đơn. Hóa đơn yêu cầu thanh toán sau khi hàng hóa hoặc dịch vụ được giao. Bạn chuyển từ cái này sang cái kia chỉ với một cú nhấp." },
-    { "q": "Phần mềm lập đơn bán hàng có miễn phí không?", "a": "Có. Lập, theo dõi và thực hiện đơn bán hàng miễn phí mãi mãi trên Paper & Pen." },
+    { "q": "Phần mềm lập đơn bán hàng có miễn phí không?", "a": "Đây là mô-đun bổ sung trả phí, tùy chọn. {{price:delivery}}. Bắt đầu với hóa đơn miễn phí, rồi chỉ thêm kho hàng, tiền lương và kế toán khi bạn cần." },
     { "q": "Tôi có thể thu tiền đặt cọc trên đơn bán hàng không?", "a": "Được. Thu tiền đặt cọc theo đơn hàng và theo dõi số dư còn lại cho đến khi xuất hóa đơn và thanh toán xong." },
     { "q": "Tôi có thể chuyển báo giá thành đơn bán hàng không?", "a": "Có. Báo giá đã chấp nhận được chuyển thành đơn bán hàng chỉ với một cú nhấp, mang theo mọi dòng hàng, chiết khấu và thuế." },
     { "q": "Làm sao để thực hiện một đơn bán hàng?", "a": "Tạo phiếu giao hàng từ đơn bán hàng để giao hàng, rồi chuyển thành hóa đơn. Trạng thái thực hiện được cập nhật theo từng bước." }

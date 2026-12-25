@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "永久免費方案", "values": [true, false] },
-    { "feature": "起始價格", "values": ["免費", "按月訂閱"] },
-    { "feature": "阿拉伯語由右至左介面", "values": [true, "有限"] },
-    { "feature": "多幣別", "values": [true, "更高方案"] },
-    { "feature": "多語言介面（5 種）", "values": [true, "有限"] },
-    { "feature": "在地收款（Paymob）", "values": [true, "視情況而定"] },
-    { "feature": "海灣地區可設定營業稅預設值", "values": [true, "可設定"] },
-    { "feature": "庫存、人資與生產製造", "values": ["模組化附加元件", "附加元件 / 更高方案"] }
+    { "feature": "起始價格", "values": ["免費", "OMR 8.843"] },
+    { "feature": "阿拉伯語由右至左介面", "values": [true, true] },
+    { "feature": "多幣別", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "多語言介面（5 種）", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Paper & Pen 是好的 QuickBooks 替代方案嗎？", "a": "是的，尤其適合海灣地區以及想要免費開立發票核心和原生海灣地區幣別的阿拉伯語團隊。QuickBooks 在其核心市場表現出色，但沒有永久免費方案，阿拉伯語支援也有限。" },
+    { "q": "Paper & Pen 是好的 QuickBooks 替代方案嗎？", "a": "是的，尤其適合海灣地區以及想要免費開立發票核心和原生海灣地區幣別的阿拉伯語團隊。QuickBooks 在其核心市場表現出色，但沒有永久免費方案。" },
     { "q": "和 QuickBooks 不同，Paper & Pen 是免費的嗎？", "a": "銷售與開立發票永久免費，不需按月訂閱。只有庫存、人資或會計等選購模組才需付費。" },
     { "q": "Paper & Pen 支援多幣別嗎？", "a": "支援，而且免費核心就有。您可以用 OMR、AED、SAR、USD、EUR 等幣別開立發票，每張單據的小數位數都正確。" },
     { "q": "客戶可以刷卡支付發票嗎？", "a": "可以。內建 Paymob 和區域金流閘道，海灣地區及其他地區的客戶都能透過發票連結付款。" },

@@ -25,10 +25,15 @@
     { "feature": "תוכנית חינמית לתמיד", "values": [true, "מסלול חינמי לאפליקציה אחת"] },
     { "feature": "מחיר התחלתי", "values": ["חינם", "$0, 1 app"] },
     { "feature": "רב-מטבעיות", "values": [true, true] },
-    { "feature": "תשלומים מקומיים (Paymob)", "values": [true, "דרך הגדרה"] },
+    { "feature": "תשלומים מקומיים (Paymob)", "values": [true, true] },
     { "feature": "הגדרת מע״מ במפרץ הניתנת לשינוי", "values": [true, true] },
     { "feature": "מודולי ERP מלאים", "values": ["תוספות מודולריות", true] },
     { "feature": "מתאימה במיוחד ל", "values": ["עסקים קטנים ובינוניים שרוצים פשוט וחינמי", "פעילות מורכבת ומותאמת"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "האם Paper & Pen היא חלופה טובה ל-Odoo?", "a": "כן, לעסקים קטנים ובינוניים שרוצים להתחיל בחינם, לעלות מהר לאוויר ולעבוד בערבית. Odoo נשארת הבחירה החזקה יותר לפעילות מורכבת מאוד ומותאמת אישית בהרחבה, עם תקציב הטמעה." },

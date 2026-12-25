@@ -8,8 +8,8 @@
   "keywords": "pirkuma pasūtījums, izveidot pirkuma pasūtījumu, pasūtījums piegādātājam, pirkuma pasūtījumu programma, bezmaksas pirkuma pasūtījums, iepirkums, pasūtījums rēķinā",
   "heroEyebrow": "Pirkuma pasūtījumi",
   "heroTitle": "Pasūti no piegādātājiem ar pareiziem <em class=\"text-copper-400 not-italic\">pirkuma pasūtījumiem</em>",
-  "heroSubtitle": "Izveido, apstiprini un nosūti pirkuma pasūtījumus piegādātājiem jebkurā valūtā, pēc tam salīdzini tos ar piegādēm un rēķiniem ar skaidru audita taku. Bez maksas uz visiem laikiem.",
-  "heroBullets": ["Bez maksas uz visiem laikiem", "Apstiprini pirms nosūtīšanas", "Salīdzini ar piegādātāju rēķiniem"],
+  "heroSubtitle": "Izveido, apstiprini un nosūti pirkuma pasūtījumus piegādātājiem jebkurā valūtā, pēc tam salīdzini tos ar piegādēm un rēķiniem ar skaidru audita taku.",
+  "heroBullets": ["{{price:inventory}}", "Apstiprini pirms nosūtīšanas", "Salīdzini ar piegādātāju rēķiniem"],
   "features": [
     { "icon": "cart", "title": "Pirkuma pasūtījumi ar tavu zīmolu", "desc": "Izraksti piegādātājiem skaidrus, numurētus pasūtījumus ar saviem noteikumiem un piegādes datiem." },
     { "icon": "check", "title": "Apstiprinājums pirms nosūtīšanas", "desc": "Nosūti pasūtījumus iekšējai apstiprināšanai, lai nekas netiktu pasūtīts bez atļaujas." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Kam paredzēts pirkuma pasūtījums?", "a": "Tas oficiāli pieprasa preces vai pakalpojumus no piegādātāja par norunātu cenu, kontrolē tēriņus ar apstiprināšanu un dod piegādātājam atsauci, ko norādīt rēķinā." },
-    { "q": "Vai pirkuma pasūtījumu programma ir bez maksas?", "a": "Jā. Pirkuma pasūtījumu veidošana, apstiprināšana un uzskaite Paper & Pen ir bez maksas uz visiem laikiem." },
+    { "q": "Vai pirkuma pasūtījumu programma ir bez maksas?", "a": "Tas ir izvēles maksas papildmodulis. {{price:inventory}}. Sāc ar bezmaksas rēķiniem, tad pievieno noliktavu, algas un grāmatvedību tikai tad, kad tie vajadzīgi." },
     { "q": "Vai varu apstiprināt pasūtījumu pirms nosūtīšanas?", "a": "Jā. Nosūti pirkuma pasūtījumus iekšējai apstiprināšanai, lai nekas netiktu pasūtīts bez pareizās atļaujas." },
     { "q": "Vai varu salīdzināt pasūtījumu ar piegādātāja rēķinu?", "a": "Jā. Pārvērt saņemtu pasūtījumu piegādātāja rēķinā un veic trīspusēju salīdzināšanu ar pasūtījumu un saņemtajām precēm, lai pamanītu neatbilstības." },
     { "q": "Vai pasūtījuma saņemšana atjaunina manus krājumus?", "a": "Ar izvēles Noliktavas moduli preču saņemšana pret pasūtījumu automātiski palielina krājumu atlikumus." }

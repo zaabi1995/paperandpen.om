@@ -25,8 +25,10 @@
     { "feature": "Plan darmowy na zawsze", "values": [true, false] },
     { "feature": "Cena początkowa", "values": ["Za darmo", "AED 78"] },
     { "feature": "Dostęp w chmurze / przeglądarce", "values": [true, "Dodatek"] },
-    { "feature": "Wiele walut", "values": [true, true] },
-    { "feature": "Moduły magazynu i HR", "values": ["Modułowe dodatki", "Magazyn tak, HR ograniczony"] }
+    { "feature": "Wiele walut", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "tallysolutions.com/mena/buy-tally", "url": "https://tallysolutions.com/mena/buy-tally/", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Czy Paper & Pen to dobra alternatywa dla Tally?", "a": "Tak, jeśli chcesz dostępu w chmurze, płatności online i interfejsu arabskiego bez kupowania licencji. Tally pozostaje mocny w ustawowej księgowości offline prowadzonej przez wyszkolonego operatora." },

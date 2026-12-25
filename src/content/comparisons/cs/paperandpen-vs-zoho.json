@@ -30,6 +30,10 @@
     { "feature": "Předvolba nastavitelné DPH pro státy Zálivu", "values": [true, "Standard, $18"] },
     { "feature": "Moduly Sklad, HR a výroba", "values": ["Modulární doplňky", "Doplňky / vyšší tarify"] }
   ],
+  "sources": [
+    { "label": "zoho.com/om/books/pricing", "url": "https://www.zoho.com/om/books/pricing/", "read": "2026-12-25" },
+    { "label": "zoho.com/om/books/pricing/pricing-comparison.html", "url": "https://www.zoho.com/om/books/pricing/pricing-comparison.html", "read": "2026-12-25" }
+  ],
   "faqs": [
     { "q": "Je Paper & Pen dobrá alternativa k Zoho Books?", "a": "Ano, zvlášť pokud chcete bezplatné fakturační jádro, opravdové arabské rozhraní a nativní měny Zálivu." },
     { "q": "Je Paper & Pen opravdu zdarma?", "a": "Prodej a fakturace jsou navždy zdarma bez omezení počtu faktur či zákazníků. Platíte jen tehdy, když přidáte volitelné moduly, jako je Sklad, HR nebo Účetnictví." },

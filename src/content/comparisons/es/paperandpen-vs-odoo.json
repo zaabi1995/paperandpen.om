@@ -25,10 +25,15 @@
     { "feature": "Plan gratis para siempre", "values": [true, "Plan gratis de una aplicación"] },
     { "feature": "Precio inicial", "values": ["Gratis", "$0, 1 app"] },
     { "feature": "Multimoneda", "values": [true, true] },
-    { "feature": "Pagos locales (Paymob)", "values": [true, "Mediante configuración"] },
+    { "feature": "Pagos locales (Paymob)", "values": [true, true] },
     { "feature": "IVA del CCG configurable de serie", "values": [true, true] },
     { "feature": "Módulos de ERP completo", "values": ["Complementos modulares", true] },
     { "feature": "Ideal para", "values": ["Pymes que quieren algo simple y gratis", "Operaciones complejas y personalizadas"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "¿Paper & Pen es una buena alternativa a Odoo?", "a": "Sí, para pequeñas y medianas empresas que quieren empezar gratis, ponerse en marcha rápido y trabajar en árabe. Odoo sigue siendo la opción más fuerte para operaciones muy complejas y muy personalizadas, con presupuesto de implantación." },

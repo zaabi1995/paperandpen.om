@@ -9,7 +9,7 @@
   "heroEyebrow": "Creditnota's",
   "heroTitle": "Maak <em class=\"text-copper-400 not-italic\">creditnota's</em> op de juiste manier",
   "heroSubtitle": "Corrigeer een factuur voor een retour, terugbetaling of fout met een echte creditnota, een duidelijke audittrail en een automatische boeking. In elke valuta.",
-  "heroBullets": ["Voor altijd gratis", "Gekoppeld aan de oorspronkelijke factuur", "Boekt de juiste post"],
+  "heroBullets": ["{{price:accounting}}", "Gekoppeld aan de oorspronkelijke factuur", "Boekt de juiste post"],
   "features": [
     { "icon": "doc", "title": "Een echt creditdocument", "desc": "Een genummerde creditnota, gekoppeld aan de oorspronkelijke factuur. Nooit een stille wijziging." },
     { "icon": "refresh", "title": "Past het saldo aan", "desc": "Verlaagt het saldo van de klant en draait de belasting op het gecrediteerde bedrag correct terug." },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "Waarvoor gebruik je een creditnota?", "a": "Om een bedrag dat een klant op een factuur verschuldigd is te verlagen of te annuleren, meestal bij retouren, terugbetalingen, te hoge bedragen of correcties. De creditnota verrekent de factuur in plaats van die te verwijderen." },
-    { "q": "Is het maken van creditnota's gratis?", "a": "Ja. Creditnota's maken en bijhouden is voor altijd gratis in Paper & Pen." },
+    { "q": "Is het maken van creditnota's gratis?", "a": "Het is een optionele betaalde add-on. {{price:accounting}}. Begin met gratis facturatie en voeg voorraad, salarisadministratie en boekhouding pas toe wanneer je ze nodig hebt." },
     { "q": "Draait een creditnota de btw terug?", "a": "Ja. Paper & Pen draait de belasting over het gecrediteerde nettobedrag automatisch terug, zodat je btw- of GST-positie klopt." },
     { "q": "Kan ik maar een deel van een factuur crediteren?", "a": "Ja. Crediteer de volledige factuur of alleen bepaalde regels en aantallen. Het saldo van de klant past zich daarop aan." },
     { "q": "Wat is het verschil tussen een creditnota en een debetnota?", "a": "Een creditnota wordt door de verkoper uitgegeven om te verlagen wat een klant verschuldigd is. Een debetnota wordt meestal door de koper uitgegeven (of om een verschuldigd bedrag te verhogen), bijvoorbeeld om een te veel betaald bedrag terug te vorderen of een extra bedrag in rekening te brengen." }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "Maak met vertrouwen een creditnota",
   "ctaSub": "Maak een gratis werkomgeving in Paper & Pen aan en corrigeer elke factuur binnen seconden met een echte, controleerbare creditnota."
 }

@@ -9,7 +9,7 @@
   "heroEyebrow": "Guias de remessa",
   "heroTitle": "Despache sempre com uma <em class=\"text-copper-400 not-italic\">guia de remessa</em> clara",
   "heroSubtitle": "Liste as mercadorias que você está entregando, registre o comprovante de entrega no recebimento e depois converta a guia em fatura com um clique. Funciona em qualquer lugar.",
-  "heroBullets": ["Grátis para sempre", "Comprovante de entrega", "Converta em fatura"],
+  "heroBullets": ["{{price:delivery}}", "Comprovante de entrega", "Converta em fatura"],
   "features": [
     { "icon": "truck", "title": "Documento de expedição", "desc": "Liste os itens e as quantidades enviadas, com ou sem preços, em uma guia limpa e com a sua marca." },
     { "icon": "check", "title": "Comprovante de entrega", "desc": "Registre quem recebeu a mercadoria e quando, para que nenhuma entrega seja contestada." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Qual é a diferença entre guia de remessa e fatura?", "a": "A guia de remessa lista e confirma as mercadorias entregues, sem pedir pagamento. A fatura pede o pagamento. Você pode converter uma guia de remessa em fatura com um clique." },
-    { "q": "O criador de guias de remessa é grátis?", "a": "Sim. Criar, enviar e acompanhar guias de remessa é grátis para sempre no Paper & Pen." },
+    { "q": "O criador de guias de remessa é grátis?", "a": "É um complemento pago opcional. {{price:delivery}}. Comece com faturamento grátis e adicione estoque, folha de pagamento e contabilidade só quando precisar." },
     { "q": "A guia de remessa pode esconder os preços?", "a": "Sim. Escolha mostrar os preços ou só as quantidades, o que ajuda quando o depósito ou a transportadora não deve ver valores." },
     { "q": "Ela registra o comprovante de entrega?", "a": "Sim. Registre quem recebeu a mercadoria e quando, para que uma entrega nunca seja contestada depois." },
     { "q": "A guia de remessa atualiza meu estoque?", "a": "Com o módulo opcional de Estoque, a guia de remessa pode baixar os níveis de estoque automaticamente quando a mercadoria sai." }

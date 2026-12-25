@@ -9,7 +9,7 @@
   "heroEyebrow": "Documenti di trasporto",
   "heroTitle": "Spedisci ogni volta con un <em class=\"text-copper-400 not-italic\">documento di trasporto</em> chiaro",
   "heroSubtitle": "Elenca la merce che consegni, raccogli la prova di consegna al ricevimento e poi trasforma il documento di trasporto in fattura con un clic. Funziona ovunque.",
-  "heroBullets": ["Gratis per sempre", "Prova di consegna", "Trasformalo in fattura"],
+  "heroBullets": ["{{price:delivery}}", "Prova di consegna", "Trasformalo in fattura"],
   "features": [
     { "icon": "truck", "title": "Documento di spedizione", "desc": "Elenca articoli e quantità spediti, con o senza prezzi, su un documento pulito con il tuo marchio." },
     { "icon": "check", "title": "Prova di consegna", "desc": "Registra chi ha ricevuto la merce e quando, così nessuna consegna viene contestata." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Qual è la differenza tra documento di trasporto e fattura?", "a": "Il documento di trasporto elenca e conferma la merce consegnata, senza richiesta di pagamento. La fattura chiede il pagamento. Puoi trasformare un documento di trasporto in fattura con un clic." },
-    { "q": "Il generatore di documenti di trasporto è gratis?", "a": "Sì. Creare, inviare e monitorare documenti di trasporto è gratis per sempre su Paper & Pen." },
+    { "q": "Il generatore di documenti di trasporto è gratis?", "a": "È un modulo aggiuntivo a pagamento e facoltativo. {{price:delivery}}. Inizia con la fatturazione gratuita, poi aggiungi magazzino, paghe e contabilità solo quando ti servono." },
     { "q": "Un documento di trasporto può nascondere i prezzi?", "a": "Sì. Scegli se mostrare i prezzi o solo le quantità: utile quando il magazzino o il corriere non devono vedere i prezzi." },
     { "q": "Registra la prova di consegna?", "a": "Sì. Registra chi ha ricevuto la merce e quando, così una consegna non può essere contestata in seguito." },
     { "q": "Un documento di trasporto aggiorna il magazzino?", "a": "Con il modulo facoltativo Magazzino, un documento di trasporto può ridurre le giacenze in automatico mentre la merce esce." }

@@ -9,7 +9,7 @@
   "heroEyebrow": "Alacak dekontları",
   "heroTitle": "<em class=\"text-copper-400 not-italic\">Alacak dekontlarını</em> doğru şekilde düzenleyin",
   "heroSubtitle": "İade, geri ödeme veya düzeltme için bir faturayı usulüne uygun bir alacak dekontu, açık bir denetim izi ve otomatik bir muhasebe kaydıyla ayarlayın. Her para biriminde.",
-  "heroBullets": ["Sonsuza kadar ücretsiz", "Orijinal faturaya bağlı", "Doğru kaydı işler"],
+  "heroBullets": ["{{price:accounting}}", "Orijinal faturaya bağlı", "Doğru kaydı işler"],
   "features": [
     { "icon": "doc", "title": "Usulüne uygun alacak belgesi", "desc": "Orijinal faturaya bağlı, numaralı bir alacak dekontu. Asla sessiz bir düzenleme değil." },
     { "icon": "refresh", "title": "Bakiyeyi ayarlar", "desc": "Müşteri bakiyesini azaltır ve alacaklandırılan tutar üzerindeki vergiyi doğru şekilde tersine çevirir." },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "Alacak dekontu ne için kullanılır?", "a": "Bir faturada müşterinin borçlu olduğu tutarı azaltmak veya iptal etmek için, genellikle iadeler, geri ödemeler, fazla ücretlendirmeler veya düzeltmeler için. Faturayı silmez, mahsup eder." },
-    { "q": "Alacak dekontu oluşturmak ücretsiz mi?", "a": "Evet. Paper & Pen'de alacak dekontu düzenlemek ve takip etmek sonsuza kadar ücretsizdir." },
+    { "q": "Alacak dekontu oluşturmak ücretsiz mi?", "a": "İsteğe bağlı ücretli bir eklentidir. {{price:accounting}}. Ücretsiz faturalama ile başlayın, stok, bordro ve muhasebeyi yalnızca ihtiyaç duyduğunuzda ekleyin." },
     { "q": "Alacak dekontu KDV'yi tersine çevirir mi?", "a": "Evet. Paper & Pen vergiyi alacaklandırılan net tutar üzerinden otomatik olarak tersine çevirir, KDV veya GST durumunuz doğru kalır." },
     { "q": "Faturanın yalnızca bir kısmını alacaklandırabilir miyim?", "a": "Evet. Faturanın tamamını veya yalnızca belirli satırları ve miktarları alacaklandırın. Müşteri bakiyesi buna göre ayarlanır." },
     { "q": "Alacak dekontu ile borç dekontu arasındaki fark nedir?", "a": "Alacak dekontu, müşterinin borcunu azaltmak için satıcı tarafından düzenlenir. Borç dekontu ise genellikle alıcı tarafından (veya borçlu olunan tutarı artırmak için) düzenlenir, örneğin fazla ödemeyi geri talep etmek veya ek bir tutar yansıtmak için." }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "Alacak dekontunu güvenle düzenleyin",
   "ctaSub": "Ücretsiz bir Paper & Pen çalışma alanı oluşturun ve her faturayı saniyeler içinde usulüne uygun, denetlenebilir bir alacak dekontuyla ayarlayın."
 }

@@ -4,12 +4,12 @@
   "order": 9,
   "title": "Müügitellimused",
   "metaTitle": "Müügitellimuste tarkvara · Paper & Pen",
-  "metaDescription": "Koosta korrektseid müügitellimusi veebis tasuta ja mis tahes valuutas. Kinnita kliendi tellimus ning jälgi selle täitmist ja tagatisraha.",
+  "metaDescription": "Kinnita, milles klient kokku leppis, jälgi tagatisraha ja täitmist ning muuda tellimus ühe klõpsuga saateleheks või arveks.",
   "keywords": "müügitellimus, müügitellimuse koostamine, müügitellimuste tarkvara, tasuta müügitellimus, kliendi tellimus, tellimuste haldus, müügitellimusest arve",
   "heroEyebrow": "Müügitellimused",
   "heroTitle": "Kinnita ja täida kliendi tellimused <em class=\"text-copper-400 not-italic\">müügitellimusega</em>",
   "heroSubtitle": "Kinnita, milles klient kokku leppis, jälgi tagatisraha ja täitmist ning muuda tellimus ühe klõpsuga saateleheks või arveks. Mis tahes valuutas ja kõikjal.",
-  "heroBullets": ["Igavesti tasuta", "Jälgi tagatisraha ja täitmist", "Muuda saateleheks või arveks"],
+  "heroBullets": ["{{price:delivery}}", "Jälgi tagatisraha ja täitmist", "Muuda saateleheks või arveks"],
   "features": [
     { "icon": "cart", "title": "Kinnitatud tellimuse kirje", "desc": "Nummerdatud müügitellimus, mis salvestab täpselt selle, mida klient nõustus ostma." },
     { "icon": "card", "title": "Tagatisraha", "desc": "Kogu tellimuse alusel tagatisraha ja jälgi tasumata jääki." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Mis vahe on müügitellimusel ja arvel?", "a": "Müügitellimus kinnitab, mida klient nõustus ostma, ja on juhis selle täitmiseks. Arve küsib makset, kui kaubad või teenused on üle antud. Ühe saad teiseks muuta ühe klõpsuga." },
-    { "q": "Kas müügitellimuste tarkvara on tasuta?", "a": "Jah. Müügitellimuste koostamine, jälgimine ja täitmine on Paper & Penis igavesti tasuta." },
+    { "q": "Kas müügitellimuste tarkvara on tasuta?", "a": "See on valikuline tasuline lisamoodul. {{price:delivery}}. Alusta tasuta arveldamisega ning lisa laohaldus, palgaarvestus ja raamatupidamine alles siis, kui neid vajad." },
     { "q": "Kas saan müügitellimuse alusel tagatisraha võtta?", "a": "Jah. Kogu tellimuse alusel tagatisraha ja jälgi tasumata jääki, kuni see on arveldatud ja tasutud." },
     { "q": "Kas saan pakkumise müügitellimuseks muuta?", "a": "Jah. Kinnitatud hinnapakkumine muutub ühe klõpsuga müügitellimuseks, kandes üle kõik read, allahindlused ja maksud." },
     { "q": "Kuidas müügitellimust täita?", "a": "Koosta müügitellimusest saateleht kauba saatmiseks ja muuda see seejärel arveks. Täitmise olek uueneb jooksvalt." }

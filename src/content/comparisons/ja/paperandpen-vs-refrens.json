@@ -19,7 +19,7 @@
     {
       "icon": "check",
       "title": "無料で始められる",
-      "desc": "Refrens と同じく請求書は無制限で永久無料。有料のモジュールは成長に合わせて追加するだけです。"
+      "desc": "請求書は無制限で永久無料。有料のモジュールは成長に合わせて追加するだけです。"
     },
     {
       "icon": "globe",
@@ -63,7 +63,7 @@
       "feature": "永久無料プラン",
       "values": [
         true,
-        true
+        "書類 15 件"
       ]
     },
     {
@@ -79,35 +79,11 @@
         true,
         true
       ]
-    },
-    {
-      "feature": "地域の決済（Paymob）",
-      "values": [
-        true,
-        "地域による"
-      ]
-    },
-    {
-      "feature": "GCC の設定可能な VAT のプリセット",
-      "values": [
-        true,
-        "設定で対応"
-      ]
-    },
-    {
-      "feature": "OMR / AED / SAR に標準対応",
-      "values": [
-        true,
-        "設定で対応"
-      ]
-    },
-    {
-      "feature": "在庫、人事、製造",
-      "values": [
-        "モジュール型の追加機能",
-        "請求書中心"
-      ]
     }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     {

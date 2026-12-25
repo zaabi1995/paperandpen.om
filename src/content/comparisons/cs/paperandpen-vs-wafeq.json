@@ -27,9 +27,12 @@
     { "feature": "Arabské rozhraní zprava doleva", "values": [true, true] },
     { "feature": "Více měn", "values": [true, true] },
     { "feature": "Vícejazyčné rozhraní (5)", "values": [true, "AR / EN"] },
-    { "feature": "Místní platby (Paymob)", "values": [true, "Různé"] },
+    { "feature": "Místní platby (Paymob)", "values": [true, "Stripe"] },
     { "feature": "Předvolba nastavitelné DPH pro státy Zálivu", "values": [true, true] },
     { "feature": "Sklad, HR a výroba", "values": ["Modulární doplňky", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Je Paper & Pen dobrá alternativa k Wafeq?", "a": "Ano. Nabízí stejnou sílu nejdřív v arabštině, ale začíná zdarma a rozšiřuje se do plného ERP se skladem, HR a výrobou, ne jen s účetnictvím. Wafeq zůstává silnou volbou pro cílené cloudové účetnictví." },

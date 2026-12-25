@@ -4,12 +4,12 @@
   "order": 13,
   "title": "Giderler",
   "metaTitle": "Gider Takip Programı · Paper & Pen",
-  "metaDescription": "İşletme giderlerini her para biriminde online ve ücretsiz takip edin. Fişleri kaydedin, harcamaları sınıflandırın, KDV'yi geri alın ve kârınızı net görün.",
+  "metaDescription": "Fişleri kaydedin, harcamaları sınıflandırın, KDV'yi geri alın ve gerçek kârınızı görün, hepsi her para biriminde. Giderler doğrudan hesaplarınıza bağlanır.",
   "keywords": "gider takibi, gider kaydı, işletme giderleri, gider programı, ücretsiz gider takibi, fiş kaydetme, giderlerde kdv",
   "heroEyebrow": "Giderler",
   "heroTitle": "İşletmenizin her <em class=\"text-copper-400 not-italic\">giderini</em> tek yerde takip edin",
-  "heroSubtitle": "Fişleri kaydedin, harcamaları sınıflandırın, KDV'yi geri alın ve gerçek kârınızı görün, hepsi her para biriminde. Giderler doğrudan hesaplarınıza bağlanır. Sonsuza kadar ücretsiz.",
-  "heroBullets": ["Sonsuza kadar ücretsiz", "Fişleri kaydedin", "Gerçek kârı görün"],
+  "heroSubtitle": "Fişleri kaydedin, harcamaları sınıflandırın, KDV'yi geri alın ve gerçek kârınızı görün, hepsi her para biriminde. Giderler doğrudan hesaplarınıza bağlanır.",
+  "heroBullets": ["{{price:accounting}}", "Fişleri kaydedin", "Gerçek kârı görün"],
   "features": [
     { "icon": "accounting", "title": "Her gideri kaydedin", "desc": "Bir faturayı, nakit harcamayı veya tedarikçi ödemesini kategorisi ve vergisiyle saniyeler içinde girin." },
     { "icon": "doc", "title": "Fiş ekleyin", "desc": "Fişin fotoğrafını çekin veya yükleyin, temiz kayıtlar ve denetimler için giderle birlikte saklayın." },
@@ -24,7 +24,7 @@
     { "eyebrow": "Neden önemli", "title": "Güvenebileceğiniz bir kâr", "body": "Ölçmediğiniz şeyi yönetemezsiniz. Her gider gelirle birlikte kaydedildiğinde kâr ve zarar tablonuz doğru olur, KDV beyannameniz doğru çıkar ve hangi maliyetlerin zarar vermeden önce sinsice arttığını görürsünüz. Paper & Pen'deki giderler satışlarınızla aynı deftere akar, böylece tüm tablo tutarlı ve mutabık kalır." }
   ],
   "faqs": [
-    { "q": "Gider takibi ücretsiz mi?", "a": "Evet. Paper & Pen'de giderleri kaydetmek, sınıflandırmak ve onlara fiş eklemek sonsuza kadar ücretsizdir." },
+    { "q": "Gider takibi ücretsiz mi?", "a": "İsteğe bağlı ücretli bir eklentidir. {{price:accounting}}. Ücretsiz faturalama ile başlayın, stok, bordro ve muhasebeyi yalnızca ihtiyaç duyduğunuzda ekleyin." },
     { "q": "Bir gidere fiş ekleyebilir miyim?", "a": "Evet. Fişin fotoğrafını çekin veya yükleyin, giderle birlikte kalır ve size temiz bir denetim izi verir." },
     { "q": "Giderlerdeki KDV'yi geri alabilir miyim?", "a": "Evet. Her giderde indirilecek KDV'yi veya GST'yi kaydedin, vergi beyannameniz geri alabileceğiniz tutarı tam olarak yansıtsın." },
     { "q": "Giderleri farklı para birimlerinde takip edebilir miyim?", "a": "Evet. Harcamaları USD, EUR, AED, SAR ve OMR dahil her para biriminde doğru ondalıklarla kaydedin." },

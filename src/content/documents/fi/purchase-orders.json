@@ -8,8 +8,8 @@
   "keywords": "ostotilaus, ostotilauksen tekeminen, po, ostotilausohjelma, ilmainen ostotilaus, toimittajatilaus, ostotilauksesta ostolasku",
   "heroEyebrow": "Ostotilaukset",
   "heroTitle": "Tilaa toimittajilta oikeilla <em class=\"text-copper-400 not-italic\">ostotilauksilla</em>",
-  "heroSubtitle": "Laadi, hyväksy ja lähetä ostotilaukset toimittajille millä tahansa valuutalla ja täsmäytä ne toimituksiin ja ostolaskuihin selkeällä kirjausketjulla. Ilmainen ikuisesti.",
-  "heroBullets": ["Ilmainen ikuisesti", "Hyväksy ennen lähettämistä", "Täsmäytä ostolaskuihin"],
+  "heroSubtitle": "Laadi, hyväksy ja lähetä ostotilaukset toimittajille millä tahansa valuutalla ja täsmäytä ne toimituksiin ja ostolaskuihin selkeällä kirjausketjulla.",
+  "heroBullets": ["{{price:inventory}}", "Hyväksy ennen lähettämistä", "Täsmäytä ostolaskuihin"],
   "features": [
     { "icon": "cart", "title": "Brändätyt ostotilaukset", "desc": "Laadi toimittajille selkeitä, numeroituja ostotilauksia ehdoillasi ja toimitustiedoillasi." },
     { "icon": "check", "title": "Hyväksyntä ennen lähetystä", "desc": "Ohjaa ostotilaukset sisäiseen hyväksyntään, niin mitään ei tilata ilman lupaa." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Mihin ostotilausta käytetään?", "a": "Sillä pyydetään virallisesti tavaroita tai palveluita toimittajalta sovittuun hintaan, hallitaan menoja hyväksynnän kautta ja annetaan toimittajalle viite, jonka hän mainitsee laskullaan." },
-    { "q": "Onko ostotilausohjelma ilmainen?", "a": "Kyllä. Ostotilausten laatiminen, hyväksyminen ja seuranta on Paper & Penissä ilmaista ikuisesti." },
+    { "q": "Onko ostotilausohjelma ilmainen?", "a": "Se on valinnainen maksullinen lisäosa. {{price:inventory}}. Aloita ilmaisella laskutuksella ja lisää varasto, palkat ja kirjanpito vasta, kun tarvitset niitä." },
     { "q": "Voinko hyväksyä ostotilauksen ennen lähettämistä?", "a": "Kyllä. Ohjaa ostotilaukset sisäiseen hyväksyntään, niin mitään ei tilata ilman oikeaa lupaa." },
     { "q": "Voinko täsmäyttää ostotilauksen ostolaskuun?", "a": "Kyllä. Muuta vastaanotettu ostotilaus ostolaskuksi ja täsmäytä se kolmisuuntaisesti tilaukseen ja vastaanotettuihin tavaroihin poikkeamien löytämiseksi." },
     { "q": "Päivittääkö ostotilauksen vastaanotto varastoani?", "a": "Valinnaisen Varastonhallinta-moduulin kanssa tavaroiden vastaanotto ostotilausta vasten kasvattaa varastosaldoja automaattisesti." }

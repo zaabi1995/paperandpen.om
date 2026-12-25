@@ -9,7 +9,7 @@
   "heroEyebrow": "Surat jalan",
   "heroTitle": "Kirim barang dengan <em class=\"text-copper-400 not-italic\">surat jalan</em> yang jelas, setiap kali",
   "heroSubtitle": "Cantumkan barang yang Anda kirim, simpan bukti pengiriman saat diterima, lalu ubah surat jalan menjadi faktur dalam satu klik. Bisa dipakai di mana saja.",
-  "heroBullets": ["Gratis selamanya", "Bukti pengiriman", "Ubah menjadi faktur"],
+  "heroBullets": ["{{price:delivery}}", "Bukti pengiriman", "Ubah menjadi faktur"],
   "features": [
     { "icon": "truck", "title": "Dokumen pengiriman barang", "desc": "Cantumkan item dan kuantitas yang dikirim, dengan atau tanpa harga, pada nota rapi bermerek Anda." },
     { "icon": "check", "title": "Bukti pengiriman", "desc": "Catat siapa yang menerima barang dan kapan, sehingga pengiriman tidak pernah dipersoalkan." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Apa bedanya surat jalan dan faktur?", "a": "Surat jalan mencantumkan dan mengonfirmasi barang yang dikirim, tanpa permintaan pembayaran. Faktur meminta pembayaran. Anda bisa mengubah surat jalan menjadi faktur dalam satu klik." },
-    { "q": "Apakah pembuat surat jalan ini gratis?", "a": "Ya. Membuat, mengirim dan memantau surat jalan gratis selamanya di Paper & Pen." },
+    { "q": "Apakah pembuat surat jalan ini gratis?", "a": "Ini adalah modul tambahan berbayar yang opsional. {{price:delivery}}. Mulai dengan faktur gratis, lalu tambahkan stok, penggajian dan akuntansi hanya saat Anda membutuhkannya." },
     { "q": "Bisakah surat jalan menyembunyikan harga?", "a": "Bisa. Pilih untuk menampilkan harga atau kuantitas saja, berguna saat gudang atau kurir tidak perlu melihat harga." },
     { "q": "Apakah menyimpan bukti pengiriman?", "a": "Ya. Catat siapa yang menerima barang dan kapan, sehingga pengiriman tidak pernah dipersoalkan di kemudian hari." },
     { "q": "Apakah surat jalan memperbarui stok saya?", "a": "Dengan modul Inventaris opsional, surat jalan bisa mengurangi tingkat stok secara otomatis saat barang keluar." }

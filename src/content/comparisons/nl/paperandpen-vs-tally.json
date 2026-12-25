@@ -25,8 +25,10 @@
     { "feature": "Gratis abonnement voor altijd", "values": [true, false] },
     { "feature": "Startprijs", "values": ["Gratis", "AED 78"] },
     { "feature": "Toegang via cloud / browser", "values": [true, "Add-on"] },
-    { "feature": "Meerdere valuta", "values": [true, true] },
-    { "feature": "Modules voor voorraad en HR", "values": ["Modulaire add-ons", "Voorraad ja, HR beperkt"] }
+    { "feature": "Meerdere valuta", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "tallysolutions.com/mena/buy-tally", "url": "https://tallysolutions.com/mena/buy-tally/", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Is Paper & Pen een goed alternatief voor Tally?", "a": "Ja, als je toegang via de cloud, online betalingen en een Arabische interface wilt zonder een licentie te kopen. Tally blijft sterk voor wettelijke boekhouding offline door een getrainde medewerker." },

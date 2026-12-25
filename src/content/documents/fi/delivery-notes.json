@@ -9,7 +9,7 @@
   "heroEyebrow": "Lähetteet",
   "heroTitle": "Toimita joka kerta selkeän <em class=\"text-copper-400 not-italic\">lähetteen</em> kanssa",
   "heroSubtitle": "Listaa toimittamasi tavarat, tallenna toimitusvahvistus vastaanotettaessa ja muuta lähete laskuksi yhdellä klikkauksella. Toimii kaikkialla.",
-  "heroBullets": ["Ilmainen ikuisesti", "Toimitusvahvistus", "Muuta laskuksi"],
+  "heroBullets": ["{{price:delivery}}", "Toimitusvahvistus", "Muuta laskuksi"],
   "features": [
     { "icon": "truck", "title": "Tavaran lähetystosite", "desc": "Listaa toimitetut tuotteet ja määrät hintojen kanssa tai ilman siistille, brändätylle lähetteelle." },
     { "icon": "check", "title": "Toimitusvahvistus", "desc": "Tallenna, kuka tavarat vastaanotti ja milloin, niin toimituksista ei synny kiistoja." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Mitä eroa on lähetteellä ja laskulla?", "a": "Lähete listaa ja vahvistaa toimitetut tavarat ilman maksuvaatimusta. Lasku pyytää maksua. Voit muuttaa lähetteen laskuksi yhdellä klikkauksella." },
-    { "q": "Onko lähetteiden tekijä ilmainen?", "a": "Kyllä. Lähetteiden laatiminen, lähettäminen ja seuranta on Paper & Penissä ilmaista ikuisesti." },
+    { "q": "Onko lähetteiden tekijä ilmainen?", "a": "Se on valinnainen maksullinen lisäosa. {{price:delivery}}. Aloita ilmaisella laskutuksella ja lisää varasto, palkat ja kirjanpito vasta, kun tarvitset niitä." },
     { "q": "Voiko lähetteestä piilottaa hinnat?", "a": "Kyllä. Valitse, näytetäänkö hinnat vai vain määrät. Tämä on hyödyllistä, kun varaston tai kuriirin ei pidä nähdä hinnoittelua." },
     { "q": "Tallentaako se toimitusvahvistuksen?", "a": "Kyllä. Kirjaa, kuka tavarat vastaanotti ja milloin, niin toimituksesta ei synny kiistaa myöhemmin." },
     { "q": "Päivittääkö lähete varastoani?", "a": "Valinnaisen Varastonhallinta-moduulin kanssa lähete voi vähentää varastosaldoja automaattisesti tavaroiden lähtiessä." }

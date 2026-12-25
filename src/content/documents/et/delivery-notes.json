@@ -9,7 +9,7 @@
   "heroEyebrow": "Saatelehed",
   "heroTitle": "Saada kaup alati selge <em class=\"text-copper-400 not-italic\">saatelehega</em>",
   "heroSubtitle": "Loetle tarnitav kaup, salvesta vastuvõtmisel üleandmise tõend ja muuda saateleht ühe klõpsuga arveks. Töötab kõikjal.",
-  "heroBullets": ["Igavesti tasuta", "Üleandmise tõend", "Muuda arveks"],
+  "heroBullets": ["{{price:delivery}}", "Üleandmise tõend", "Muuda arveks"],
   "features": [
     { "icon": "truck", "title": "Kauba väljastamise dokument", "desc": "Loetle saadetud kaubad ja kogused, hindadega või ilma, selgel ja brändiga saatelehel." },
     { "icon": "check", "title": "Üleandmise tõend", "desc": "Salvesta, kes kauba vastu võttis ja millal, et tarnete üle ei tekiks kunagi vaidlust." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Mis vahe on saatelehel ja arvel?", "a": "Saateleht loetleb ja kinnitab tarnitud kauba ilma maksenõudeta. Arve küsib makset. Saatelehe saad ühe klõpsuga arveks muuta." },
-    { "q": "Kas saatelehe koostaja on tasuta?", "a": "Jah. Saatelehtede koostamine, saatmine ja jälgimine on Paper & Penis igavesti tasuta." },
+    { "q": "Kas saatelehe koostaja on tasuta?", "a": "See on valikuline tasuline lisamoodul. {{price:delivery}}. Alusta tasuta arveldamisega ning lisa laohaldus, palgaarvestus ja raamatupidamine alles siis, kui neid vajad." },
     { "q": "Kas saatelehel saab hinnad peita?", "a": "Jah. Vali, kas näidata hindu või ainult koguseid. See on kasulik, kui ladu või kuller ei tohiks hindu näha." },
     { "q": "Kas see salvestab üleandmise tõendi?", "a": "Jah. Salvesta, kes kauba vastu võttis ja millal, et tarne üle ei tekiks hiljem vaidlust." },
     { "q": "Kas saateleht uuendab mu laoseisu?", "a": "Valikulise laohalduse mooduliga saab saateleht laoseisu automaatselt vähendada, kui kaup lahkub." }

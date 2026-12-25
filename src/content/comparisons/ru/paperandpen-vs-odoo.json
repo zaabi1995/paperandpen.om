@@ -25,10 +25,15 @@
     { "feature": "Бесплатный тариф навсегда", "values": [true, "Бесплатно одно приложение"] },
     { "feature": "Начальная цена", "values": ["Бесплатно", "$0, 1 app"] },
     { "feature": "Мультивалютность", "values": [true, true] },
-    { "feature": "Местные платежи (Paymob)", "values": [true, "Через настройку"] },
+    { "feature": "Местные платежи (Paymob)", "values": [true, true] },
     { "feature": "Готовый настраиваемый НДС стран Залива", "values": [true, true] },
     { "feature": "Полный набор модулей ERP", "values": ["Модульные дополнения", true] },
     { "feature": "Кому подходит лучше", "values": ["Малый и средний бизнес, которому нужно просто и бесплатно", "Сложные процессы с доработками"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen хорошая альтернатива Odoo?", "a": "Да, для малого и среднего бизнеса, который хочет начать бесплатно, быстро запуститься и работать на арабском. Для очень сложных процессов с глубокими доработками и бюджетом на внедрение Odoo остаётся более сильным выбором." },

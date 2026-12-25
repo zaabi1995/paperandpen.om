@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Free forever plan", "values": [true, false] },
-    { "feature": "Starting price", "values": ["Free", "Monthly subscription"] },
-    { "feature": "Arabic RTL interface", "values": [true, "Limited"] },
-    { "feature": "Multi-currency", "values": [true, "Higher tiers"] },
-    { "feature": "Multi-language UI (5)", "values": [true, "Limited"] },
-    { "feature": "Local payments (Paymob)", "values": [true, "Varies"] },
-    { "feature": "GCC configurable VAT preset", "values": [true, "Configurable"] },
-    { "feature": "Inventory, HR & manufacturing", "values": ["Modular add-ons", "Add-ons / higher tiers"] }
+    { "feature": "Starting price", "values": ["Free", "OMR 8.843"] },
+    { "feature": "Arabic RTL interface", "values": [true, true] },
+    { "feature": "Multi-currency", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Multi-language UI (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Is Paper & Pen a good QuickBooks alternative?", "a": "Yes, especially in the GCC and for Arabic-speaking teams that want a free invoicing core and native Gulf currencies. QuickBooks is excellent in its core markets, but it has no free-forever plan and limited Arabic support." },
+    { "q": "Is Paper & Pen a good QuickBooks alternative?", "a": "Yes, especially in the GCC and for Arabic-speaking teams that want a free invoicing core and native Gulf currencies. QuickBooks is excellent in its core markets, but it has no free-forever plan." },
     { "q": "Is Paper & Pen free unlike QuickBooks?", "a": "Sales and invoicing are free forever with no monthly subscription. You only pay for optional modules such as Inventory, HR or Accounting." },
     { "q": "Does Paper & Pen do multi-currency?", "a": "Yes, on the free core. You can invoice in OMR, AED, SAR, USD, EUR and more, with correct decimals per document." },
     { "q": "Can customers pay invoices by card?", "a": "Yes. Paymob and regional gateways are built in, so customers across the GCC and beyond pay from the invoice link." },

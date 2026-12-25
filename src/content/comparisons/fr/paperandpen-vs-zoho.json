@@ -30,6 +30,10 @@
     { "feature": "Préréglage TVA configurable du Golfe", "values": [true, "Standard, $18"] },
     { "feature": "Modules Stocks, RH et production", "values": ["Modules optionnels", "Modules ou offres supérieures"] }
   ],
+  "sources": [
+    { "label": "zoho.com/om/books/pricing", "url": "https://www.zoho.com/om/books/pricing/", "read": "2026-12-25" },
+    { "label": "zoho.com/om/books/pricing/pricing-comparison.html", "url": "https://www.zoho.com/om/books/pricing/pricing-comparison.html", "read": "2026-12-25" }
+  ],
   "faqs": [
     { "q": "Paper & Pen est-il une bonne alternative à Zoho Books ?", "a": "Oui, surtout si vous voulez un socle de facturation gratuit, une vraie interface en arabe et les devises du Golfe natives." },
     { "q": "Paper & Pen est-il vraiment gratuit ?", "a": "Les ventes et la facturation sont gratuites pour toujours, sans limite de factures ni de clients. Vous ne payez que si vous ajoutez des modules optionnels comme les Stocks, les RH ou la Comptabilité." },

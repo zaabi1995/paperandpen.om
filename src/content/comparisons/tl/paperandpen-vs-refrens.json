@@ -12,7 +12,7 @@
   "heroSubtitle": "Mahusay na invoicing at business suite ang Refrens na libre sa simula. Pantay ang Paper & Pen sa pagiging mapagbigay na libre at dinadagdagan pa ito ng totoong Arabic na interface, Gulf currency, GCC VAT at lokal na bayad. Isang tapat na paghahambing.",
   "heroBullets": ["Libre habambuhay ang Benta at Invoicing", "Tunay na Arabic RTL na interface", "Native na OMR, AED, SAR at Paymob"],
   "features": [
-    { "icon": "check", "title": "Libre sa simula", "desc": "Walang limit na invoicing, libre habambuhay, tulad ng Refrens, may bayad na module lang habang lumalaki ka." },
+    { "icon": "check", "title": "Libre sa simula", "desc": "Walang limit na invoicing, libre habambuhay, may bayad na module lang habang lumalaki ka." },
     { "icon": "globe", "title": "Arabic-first", "desc": "Buong right-to-left na Arabic na interface at dokumento, dagdag ang Ingles, Hindi, Bengali at Urdu." },
     { "icon": "card", "title": "Bayad na handa sa Gulf", "desc": "Kasama na ang Paymob at mga regional na gateway, may native na OMR, AED at SAR at naka-preset na naa-adjust na GCC VAT." }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "Libreng-habambuhay na plan", "values": [true, true] },
+    { "feature": "Libreng-habambuhay na plan", "values": [true, "15 dokumento"] },
     { "feature": "Panimulang presyo", "values": ["Libre", "Libre, may bayad na tier"] },
-    { "feature": "Multi-currency", "values": [true, true] },
-    { "feature": "Lokal na bayad (Paymob)", "values": [true, "Depende sa rehiyon"] },
-    { "feature": "Preset na naa-adjust na GCC VAT", "values": [true, "Naa-adjust"] },
-    { "feature": "Native na OMR / AED / SAR", "values": [true, "Naa-adjust"] },
-    { "feature": "Imbentaryo, HR at manufacturing", "values": ["Modular na add-on", "Nakatuon sa invoicing"] }
+    { "feature": "Multi-currency", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Magandang alternatibo ba sa Refrens ang Paper & Pen?", "a": "Oo, lalo na para sa mga negosyo sa Gulf at nagsasalita ng Arabic. Parehong libre sa simula, pero nagdadagdag ang Paper & Pen ng totoong Arabic na interface, native na Gulf currency, naka-preset na naa-adjust na GCC VAT at bayad sa Paymob." },

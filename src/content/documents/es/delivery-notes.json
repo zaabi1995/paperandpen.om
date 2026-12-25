@@ -9,7 +9,7 @@
   "heroEyebrow": "Albaranes de entrega",
   "heroTitle": "Envía siempre con un <em class=\"text-copper-400 not-italic\">albarán de entrega</em> claro",
   "heroSubtitle": "Detalla la mercancía que entregas, obtén la prueba de entrega al recibirla y luego convierte el albarán en factura con un clic. Funciona en cualquier lugar.",
-  "heroBullets": ["Gratis para siempre", "Prueba de entrega", "Conviértelo en factura"],
+  "heroBullets": ["{{price:delivery}}", "Prueba de entrega", "Conviértelo en factura"],
   "features": [
     { "icon": "truck", "title": "Documento de despacho", "desc": "Detalla los artículos y cantidades enviados, con o sin precios, en un albarán limpio y con tu marca." },
     { "icon": "check", "title": "Prueba de entrega", "desc": "Registra quién recibió la mercancía y cuándo, para que ninguna entrega se discuta." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "¿Qué diferencia hay entre un albarán de entrega y una factura?", "a": "Un albarán detalla y confirma la mercancía entregada, sin pedir pago. Una factura solicita el pago. Puedes convertir un albarán en factura con un clic." },
-    { "q": "¿El creador de albaranes es gratis?", "a": "Sí. Crear, enviar y controlar albaranes de entrega es gratis para siempre en Paper & Pen." },
+    { "q": "¿El creador de albaranes es gratis?", "a": "Es un complemento de pago opcional. {{price:delivery}}. Empieza con la facturación gratis y añade stock, nóminas y contabilidad solo cuando los necesites." },
     { "q": "¿Un albarán puede ocultar los precios?", "a": "Sí. Elige mostrar precios o solo cantidades, algo útil cuando el almacén o el mensajero no deben ver los precios." },
     { "q": "¿Registra la prueba de entrega?", "a": "Sí. Registra quién recibió la mercancía y cuándo, para que nadie discuta la entrega más adelante." },
     { "q": "¿Un albarán actualiza mi stock?", "a": "Con el módulo opcional de Inventario, un albarán puede reducir el stock automáticamente cuando sale la mercancía." }

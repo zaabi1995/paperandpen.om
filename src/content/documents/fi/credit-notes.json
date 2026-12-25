@@ -9,7 +9,7 @@
   "heroEyebrow": "Hyvityslaskut",
   "heroTitle": "Laadi <em class=\"text-copper-400 not-italic\">hyvityslaskut</em> oikein",
   "heroSubtitle": "Oikaise laskua palautuksen, hyvityksen tai korjauksen vuoksi oikealla hyvityslaskulla, selkeällä kirjausketjulla ja automaattisella kirjanpitoviennillä. Millä tahansa valuutalla.",
-  "heroBullets": ["Ilmainen ikuisesti", "Linkitetty alkuperäiseen laskuun", "Kirjaa oikean viennin"],
+  "heroBullets": ["{{price:accounting}}", "Linkitetty alkuperäiseen laskuun", "Kirjaa oikean viennin"],
   "features": [
     { "icon": "doc", "title": "Oikea hyvitystosite", "desc": "Numeroitu hyvityslasku, joka on linkitetty alkuperäiseen laskuun, ei koskaan huomaamaton muokkaus." },
     { "icon": "refresh", "title": "Oikaisee saldon", "desc": "Pienentää asiakkaan saldoa ja peruu veron oikein hyvitetystä summasta." },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "Mihin hyvityslaskua käytetään?", "a": "Asiakkaan laskulla olevan velan pienentämiseen tai mitätöimiseen, tyypillisesti palautuksissa, hyvityksissä, ylilaskutuksissa tai korjauksissa. Se kumoaa laskun sen sijaan, että poistaisi sen." },
-    { "q": "Onko hyvityslaskujen tekeminen ilmaista?", "a": "Kyllä. Hyvityslaskujen laatiminen ja seuranta on Paper & Penissä ilmaista ikuisesti." },
+    { "q": "Onko hyvityslaskujen tekeminen ilmaista?", "a": "Se on valinnainen maksullinen lisäosa. {{price:accounting}}. Aloita ilmaisella laskutuksella ja lisää varasto, palkat ja kirjanpito vasta, kun tarvitset niitä." },
     { "q": "Peruuttaako hyvityslasku ALV:n?", "a": "Kyllä. Paper & Pen peruu veron hyvitetystä verottomasta summasta automaattisesti, joten ALV- tai GST-asemasi pysyy oikeana." },
     { "q": "Voinko hyvittää vain osan laskusta?", "a": "Kyllä. Hyvitä koko lasku tai vain valitut rivit ja määrät. Asiakkaan saldo oikaistaan vastaavasti." },
     { "q": "Mitä eroa on hyvityslaskulla ja veloituslaskulla?", "a": "Myyjä laatii hyvityslaskun pienentääkseen asiakkaan velkaa. Veloituslaskun laatii tyypillisesti ostaja (tai sillä kasvatetaan velkaa), esimerkiksi liikamaksun takaisinperintään tai lisäsumman veloittamiseen." }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "Laadi hyvityslasku luottavaisin mielin",
   "ctaSub": "Luo ilmainen Paper & Pen -työtila ja oikaise mikä tahansa lasku oikealla, tarkastettavalla hyvityslaskulla sekunneissa."
 }

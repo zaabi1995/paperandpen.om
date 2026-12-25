@@ -27,9 +27,12 @@
     { "feature": "Antara muka bahasa Arab RTL", "values": [true, true] },
     { "feature": "Pelbagai mata wang", "values": [true, true] },
     { "feature": "Antara muka pelbagai bahasa (5)", "values": [true, "AR / EN"] },
-    { "feature": "Bayaran tempatan (Paymob)", "values": [true, "Berbeza-beza"] },
+    { "feature": "Bayaran tempatan (Paymob)", "values": [true, "Stripe"] },
     { "feature": "Pratetap VAT boleh laras Teluk (GCC)", "values": [true, true] },
     { "feature": "Inventori, HR & pembuatan", "values": ["Tambahan modular", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Adakah Paper & Pen alternatif Wafeq yang baik?", "a": "Ya. Ia menawarkan kekuatan bahasa Arab yang sama, tetapi bermula secara percuma dan berkembang menjadi ERP penuh dengan inventori, HR dan pembuatan, bukan perakaunan semata-mata. Wafeq kekal pilihan kukuh untuk perakaunan awan yang tertumpu." },

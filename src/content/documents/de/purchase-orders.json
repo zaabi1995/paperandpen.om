@@ -8,8 +8,8 @@
   "keywords": "Bestellung, Bestellung erstellen, Einkaufsbestellung, Bestellsoftware, Bestellung kostenlos, Lieferantenbestellung, Bestellung zu Rechnung",
   "heroEyebrow": "Bestellungen",
   "heroTitle": "Bestellen Sie bei Lieferanten mit echten <em class=\"text-copper-400 not-italic\">Bestellungen</em>",
-  "heroSubtitle": "Erstellen, freigeben und senden Sie Bestellungen an Lieferanten in jeder Währung, und gleichen Sie sie mit Lieferungen und Rechnungen ab, mit sauberem Prüfpfad. Für immer kostenlos.",
-  "heroBullets": ["Für immer kostenlos", "Freigabe vor dem Senden", "Abgleich mit Lieferantenrechnungen"],
+  "heroSubtitle": "Erstellen, freigeben und senden Sie Bestellungen an Lieferanten in jeder Währung, und gleichen Sie sie mit Lieferungen und Rechnungen ab, mit sauberem Prüfpfad.",
+  "heroBullets": ["{{price:inventory}}", "Freigabe vor dem Senden", "Abgleich mit Lieferantenrechnungen"],
   "features": [
     { "icon": "cart", "title": "Bestellungen mit Ihrem Logo", "desc": "Stellen Sie Lieferanten klare, nummerierte Bestellungen mit Ihren Bedingungen und Lieferangaben aus." },
     { "icon": "check", "title": "Freigabe vor dem Senden", "desc": "Leiten Sie Bestellungen zur internen Freigabe weiter, damit nichts ohne Zustimmung bestellt wird." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Wofür ist eine Bestellung da?", "a": "Sie fordert bei einem Lieferanten förmlich Waren oder Leistungen zu einem vereinbarten Preis an, steuert Ausgaben über die Freigabe und gibt dem Lieferanten eine Referenz für seine Rechnung." },
-    { "q": "Ist die Software für Bestellungen kostenlos?", "a": "Ja. Bestellungen erstellen, freigeben und verfolgen ist in Paper & Pen für immer kostenlos." },
+    { "q": "Ist die Software für Bestellungen kostenlos?", "a": "Es ist ein optionales, kostenpflichtiges Zusatzmodul. {{price:inventory}}. Starten Sie mit kostenlosen Rechnungen und fügen Sie Lager, Lohn und Buchhaltung erst hinzu, wenn Sie sie brauchen." },
     { "q": "Kann ich eine Bestellung vor dem Senden freigeben?", "a": "Ja. Leiten Sie Bestellungen zur internen Freigabe weiter, damit nichts ohne die richtige Zustimmung bestellt wird." },
     { "q": "Kann ich eine Bestellung mit einer Lieferantenrechnung abgleichen?", "a": "Ja. Machen Sie aus einer erhaltenen Bestellung eine Lieferantenrechnung und gleichen Sie sie dreifach mit Bestellung und Wareneingang ab, um Abweichungen zu finden." },
     { "q": "Aktualisiert der Wareneingang zu einer Bestellung meinen Bestand?", "a": "Mit dem optionalen Modul Lager erhöht der Wareneingang zu einer Bestellung den Bestand automatisch." }

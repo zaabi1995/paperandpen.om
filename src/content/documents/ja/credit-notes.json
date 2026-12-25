@@ -10,7 +10,7 @@
   "heroTitle": "<em class=\"text-copper-400 not-italic\">クレジットノート</em>を正しく発行",
   "heroSubtitle": "返品、返金、訂正による請求書の調整を、正式なクレジットノート、明確な監査証跡、自動の会計仕訳で行えます。あらゆる通貨に対応しています。",
   "heroBullets": [
-    "永久無料",
+    "{{price:accounting}}",
     "元の請求書にひも付け",
     "正しい仕訳を自動記帳"
   ],
@@ -77,7 +77,7 @@
     },
     {
       "q": "クレジットノートの作成は無料ですか？",
-      "a": "はい。Paper & Pen ではクレジットノートの発行と管理は永久無料です。"
+      "a": "有料の追加モジュールです。{{price:accounting}}。まずは無料の請求書から始め、在庫、給与、会計は必要になったときだけ追加できます。"
     },
     {
       "q": "クレジットノートで消費税は取り消されますか？",
@@ -93,7 +93,7 @@
     }
   ],
   "related": [
-    "/invoicing/invoices",
+    "/tools/free-credit-note-generator", "/invoicing/invoices",
     "/invoicing/debit-notes",
     "/invoicing/payment-receipts",
     "/features/accounting",

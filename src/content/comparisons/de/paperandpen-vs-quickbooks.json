@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Tarif für immer kostenlos", "values": [true, false] },
-    { "feature": "Einstiegspreis", "values": ["Kostenlos", "Monatsabo"] },
-    { "feature": "Arabische Oberfläche von rechts nach links", "values": [true, "Eingeschränkt"] },
-    { "feature": "Mehrere Währungen", "values": [true, "Höhere Tarife"] },
-    { "feature": "Oberfläche in mehreren Sprachen (5)", "values": [true, "Eingeschränkt"] },
-    { "feature": "Lokale Zahlungen (Paymob)", "values": [true, "Unterschiedlich"] },
-    { "feature": "Voreinstellung für einstellbare GCC-MwSt.", "values": [true, "Einstellbar"] },
-    { "feature": "Lager, Personal & Fertigung", "values": ["Modulare Zusätze", "Zusatzmodule / höhere Tarife"] }
+    { "feature": "Einstiegspreis", "values": ["Kostenlos", "OMR 8.843"] },
+    { "feature": "Arabische Oberfläche von rechts nach links", "values": [true, true] },
+    { "feature": "Mehrere Währungen", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Oberfläche in mehreren Sprachen (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Ist Paper & Pen eine gute Alternative zu QuickBooks?", "a": "Ja, besonders in den GCC-Staaten und für arabischsprachige Teams, die einen kostenlosen Kern für Rechnungen und native Golfwährungen wollen. QuickBooks ist in seinen Kernmärkten hervorragend, hat aber keinen für immer kostenlosen Tarif und nur eingeschränkte arabische Unterstützung." },
+    { "q": "Ist Paper & Pen eine gute Alternative zu QuickBooks?", "a": "Ja, besonders in den GCC-Staaten und für arabischsprachige Teams, die einen kostenlosen Kern für Rechnungen und native Golfwährungen wollen. QuickBooks ist in seinen Kernmärkten hervorragend, hat aber keinen für immer kostenlosen Tarif." },
     { "q": "Ist Paper & Pen im Gegensatz zu QuickBooks kostenlos?", "a": "Vertrieb und Rechnungen sind für immer kostenlos, ohne Monatsabo. Sie zahlen nur für optionale Module wie Lager, Personal oder Buchhaltung." },
     { "q": "Kann Paper & Pen mehrere Währungen?", "a": "Ja, schon im kostenlosen Kern. Sie können in OMR, AED, SAR, USD, EUR und mehr abrechnen, mit den richtigen Dezimalstellen je Dokument." },
     { "q": "Können Kunden Rechnungen per Karte bezahlen?", "a": "Ja. Paymob und regionale Zahlungsanbieter sind eingebaut, damit Kunden in den GCC-Staaten und darüber hinaus über den Rechnungslink zahlen." },

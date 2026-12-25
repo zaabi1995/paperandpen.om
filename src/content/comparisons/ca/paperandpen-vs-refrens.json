@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens és una suite de facturació i gestió capaç i gratuïta per començar. Paper & Pen iguala aquesta generositat i hi afegeix una interfície en àrab de veritat, monedes del Golf, l'IVA del GCC i pagaments locals. Una comparativa honesta.",
   "heroBullets": ["Vendes i Facturació gratis per sempre", "Interfície en àrab de dreta a esquerra de veritat", "OMR, AED, SAR i Paymob natius"],
   "features": [
-    { "icon": "check", "title": "Gratuït per començar", "desc": "Facturació il·limitada gratis per sempre, com Refrens, amb mòduls de pagament només a mesura que creixes." },
+    { "icon": "check", "title": "Gratuït per començar", "desc": "Facturació il·limitada gratis per sempre, amb mòduls de pagament només a mesura que creixes." },
     { "icon": "globe", "title": "Primer en àrab", "desc": "Interfície i documents en àrab completament de dreta a esquerra, a més d'anglès, hindi, bengalí i urdú." },
     { "icon": "card", "title": "Pagaments a punt per al Golf", "desc": "Paymob i passarel·les regionals integrades, amb OMR, AED i SAR natius i l'IVA configurable del GCC predefinit." }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "Pla gratuït per sempre", "values": [true, true] },
+    { "feature": "Pla gratuït per sempre", "values": [true, "15 documents"] },
     { "feature": "Preu inicial", "values": ["Gratis", "Gratis, amb plans de pagament"] },
-    { "feature": "Multimoneda", "values": [true, true] },
-    { "feature": "Pagaments locals (Paymob)", "values": [true, "Segons la regió"] },
-    { "feature": "IVA configurable del GCC predefinit", "values": [true, "Configurable"] },
-    { "feature": "OMR / AED / SAR natius", "values": [true, "Configurable"] },
-    { "feature": "Inventari, RH i producció", "values": ["Complements modulars", "Centrat en la facturació"] }
+    { "feature": "Multimoneda", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen és una bona alternativa a Refrens?", "a": "Sí, sobretot per a empreses del Golf i de parla àrab. Tots dos comencen gratis, però Paper & Pen hi afegeix una interfície en àrab de veritat, monedes del Golf natives, l'IVA configurable del GCC predefinit i pagaments per Paymob." },

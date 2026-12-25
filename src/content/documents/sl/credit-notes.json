@@ -9,7 +9,7 @@
   "heroEyebrow": "Dobropisi",
   "heroTitle": "Izdajajte <em class=\"text-copper-400 not-italic\">dobropise</em> na pravi način",
   "heroSubtitle": "Račun popravite zaradi vračila blaga, povračila denarja ali napake s pravim dobropisom, jasno revizijsko sledjo in samodejnim knjiženjem. V kateri koli valuti.",
-  "heroBullets": ["Brezplačno za vedno", "Povezan z izvirnim računom", "Knjiži pravilno postavko"],
+  "heroBullets": ["{{price:accounting}}", "Povezan z izvirnim računom", "Knjiži pravilno postavko"],
   "features": [
     { "icon": "doc", "title": "Pravi dokument o odobritvi", "desc": "Oštevilčen dobropis, povezan z izvirnim računom, nikoli tiho popravljanje." },
     { "icon": "refresh", "title": "Popravi stanje", "desc": "Zmanjša dolg stranke in pravilno stornira davek na odobreni znesek." },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "Za kaj se uporablja dobropis?", "a": "Za zmanjšanje ali preklic zneska, ki ga stranka dolguje po računu, običajno pri vračilu blaga, povračilu, preveč zaračunanem znesku ali popravkih. Račun pobota, ne izbriše ga." },
-    { "q": "Ali je izdajanje dobropisov brezplačno?", "a": "Da. Izdajanje in spremljanje dobropisov je v Paper & Pen brezplačno za vedno." },
+    { "q": "Ali je izdajanje dobropisov brezplačno?", "a": "To je izbirni plačljivi dodatek. {{price:accounting}}. Začnite z brezplačnimi računi, nato dodajte zaloge, plače in računovodstvo šele, ko jih potrebujete." },
     { "q": "Ali dobropis stornira DDV?", "a": "Da. Paper & Pen samodejno stornira davek na odobreni neto znesek, zato vaš položaj glede DDV ali GST ostane pravilen." },
     { "q": "Ali lahko odobrim le del računa?", "a": "Da. Odobrite celoten račun ali le posamezne postavke in količine. Stanje stranke se ustrezno prilagodi." },
     { "q": "Kakšna je razlika med dobropisom in bremepisom?", "a": "Dobropis izda prodajalec, da zmanjša znesek, ki ga stranka dolguje. Bremepis običajno izda kupec (ali se izda za povečanje dolgovanega zneska), na primer za vračilo preplačila ali zaračunanje dodatnega zneska." }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "Izdajte dobropis brez skrbi",
   "ctaSub": "Ustvarite brezplačen delovni prostor Paper & Pen in vsak račun v nekaj sekundah popravite s pravim, preverljivim dobropisom."
 }

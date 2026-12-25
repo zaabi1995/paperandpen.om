@@ -9,7 +9,7 @@
   "heroEyebrow": "Følgesedler",
   "heroTitle": "Send varer med en tydelig <em class=\"text-copper-400 not-italic\">følgeseddel</em> hver gang",
   "heroSubtitle": "List opp varene du leverer, få leveringsbekreftelse ved mottak og gjør følgeseddelen om til faktura med ett klikk. Fungerer overalt.",
-  "heroBullets": ["Gratis for alltid", "Leveringsbekreftelse", "Gjør om til faktura"],
+  "heroBullets": ["{{price:delivery}}", "Leveringsbekreftelse", "Gjør om til faktura"],
   "features": [
     { "icon": "truck", "title": "Dokument for utsendelse", "desc": "List opp varer og antall som sendes, med eller uten priser, på en ryddig seddel med din logo." },
     { "icon": "check", "title": "Leveringsbekreftelse", "desc": "Registrer hvem som tok imot varene og når, så leveringer aldri blir omstridt." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Hva er forskjellen på en følgeseddel og en faktura?", "a": "En følgeseddel lister opp og bekrefter leverte varer, uten krav om betaling. En faktura ber om betaling. Du kan gjøre en følgeseddel om til faktura med ett klikk." },
-    { "q": "Er det gratis å lage følgesedler?", "a": "Ja. Å lage, sende og følge opp følgesedler er gratis for alltid i Paper & Pen." },
+    { "q": "Er det gratis å lage følgesedler?", "a": "Det er et valgfritt betalt tillegg. {{price:delivery}}. Start med gratis fakturering, og legg til lager, lønn og regnskap først når du trenger det." },
     { "q": "Kan en følgeseddel skjule priser?", "a": "Ja. Velg om priser vises eller bare antall. Det er nyttig når lageret eller budet ikke skal se prisene." },
     { "q": "Får jeg leveringsbekreftelse?", "a": "Ja. Registrer hvem som tok imot varene og når, så en levering aldri blir omstridt senere." },
     { "q": "Oppdaterer en følgeseddel lagerbeholdningen?", "a": "Med den valgfrie Lager-modulen kan en følgeseddel redusere lagerbeholdningen automatisk når varene sendes ut." }

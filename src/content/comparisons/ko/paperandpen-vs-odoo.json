@@ -25,10 +25,15 @@
     { "feature": "평생 무료 플랜", "values": [true, "앱 하나만 쓰는 무료 등급"] },
     { "feature": "시작 가격", "values": ["무료", "$0, 1 app"] },
     { "feature": "다중 통화", "values": [true, true] },
-    { "feature": "현지 결제 (Paymob)", "values": [true, "설정을 통해"] },
+    { "feature": "현지 결제 (Paymob)", "values": [true, true] },
     { "feature": "걸프 설정 가능 부가가치세 기본 설정", "values": [true, true] },
     { "feature": "전체 ERP 모듈", "values": ["모듈형 추가 기능", true] },
     { "feature": "적합한 대상", "values": ["간단하고 무료를 원하는 중소기업", "복잡하고 맞춤화된 운영"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen은 좋은 Odoo 대안인가요?", "a": "네, 무료로 시작해 빠르게 도입하고 아랍어로 일하고 싶은 중소기업에는 그렇습니다. 구축 예산이 있고 매우 복잡하며 맞춤화가 많은 운영에는 Odoo가 여전히 더 강한 선택입니다." },

@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens adalah rangkaian faktur dan bisnis yang mumpuni dan gratis untuk mulai. Paper & Pen menyamai kemurahan paket gratisnya dan menambahkan antarmuka bahasa Arab yang sesungguhnya, mata uang Teluk, PPN GCC dan pembayaran lokal. Perbandingan yang jujur.",
   "heroBullets": ["Penjualan & Faktur gratis selamanya", "Antarmuka Arab RTL yang sesungguhnya", "OMR, AED, SAR bawaan dan Paymob"],
   "features": [
-    { "icon": "check", "title": "Gratis untuk mulai", "desc": "Faktur tanpa batas gratis selamanya, seperti Refrens, dengan modul berbayar hanya seiring bisnis tumbuh." },
+    { "icon": "check", "title": "Gratis untuk mulai", "desc": "Faktur tanpa batas gratis selamanya, dengan modul berbayar hanya seiring bisnis tumbuh." },
     { "icon": "globe", "title": "Utamakan Arab", "desc": "Antarmuka dan dokumen bahasa Arab penuh dari kanan ke kiri, ditambah Inggris, Hindi, Bengali dan Urdu." },
     { "icon": "card", "title": "Pembayaran siap Teluk", "desc": "Paymob dan gateway regional sudah terpasang, dengan OMR, AED dan SAR bawaan serta preset PPN GCC yang bisa diatur." }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "Paket gratis selamanya", "values": [true, true] },
+    { "feature": "Paket gratis selamanya", "values": [true, "15 dokumen"] },
     { "feature": "Harga awal", "values": ["Gratis", "Gratis, ada paket berbayar"] },
-    { "feature": "Multimata uang", "values": [true, true] },
-    { "feature": "Pembayaran lokal (Paymob)", "values": [true, "Bervariasi per wilayah"] },
-    { "feature": "Preset PPN GCC yang bisa diatur", "values": [true, "Bisa diatur"] },
-    { "feature": "OMR / AED / SAR bawaan", "values": [true, "Bisa diatur"] },
-    { "feature": "Inventaris, SDM & manufaktur", "values": ["Add-on modular", "Fokus faktur"] }
+    { "feature": "Multimata uang", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Apakah Paper & Pen alternatif Refrens yang baik?", "a": "Ya, terutama untuk bisnis di Teluk dan yang berbahasa Arab. Keduanya gratis untuk mulai, tetapi Paper & Pen menambahkan antarmuka bahasa Arab yang sesungguhnya, mata uang Teluk bawaan, preset PPN GCC yang bisa diatur dan pembayaran Paymob." },

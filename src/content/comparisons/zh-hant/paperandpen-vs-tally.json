@@ -25,8 +25,10 @@
     { "feature": "永久免費方案", "values": [true, false] },
     { "feature": "起始價格", "values": ["免費", "AED 78"] },
     { "feature": "雲端 / 瀏覽器存取", "values": [true, "附加元件"] },
-    { "feature": "多幣別", "values": [true, true] },
-    { "feature": "庫存與人資模組", "values": ["模組化附加元件", "有庫存，人資有限"] }
+    { "feature": "多幣別", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "tallysolutions.com/mena/buy-tally", "url": "https://tallysolutions.com/mena/buy-tally/", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen 是好的 Tally 替代方案嗎？", "a": "是的，如果您想要雲端存取、線上收款和阿拉伯語介面，又不想購買授權。對於由訓練有素的操作人員離線完成的法定記帳，Tally 依然很強。" },

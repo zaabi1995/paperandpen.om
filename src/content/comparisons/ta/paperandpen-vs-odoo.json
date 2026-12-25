@@ -25,10 +25,15 @@
     { "feature": "எப்போதும் இலவசத் திட்டம்", "values": [true, "ஒரு ஆப் இலவச நிலை"] },
     { "feature": "தொடக்க விலை", "values": ["இலவசம்", "$0, 1 app"] },
     { "feature": "பல நாணயம்", "values": [true, true] },
-    { "feature": "உள்ளூர் கட்டணங்கள் (Paymob)", "values": [true, "அமைப்பின் மூலம்"] },
+    { "feature": "உள்ளூர் கட்டணங்கள் (Paymob)", "values": [true, true] },
     { "feature": "GCC அமைக்கக்கூடிய வாட் முன்னமைவு", "values": [true, true] },
     { "feature": "முழு ERP மாட்யூல்கள்", "values": ["மாட்யூலர் கூடுதல் இணைப்புகள்", true] },
     { "feature": "சிறந்த பொருத்தம்", "values": ["எளிமையும் இலவசமும் விரும்பும் SMB-கள்", "சிக்கலான, தனிப்பயன் செயல்பாடுகள்"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen நல்ல Odoo மாற்றா?", "a": "ஆம், இலவசமாகத் தொடங்கி, விரைவாக நேரலைக்கு வந்து, அரபு மொழியில் வேலை செய்ய விரும்பும் சிறு, நடுத்தர வணிகங்களுக்கு. செயல்படுத்தல் பட்ஜெட்டுடன் கூடிய மிகச் சிக்கலான, அதிகம் தனிப்பயனாக்கப்பட்ட செயல்பாடுகளுக்கு Odoo வலுவான தேர்வாகவே உள்ளது." },

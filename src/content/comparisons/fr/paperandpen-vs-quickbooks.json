@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Offre gratuite pour toujours", "values": [true, false] },
-    { "feature": "Prix de départ", "values": ["Gratuit", "Abonnement mensuel"] },
-    { "feature": "Interface en arabe RTL", "values": [true, "Limitée"] },
-    { "feature": "Multidevise", "values": [true, "Offres supérieures"] },
-    { "feature": "Interface multilingue (5)", "values": [true, "Limitée"] },
-    { "feature": "Paiements locaux (Paymob)", "values": [true, "Variable"] },
-    { "feature": "Préréglage TVA configurable du Golfe", "values": [true, "Paramétrable"] },
-    { "feature": "Stocks, RH et production", "values": ["Modules optionnels", "Modules ou offres supérieures"] }
+    { "feature": "Prix de départ", "values": ["Gratuit", "OMR 8.843"] },
+    { "feature": "Interface en arabe RTL", "values": [true, true] },
+    { "feature": "Multidevise", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Interface multilingue (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Paper & Pen est-il une bonne alternative à QuickBooks ?", "a": "Oui, surtout dans le Golfe et pour les équipes arabophones qui veulent un socle de facturation gratuit et les devises du Golfe natives. QuickBooks est excellent sur ses marchés principaux, mais il n'a pas d'offre gratuite pour toujours et sa prise en charge de l'arabe est limitée." },
+    { "q": "Paper & Pen est-il une bonne alternative à QuickBooks ?", "a": "Oui, surtout dans le Golfe et pour les équipes arabophones qui veulent un socle de facturation gratuit et les devises du Golfe natives. QuickBooks est excellent sur ses marchés principaux, mais il n'a pas d'offre gratuite pour toujours." },
     { "q": "Paper & Pen est-il gratuit, contrairement à QuickBooks ?", "a": "Les ventes et la facturation sont gratuites pour toujours, sans abonnement mensuel. Vous ne payez que les modules optionnels comme les Stocks, les RH ou la Comptabilité." },
     { "q": "Paper & Pen gère-t-il le multidevise ?", "a": "Oui, dès le socle gratuit. Vous pouvez facturer en OMR, AED, SAR, USD, EUR et bien d'autres, avec les bonnes décimales sur chaque document." },
     { "q": "Les clients peuvent-ils payer leurs factures par carte ?", "a": "Oui. Paymob et des passerelles régionales sont intégrés : vos clients, dans le Golfe et au-delà, paient depuis le lien de la facture." },

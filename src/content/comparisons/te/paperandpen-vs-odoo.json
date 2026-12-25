@@ -25,10 +25,15 @@
     { "feature": "ఎప్పటికీ ఉచిత ప్లాన్", "values": [true, "ఒక యాప్ ఉచిత టైర్"] },
     { "feature": "ప్రారంభ ధర", "values": ["ఉచితం", "$0, 1 app"] },
     { "feature": "బహుళ కరెన్సీ", "values": [true, true] },
-    { "feature": "స్థానిక చెల్లింపులు (Paymob)", "values": [true, "కాన్ఫిగరేషన్ ద్వారా"] },
+    { "feature": "స్థానిక చెల్లింపులు (Paymob)", "values": [true, true] },
     { "feature": "GCC కాన్ఫిగర్ చేయగల వ్యాట్ ప్రీసెట్", "values": [true, true] },
     { "feature": "పూర్తి ERP మాడ్యూళ్లు", "values": ["మాడ్యులర్ యాడ్-ఆన్‌లు", true] },
     { "feature": "ఎవరికి సరిపోతుంది", "values": ["సరళమైనది, ఉచితమైనది కోరుకునే SMBలు", "సంక్లిష్ట, కస్టమైజ్ చేసిన కార్యకలాపాలు"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen మంచి Odoo ప్రత్యామ్నాయమా?", "a": "అవును, ఉచితంగా ప్రారంభించి, వేగంగా లైవ్ అయి, అరబిక్‌లో పనిచేయాలనుకునే చిన్న, మధ్యతరహా వ్యాపారాలకు. ఇంప్లిమెంటేషన్ బడ్జెట్‌తో అత్యంత సంక్లిష్టమైన, భారీగా కస్టమైజ్ చేసిన కార్యకలాపాలకు Odoo బలమైన ఎంపికగా ఉంటుంది." },

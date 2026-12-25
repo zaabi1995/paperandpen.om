@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Plan gratis para siempre", "values": [true, false] },
-    { "feature": "Precio inicial", "values": ["Gratis", "Suscripción mensual"] },
-    { "feature": "Interfaz en árabe de derecha a izquierda", "values": [true, "Limitada"] },
-    { "feature": "Multimoneda", "values": [true, "Planes superiores"] },
-    { "feature": "Interfaz multilingüe (5)", "values": [true, "Limitada"] },
-    { "feature": "Pagos locales (Paymob)", "values": [true, "Varía"] },
-    { "feature": "IVA del CCG configurable de serie", "values": [true, "Configurable"] },
-    { "feature": "Inventario, RR. HH. y fabricación", "values": ["Complementos modulares", "Complementos / planes superiores"] }
+    { "feature": "Precio inicial", "values": ["Gratis", "OMR 8.843"] },
+    { "feature": "Interfaz en árabe de derecha a izquierda", "values": [true, true] },
+    { "feature": "Multimoneda", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Interfaz multilingüe (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "¿Paper & Pen es una buena alternativa a QuickBooks?", "a": "Sí, sobre todo en el CCG y para equipos de habla árabe que quieren un núcleo de facturación gratis y monedas del Golfo nativas. QuickBooks es excelente en sus mercados principales, pero no tiene un plan gratis para siempre y su soporte de árabe es limitado." },
+    { "q": "¿Paper & Pen es una buena alternativa a QuickBooks?", "a": "Sí, sobre todo en el CCG y para equipos de habla árabe que quieren un núcleo de facturación gratis y monedas del Golfo nativas. QuickBooks es excelente en sus mercados principales, pero no tiene un plan gratis para siempre." },
     { "q": "¿Paper & Pen es gratis, a diferencia de QuickBooks?", "a": "Ventas y facturación son gratis para siempre, sin suscripción mensual. Solo pagas los módulos opcionales, como Inventario, RR. HH. o Contabilidad." },
     { "q": "¿Paper & Pen trabaja con varias monedas?", "a": "Sí, en el núcleo gratis. Puedes facturar en OMR, AED, SAR, USD, EUR y más, con los decimales correctos en cada documento." },
     { "q": "¿Los clientes pueden pagar las facturas con tarjeta?", "a": "Sí. Paymob y otras pasarelas regionales vienen integradas, así los clientes de todo el CCG y de fuera pagan desde el enlace de la factura." },

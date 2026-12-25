@@ -27,9 +27,12 @@
     { "feature": "Арабський інтерфейс RTL", "values": [true, true] },
     { "feature": "Мультивалютність", "values": [true, true] },
     { "feature": "Багатомовний інтерфейс (5)", "values": [true, "AR / EN"] },
-    { "feature": "Місцеві платежі (Paymob)", "values": [true, "Залежить"] },
+    { "feature": "Місцеві платежі (Paymob)", "values": [true, "Stripe"] },
     { "feature": "Готовий налаштовуваний ПДВ країн Затоки", "values": [true, true] },
     { "feature": "Склад, HR і виробництво", "values": ["Модульні доповнення", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Чи Paper & Pen добра альтернатива Wafeq?", "a": "Так. Він має ту саму силу з арабською насамперед, але стартує безкоштовно й розширюється до повноцінної ERP зі складом, HR і виробництвом, а не лише бухгалтерією. Wafeq лишається сильним вибором для зосередженої хмарної бухгалтерії." },

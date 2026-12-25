@@ -25,10 +25,15 @@
     { "feature": "എന്നും സൗജന്യ പ്ലാൻ", "values": [true, "ഒരു ആപ്പ് സൗജന്യ ടയർ"] },
     { "feature": "ആരംഭ വില", "values": ["സൗജന്യം", "$0, 1 app"] },
     { "feature": "ബഹു കറൻസി", "values": [true, true] },
-    { "feature": "പ്രാദേശിക പേയ്മെന്റുകൾ (Paymob)", "values": [true, "കോൺഫിഗറേഷൻ വഴി"] },
+    { "feature": "പ്രാദേശിക പേയ്മെന്റുകൾ (Paymob)", "values": [true, true] },
     { "feature": "GCC ക്രമീകരിക്കാവുന്ന VAT പ്രീസെറ്റ്", "values": [true, true] },
     { "feature": "സമ്പൂർണ്ണ ERP മൊഡ്യൂളുകൾ", "values": ["മോഡുലാർ ആഡ് ഓണുകൾ", true] },
     { "feature": "ഏറ്റവും അനുയോജ്യം", "values": ["ലളിതവും സൗജന്യവും ആഗ്രഹിക്കുന്ന SMB-കൾ", "സങ്കീർണ്ണവും കസ്റ്റമൈസ് ചെയ്തതുമായ പ്രവർത്തനങ്ങൾ"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen ഒരു നല്ല Odoo ബദലാണോ?", "a": "അതെ, സൗജന്യമായി തുടങ്ങാനും വേഗത്തിൽ ലൈവ് ആകാനും അറബിയിൽ ജോലി ചെയ്യാനും ആഗ്രഹിക്കുന്ന ചെറുകിട, ഇടത്തരം ബിസിനസുകൾക്ക്. ഇംപ്ലിമെന്റേഷൻ ബജറ്റുള്ള, വളരെ സങ്കീർണ്ണവും വൻതോതിൽ കസ്റ്റമൈസ് ചെയ്തതുമായ പ്രവർത്തനങ്ങൾക്ക് Odoo ശക്തമായ തിരഞ്ഞെടുപ്പായി തുടരുന്നു." },

@@ -9,7 +9,7 @@
   "heroEyebrow": "Szállítólevelek",
   "heroTitle": "Szállítson minden alkalommal átlátható <em class=\"text-copper-400 not-italic\">szállítólevéllel</em>",
   "heroSubtitle": "Sorolja fel a kiszállított árut, rögzítse az átvételt, majd alakítsa a szállítólevelet egy kattintással számlává. Bárhol működik.",
-  "heroBullets": ["Örökre ingyenes", "Átvételi igazolás", "Átalakítás számlává"],
+  "heroBullets": ["{{price:delivery}}", "Átvételi igazolás", "Átalakítás számlává"],
   "features": [
     { "icon": "truck", "title": "Áruküldési bizonylat", "desc": "Sorolja fel a kiszállított tételeket és mennyiségeket, árral vagy anélkül, letisztult, saját arculatú bizonylaton." },
     { "icon": "check", "title": "Átvételi igazolás", "desc": "Rögzítse, ki és mikor vette át az árut, így a szállítás soha nem lesz vitatott." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Mi a különbség a szállítólevél és a számla között?", "a": "A szállítólevél felsorolja és igazolja a kiszállított árut, fizetési felszólítás nélkül. A számla fizetést kér. A szállítólevelet egy kattintással számlává alakíthatja." },
-    { "q": "Ingyenes a szállítólevél-készítő?", "a": "Igen. A szállítólevelek készítése, küldése és követése örökre ingyenes a Paper & Pen-ben." },
+    { "q": "Ingyenes a szállítólevél-készítő?", "a": "Ez egy választható, fizetős kiegészítő modul. {{price:delivery}}. Kezdje ingyenes számlázással, majd csak akkor adjon hozzá készletet, bérszámfejtést és könyvelést, amikor szüksége van rájuk." },
     { "q": "Elrejtheti a szállítólevél az árakat?", "a": "Igen. Választhatja, hogy árakat vagy csak mennyiségeket mutat, ami hasznos, ha a raktár vagy a futár nem láthatja az árazást." },
     { "q": "Rögzíti az átvételi igazolást?", "a": "Igen. Rögzítse, ki és mikor vette át az árut, így egy szállítás később sem lesz vitatott." },
     { "q": "Frissíti a szállítólevél a készletemet?", "a": "A választható Készlet modullal a szállítólevél automatikusan csökkentheti a készletszintet, amikor az áru kimegy." }

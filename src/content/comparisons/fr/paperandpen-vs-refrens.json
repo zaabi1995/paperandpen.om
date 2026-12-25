@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens est une suite de facturation et de gestion performante, gratuite pour commencer. Paper & Pen offre la même générosité et ajoute une vraie interface en arabe, les devises du Golfe, la TVA du Golfe et les paiements locaux. Un comparatif honnête.",
   "heroBullets": ["Ventes et Facturation gratuit pour toujours", "Une vraie interface en arabe RTL", "OMR, AED, SAR et Paymob natifs"],
   "features": [
-    { "icon": "check", "title": "Gratuit pour commencer", "desc": "Facturation illimitée gratuite pour toujours, comme Refrens, avec des modules payants seulement quand vous grandissez." },
+    { "icon": "check", "title": "Gratuit pour commencer", "desc": "Facturation illimitée gratuite pour toujours, avec des modules payants seulement quand vous grandissez." },
     { "icon": "globe", "title": "Arabe d'abord", "desc": "Interface et documents entièrement en arabe, de droite à gauche, ainsi qu'en anglais, hindi, bengali et ourdou." },
     { "icon": "card", "title": "Paiements prêts pour le Golfe", "desc": "Paymob et des passerelles régionales intégrés, avec l'OMR, l'AED et le SAR natifs et le préréglage de TVA configurable du Golfe." }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "Offre gratuite pour toujours", "values": [true, true] },
+    { "feature": "Offre gratuite pour toujours", "values": [true, "15 documents"] },
     { "feature": "Prix de départ", "values": ["Gratuit", "Gratuit, offres payantes"] },
-    { "feature": "Multidevise", "values": [true, true] },
-    { "feature": "Paiements locaux (Paymob)", "values": [true, "Variable selon la région"] },
-    { "feature": "Préréglage TVA configurable du Golfe", "values": [true, "Paramétrable"] },
-    { "feature": "OMR / AED / SAR natifs", "values": [true, "Paramétrable"] },
-    { "feature": "Stocks, RH et production", "values": ["Modules optionnels", "Centré sur la facturation"] }
+    { "feature": "Multidevise", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen est-il une bonne alternative à Refrens ?", "a": "Oui, surtout pour les entreprises du Golfe et arabophones. Les deux sont gratuits pour commencer, mais Paper & Pen ajoute une vraie interface en arabe, les devises du Golfe natives, le préréglage de TVA configurable du Golfe et les paiements Paymob." },

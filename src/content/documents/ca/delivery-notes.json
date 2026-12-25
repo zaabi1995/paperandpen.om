@@ -9,7 +9,7 @@
   "heroEyebrow": "Albarans",
   "heroTitle": "Envia cada comanda amb un <em class=\"text-copper-400 not-italic\">albarà</em> clar",
   "heroSubtitle": "Llista la mercaderia que lliures, registra la prova de lliurament quan arriba i converteix l'albarà en factura amb un clic. Funciona a tot arreu.",
-  "heroBullets": ["Gratis per sempre", "Prova de lliurament", "Converteix-lo en factura"],
+  "heroBullets": ["{{price:delivery}}", "Prova de lliurament", "Converteix-lo en factura"],
   "features": [
     { "icon": "truck", "title": "Document d'expedició", "desc": "Llista els articles i les quantitats enviades, amb preus o sense, en un albarà net i amb la teva marca." },
     { "icon": "check", "title": "Prova de lliurament", "desc": "Registra qui ha rebut la mercaderia i quan, perquè cap lliurament quedi en dubte." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Quina diferència hi ha entre un albarà i una factura?", "a": "Un albarà llista i confirma la mercaderia lliurada, sense demanar cap pagament. Una factura demana el pagament. Pots convertir un albarà en factura amb un clic." },
-    { "q": "El creador d'albarans és gratuït?", "a": "Sí. Crear, enviar i seguir albarans és gratis per sempre a Paper & Pen." },
+    { "q": "El creador d'albarans és gratuït?", "a": "És un complement opcional de pagament. {{price:delivery}}. Comença amb la facturació gratuïta i afegeix estoc, nòmines i comptabilitat només quan els necessitis." },
     { "q": "Un albarà pot amagar els preus?", "a": "Sí. Tria si mostres preus o només quantitats, cosa útil quan el magatzem o el transportista no han de veure els preus." },
     { "q": "Registra la prova de lliurament?", "a": "Sí. Registra qui ha rebut la mercaderia i quan, perquè un lliurament no es pugui discutir més endavant." },
     { "q": "Un albarà actualitza l'estoc?", "a": "Amb el mòdul opcional d'Inventari, un albarà pot reduir els nivells d'estoc automàticament a mesura que surt la mercaderia." }

@@ -25,10 +25,15 @@
     { "feature": "แพ็กเกจฟรีตลอดไป", "values": [true, "แพ็กเกจฟรีสำหรับแอปเดียว"] },
     { "feature": "ราคาเริ่มต้น", "values": ["ฟรี", "$0, 1 app"] },
     { "feature": "หลายสกุลเงิน", "values": [true, true] },
-    { "feature": "การชำระเงินท้องถิ่น (Paymob)", "values": [true, "ผ่านการตั้งค่า"] },
+    { "feature": "การชำระเงินท้องถิ่น (Paymob)", "values": [true, true] },
     { "feature": "ค่าตั้งต้นภาษีมูลค่าเพิ่มที่ปรับได้สำหรับกลุ่มประเทศ GCC", "values": [true, true] },
     { "feature": "โมดูล ERP เต็มรูปแบบ", "values": ["ส่วนเสริมแบบโมดูล", true] },
     { "feature": "เหมาะที่สุดสำหรับ", "values": ["SMB ที่ต้องการความง่ายและฟรี", "การดำเนินงานที่ซับซ้อนและปรับแต่งมาก"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen เป็นทางเลือกแทน Odoo ที่ดีหรือไม่?", "a": "ใช่ สำหรับธุรกิจขนาดเล็กและขนาดกลางที่ต้องการเริ่มฟรี ใช้งานได้เร็ว และทำงานเป็นภาษาอาหรับ Odoo ยังคงเป็นตัวเลือกที่แข็งแกร่งกว่าสำหรับการดำเนินงานที่ซับซ้อนมากและปรับแต่งอย่างหนักซึ่งมีงบติดตั้งระบบ" },

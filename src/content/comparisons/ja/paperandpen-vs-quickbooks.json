@@ -70,56 +70,39 @@
       "feature": "開始価格",
       "values": [
         "無料",
-        "月額サブスクリプション"
+        "OMR 8.843"
       ]
     },
     {
       "feature": "アラビア語の右から左表示の画面",
       "values": [
         true,
-        "限定的"
+        true
       ]
     },
     {
       "feature": "多通貨",
       "values": [
         true,
-        "上位プラン"
+        "Essentials, OMR 13.073"
       ]
     },
     {
       "feature": "多言語の画面（5 言語）",
       "values": [
-        true,
-        "限定的"
-      ]
-    },
-    {
-      "feature": "地域の決済（Paymob）",
-      "values": [
-        true,
-        "場合による"
-      ]
-    },
-    {
-      "feature": "GCC の設定可能な VAT のプリセット",
-      "values": [
-        true,
-        "設定で対応"
-      ]
-    },
-    {
-      "feature": "在庫、人事、製造",
-      "values": [
-        "モジュール型の追加機能",
-        "追加機能 / 上位プラン"
+        "5",
+        "11"
       ]
     }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
     {
       "q": "Paper & Pen は QuickBooks の良い代替になりますか？",
-      "a": "はい。とくに GCC で、無料の請求書機能と湾岸の通貨への標準対応を求めるアラビア語話者のチームにとってはそうです。QuickBooks は主要市場では優れていますが、永久無料のプランはなく、アラビア語対応も限定的です。"
+      "a": "はい。とくに GCC で、無料の請求書機能と湾岸の通貨への標準対応を求めるアラビア語話者のチームにとってはそうです。QuickBooks は主要市場では優れていますが、永久無料のプランはありません。"
     },
     {
       "q": "QuickBooks と違って Paper & Pen は無料ですか？",

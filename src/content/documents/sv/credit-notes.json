@@ -9,7 +9,7 @@
   "heroEyebrow": "Kreditfakturor",
   "heroTitle": "Utfärda <em class=\"text-copper-400 not-italic\">kreditfakturor</em> på rätt sätt",
   "heroSubtitle": "Justera en faktura vid retur, återbetalning eller rättelse med en riktig kreditfaktura, en tydlig verifieringskedja och en automatisk bokföringspost. I valfri valuta.",
-  "heroBullets": ["Gratis för alltid", "Kopplad till originalfakturan", "Bokför rätt post"],
+  "heroBullets": ["{{price:accounting}}", "Kopplad till originalfakturan", "Bokför rätt post"],
   "features": [
     { "icon": "doc", "title": "Ett riktigt kreditdokument", "desc": "En numrerad kreditfaktura kopplad till originalfakturan, aldrig en tyst ändring." },
     { "icon": "refresh", "title": "Justerar saldot", "desc": "Minskar kundens saldo och vänder skatten korrekt på det krediterade beloppet." },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "Vad används en kreditfaktura till?", "a": "Till att minska eller stryka ett belopp som en kund är skyldig på en faktura, vanligtvis vid returer, återbetalningar, överdebiteringar eller rättelser. Den kvittar fakturan i stället för att radera den." },
-    { "q": "Är det gratis att skapa kreditfakturor?", "a": "Ja. Att utfärda och följa upp kreditfakturor är gratis för alltid i Paper & Pen." },
+    { "q": "Är det gratis att skapa kreditfakturor?", "a": "Det är ett valfritt betalt tillägg. {{price:accounting}}. Börja med gratis fakturering och lägg till lager, lön och redovisning först när du behöver dem." },
     { "q": "Återför en kreditfaktura momsen?", "a": "Ja. Paper & Pen återför skatten på det krediterade nettobeloppet automatiskt, så att din moms- eller GST-position förblir korrekt." },
     { "q": "Kan jag kreditera bara en del av en faktura?", "a": "Ja. Kreditera hela fakturan eller bara vissa rader och kvantiteter. Kundens saldo justeras därefter." },
     { "q": "Vad är skillnaden mellan en kreditfaktura och en debetnota?", "a": "En kreditfaktura utfärdas av säljaren för att minska det kunden är skyldig. En debetnota utfärdas oftast av köparen (eller för att höja ett skuldbelopp), till exempel för att kräva tillbaka en överbetalning eller debitera ett extra belopp." }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "Utfärda en kreditfaktura med trygghet",
   "ctaSub": "Skapa en gratis arbetsyta i Paper & Pen och justera valfri faktura med en riktig, granskningsbar kreditfaktura på några sekunder."
 }

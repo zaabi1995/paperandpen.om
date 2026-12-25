@@ -25,10 +25,15 @@
     { "feature": "Paket brezplačno za vedno", "values": [true, "Brezplačno za eno aplikacijo"] },
     { "feature": "Začetna cena", "values": ["Brezplačno", "$0, 1 app"] },
     { "feature": "Več valut", "values": [true, true] },
-    { "feature": "Lokalna plačila (Paymob)", "values": [true, "Prek konfiguracije"] },
+    { "feature": "Lokalna plačila (Paymob)", "values": [true, true] },
     { "feature": "Prednastavljen nastavljiv DDV za Zaliv", "values": [true, true] },
     { "feature": "Celoviti moduli ERP", "values": ["Modularni dodatki", true] },
     { "feature": "Najbolj primeren za", "values": ["MSP, ki želijo preprosto in brezplačno", "Zapleteno poslovanje po meri"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Ali je Paper & Pen dobra alternativa za Odoo?", "a": "Da, za mala in srednja podjetja, ki želijo začeti brezplačno, hitro zagnati delo in delati v arabščini. Odoo ostaja močnejša izbira za zelo zapleteno, močno prilagojeno poslovanje s proračunom za uvedbo." },

@@ -25,10 +25,15 @@
     { "feature": "Gói miễn phí mãi mãi", "values": [true, "Gói miễn phí một ứng dụng"] },
     { "feature": "Giá khởi điểm", "values": ["Miễn phí", "$0, 1 app"] },
     { "feature": "Đa tiền tệ", "values": [true, true] },
-    { "feature": "Thanh toán tại địa phương (Paymob)", "values": [true, "Qua cấu hình"] },
+    { "feature": "Thanh toán tại địa phương (Paymob)", "values": [true, true] },
     { "feature": "Mẫu thuế GTGT GCC có thể cấu hình", "values": [true, true] },
     { "feature": "Đầy đủ mô-đun ERP", "values": ["Mô-đun bổ sung", true] },
     { "feature": "Phù hợp nhất với", "values": ["Doanh nghiệp vừa và nhỏ cần sự đơn giản và miễn phí", "Hoạt động phức tạp, tùy biến sâu"] }
+  ],
+  "sources": [
+    { "label": "odoo.com/pricing", "url": "https://www.odoo.com/pricing", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/payment_providers.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/payment_providers.html", "read": "2026-12-25" },
+    { "label": "odoo.com/documentation/19.0/fiscal_localizations.html", "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations.html", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen có phải là lựa chọn thay thế Odoo tốt không?", "a": "Có, với doanh nghiệp vừa và nhỏ muốn bắt đầu miễn phí, chạy nhanh và làm việc bằng tiếng Ả Rập. Odoo vẫn là lựa chọn mạnh hơn cho những hoạt động rất phức tạp, tùy biến nhiều và có ngân sách triển khai." },

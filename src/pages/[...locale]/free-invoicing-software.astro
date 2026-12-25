@@ -11,30 +11,31 @@ import RelatedLinks from '@/components/blocks/RelatedLinks.astro';
 import CtaBand from '@/components/blocks/CtaBand.astro';
 import { useTranslations, type Locale, localizePath } from '@/i18n';
 import { localeStaticPaths } from '@/lib/paths';
+import { fillPrices } from '@/lib/signupModules';
 import { graph, organization, softwareApplication, faqPage, breadcrumbList, itemList } from '@/lib/schema';
 
 export const getStaticPaths = localeStaticPaths;
 const { locale } = Astro.props as { locale: Locale };
 const t = useTranslations(locale);
 
-const docFeatures = [
+const docFeatures = fillPrices([
   { icon: 'invoice', title: t('fi.docs.invoices.t'), desc: t('fi.docs.invoices.d') },
   { icon: 'quote', title: t('fi.docs.quotes.t'), desc: t('fi.docs.quotes.d') },
   { icon: 'doc', title: t('fi.docs.proforma.t'), desc: t('fi.docs.proforma.d') },
   { icon: 'receipt', title: t('fi.docs.receipts.t'), desc: t('fi.docs.receipts.d') },
-  { icon: 'cart', title: t('fi.docs.po.t'), desc: t('fi.docs.po.d') },
-  { icon: 'truck', title: t('fi.docs.delivery.t'), desc: t('fi.docs.delivery.d') },
+  { icon: 'cart', title: t('fi.docs.po.t'), desc: `${t('fi.docs.po.d')} {{price:inventory}}` },
+  { icon: 'truck', title: t('fi.docs.delivery.t'), desc: `${t('fi.docs.delivery.d')} {{price:delivery}}` },
   { icon: 'refresh', title: t('fi.docs.recurring.t'), desc: t('fi.docs.recurring.d') },
   { icon: 'bell', title: t('fi.docs.reminders.t'), desc: t('fi.docs.reminders.d') },
   { icon: 'whatsapp', title: t('fi.docs.share.t'), desc: t('fi.docs.share.d') },
-];
+], t);
 
-const faqs = [
+const faqs = fillPrices([
   { q: t('fi.faq.q1'), a: t('fi.faq.a1') },
-  { q: t('fi.faq.q2'), a: t('fi.faq.a2') },
+  { q: t('fi.faq.q2'), a: `${t('fi.faq.a2')} {{price:accounting}}` },
   { q: t('fi.faq.q3'), a: t('fi.faq.a3') },
   { q: t('fi.faq.q4'), a: t('fi.faq.a4') },
-];
+], t);
 
 /* The table of the Oman buyer's guide, so that a rival's price is corrected in one place. */
 const guide = (await getEntry('comparisons', `${locale}/best-free-invoicing-software-oman`))!.data;
@@ -93,7 +94,7 @@ const jsonld = [
   <SocialProof {locale} compact />
   <FeatureGrid eyebrow={t('fi.docsEyebrow')} title={t('fi.docsTitle')} subtitle={t('fi.docsSub')} features={docFeatures} bg="white" />
   <FeatureSplit eyebrow={t('fi.s1.eyebrow')} title={t('fi.s1.title')} body={t('fi.s1.body')} items={[t('fi.s1.i1'), t('fi.s1.i2'), t('fi.s1.i3')]} bg="cream" />
-  <FeatureSplit eyebrow={t('fi.s2.eyebrow')} title={t('fi.s2.title')} body={t('fi.s2.body')} items={[t('fi.s2.i1'), t('fi.s2.i2'), t('fi.s2.i3')]} flip bg="white" />
+  <FeatureSplit eyebrow={t('fi.s2.eyebrow')} title={t('fi.s2.title')} body={t('fi.s2.body')} items={[t('fi.s2.i1'), t('fi.s2.i2'), fillPrices('{{price:accounting}}', t)]} flip bg="white" />
   <ComparisonTable eyebrow={t('fi.cmpEyebrow')} title={t('fi.cmpTitle')} cols={guide.matrixCols} rows={guide.matrix} bg="cream" />
   <FaqAccordion title={t('faqSection.title')} eyebrow={t('faqSection.eyebrow')} faqs={faqs} bg="white" />
   <RelatedLinks {locale} title={t('related.title')} links={related} />

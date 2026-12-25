@@ -27,9 +27,12 @@
     { "feature": "رابط عربی راست‌به‌چپ", "values": [true, true] },
     { "feature": "چندارزی", "values": [true, true] },
     { "feature": "رابط چندزبانه (5)", "values": [true, "عربی / انگلیسی"] },
-    { "feature": "پرداخت محلی (Paymob)", "values": [true, "متفاوت"] },
+    { "feature": "پرداخت محلی (Paymob)", "values": [true, "Stripe"] },
     { "feature": "نرخ آماده مالیات بر ارزش افزوده خلیج (قابل تنظیم)", "values": [true, true] },
     { "feature": "موجودی انبار، منابع انسانی و تولید", "values": ["افزونه‌های ماژولار", "Premium, OMR 25"] }
+  ],
+  "sources": [
+    { "label": "wafeq.com/en-om/pricing", "url": "https://www.wafeq.com/en-om/pricing", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "آیا Paper & Pen جایگزین خوبی برای Wafeq است؟", "a": "بله. همان قدرت عربی‌محور را دارد، اما رایگان شروع می‌شود و به ERP کامل با موجودی انبار، منابع انسانی و تولید گسترش می‌یابد، نه فقط حسابداری. Wafeq همچنان انتخاب قوی برای حسابداری ابری متمرکز است." },

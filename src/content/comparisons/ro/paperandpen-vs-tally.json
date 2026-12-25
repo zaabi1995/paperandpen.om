@@ -25,8 +25,10 @@
     { "feature": "Plan gratuit pentru totdeauna", "values": [true, false] },
     { "feature": "Preț de pornire", "values": ["Gratuit", "AED 78"] },
     { "feature": "Acces în cloud / din browser", "values": [true, "Supliment"] },
-    { "feature": "Multivalută", "values": [true, true] },
-    { "feature": "Module de stocuri și HR", "values": ["Suplimente modulare", "Stocuri da, HR limitat"] }
+    { "feature": "Multivalută", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "tallysolutions.com/mena/buy-tally", "url": "https://tallysolutions.com/mena/buy-tally/", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen este o alternativă bună la Tally?", "a": "Da, dacă vrei acces în cloud, plăți online și o interfață în arabă fără să cumperi o licență. Tally rămâne puternic pentru contabilitatea statutară offline, făcută de un operator instruit." },

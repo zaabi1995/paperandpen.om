@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Pla gratuït per sempre", "values": [true, false] },
-    { "feature": "Preu inicial", "values": ["Gratis", "Subscripció mensual"] },
-    { "feature": "Interfície en àrab de dreta a esquerra", "values": [true, "Limitada"] },
-    { "feature": "Multimoneda", "values": [true, "Plans superiors"] },
-    { "feature": "Interfície multilingüe (5)", "values": [true, "Limitada"] },
-    { "feature": "Pagaments locals (Paymob)", "values": [true, "Variable"] },
-    { "feature": "IVA configurable del GCC predefinit", "values": [true, "Configurable"] },
-    { "feature": "Inventari, RH i producció", "values": ["Complements modulars", "Complements / plans superiors"] }
+    { "feature": "Preu inicial", "values": ["Gratis", "OMR 8.843"] },
+    { "feature": "Interfície en àrab de dreta a esquerra", "values": [true, true] },
+    { "feature": "Multimoneda", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Interfície multilingüe (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Paper & Pen és una bona alternativa a QuickBooks?", "a": "Sí, sobretot al GCC i per a equips de parla àrab que volen un nucli de facturació gratuït i monedes del Golf natives. QuickBooks és excel·lent als seus mercats principals, però no té cap pla gratuït per sempre i el suport per a l'àrab és limitat." },
+    { "q": "Paper & Pen és una bona alternativa a QuickBooks?", "a": "Sí, sobretot al GCC i per a equips de parla àrab que volen un nucli de facturació gratuït i monedes del Golf natives. QuickBooks és excel·lent als seus mercats principals, però no té cap pla gratuït per sempre." },
     { "q": "Paper & Pen és gratuït, a diferència de QuickBooks?", "a": "Les vendes i la facturació són gratis per sempre, sense subscripció mensual. Només pagues pels mòduls opcionals com Inventari, RH o Comptabilitat." },
     { "q": "Paper & Pen treballa amb diverses monedes?", "a": "Sí, al nucli gratuït. Pots facturar en OMR, AED, SAR, USD, EUR i més, amb els decimals correctes a cada document." },
     { "q": "Els clients poden pagar les factures amb targeta?", "a": "Sí. Paymob i passarel·les regionals hi estan integrades, i els clients de tot el GCC i de fora paguen des de l'enllaç de la factura." },

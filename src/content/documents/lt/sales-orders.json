@@ -4,12 +4,12 @@
   "order": 9,
   "title": "Pardavimo užsakymai",
   "metaTitle": "Pardavimo užsakymų programa · Paper & Pen",
-  "metaDescription": "Nemokamai kurkite tvarkingus pardavimo užsakymus internetu bet kokia valiuta. Patvirtinkite kliento užsakymą, sekite vykdymą ir avansus.",
+  "metaDescription": "Užfiksuokite, dėl ko susitarė klientas, sekite avansus ir vykdymą, tada vienu paspaudimu paverskite užsakymą važtaraščiu ar sąskaita.",
   "keywords": "pardavimo užsakymas, sukurti pardavimo užsakymą, pardavimo užsakymų programa, nemokamas pardavimo užsakymas, kliento užsakymas, užsakymų valdymas, užsakymą paversti sąskaita",
   "heroEyebrow": "Pardavimo užsakymai",
   "heroTitle": "Patvirtinkite ir vykdykite klientų užsakymus su <em class=\"text-copper-400 not-italic\">pardavimo užsakymu</em>",
   "heroSubtitle": "Užfiksuokite, dėl ko susitarė klientas, sekite avansus ir vykdymą, tada vienu paspaudimu paverskite užsakymą važtaraščiu ar sąskaita. Bet kokia valiuta, bet kur.",
-  "heroBullets": ["Nemokamai visam laikui", "Avansų ir vykdymo sekimas", "Pavertimas važtaraščiu ar sąskaita"],
+  "heroBullets": ["{{price:delivery}}", "Avansų ir vykdymo sekimas", "Pavertimas važtaraščiu ar sąskaita"],
   "features": [
     { "icon": "cart", "title": "Patvirtinto užsakymo įrašas", "desc": "Sunumeruotas pardavimo užsakymas, tiksliai užfiksuojantis, ką klientas sutiko pirkti." },
     { "icon": "card", "title": "Avansai", "desc": "Surinkite avansą pagal užsakymą ir sekite likusią mokėti sumą." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Kuo skiriasi pardavimo užsakymas ir sąskaita?", "a": "Pardavimo užsakymas patvirtina, ką klientas sutiko pirkti, ir yra nurodymas jį įvykdyti. Sąskaita prašo apmokėti, kai prekės ar paslaugos pristatytos. Vieną paverčiate kitu vienu paspaudimu." },
-    { "q": "Ar pardavimo užsakymų programa nemokama?", "a": "Taip. Pardavimo užsakymų kūrimas, sekimas ir vykdymas Paper & Pen sistemoje nemokamas visam laikui." },
+    { "q": "Ar pardavimo užsakymų programa nemokama?", "a": "Tai pasirenkamas mokamas priedas. {{price:delivery}}. Pradėkite nuo nemokamų sąskaitų, tada pridėkite atsargas, darbo užmokestį ir apskaitą tik tada, kai jų prireiks." },
     { "q": "Ar galiu paimti avansą pagal pardavimo užsakymą?", "a": "Taip. Surinkite avansą pagal užsakymą ir sekite likusią sumą, kol bus išrašyta sąskaita ir atsiskaityta." },
     { "q": "Ar galiu paversti pasiūlymą pardavimo užsakymu?", "a": "Taip. Priimtas pasiūlymas vienu paspaudimu paverčiamas pardavimo užsakymu, perkeliant kiekvieną eilutę, nuolaidą ir mokestį." },
     { "q": "Kaip įvykdyti pardavimo užsakymą?", "a": "Sukurkite važtaraštį iš pardavimo užsakymo prekėms išsiųsti, tada paverskite sąskaita. Vykdymo būsena atsinaujina eigoje." }

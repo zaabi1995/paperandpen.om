@@ -25,8 +25,10 @@
     { "feature": "Plan som er gratis for alltid", "values": [true, false] },
     { "feature": "Startpris", "values": ["Gratis", "AED 78"] },
     { "feature": "Tilgang i skyen / nettleseren", "values": [true, "Tillegg"] },
-    { "feature": "Flere valutaer", "values": [true, true] },
-    { "feature": "Moduler for lager og HR", "values": ["Modulære tillegg", "Lager ja, HR begrenset"] }
+    { "feature": "Flere valutaer", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "tallysolutions.com/mena/buy-tally", "url": "https://tallysolutions.com/mena/buy-tally/", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Er Paper & Pen et godt alternativ til Tally?", "a": "Ja, hvis du vil ha tilgang i skyen, nettbetaling og et arabisk grensesnitt uten å kjøpe lisens. Tally er fortsatt sterkt for lovpålagt bokføring som gjøres frakoblet av en opplært bruker." },

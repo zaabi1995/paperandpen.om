@@ -8,8 +8,8 @@
   "keywords": "indkøbsordre, lav indkøbsordre, po, program til indkøbsordrer, gratis indkøbsordre, leverandørordre, indkøbsordre til regning",
   "heroEyebrow": "Indkøbsordrer",
   "heroTitle": "Bestil hos leverandører med ordentlige <em class=\"text-copper-400 not-italic\">indkøbsordrer</em>",
-  "heroSubtitle": "Opret, godkend og send indkøbsordrer til leverandører i enhver valuta, og match dem derefter med leveringer og regninger med et rent revisionsspor. Gratis for altid.",
-  "heroBullets": ["Gratis for altid", "Godkend, før du sender", "Match med leverandørregninger"],
+  "heroSubtitle": "Opret, godkend og send indkøbsordrer til leverandører i enhver valuta, og match dem derefter med leveringer og regninger med et rent revisionsspor.",
+  "heroBullets": ["{{price:inventory}}", "Godkend, før du sender", "Match med leverandørregninger"],
   "features": [
     { "icon": "cart", "title": "Indkøbsordrer med dit brand", "desc": "Udsted tydelige, nummererede indkøbsordrer til leverandører med dine betingelser og leveringsoplysninger." },
     { "icon": "check", "title": "Godkendelse før afsendelse", "desc": "Send indkøbsordrer til intern godkendelse, så intet bestilles uden underskrift." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Hvad bruges en indkøbsordre til?", "a": "Den bestiller formelt varer eller ydelser hos en leverandør til en aftalt pris, styrer forbruget gennem godkendelse og giver leverandøren en reference at angive på sin faktura." },
-    { "q": "Er programmet til indkøbsordrer gratis?", "a": "Ja. Det er gratis for altid at oprette, godkende og følge indkøbsordrer i Paper & Pen." },
+    { "q": "Er programmet til indkøbsordrer gratis?", "a": "Det er et valgfrit betalt tilvalg. {{price:inventory}}. Start med gratis fakturering, og tilføj lager, løn og regnskab, først når du har brug for dem." },
     { "q": "Kan jeg godkende en indkøbsordre, før den sendes?", "a": "Ja. Send indkøbsordrer til intern godkendelse, så intet bestilles uden den rigtige underskrift." },
     { "q": "Kan jeg matche en indkøbsordre med en leverandørregning?", "a": "Ja. Gør en modtaget indkøbsordre til en leverandørregning, og lav trevejsmatch mod ordren og de modtagne varer for at fange uoverensstemmelser." },
     { "q": "Opdaterer modtagelse på en indkøbsordre mit lager?", "a": "Med det valgfrie modul Lager øger modtagelse af varer mod en indkøbsordre lagerbeholdningen automatisk." }

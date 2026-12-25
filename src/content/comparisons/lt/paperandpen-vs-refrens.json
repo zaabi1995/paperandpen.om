@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens yra pajėgus sąskaitų ir verslo paketas, kurį galima pradėti nemokamai. Paper & Pen yra toks pat dosnus ir dar prideda tikrą arabų kalbos sąsają, Įlankos valiutas, Įlankos šalių PVM ir vietinius mokėjimus. Sąžiningas palyginimas.",
   "heroBullets": ["Pardavimai ir sąskaitos nemokamai visam laikui", "Tikra arabų kalbos sąsaja iš dešinės į kairę", "Natūralūs OMR, AED, SAR ir Paymob"],
   "features": [
-    { "icon": "check", "title": "Nemokama pradžia", "desc": "Neribotos sąskaitos nemokamai visam laikui, kaip ir Refrens, o mokami moduliai tik augant." },
+    { "icon": "check", "title": "Nemokama pradžia", "desc": "Neribotos sąskaitos nemokamai visam laikui, o mokami moduliai tik augant." },
     { "icon": "globe", "title": "Arabų kalba pirmoje vietoje", "desc": "Pilna arabų kalbos sąsaja ir dokumentai iš dešinės į kairę, taip pat anglų, hindi, bengalų ir urdu." },
     { "icon": "card", "title": "Mokėjimai, paruošti Įlankos regionui", "desc": "Integruoti Paymob ir regioniniai mokėjimų šliuzai, su natūraliais OMR, AED ir SAR bei reguliuojamu Įlankos šalių PVM nustatymu." }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "Nemokamas planas visam laikui", "values": [true, true] },
+    { "feature": "Nemokamas planas visam laikui", "values": [true, "15 dokumentų"] },
     { "feature": "Pradinė kaina", "values": ["Nemokamai", "Nemokamai, mokami planai"] },
-    { "feature": "Kelios valiutos", "values": [true, true] },
-    { "feature": "Vietiniai mokėjimai (Paymob)", "values": [true, "Priklauso nuo regiono"] },
-    { "feature": "Reguliuojamas Įlankos šalių PVM nustatymas", "values": [true, "Reguliuojama"] },
-    { "feature": "Natūralūs OMR / AED / SAR", "values": [true, "Reguliuojama"] },
-    { "feature": "Atsargos, personalas ir gamyba", "values": ["Moduliniai priedai", "Orientuota į sąskaitas"] }
+    { "feature": "Kelios valiutos", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Ar Paper & Pen yra gera Refrens alternatyva?", "a": "Taip, ypač Įlankos ir arabiškai kalbantiems verslams. Abi galima pradėti nemokamai, bet Paper & Pen prideda tikrą arabų kalbos sąsają, natūralias Įlankos valiutas, reguliuojamą Įlankos šalių PVM nustatymą ir Paymob mokėjimus." },

@@ -25,8 +25,10 @@
     { "feature": "طرح رایگان همیشگی", "values": [true, false] },
     { "feature": "قیمت شروع", "values": ["رایگان", "AED 78"] },
     { "feature": "دسترسی ابری / مرورگر", "values": [true, "افزونه"] },
-    { "feature": "چندارزی", "values": [true, true] },
-    { "feature": "ماژول‌های موجودی انبار و منابع انسانی", "values": ["افزونه‌های ماژولار", "موجودی بله، منابع انسانی محدود"] }
+    { "feature": "چندارزی", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "tallysolutions.com/mena/buy-tally", "url": "https://tallysolutions.com/mena/buy-tally/", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "آیا Paper & Pen جایگزین خوبی برای Tally است؟", "a": "بله، اگر دسترسی ابری، پرداخت آنلاین و رابط عربی را بدون خرید مجوز می‌خواهید. Tally همچنان برای دفترداری قانونی آفلاین توسط اپراتور آموزش‌دیده قوی است." },

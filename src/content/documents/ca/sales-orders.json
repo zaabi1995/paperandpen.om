@@ -4,12 +4,12 @@
   "order": 9,
   "title": "Comandes de venda",
   "metaTitle": "Programari de comandes de venda · Paper & Pen",
-  "metaDescription": "Crea comandes de venda professionals en línia gratis i en qualsevol moneda. Confirma la comanda d'un client i segueix-ne el lliurament i els dipòsits.",
+  "metaDescription": "Deixa fixat el que el client ha acordat, segueix els dipòsits i el lliurament, i converteix-la en albarà o factura amb un clic.",
   "keywords": "comanda de venda, crear comanda de venda, programari de comandes de venda, comanda de venda gratis, comanda de client, gestió de comandes, de la comanda a la factura",
   "heroEyebrow": "Comandes de venda",
   "heroTitle": "Confirma i serveix les comandes dels clients amb una <em class=\"text-copper-400 not-italic\">comanda de venda</em>",
   "heroSubtitle": "Deixa fixat el que el client ha acordat, segueix els dipòsits i el lliurament, i converteix-la en albarà o factura amb un clic. En qualsevol moneda, a qualsevol lloc.",
-  "heroBullets": ["Gratis per sempre", "Segueix dipòsits i lliuraments", "Converteix-la en albarà o factura"],
+  "heroBullets": ["{{price:delivery}}", "Segueix dipòsits i lliuraments", "Converteix-la en albarà o factura"],
   "features": [
     { "icon": "cart", "title": "Registre de comanda confirmada", "desc": "Una comanda de venda numerada que recull exactament el que el client ha acordat comprar." },
     { "icon": "card", "title": "Dipòsits", "desc": "Cobra un dipòsit contra la comanda i segueix el saldo pendent." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Quina diferència hi ha entre una comanda de venda i una factura?", "a": "La comanda de venda confirma el que el client ha acordat comprar i és la instrucció per servir-ho. La factura demana el pagament un cop lliurats els béns o serveis. Passes de l'una a l'altra amb un clic." },
-    { "q": "El programari de comandes de venda és gratuït?", "a": "Sí. Crear, seguir i servir comandes de venda és gratis per sempre a Paper & Pen." },
+    { "q": "El programari de comandes de venda és gratuït?", "a": "És un complement opcional de pagament. {{price:delivery}}. Comença amb la facturació gratuïta i afegeix estoc, nòmines i comptabilitat només quan els necessitis." },
     { "q": "Puc cobrar un dipòsit en una comanda de venda?", "a": "Sí. Cobra un dipòsit contra la comanda i segueix el saldo pendent fins que es factura i es liquida." },
     { "q": "Puc convertir un pressupost en comanda de venda?", "a": "Sí. Un pressupost acceptat es converteix en comanda de venda amb un clic, amb totes les línies, descomptes i impostos." },
     { "q": "Com serveixo una comanda de venda?", "a": "Crea un albarà a partir de la comanda per enviar la mercaderia i després converteix-la en factura. L'estat del lliurament s'actualitza sobre la marxa." }

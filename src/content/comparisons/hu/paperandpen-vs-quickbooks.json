@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Örökre ingyenes csomag", "values": [true, false] },
-    { "feature": "Kezdő ár", "values": ["Ingyenes", "Havi előfizetés"] },
-    { "feature": "Arab, jobbról balra író felület", "values": [true, "Korlátozott"] },
-    { "feature": "Több pénznem", "values": [true, "Magasabb csomagokban"] },
-    { "feature": "Többnyelvű felület (5)", "values": [true, "Korlátozott"] },
-    { "feature": "Helyi fizetés (Paymob)", "values": [true, "Változó"] },
-    { "feature": "Előre beállított, testre szabható Öböl menti ÁFA", "values": [true, "Beállítható"] },
-    { "feature": "Készlet, HR és gyártás", "values": ["Moduláris kiegészítők", "Kiegészítők / magasabb csomagok"] }
+    { "feature": "Kezdő ár", "values": ["Ingyenes", "OMR 8.843"] },
+    { "feature": "Arab, jobbról balra író felület", "values": [true, true] },
+    { "feature": "Több pénznem", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Többnyelvű felület (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Jó QuickBooks-alternatíva a Paper & Pen?", "a": "Igen, különösen az Öböl menti országokban és azoknak az arabul beszélő csapatoknak, amelyek ingyenes számlázási alapot és natív Öböl menti pénznemeket szeretnének. A QuickBooks kiváló a fő piacain, de nincs örökre ingyenes csomagja, és az arab támogatása korlátozott." },
+    { "q": "Jó QuickBooks-alternatíva a Paper & Pen?", "a": "Igen, különösen az Öböl menti országokban és azoknak az arabul beszélő csapatoknak, amelyek ingyenes számlázási alapot és natív Öböl menti pénznemeket szeretnének. A QuickBooks kiváló a fő piacain, de nincs örökre ingyenes csomagja." },
     { "q": "A QuickBooks-szal ellentétben ingyenes a Paper & Pen?", "a": "Az értékesítés és a számlázás örökre ingyenes, havi előfizetés nélkül. Csak a választható modulokért fizet, például a Készletért, a HR-ért vagy a Könyvelésért." },
     { "q": "Kezel több pénznemet a Paper & Pen?", "a": "Igen, már az ingyenes alapban. Számlázhat OMR, AED, SAR, USD, EUR és más pénznemekben, bizonylatonként helyes tizedesjegyekkel." },
     { "q": "Fizethetnek az ügyfelek kártyával a számlákra?", "a": "Igen. A Paymob és a regionális fizetési szolgáltatók be vannak építve, így az ügyfelek az Öböl menti országokban és azon túl is a számla linkjéről fizetnek." },

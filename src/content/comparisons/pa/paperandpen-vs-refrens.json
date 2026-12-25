@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens ਮੁਫ਼ਤ ਸ਼ੁਰੂ ਹੋਣ ਵਾਲਾ ਇੱਕ ਸਮਰੱਥ ਇਨਵੌਇਸਿੰਗ ਅਤੇ ਕਾਰੋਬਾਰੀ ਸੂਟ ਹੈ। Paper & Pen ਉਸੇ ਮੁਫ਼ਤ ਖੁੱਲ੍ਹਦਿਲੀ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੈ ਅਤੇ ਅਸਲ ਅਰਬੀ ਇੰਟਰਫੇਸ, ਖਾੜੀ ਕਰੰਸੀਆਂ, GCC VAT ਅਤੇ ਸਥਾਨਕ ਭੁਗਤਾਨ ਜੋੜਦਾ ਹੈ। ਇੱਕ ਇਮਾਨਦਾਰ ਤੁਲਨਾ।",
   "heroBullets": ["ਸੇਲਜ਼ ਅਤੇ ਇਨਵੌਇਸਿੰਗ ਲਈ ਹਮੇਸ਼ਾ ਮੁਫ਼ਤ", "ਅਸਲ ਅਰਬੀ RTL ਇੰਟਰਫੇਸ", "ਮੂਲ OMR, AED, SAR ਅਤੇ Paymob"],
   "features": [
-    { "icon": "check", "title": "ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਮੁਫ਼ਤ", "desc": "Refrens ਵਾਂਗ ਬੇਅੰਤ ਇਨਵੌਇਸਿੰਗ ਹਮੇਸ਼ਾ ਮੁਫ਼ਤ, ਪੇਡ ਮੌਡਿਊਲ ਸਿਰਫ਼ ਵਧਣ ਦੇ ਨਾਲ।" },
+    { "icon": "check", "title": "ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਮੁਫ਼ਤ", "desc": "ਬੇਅੰਤ ਇਨਵੌਇਸਿੰਗ ਹਮੇਸ਼ਾ ਮੁਫ਼ਤ, ਪੇਡ ਮੌਡਿਊਲ ਸਿਰਫ਼ ਵਧਣ ਦੇ ਨਾਲ।" },
     { "icon": "globe", "title": "ਅਰਬੀ-ਪਹਿਲਾਂ", "desc": "ਪੂਰਾ ਸੱਜੇ ਤੋਂ ਖੱਬੇ ਅਰਬੀ ਇੰਟਰਫੇਸ ਅਤੇ ਦਸਤਾਵੇਜ਼, ਨਾਲ ਹੀ ਅੰਗਰੇਜ਼ੀ, ਹਿੰਦੀ, ਬੰਗਾਲੀ ਅਤੇ ਉਰਦੂ।" },
     { "icon": "card", "title": "ਖਾੜੀ ਲਈ ਤਿਆਰ ਭੁਗਤਾਨ", "desc": "Paymob ਅਤੇ ਖੇਤਰੀ ਗੇਟਵੇ ਅੰਦਰ ਹੀ ਬਣੇ, ਮੂਲ OMR, AED ਅਤੇ SAR ਅਤੇ ਬਦਲਣਯੋਗ GCC VAT ਪ੍ਰੀਸੈੱਟ ਨਾਲ।" }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "ਹਮੇਸ਼ਾ ਮੁਫ਼ਤ ਪਲਾਨ", "values": [true, true] },
+    { "feature": "ਹਮੇਸ਼ਾ ਮੁਫ਼ਤ ਪਲਾਨ", "values": [true, "15 ਦਸਤਾਵੇਜ਼"] },
     { "feature": "ਸ਼ੁਰੂਆਤੀ ਕੀਮਤ", "values": ["ਮੁਫ਼ਤ", "ਮੁਫ਼ਤ, ਪੇਡ ਪੱਧਰ"] },
-    { "feature": "ਕਈ ਕਰੰਸੀਆਂ", "values": [true, true] },
-    { "feature": "ਸਥਾਨਕ ਭੁਗਤਾਨ (Paymob)", "values": [true, "ਖੇਤਰ ਅਨੁਸਾਰ ਵੱਖ"] },
-    { "feature": "GCC ਬਦਲਣਯੋਗ VAT ਪ੍ਰੀਸੈੱਟ", "values": [true, "ਬਦਲਣਯੋਗ"] },
-    { "feature": "ਮੂਲ OMR / AED / SAR", "values": [true, "ਬਦਲਣਯੋਗ"] },
-    { "feature": "ਇਨਵੈਂਟਰੀ, HR ਅਤੇ ਮੈਨੂਫੈਕਚਰਿੰਗ", "values": ["ਮੌਡਿਊਲਰ ਐਡ-ਆਨ", "ਇਨਵੌਇਸਿੰਗ ਤੇ ਕੇਂਦਰਿਤ"] }
+    { "feature": "ਕਈ ਕਰੰਸੀਆਂ", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "ਕੀ Paper & Pen ਇੱਕ ਚੰਗਾ Refrens ਬਦਲ ਹੈ?", "a": "ਹਾਂ, ਖ਼ਾਸ ਕਰਕੇ ਖਾੜੀ ਅਤੇ ਅਰਬੀ ਬੋਲਣ ਵਾਲੇ ਕਾਰੋਬਾਰਾਂ ਲਈ। ਦੋਵੇਂ ਮੁਫ਼ਤ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ, ਪਰ Paper & Pen ਅਸਲ ਅਰਬੀ ਇੰਟਰਫੇਸ, ਮੂਲ ਖਾੜੀ ਕਰੰਸੀਆਂ, ਬਦਲਣਯੋਗ GCC VAT ਪ੍ਰੀਸੈੱਟ ਅਤੇ Paymob ਭੁਗਤਾਨ ਜੋੜਦਾ ਹੈ।" },

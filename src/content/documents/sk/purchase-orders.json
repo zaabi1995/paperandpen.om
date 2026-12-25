@@ -8,8 +8,8 @@
   "keywords": "nákupná objednávka, vytvoriť objednávku, objednávka dodávateľovi, softvér na nákupné objednávky, objednávka zadarmo, objednávka u dodávateľa, z objednávky faktúra",
   "heroEyebrow": "Nákupné objednávky",
   "heroTitle": "Objednávajte u dodávateľov riadnymi <em class=\"text-copper-400 not-italic\">nákupnými objednávkami</em>",
-  "heroSubtitle": "Vytvárajte, schvaľujte a posielajte nákupné objednávky dodávateľom v akejkoľvek mene a potom ich spárujte s dodávkami a faktúrami s čistou auditnou stopou. Navždy zadarmo.",
-  "heroBullets": ["Navždy zadarmo", "Schválenie pred odoslaním", "Párovanie s dodávateľskými faktúrami"],
+  "heroSubtitle": "Vytvárajte, schvaľujte a posielajte nákupné objednávky dodávateľom v akejkoľvek mene a potom ich spárujte s dodávkami a faktúrami s čistou auditnou stopou.",
+  "heroBullets": ["{{price:inventory}}", "Schválenie pred odoslaním", "Párovanie s dodávateľskými faktúrami"],
   "features": [
     { "icon": "cart", "title": "Objednávky s vaším logom", "desc": "Vystavujte dodávateľom jasné, očíslované objednávky s vašimi podmienkami a údajmi o dodaní." },
     { "icon": "check", "title": "Schválenie pred odoslaním", "desc": "Pošlite objednávky na interné schválenie, aby sa nič neobjednalo bez súhlasu." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Na čo slúži nákupná objednávka?", "a": "Formálne žiada dodávateľa o tovar alebo služby za dohodnutú cenu, kontroluje výdavky cez schválenie a dáva dodávateľovi referenciu, ktorú uvedie na faktúre." },
-    { "q": "Je softvér na nákupné objednávky zadarmo?", "a": "Áno. Vytváranie, schvaľovanie a sledovanie nákupných objednávok je v Paper & Pen navždy zadarmo." },
+    { "q": "Je softvér na nákupné objednávky zadarmo?", "a": "Je to voliteľný platený doplnok. {{price:inventory}}. Začnite s bezplatnou fakturáciou a sklad, mzdy či účtovníctvo pridajte, až keď ich budete potrebovať." },
     { "q": "Môžem objednávku schváliť pred odoslaním?", "a": "Áno. Pošlite nákupné objednávky na interné schválenie, aby sa nič neobjednalo bez správneho súhlasu." },
     { "q": "Môžem objednávku spárovať s dodávateľskou faktúrou?", "a": "Áno. Prijatú objednávku zmeňte na dodávateľskú faktúru a spárujte ju trojcestne s objednávkou a prijatým tovarom, aby ste zachytili nezrovnalosti." },
     { "q": "Aktualizuje príjem objednávky moje zásoby?", "a": "S voliteľným modulom Sklad sa pri príjme tovaru k objednávke stav zásob automaticky zvýši." }

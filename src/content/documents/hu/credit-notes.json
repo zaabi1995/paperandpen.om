@@ -9,7 +9,7 @@
   "heroEyebrow": "Jóváíró számlák",
   "heroTitle": "Állítson ki <em class=\"text-copper-400 not-italic\">jóváíró számlát</em> szabályosan",
   "heroSubtitle": "Módosítsa a számlát visszáru, visszatérítés vagy javítás miatt szabályos jóváíró számlával, átlátható ellenőrzési nyomvonallal és automatikus könyvelési tétellel. Bármilyen pénznemben.",
-  "heroBullets": ["Örökre ingyenes", "Az eredeti számlához kapcsolva", "A helyes tételt könyveli"],
+  "heroBullets": ["{{price:accounting}}", "Az eredeti számlához kapcsolva", "A helyes tételt könyveli"],
   "features": [
     { "icon": "doc", "title": "Szabályos jóváíró bizonylat", "desc": "Sorszámozott jóváíró számla, amely az eredeti számlához kapcsolódik, soha nem csendes módosítás." },
     { "icon": "refresh", "title": "Módosítja az egyenleget", "desc": "Csökkenti az ügyfél egyenlegét, és helyesen fordítja vissza az adót a jóváírt összegen." },
@@ -25,12 +25,12 @@
   ],
   "faqs": [
     { "q": "Mire használják a jóváíró számlát?", "a": "Arra, hogy csökkentse vagy törölje az ügyfél tartozását egy számlán, jellemzően visszáru, visszatérítés, túlszámlázás vagy javítás miatt. Ellentételezi a számlát, nem törli." },
-    { "q": "Ingyenes a jóváíró számlák készítése?", "a": "Igen. A jóváíró számlák kiállítása és követése örökre ingyenes a Paper & Pen-ben." },
+    { "q": "Ingyenes a jóváíró számlák készítése?", "a": "Ez egy választható, fizetős kiegészítő modul. {{price:accounting}}. Kezdje ingyenes számlázással, majd csak akkor adjon hozzá készletet, bérszámfejtést és könyvelést, amikor szüksége van rájuk." },
     { "q": "Visszafordítja a jóváíró számla az ÁFA-t?", "a": "Igen. A Paper & Pen automatikusan visszafordítja az adót a jóváírt nettó összegen, így az ÁFA- vagy GST-pozíciója helyes marad." },
     { "q": "Jóváírhatom a számlának csak egy részét?", "a": "Igen. Írja jóvá a teljes számlát vagy csak bizonyos sorokat és mennyiségeket. Az ügyfél egyenlege ehhez igazodik." },
     { "q": "Mi a különbség a jóváíró és a terhelési értesítő között?", "a": "A jóváíró számlát az eladó állítja ki, hogy csökkentse az ügyfél tartozását. A terhelési értesítőt jellemzően a vevő állítja ki (vagy egy tartozás növelésére szolgál), például túlfizetés visszakövetelésére vagy pótlólagos összeg felszámítására." }
   ],
-  "related": ["/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
+  "related": ["/tools/free-credit-note-generator", "/invoicing/invoices", "/invoicing/debit-notes", "/invoicing/payment-receipts", "/features/accounting", "/free-invoicing-software"],
   "ctaTitle": "Állítson ki jóváíró számlát magabiztosan",
   "ctaSub": "Hozzon létre ingyenes Paper & Pen munkaterületet, és módosítson bármely számlát szabályos, ellenőrizhető jóváíró számlával másodpercek alatt."
 }

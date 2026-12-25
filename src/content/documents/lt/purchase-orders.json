@@ -8,8 +8,8 @@
   "keywords": "pirkimo užsakymas, sukurti pirkimo užsakymą, užsakymas tiekėjui, pirkimo užsakymų programa, nemokamas pirkimo užsakymas, tiekėjo užsakymas, užsakymas į sąskaitą",
   "heroEyebrow": "Pirkimo užsakymai",
   "heroTitle": "Užsakinėkite iš tiekėjų tinkamais <em class=\"text-copper-400 not-italic\">pirkimo užsakymais</em>",
-  "heroSubtitle": "Kurkite, tvirtinkite ir siųskite pirkimo užsakymus tiekėjams bet kokia valiuta, tada suderinkite juos su pristatymais ir sąskaitomis su aiškiu audito pėdsaku. Nemokamai visam laikui.",
-  "heroBullets": ["Nemokamai visam laikui", "Patvirtinimas prieš siunčiant", "Suderinimas su tiekėjų sąskaitomis"],
+  "heroSubtitle": "Kurkite, tvirtinkite ir siųskite pirkimo užsakymus tiekėjams bet kokia valiuta, tada suderinkite juos su pristatymais ir sąskaitomis su aiškiu audito pėdsaku.",
+  "heroBullets": ["{{price:inventory}}", "Patvirtinimas prieš siunčiant", "Suderinimas su tiekėjų sąskaitomis"],
   "features": [
     { "icon": "cart", "title": "Firminiai pirkimo užsakymai", "desc": "Siųskite tiekėjams aiškius, sunumeruotus užsakymus su savo sąlygomis ir pristatymo informacija." },
     { "icon": "check", "title": "Patvirtinimas prieš siunčiant", "desc": "Nukreipkite užsakymus vidiniam patvirtinimui, kad niekas nebūtų užsakyta be leidimo." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Kam skirtas pirkimo užsakymas?", "a": "Jis oficialiai užsako prekes ar paslaugas iš tiekėjo sutarta kaina, kontroliuoja išlaidas per patvirtinimą ir suteikia tiekėjui nuorodą, kurią šis nurodo savo sąskaitoje." },
-    { "q": "Ar pirkimo užsakymų programa nemokama?", "a": "Taip. Pirkimo užsakymų kūrimas, tvirtinimas ir sekimas Paper & Pen sistemoje nemokamas visam laikui." },
+    { "q": "Ar pirkimo užsakymų programa nemokama?", "a": "Tai pasirenkamas mokamas priedas. {{price:inventory}}. Pradėkite nuo nemokamų sąskaitų, tada pridėkite atsargas, darbo užmokestį ir apskaitą tik tada, kai jų prireiks." },
     { "q": "Ar galiu patvirtinti užsakymą prieš jį siunčiant?", "a": "Taip. Nukreipkite pirkimo užsakymus vidiniam patvirtinimui, kad niekas nebūtų užsakyta be reikiamo leidimo." },
     { "q": "Ar galiu suderinti užsakymą su tiekėjo sąskaita?", "a": "Taip. Paverskite gautą užsakymą tiekėjo sąskaita ir suderinkite ją trimis kryptimis su užsakymu ir gautomis prekėmis, kad pastebėtumėte neatitikimus." },
     { "q": "Ar užsakymo priėmimas atnaujina mano atsargas?", "a": "Su papildomu atsargų moduliu prekių priėmimas pagal užsakymą automatiškai padidina atsargų likučius." }

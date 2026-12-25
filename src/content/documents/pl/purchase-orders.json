@@ -8,8 +8,8 @@
   "keywords": "zamówienie zakupu, utworzyć zamówienie zakupu, zamówienie do dostawcy, program do zamówień zakupu, darmowe zamówienie zakupu, zakupy, zamówienie w rachunek",
   "heroEyebrow": "Zamówienia zakupu",
   "heroTitle": "Zamawiaj u dostawców właściwymi <em class=\"text-copper-400 not-italic\">zamówieniami zakupu</em>",
-  "heroSubtitle": "Twórz, akceptuj i wysyłaj zamówienia zakupu do dostawców w dowolnej walucie, a potem dopasowuj je do dostaw i rachunków z czytelnym śladem audytowym. Za darmo na zawsze.",
-  "heroBullets": ["Za darmo na zawsze", "Akceptacja przed wysłaniem", "Dopasowanie do rachunków dostawców"],
+  "heroSubtitle": "Twórz, akceptuj i wysyłaj zamówienia zakupu do dostawców w dowolnej walucie, a potem dopasowuj je do dostaw i rachunków z czytelnym śladem audytowym.",
+  "heroBullets": ["{{price:inventory}}", "Akceptacja przed wysłaniem", "Dopasowanie do rachunków dostawców"],
   "features": [
     { "icon": "cart", "title": "Zamówienia z Twoim logo", "desc": "Wysyłaj dostawcom czytelne, numerowane zamówienia z Twoimi warunkami i szczegółami dostawy." },
     { "icon": "check", "title": "Akceptacja przed wysłaniem", "desc": "Kieruj zamówienia do wewnętrznej akceptacji, by nic nie zostało zamówione bez zgody." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "Do czego służy zamówienie zakupu?", "a": "Formalnie zamawia towary lub usługi u dostawcy po uzgodnionej cenie, kontroluje wydatki przez akceptację i daje dostawcy numer do podania na fakturze." },
-    { "q": "Czy program do zamówień zakupu jest darmowy?", "a": "Tak. Tworzenie, akceptowanie i śledzenie zamówień zakupu jest w Paper & Pen bezpłatne na zawsze." },
+    { "q": "Czy program do zamówień zakupu jest darmowy?", "a": "To opcjonalny, płatny moduł dodatkowy. {{price:inventory}}. Zacznij od darmowych faktur, a magazyn, płace i księgowość dodawaj dopiero, gdy ich potrzebujesz." },
     { "q": "Czy mogę zaakceptować zamówienie przed wysłaniem?", "a": "Tak. Kieruj zamówienia zakupu do wewnętrznej akceptacji, by nic nie zostało zamówione bez właściwej zgody." },
     { "q": "Czy mogę dopasować zamówienie do rachunku dostawcy?", "a": "Tak. Zamień przyjęte zamówienie w rachunek dostawcy i dopasuj go trójstronnie do zamówienia i przyjętego towaru, by wyłapać rozbieżności." },
     { "q": "Czy przyjęcie zamówienia aktualizuje mój magazyn?", "a": "Z opcjonalnym modułem Magazyn przyjęcie towaru do zamówienia automatycznie zwiększa stany." }

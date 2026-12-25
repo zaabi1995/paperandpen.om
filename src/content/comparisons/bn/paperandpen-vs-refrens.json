@@ -12,7 +12,7 @@
   "heroSubtitle": "Refrens একটি সক্ষম, ফ্রি-তে-শুরু ইনভয়েসিং ও বিজনেস স্যুট। Paper & Pen একই ফ্রি উদারতার সাথে মেলে এবং একটি প্রকৃত আরবি ইন্টারফেস, উপসাগরীয় কারেন্সি, GCC VAT এবং স্থানীয় পেমেন্ট যোগ করে। একটি সৎ তুলনা।",
   "heroBullets": ["সেলস ও ইনভয়েসিংয়ের জন্য চিরকাল ফ্রি", "প্রকৃত আরবি RTL ইন্টারফেস", "নেটিভ OMR, AED, SAR এবং Paymob"],
   "features": [
-    { "icon": "check", "title": "শুরু করতে ফ্রি", "desc": "Refrens-এর মতো আনলিমিটেড ইনভয়েসিং চিরকাল ফ্রি, কেবল বড় হওয়ার সাথে সাথে পেইড মডিউল।" },
+    { "icon": "check", "title": "শুরু করতে ফ্রি", "desc": "আনলিমিটেড ইনভয়েসিং চিরকাল ফ্রি, কেবল বড় হওয়ার সাথে সাথে পেইড মডিউল।" },
     { "icon": "globe", "title": "আরবি-ফার্স্ট", "desc": "সম্পূর্ণ ডান-থেকে-বাম আরবি ইন্টারফেস ও ডকুমেন্ট, সাথে ইংরেজি, হিন্দি, বাংলা এবং উর্দু।" },
     { "icon": "card", "title": "উপসাগর-প্রস্তুত পেমেন্ট", "desc": "Paymob এবং আঞ্চলিক গেটওয়ে বিল্ট ইন, নেটিভ OMR, AED ও SAR এবং কনফিগারযোগ্য GCC VAT প্রিসেট সহ।" }
   ],
@@ -22,13 +22,13 @@
   ],
   "matrixCols": ["Paper & Pen", "Refrens"],
   "matrix": [
-    { "feature": "চিরকাল ফ্রি প্ল্যান", "values": [true, true] },
+    { "feature": "চিরকাল ফ্রি প্ল্যান", "values": [true, "15টি ডকুমেন্ট"] },
     { "feature": "শুরুর দাম", "values": ["ফ্রি", "ফ্রি, পেইড টিয়ার"] },
-    { "feature": "মাল্টি-কারেন্সি", "values": [true, true] },
-    { "feature": "স্থানীয় পেমেন্ট (Paymob)", "values": [true, "অঞ্চলভেদে ভিন্ন"] },
-    { "feature": "GCC কনফিগারযোগ্য VAT প্রিসেট", "values": [true, "কনফিগারযোগ্য"] },
-    { "feature": "নেটিভ OMR / AED / SAR", "values": [true, "কনফিগারযোগ্য"] },
-    { "feature": "ইনভেন্টরি, HR ও ম্যানুফ্যাকচারিং", "values": ["মডিউলার অ্যাড-অন", "ইনভয়েসিং-কেন্দ্রিক"] }
+    { "feature": "মাল্টি-কারেন্সি", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "refrens.com/pricing", "url": "https://www.refrens.com/pricing", "read": "2026-12-25" },
+    { "label": "refrens.com/en-my/multi-currency-invoicing-software", "url": "https://www.refrens.com/en-my/multi-currency-invoicing-software", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Paper & Pen কি একটি ভালো Refrens বিকল্প?", "a": "হ্যাঁ, বিশেষ করে উপসাগরীয় ও আরবি-ভাষী ব্যবসার জন্য। উভয়ই ফ্রিতে শুরু হয়, তবে Paper & Pen একটি প্রকৃত আরবি ইন্টারফেস, নেটিভ উপসাগরীয় কারেন্সি, GCC কনফিগারযোগ্য VAT প্রিসেট এবং Paymob পেমেন্ট যোগ করে।" },

@@ -4,12 +4,12 @@
   "order": 9,
   "title": "Sales Orders",
   "metaTitle": "Sales Order Software · Paper & Pen",
-  "metaDescription": "Create professional sales orders online for free in any currency. Confirm a customer order, track fulfilment and deposits.",
+  "metaDescription": "Lock in what the customer agreed, track deposits and fulfilment, then convert to a delivery note or invoice in one click.",
   "keywords": "sales order, create sales order, sales order software, free sales order, customer order, order management, sales order to invoice",
   "heroEyebrow": "Sales orders",
   "heroTitle": "Confirm and fulfil customer orders with a <em class=\"text-copper-400 not-italic\">sales order</em>",
   "heroSubtitle": "Lock in what the customer agreed, track deposits and fulfilment, then convert to a delivery note or invoice in one click. In any currency, anywhere.",
-  "heroBullets": ["Free forever", "Track deposits and fulfilment", "Convert to delivery note or invoice"],
+  "heroBullets": ["{{price:delivery}}", "Track deposits and fulfilment", "Convert to delivery note or invoice"],
   "features": [
     { "icon": "cart", "title": "Confirmed order record", "desc": "A numbered sales order that captures exactly what the customer agreed to buy." },
     { "icon": "card", "title": "Deposits", "desc": "Collect a deposit against the order and track the outstanding balance." },
@@ -25,7 +25,7 @@
   ],
   "faqs": [
     { "q": "What is the difference between a sales order and an invoice?", "a": "A sales order confirms what the customer agreed to buy and is the instruction to fulfil it. An invoice requests payment once goods or services are delivered. You convert one to the other in one click." },
-    { "q": "Is sales order software free?", "a": "Yes. Creating, tracking and fulfilling sales orders is free forever on Paper & Pen." },
+    { "q": "Is sales order software free?", "a": "It's an optional paid add-on. {{price:delivery}}. Start with free invoicing, then add stock, payroll and accounting only when you need them." },
     { "q": "Can I take a deposit on a sales order?", "a": "Yes. Collect a deposit against the order and track the outstanding balance until it is invoiced and settled." },
     { "q": "Can I convert a quote to a sales order?", "a": "Yes. An accepted quotation converts to a sales order in one click, carrying every line, discount and tax across." },
     { "q": "How do I fulfil a sales order?", "a": "Create a delivery note from the sales order to ship the goods, then convert to an invoice. Fulfilment status updates as you go." }

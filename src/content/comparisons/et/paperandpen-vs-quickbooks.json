@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "Igavesti tasuta pakett", "values": [true, false] },
-    { "feature": "Alghind", "values": ["Tasuta", "Igakuine tellimus"] },
-    { "feature": "Araabia paremalt vasakule liides", "values": [true, "Piiratud"] },
-    { "feature": "Mitu valuutat", "values": [true, "Kõrgemad paketid"] },
-    { "feature": "Mitmekeelne liides (5)", "values": [true, "Piiratud"] },
-    { "feature": "Kohalikud maksed (Paymob)", "values": [true, "Erineb"] },
-    { "feature": "Lahe riikide seadistatava käibemaksu eelseade", "values": [true, "Seadistatav"] },
-    { "feature": "Laohaldus, personal ja tootmine", "values": ["Moodulilised lisad", "Lisamoodulid / kõrgemad paketid"] }
+    { "feature": "Alghind", "values": ["Tasuta", "OMR 8.843"] },
+    { "feature": "Araabia paremalt vasakule liides", "values": [true, true] },
+    { "feature": "Mitu valuutat", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "Mitmekeelne liides (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Kas Paper & Pen on hea QuickBooksi alternatiiv?", "a": "Jah, eriti Lahe riikides ja araabia keelt kõnelevatele meeskondadele, kes soovivad tasuta arvelduse põhiosa ja Lahe riikide valuutasid. QuickBooks on oma põhiturgudel suurepärane, kuid sellel pole igavesti tasuta paketti ja araabia keele tugi on piiratud." },
+    { "q": "Kas Paper & Pen on hea QuickBooksi alternatiiv?", "a": "Jah, eriti Lahe riikides ja araabia keelt kõnelevatele meeskondadele, kes soovivad tasuta arvelduse põhiosa ja Lahe riikide valuutasid. QuickBooks on oma põhiturgudel suurepärane, kuid sellel pole igavesti tasuta paketti." },
     { "q": "Kas Paper & Pen on erinevalt QuickBooksist tasuta?", "a": "Müük ja arveldamine on igavesti tasuta, ilma igakuise tellimuseta. Maksad ainult valikuliste moodulite eest, nagu laohaldus, personal või raamatupidamine." },
     { "q": "Kas Paper & Pen toetab mitut valuutat?", "a": "Jah, juba tasuta põhiosas. Saad esitada arveid OMR-ides, AED-des, SAR-ides, USD-des, EUR-ides ja muus valuutas, iga dokumendi puhul õigete kümnendkohtadega." },
     { "q": "Kas kliendid saavad arveid kaardiga tasuda?", "a": "Jah. Paymob ja piirkondlikud makseväravad on sisse ehitatud, nii et kliendid Lahe riikides ja mujal maksavad arve lingilt." },

@@ -25,8 +25,10 @@
     { "feature": "Bezmaksas plāns uz visiem laikiem", "values": [true, false] },
     { "feature": "Sākuma cena", "values": ["Bez maksas", "AED 78"] },
     { "feature": "Piekļuve mākonī / pārlūkā", "values": [true, "Papildinājums"] },
-    { "feature": "Vairākas valūtas", "values": [true, true] },
-    { "feature": "Noliktavas un personāla moduļi", "values": ["Modulāri papildinājumi", "Noliktava ir, personāls ierobežoti"] }
+    { "feature": "Vairākas valūtas", "values": [true, true] }
+  ],
+  "sources": [
+    { "label": "tallysolutions.com/mena/buy-tally", "url": "https://tallysolutions.com/mena/buy-tally/", "read": "2026-12-25" }
   ],
   "faqs": [
     { "q": "Vai Paper & Pen ir laba Tally alternatīva?", "a": "Jā, ja vēlies piekļuvi mākonī, tiešsaistes maksājumus un arābu saskarni, nepērkot licenci. Tally joprojām ir spēcīgs normatīvajai grāmatvedībai bezsaistē, ko veic apmācīts operators." },

@@ -23,16 +23,17 @@
   "matrixCols": ["Paper & Pen", "QuickBooks"],
   "matrix": [
     { "feature": "চিরকাল ফ্রি প্ল্যান", "values": [true, false] },
-    { "feature": "শুরুর দাম", "values": ["ফ্রি", "মাসিক সাবস্ক্রিপশন"] },
-    { "feature": "আরবি RTL ইন্টারফেস", "values": [true, "সীমিত"] },
-    { "feature": "মাল্টি-কারেন্সি", "values": [true, "উচ্চতর টিয়ার"] },
-    { "feature": "মাল্টি-ভাষা UI (5)", "values": [true, "সীমিত"] },
-    { "feature": "স্থানীয় পেমেন্ট (Paymob)", "values": [true, "ভিন্ন হয়"] },
-    { "feature": "GCC কনফিগারযোগ্য VAT প্রিসেট", "values": [true, "কনফিগারযোগ্য"] },
-    { "feature": "ইনভেন্টরি, HR ও ম্যানুফ্যাকচারিং", "values": ["মডিউলার অ্যাড-অন", "অ্যাড-অন / উচ্চতর টিয়ার"] }
+    { "feature": "শুরুর দাম", "values": ["ফ্রি", "OMR 8.843"] },
+    { "feature": "আরবি RTL ইন্টারফেস", "values": [true, true] },
+    { "feature": "মাল্টি-কারেন্সি", "values": [true, "Essentials, OMR 13.073"] },
+    { "feature": "মাল্টি-ভাষা UI (5)", "values": ["5", "11"] }
+  ],
+  "sources": [
+    { "label": "quickbooks.intuit.com/global/pricing", "url": "https://quickbooks.intuit.com/global/pricing/", "read": "2026-12-25" },
+    { "label": "quickbooks.intuit.com/learn-support (languages)", "url": "https://quickbooks.intuit.com/learn-support/en-global/help-article/account-management/change-language-quickbooks-online/L5SXxhBoH_ROW_en", "read": "2026-12-25" }
   ],
   "faqs": [
-    { "q": "Paper & Pen কি একটি ভালো QuickBooks বিকল্প?", "a": "হ্যাঁ, বিশেষ করে GCC-তে এবং আরবি-ভাষী টিমগুলোর জন্য যারা একটি ফ্রি ইনভয়েসিং কোর এবং নেটিভ উপসাগরীয় কারেন্সি চায়। QuickBooks এর মূল মার্কেটগুলোতে চমৎকার, তবে এতে কোনো চিরকাল-ফ্রি প্ল্যান নেই এবং সীমিত আরবি সাপোর্ট রয়েছে।" },
+    { "q": "Paper & Pen কি একটি ভালো QuickBooks বিকল্প?", "a": "হ্যাঁ, বিশেষ করে GCC-তে এবং আরবি-ভাষী টিমগুলোর জন্য যারা একটি ফ্রি ইনভয়েসিং কোর এবং নেটিভ উপসাগরীয় কারেন্সি চায়। QuickBooks এর মূল মার্কেটগুলোতে চমৎকার, তবে এতে কোনো চিরকাল-ফ্রি প্ল্যান নেই।" },
     { "q": "QuickBooks-এর বিপরীতে Paper & Pen কি ফ্রি?", "a": "সেলস ও ইনভয়েসিং চিরকাল ফ্রি, কোনো মাসিক সাবস্ক্রিপশন নেই। আপনি কেবল ইনভেন্টরি, HR বা অ্যাকাউন্টিংয়ের মতো ঐচ্ছিক মডিউলের জন্য অর্থ প্রদান করেন।" },
     { "q": "Paper & Pen কি মাল্টি-কারেন্সি করে?", "a": "হ্যাঁ, ফ্রি কোরেই। আপনি প্রতি ডকুমেন্টে সঠিক দশমিক সহ OMR, AED, SAR, USD, EUR এবং আরও অনেক কারেন্সিতে ইনভয়েস করতে পারেন।" },
     { "q": "কাস্টমাররা কি কার্ডে ইনভয়েস পরিশোধ করতে পারে?", "a": "হ্যাঁ। Paymob এবং আঞ্চলিক গেটওয়ে বিল্ট ইন, তাই GCC ও তার বাইরের কাস্টমাররা ইনভয়েস লিংক থেকে পেমেন্ট করে।" },
