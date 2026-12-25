@@ -20,10 +20,34 @@ const jsonld = [graph(organization(), breadcrumbList(crumbs, locale))];
       <p class="text-ink-500/65 text-lg leading-relaxed mb-10">{t('pages.contact.lead')}</p>
       <div class="flex flex-col sm:flex-row gap-3 justify-center">
         <a href="https://api.whatsapp.com/send?phone=96891161761" target="_blank" rel="noopener noreferrer" class="btn-copper">{t('pages.contact.whatsapp')}</a>
-        <a href="mailto:info@paperandpen.om" class="btn-secondary">{t('pages.contact.email')}</a>
       </div>
       <p class="text-sm text-ink-400 mt-6">{t('pages.contact.hours')}</p>
+      <form method="post" action="/api/contact" data-contact data-sent={t('pages.contact.sent')} data-failed={t('signup.errors.generic')} class="mt-10 grid gap-4 rounded-2xl border border-paper-300 bg-white p-6 text-start">
+        <h2 class="font-display text-2xl font-bold text-ink-500">{t('pages.contact.email')}</h2>
+        <label><span class="lbl">{t('signup.step2.emailLabel')}</span><input class="fld" type="email" name="email" autocomplete="email" dir="ltr" maxlength="200" required /></label>
+        <label><span class="lbl">{t('pages.contact.message')}</span><textarea class="fld" name="message" rows="5" maxlength="5000" required></textarea></label>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" hidden />
+        <input type="hidden" name="subject" value={`/contact (${locale})`} />
+        <button type="submit" class="btn-primary justify-self-start">{t('pages.contact.send')}</button>
+        <p role="status" class="text-sm font-semibold text-ink-500"></p>
+      </form>
     </div>
   </section>
   <UtilityLinks {locale} />
 </BaseLayout>
+<script>
+  const form = document.querySelector<HTMLFormElement>('form[data-contact]');
+  form?.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const button = form.querySelector('button')!;
+    button.disabled = true;
+    let ok = false;
+    try {
+      const answer = await fetch(form.action, { method: 'POST', body: new FormData(form) });
+      ok = answer.ok && (await answer.json()).ok === true;
+    } catch {}
+    form.querySelector('[role=status]')!.textContent = (ok ? form.dataset.sent : form.dataset.failed) ?? '';
+    if (ok) form.reset();
+    button.disabled = false;
+  });
+</script>

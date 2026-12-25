@@ -21,7 +21,7 @@ const COPY = {
     h1: 'Corporate stationery and office supplies in Oman',
     lede: 'Paper & Pen sources office essentials and branded stationery for companies in Oman. Send the item list, quantities and branding requirement, then the team confirms current options, minimum quantities and delivery terms in a written quote.',
     primaryCta: 'Request a stationery quote',
-    secondaryCta: 'Email the item list',
+    secondaryCta: 'Write to us with the item list',
     answer: 'Corporate stationery supply is a quote-based service for businesses that need office essentials, branded items or recurring workplace supplies. Paper & Pen handles this separately from Paper & Pen ERP, so stationery buyers receive a supply quote while software buyers go to the cloud ERP pages.',
     factsTitle: 'The quick answer',
     facts: [
@@ -79,7 +79,7 @@ const COPY = {
     h1: 'قرطاسية ولوازم مكتبية للشركات في عُمان',
     lede: 'توفر Paper & Pen احتياجات المكاتب والقرطاسية المخصصة للشركات في عُمان. أرسل قائمة الأصناف والكميات ومتطلبات وضع الشعار، ثم يؤكد الفريق الخيارات المتاحة والحد الأدنى للكميات وشروط التسليم ضمن عرض سعر مكتوب.',
     primaryCta: 'اطلب عرض سعر للقرطاسية',
-    secondaryCta: 'أرسل القائمة بالبريد',
+    secondaryCta: 'راسلنا بقائمة المواد',
     answer: 'توريد قرطاسية الشركات هو خدمة قائمة على عرض سعر للمؤسسات التي تحتاج إلى لوازم مكتبية أو مواد تحمل هويتها أو توريد متكرر للمكتب. تدير Paper & Pen هذه الخدمة بصورة مستقلة عن نظام Paper & Pen ERP، لذلك يحصل مشتري القرطاسية على عرض توريد ويتوجه مشتري البرامج إلى صفحات النظام السحابي.',
     factsTitle: 'الإجابة المختصرة',
     facts: [
@@ -185,7 +185,7 @@ const jsonld = [graph(serviceNode, howTo({ name: c.processTitle, steps }), faqPa
             rel="noopener noreferrer"
             class="btn-primary btn-lg"
           >{c.primaryCta}</a>
-          <a href="mailto:info@paperandpen.om" class="font-semibold text-ink-500 underline decoration-2 underline-offset-4 hover:text-electric-500">{c.secondaryCta}</a>
+          <a href={lp('/contact')} class="font-semibold text-ink-500 underline decoration-2 underline-offset-4 hover:text-electric-500">{c.secondaryCta}</a>
         </div>
       </div>
       <aside class="rounded-card border border-ink-200 bg-white p-7" aria-labelledby="stationery-answer-title">

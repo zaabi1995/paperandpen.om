@@ -1223,6 +1223,10 @@ for relative in required_files:
     if relative not in {"sitemap-index.xml", "sitemap-0.xml"} and "\u2014" in built.read_text(encoding="utf-8"):
         fail(f"{relative}: discovery file contains an em dash")
 
+addressed = [str(f.relative_to(DIST)) for f in DIST.rglob("*") if f.suffix in {".html", ".txt"} and b"@paperandpen.om" in f.read_bytes()]
+if addressed:
+    fail(f"an email address stands on {len(addressed)} pages, lead to /contact/ instead: {', '.join(addressed[:5])}")
+
 llms_path = DIST / "llms.txt"
 llms_text = llms_path.read_text(encoding="utf-8") if llms_path.is_file() else ""
 for english_path, arabic_path in INTENT_PAGE_PAIRS.values():
