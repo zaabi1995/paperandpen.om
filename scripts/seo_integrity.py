@@ -7,6 +7,7 @@ import html
 import json
 import pathlib
 import re
+import subprocess
 import sys
 from collections import defaultdict
 from urllib.parse import urlsplit
@@ -28,7 +29,6 @@ LOCALES = tuple(LIVE[1:])
 CORE_LIVE = tuple(code for code in LIVE if code in L.CORE)
 CORE_NON_DEFAULT = tuple(code for code in CORE_LIVE if code != "en")
 HREFLANG = L.HREFLANG
-SITEMAP_LASTMOD_DATE = "2026-08-23"
 SEARCH_UPDATED_DATE = "2026-08-21"
 PRIORITY_ARTICLES = ("what-is-a-proforma-invoice", "vat-invoicing-gcc-guide")
 PROFORMA_ANSWER_PATHS = {
@@ -1060,15 +1060,9 @@ else:
     sitemap_urls = set(html.unescape(value) for value in re.findall(r"<loc>(.*?)</loc>", sitemap_text))
     if len(sitemap_urls) != EXPECTED_SITEMAP_URLS:
         fail(f"expected {EXPECTED_SITEMAP_URLS} sitemap URLs, found {len(sitemap_urls)}")
-    sitemap_blocks = re.findall(r"<url>.*?</url>", sitemap_text, flags=re.DOTALL)
-    for block in sitemap_blocks:
-        location = re.search(r"<loc>(.*?)</loc>", block, flags=re.DOTALL)
-        lastmods = re.findall(r"<lastmod>(.*?)</lastmod>", block, flags=re.DOTALL)
-        url = html.unescape(location.group(1)) if location else "unknown URL"
-        if len(lastmods) != 1:
-            fail(f"{url}: expected exactly one sitemap lastmod, found {len(lastmods)}")
-        elif not lastmods[0].startswith(SITEMAP_LASTMOD_DATE):
-            fail(f"{url}: sitemap lastmod is not the reviewed sitewide update date")
+    page_dates = subprocess.run(["node", "scripts/page-dates.mjs", str(sitemap_path)], capture_output=True, text=True)
+    if page_dates.returncode:
+        fail("sitemap dates: " + (page_dates.stdout + page_dates.stderr).strip()[:600])
 
     sitemap_alias = DIST / "sitemap.xml"
     if not sitemap_alias.is_file():

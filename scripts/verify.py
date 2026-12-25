@@ -84,15 +84,7 @@ if bad_home_h1: fails.append(f'homepage h1 text boundary failures: {bad_home_h1}
 # ------------------------------------------------- 2. hreflang page vs sitemap
 sm = (D / 'sitemap-0.xml').read_text()
 sm_langs = collections.Counter(re.findall(r'hreflang="([^"]+)"', sm))
-sm_blocks = re.findall(r'<url>.*?</url>', sm, re.S)
-bad_lastmod = []
-for block in sm_blocks:
-    loc = re.search(r'<loc>(.*?)</loc>', block, re.S)
-    dates = re.findall(r'<lastmod>(.*?)</lastmod>', block, re.S)
-    if len(dates) != 1 or not dates[0].startswith('2026-08-23'):
-        bad_lastmod.append((loc.group(1) if loc else 'unknown', dates))
-if bad_lastmod:
-    fails.append(f'{len(bad_lastmod)} sitemap URLs with missing or incorrect lastmod: {bad_lastmod[:5]}')
+# The dates themselves are checked by scripts/page-dates.mjs, through seo_integrity.py.
 page_langs = set()
 for f, h in DOC.items():
     if 'noindex' in h: continue

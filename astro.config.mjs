@@ -5,15 +5,12 @@ import sitemap from '@astrojs/sitemap';
 import mdx from '@astrojs/mdx';
 import { HREFLANG, XDEFAULT_LOCALE } from './src/i18n/hreflang.mjs';
 import { liveLocalesOnDisk } from './src/i18n/live.mjs';
+import { pageDate } from './scripts/page-dates.mjs';
 
 const SITE = 'https://paperandpen.om';
 /* Live locales: those with a src/i18n/ui/<code>.json. Same rule as LOCALES in
    src/i18n/index.ts, read from disk because this file runs before vite. */
 const LOCALES = liveLocalesOnDisk();
-// Every rendered page received a significant structured-data update on this
-// date. Keep this source date tied to real sitewide output changes. Google may
-// ignore lastmod values that behave like build timestamps.
-const SITEWIDE_LAST_SIGNIFICANT_UPDATE = new Date('2026-08-23T00:00:00Z');
 
 // https://astro.build/config
 export default defineConfig({
@@ -67,7 +64,8 @@ export default defineConfig({
        * as getAlternates() does.
        */
       serialize(item) {
-        item.lastmod = SITEWIDE_LAST_SIGNIFICANT_UPDATE;
+        // Each page has the date of its own text; a page without one has no date (scripts/page-dates.mjs).
+        item.lastmod = pageDate(new URL(item.url).pathname)?.toISOString();
         if (!item.links || !item.links.length) return item;
         if (item.links.some((l) => l.lang === 'x-default')) return item;
         const en = item.links.find((l) => l.lang === HREFLANG[XDEFAULT_LOCALE]);
