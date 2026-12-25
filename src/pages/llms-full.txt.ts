@@ -142,7 +142,7 @@ ${faqs('en')}
 
 ## Company and contact
 
-- Company: Paper and Pen Company LLC, Muscat, Oman.
+- Company: Paper and Pen Company LLC, Muscat, Oman. Commercial registration 1564213.
 - WhatsApp and phone: +968 9111 7795 (https://api.whatsapp.com/send?phone=96891117795)
 - Hours: ${en('pages.contact.hours')}
 - Sign up: ${abs('/signup')}  Contact: ${abs('/contact')}  About: ${abs('/about')}
