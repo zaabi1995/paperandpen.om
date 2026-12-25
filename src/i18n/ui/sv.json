@@ -105,20 +105,20 @@
     "estimateNote": "Baserat på valda moduler. Användare faktureras separat.",
     "startTrial": "Kom igång gratis",
     "sales": {
-      "title": "Försäljning och CRM",
-      "desc": "Offerter, fakturor, kundpipeline, betalningsuppföljning och påminnelser."
+      "title": "Försäljning och fakturering",
+      "desc": "Offerter, fakturor, betalningar · 3 användare"
     },
     "inventory": {
       "title": "Lager",
       "desc": "Följ lagersaldo, lagerplatser och beställningspunkter i realtid."
     },
     "hr": {
-      "title": "HR och lön",
-      "desc": "Närvaro, ledighetshantering, lön och personalportal."
+      "title": "HR",
+      "desc": "Personaluppgifter, avtal och ledighet. Lön och närvaro är separata moduler."
     },
     "accounting": {
       "title": "Redovisning",
-      "desc": "Dubbel bokföring, bankavstämning och momsdeklarationer."
+      "desc": "Dubbel bokföring och momsdeklarationer."
     },
     "manufacturing": {
       "title": "Tillverkning",
@@ -128,6 +128,17 @@
       "title": "Rapporter och analys",
       "desc": "Resultaträkning, kassaflöde, åldersanalys av kundfordringar och egna dashboards."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Kassa (POS)" },
+    "ecommerce": { "title": "Webbutik" },
+    "loyalty": { "title": "Lojalitet" },
+    "banking": { "title": "Bank" },
+    "projects": { "title": "Projekt" },
+    "delivery": { "title": "Leverans" },
+    "stock_reports": { "title": "Lagerrapporter" },
+    "knowledge_base": { "title": "Kunskapsbank" },
+    "surveys": { "title": "Enkäter" },
+    "pdf_designer": { "title": "PDF-designer" },
     "pricePerMonth": "+{{price}} OMR/mån",
     "ctaTitle": "Redo att driva ditt företag med Paper & Pen?",
     "ctaSub": "Igång på några minuter. Slå på de moduler du behöver."
@@ -176,6 +187,7 @@
         "Allt i Gratis",
         "Lagermodul",
         "HR och lön",
+        "Tillverkning",
         "Flera valutor",
         "WhatsApp-aviseringar",
         "Prioriterad support"
@@ -190,7 +202,6 @@
         "Obegränsat antal användare",
         "Allt i Growth",
         "Redovisning och banksynk",
-        "Tillverkning",
         "Avancerad analys",
         "API-åtkomst",
         "Dedikerad support"

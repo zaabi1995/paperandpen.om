@@ -105,20 +105,20 @@
     "estimateNote": "Pe baza modulelor selectate. Utilizatorii se facturează separat.",
     "startTrial": "Începe gratuit",
     "sales": {
-      "title": "Vânzări și CRM",
-      "desc": "Oferte, facturi, pipeline de clienți, urmărirea plăților și mementouri."
+      "title": "Vânzări și Facturare",
+      "desc": "Oferte, facturi, plăți · 3 utilizatori"
     },
     "inventory": {
       "title": "Stocuri",
       "desc": "Urmărește stocurile, locațiile și pragurile de reaprovizionare în timp real."
     },
     "hr": {
-      "title": "HR și salarizare",
-      "desc": "Pontaj, gestionarea concediilor, salarizare și portal pentru angajați."
+      "title": "HR",
+      "desc": "Fișele angajaților, contracte și concedii. Salarizarea și pontajul sunt module separate."
     },
     "accounting": {
       "title": "Contabilitate",
-      "desc": "Registru în partidă dublă, reconcilieri bancare și deconturi de TVA."
+      "desc": "Registru în partidă dublă și deconturi de TVA."
     },
     "manufacturing": {
       "title": "Producție",
@@ -128,6 +128,17 @@
       "title": "Rapoarte și analize",
       "desc": "Profit și pierdere, flux de numerar, vechimea creanțelor și panouri personalizate."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Punct de vânzare" },
+    "ecommerce": { "title": "Magazin online" },
+    "loyalty": { "title": "Fidelizare" },
+    "banking": { "title": "Bancă" },
+    "projects": { "title": "Proiecte" },
+    "delivery": { "title": "Livrare" },
+    "stock_reports": { "title": "Rapoarte de stoc" },
+    "knowledge_base": { "title": "Bază de cunoștințe" },
+    "surveys": { "title": "Sondaje" },
+    "pdf_designer": { "title": "Designer PDF" },
     "pricePerMonth": "+{{price}} OMR/lună",
     "ctaTitle": "Gata să-ți conduci afacerea cu Paper & Pen?",
     "ctaSub": "Pornești în câteva minute. Activezi doar modulele de care ai nevoie."
@@ -176,6 +187,7 @@
         "Tot ce include Gratuit",
         "Modulul de stocuri",
         "HR și salarizare",
+        "Producție",
         "Mai multe monede",
         "Notificări WhatsApp",
         "Suport prioritar"
@@ -190,7 +202,6 @@
         "Utilizatori nelimitați",
         "Tot ce include Growth",
         "Contabilitate și sincronizare bancară",
-        "Producție",
         "Analize avansate",
         "Acces API",
         "Suport dedicat"

@@ -105,20 +105,20 @@
     "estimateNote": "In base ai moduli scelti. Gli utenti sono fatturati a parte.",
     "startTrial": "Inizia gratis",
     "sales": {
-      "title": "Vendite e CRM",
-      "desc": "Preventivi, fatture, pipeline clienti, monitoraggio dei pagamenti e follow-up."
+      "title": "Vendite e Fatturazione",
+      "desc": "Preventivi, fatture, pagamenti · 3 utenti"
     },
     "inventory": {
       "title": "Magazzino",
       "desc": "Tieni traccia di scorte, ubicazioni e livelli di riordino in tempo reale."
     },
     "hr": {
-      "title": "Risorse umane e paghe",
-      "desc": "Presenze, gestione di ferie e permessi, buste paga e portale dipendenti."
+      "title": "Risorse umane",
+      "desc": "Schede dei dipendenti, contratti e ferie. Paghe e presenze sono moduli a parte."
     },
     "accounting": {
       "title": "Contabilità",
-      "desc": "Partita doppia, riconciliazione bancaria e dichiarazioni IVA."
+      "desc": "Partita doppia e dichiarazioni IVA."
     },
     "manufacturing": {
       "title": "Produzione",
@@ -128,6 +128,17 @@
       "title": "Report e analisi",
       "desc": "Conto economico, flussi di cassa, scadenzario crediti e dashboard personalizzate."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Punto vendita" },
+    "ecommerce": { "title": "Negozio online" },
+    "loyalty": { "title": "Fidelizzazione" },
+    "banking": { "title": "Banca" },
+    "projects": { "title": "Progetti" },
+    "delivery": { "title": "Consegne" },
+    "stock_reports": { "title": "Report di magazzino" },
+    "knowledge_base": { "title": "Base di conoscenza" },
+    "surveys": { "title": "Sondaggi" },
+    "pdf_designer": { "title": "Designer PDF" },
     "pricePerMonth": "+{{price}} OMR/mese",
     "ctaTitle": "Pronto a gestire la tua attività con Paper & Pen?",
     "ctaSub": "Pronto in pochi minuti. Attiva i moduli che ti servono."
@@ -176,6 +187,7 @@
         "Tutto del piano Gratis",
         "Modulo magazzino",
         "Risorse umane e paghe",
+        "Produzione",
         "Multivaluta",
         "Notifiche WhatsApp",
         "Assistenza prioritaria"
@@ -190,7 +202,6 @@
         "Utenti illimitati",
         "Tutto del piano Growth",
         "Contabilità e sincronizzazione bancaria",
-        "Produzione",
         "Analisi avanzate",
         "Accesso API",
         "Assistenza dedicata"

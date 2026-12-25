@@ -105,20 +105,20 @@
     "estimateNote": "Batay sa napiling module. Hiwalay ang singil sa users.",
     "startTrial": "Magsimula nang Libre",
     "sales": {
-      "title": "Benta at CRM",
-      "desc": "Quotation, invoice, pipeline ng kliyente, pagsubaybay sa bayad at follow-up."
+      "title": "Benta at Invoicing",
+      "desc": "Quotation, invoice, bayad · 3 users"
     },
     "inventory": {
       "title": "Imbentaryo",
       "desc": "Subaybayan ang stock, lokasyon at reorder level nang real time."
     },
     "hr": {
-      "title": "HR at Payroll",
-      "desc": "Attendance, pamamahala ng leave, payroll at employee portal."
+      "title": "HR",
+      "desc": "Record ng empleyado, kontrata at leave. Hiwalay na module ang payroll at attendance."
     },
     "accounting": {
       "title": "Accounting",
-      "desc": "Double-entry ledger, bank reconciliation at VAT return."
+      "desc": "Double-entry ledger at VAT return."
     },
     "manufacturing": {
       "title": "Manufacturing",
@@ -128,6 +128,17 @@
       "title": "Mga Ulat at Analytics",
       "desc": "P&L, cash flow, aged receivables at sariling dashboard."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Point of Sale" },
+    "ecommerce": { "title": "Online Store" },
+    "loyalty": { "title": "Loyalty" },
+    "banking": { "title": "Banking" },
+    "projects": { "title": "Mga Proyekto" },
+    "delivery": { "title": "Delivery" },
+    "stock_reports": { "title": "Mga Ulat ng Stock" },
+    "knowledge_base": { "title": "Knowledge Base" },
+    "surveys": { "title": "Mga Survey" },
+    "pdf_designer": { "title": "PDF Designer" },
     "pricePerMonth": "+{{price}} OMR/buwan",
     "ctaTitle": "Handa ka na bang patakbuhin ang negosyo mo sa Paper & Pen?",
     "ctaSub": "Handa sa loob ng ilang minuto. Buksan ang mga module na kailangan mo."
@@ -176,6 +187,7 @@
         "Lahat ng nasa Libre",
         "Module ng imbentaryo",
         "HR at payroll",
+        "Manufacturing",
         "Maraming currency",
         "Notification sa WhatsApp",
         "Priority support"
@@ -190,7 +202,6 @@
         "Walang limit na users",
         "Lahat ng nasa Growth",
         "Accounting at bank sync",
-        "Manufacturing",
         "Advanced analytics",
         "API access",
         "Dedicated support"

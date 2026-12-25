@@ -105,20 +105,20 @@
     "estimateNote": "依所選模組計算。使用者另行計費。",
     "startTrial": "免費開始",
     "sales": {
-      "title": "銷售與 CRM",
-      "desc": "報價、發票、客戶管道、收款追蹤和後續跟進。"
+      "title": "銷售與開立發票",
+      "desc": "報價、發票、收款 · 3 位使用者"
     },
     "inventory": {
       "title": "庫存",
       "desc": "即時追蹤庫存、儲位和補貨點。"
     },
     "hr": {
-      "title": "人資與薪資",
-      "desc": "出勤、請假管理、薪資和員工入口網站。"
+      "title": "人資",
+      "desc": "員工資料、合約與請假。薪資和出勤是另外的模組。"
     },
     "accounting": {
       "title": "會計",
-      "desc": "複式記帳總帳、銀行對帳和營業稅申報。"
+      "desc": "複式記帳總帳和營業稅申報。"
     },
     "manufacturing": {
       "title": "生產製造",
@@ -128,6 +128,17 @@
       "title": "報表與分析",
       "desc": "損益表、現金流量、應收帳款帳齡和自訂儀表板。"
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "銷售點 (POS)" },
+    "ecommerce": { "title": "線上商店" },
+    "loyalty": { "title": "會員忠誠度" },
+    "banking": { "title": "銀行" },
+    "projects": { "title": "專案" },
+    "delivery": { "title": "配送" },
+    "stock_reports": { "title": "庫存報表" },
+    "knowledge_base": { "title": "知識庫" },
+    "surveys": { "title": "問卷調查" },
+    "pdf_designer": { "title": "PDF 設計工具" },
     "pricePerMonth": "+{{price}} OMR/月",
     "ctaTitle": "準備好用 Paper & Pen 經營您的事業了嗎？",
     "ctaSub": "幾分鐘就能完成設定。依需求開啟模組。"
@@ -176,6 +187,7 @@
         "包含免費版所有功能",
         "庫存模組",
         "人資與薪資",
+        "生產製造",
         "多幣別",
         "WhatsApp 通知",
         "優先支援"
@@ -190,7 +202,6 @@
         "不限使用者人數",
         "包含 Growth 所有功能",
         "會計與銀行同步",
-        "生產製造",
         "進階分析",
         "API 存取",
         "專屬支援"

@@ -105,20 +105,20 @@
     "estimateNote": "Baseret på de valgte moduler. Brugere faktureres separat.",
     "startTrial": "Kom gratis i gang",
     "sales": {
-      "title": "Salg og CRM",
-      "desc": "Tilbud, fakturaer, kundepipeline, betalingsoverblik og opfølgning."
+      "title": "Salg og fakturering",
+      "desc": "Tilbud, fakturaer, betalinger · 3 brugere"
     },
     "inventory": {
       "title": "Lager",
       "desc": "Følg lagerbeholdning, lokationer og genbestillingsniveauer i realtid."
     },
     "hr": {
-      "title": "HR og løn",
-      "desc": "Fremmøde, ferie og fravær, løn og medarbejderportal."
+      "title": "HR",
+      "desc": "Medarbejderdata, kontrakter og fravær. Løn og fremmøde er separate moduler."
     },
     "accounting": {
       "title": "Regnskab",
-      "desc": "Dobbelt bogføring, bankafstemning og momsangivelser."
+      "desc": "Dobbelt bogføring og momsangivelser."
     },
     "manufacturing": {
       "title": "Produktion",
@@ -128,6 +128,17 @@
       "title": "Rapporter og analyser",
       "desc": "Resultatopgørelse, likviditet, aldersfordelte debitorer og egne dashboards."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Kassesystem" },
+    "ecommerce": { "title": "Webshop" },
+    "loyalty": { "title": "Loyalitet" },
+    "banking": { "title": "Bank" },
+    "projects": { "title": "Projekter" },
+    "delivery": { "title": "Levering" },
+    "stock_reports": { "title": "Lagerrapporter" },
+    "knowledge_base": { "title": "Vidensbase" },
+    "surveys": { "title": "Undersøgelser" },
+    "pdf_designer": { "title": "PDF-designer" },
     "pricePerMonth": "+{{price}} OMR/md.",
     "ctaTitle": "Klar til at drive din virksomhed med Paper & Pen?",
     "ctaSub": "Kom i gang på få minutter. Slå de moduler til, du har brug for."
@@ -176,6 +187,7 @@
         "Alt i Gratis",
         "Lagermodul",
         "HR og løn",
+        "Produktion",
         "Flere valutaer",
         "WhatsApp-notifikationer",
         "Prioriteret support"
@@ -190,7 +202,6 @@
         "Ubegrænset antal brugere",
         "Alt i Growth",
         "Regnskab og banksynkronisering",
-        "Produktion",
         "Avancerede analyser",
         "API-adgang",
         "Dedikeret support"

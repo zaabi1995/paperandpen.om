@@ -105,20 +105,20 @@
     "estimateNote": "Segons els mòduls seleccionats. Els usuaris es facturen a part.",
     "startTrial": "Comença gratis",
     "sales": {
-      "title": "Vendes i CRM",
-      "desc": "Pressupostos, factures, embut de clients, seguiment de cobraments i recordatoris."
+      "title": "Vendes i Facturació",
+      "desc": "Pressupostos, factures, cobraments · 3 usuaris"
     },
     "inventory": {
       "title": "Inventari",
       "desc": "Controla l'estoc, les ubicacions i els nivells de reposició en temps real."
     },
     "hr": {
-      "title": "RH i nòmines",
-      "desc": "Assistència, gestió de permisos, nòmines i portal de l'empleat."
+      "title": "RH",
+      "desc": "Fitxes d'empleats, contractes i permisos. Les nòmines i l'assistència són mòduls a part."
     },
     "accounting": {
       "title": "Comptabilitat",
-      "desc": "Llibre major de partida doble, conciliació bancària i declaracions d'IVA."
+      "desc": "Llibre major de partida doble i declaracions d'IVA."
     },
     "manufacturing": {
       "title": "Producció",
@@ -128,6 +128,17 @@
       "title": "Informes i analítica",
       "desc": "Compte de resultats, flux de caixa, antiguitat de cobraments i taulers personalitzats."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Punt de venda" },
+    "ecommerce": { "title": "Botiga en línia" },
+    "loyalty": { "title": "Fidelització" },
+    "banking": { "title": "Banca" },
+    "projects": { "title": "Projectes" },
+    "delivery": { "title": "Lliuraments" },
+    "stock_reports": { "title": "Informes d'estoc" },
+    "knowledge_base": { "title": "Base de coneixement" },
+    "surveys": { "title": "Enquestes" },
+    "pdf_designer": { "title": "Dissenyador de PDF" },
     "pricePerMonth": "+{{price}} OMR/mes",
     "ctaTitle": "A punt per gestionar el teu negoci amb Paper & Pen?",
     "ctaSub": "Configura-ho en minuts. Activa els mòduls que necessitis."
@@ -176,6 +187,7 @@
         "Tot el que inclou Gratuït",
         "Mòdul d'inventari",
         "RH i nòmines",
+        "Producció",
         "Multimoneda",
         "Notificacions per WhatsApp",
         "Suport prioritari"
@@ -190,7 +202,6 @@
         "Usuaris il·limitats",
         "Tot el que inclou Growth",
         "Comptabilitat i sincronització bancària",
-        "Producció",
         "Analítica avançada",
         "Accés a l'API",
         "Suport dedicat"

@@ -105,20 +105,20 @@
     "estimateNote": "Seçilen modüllere göre. Kullanıcılar ayrıca faturalandırılır.",
     "startTrial": "Ücretsiz Başlayın",
     "sales": {
-      "title": "Satış ve CRM",
-      "desc": "Teklifler, faturalar, müşteri hattı, ödeme takibi ve hatırlatmalar."
+      "title": "Satış ve Faturalama",
+      "desc": "Teklifler, faturalar, ödemeler · 3 kullanıcı"
     },
     "inventory": {
       "title": "Stok",
       "desc": "Stokları, depoları ve yeniden sipariş seviyelerini anlık takip edin."
     },
     "hr": {
-      "title": "İK ve Bordro",
-      "desc": "Devam takibi, izin yönetimi, bordro ve çalışan portalı."
+      "title": "İK",
+      "desc": "Çalışan kayıtları, sözleşmeler ve izinler. Bordro ve devam takibi ayrı modüllerdir."
     },
     "accounting": {
       "title": "Muhasebe",
-      "desc": "Çift taraflı defter, banka mutabakatı ve KDV beyannameleri."
+      "desc": "Çift taraflı defter ve KDV beyannameleri."
     },
     "manufacturing": {
       "title": "Üretim",
@@ -128,6 +128,17 @@
       "title": "Raporlar ve Analiz",
       "desc": "Kâr zarar, nakit akışı, alacak yaşlandırma ve özel panolar."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Satış noktası (POS)" },
+    "ecommerce": { "title": "Online mağaza" },
+    "loyalty": { "title": "Sadakat programı" },
+    "banking": { "title": "Bankacılık" },
+    "projects": { "title": "Projeler" },
+    "delivery": { "title": "Teslimat" },
+    "stock_reports": { "title": "Stok raporları" },
+    "knowledge_base": { "title": "Bilgi bankası" },
+    "surveys": { "title": "Anketler" },
+    "pdf_designer": { "title": "PDF tasarımcısı" },
     "pricePerMonth": "+{{price}} OMR/ay",
     "ctaTitle": "İşletmenizi Paper & Pen ile yönetmeye hazır mısınız?",
     "ctaSub": "Dakikalar içinde kurun. İhtiyacınız olan modülleri açın."
@@ -176,6 +187,7 @@
         "Ücretsiz plandaki her şey",
         "Stok modülü",
         "İK ve bordro",
+        "Üretim",
         "Çoklu para birimi",
         "WhatsApp bildirimleri",
         "Öncelikli destek"
@@ -190,7 +202,6 @@
         "Sınırsız kullanıcı",
         "Growth planındaki her şey",
         "Muhasebe ve banka senkronizasyonu",
-        "Üretim",
         "Gelişmiş analiz",
         "API erişimi",
         "Özel destek"

@@ -105,20 +105,20 @@
     "estimateNote": "Na podstawie wybranych modułów. Użytkownicy rozliczani osobno.",
     "startTrial": "Zacznij za darmo",
     "sales": {
-      "title": "Sprzedaż i CRM",
-      "desc": "Oferty, faktury, lejek klientów, kontrola płatności i przypomnienia."
+      "title": "Sprzedaż i faktury",
+      "desc": "Oferty, faktury, płatności · 3 użytkowników"
     },
     "inventory": {
       "title": "Magazyn",
       "desc": "Stany, lokalizacje i progi zamówień w czasie rzeczywistym."
     },
     "hr": {
-      "title": "HR i płace",
-      "desc": "Obecności, urlopy, płace i portal pracownika."
+      "title": "HR",
+      "desc": "Dane pracowników, umowy i urlopy. Płace i obecności to osobne moduły."
     },
     "accounting": {
       "title": "Księgowość",
-      "desc": "Księga podwójnego zapisu, uzgadnianie bankowe i deklaracje VAT."
+      "desc": "Księga podwójnego zapisu i deklaracje VAT."
     },
     "manufacturing": {
       "title": "Produkcja",
@@ -128,6 +128,17 @@
       "title": "Raporty i analizy",
       "desc": "Rachunek zysków i strat, przepływy pieniężne, należności i własne pulpity."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Kasa (POS)" },
+    "ecommerce": { "title": "Sklep internetowy" },
+    "loyalty": { "title": "Program lojalnościowy" },
+    "banking": { "title": "Bankowość" },
+    "projects": { "title": "Projekty" },
+    "delivery": { "title": "Dostawy" },
+    "stock_reports": { "title": "Raporty magazynowe" },
+    "knowledge_base": { "title": "Baza wiedzy" },
+    "surveys": { "title": "Ankiety" },
+    "pdf_designer": { "title": "Projektant PDF" },
     "pricePerMonth": "+{{price}} OMR/mies.",
     "ctaTitle": "Gotowy, by prowadzić firmę w Paper & Pen?",
     "ctaSub": "Konfiguracja w kilka minut. Włącz tylko potrzebne moduły."
@@ -176,6 +187,7 @@
         "Wszystko z planu Darmowy",
         "Moduł magazynu",
         "HR i płace",
+        "Produkcja",
         "Wiele walut",
         "Powiadomienia WhatsApp",
         "Wsparcie priorytetowe"
@@ -190,7 +202,6 @@
         "Bez limitu użytkowników",
         "Wszystko z planu Growth",
         "Księgowość i synchronizacja z bankiem",
-        "Produkcja",
         "Zaawansowana analityka",
         "Dostęp do API",
         "Dedykowane wsparcie"

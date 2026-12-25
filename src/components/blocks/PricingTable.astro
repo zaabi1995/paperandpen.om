@@ -25,6 +25,7 @@
  */
 import { useTranslations, tRaw, localizePath, type Locale } from '@/i18n';
 import Icon from './Icon.astro';
+import { IN_GROWTH, SIGNUP_MODULES } from '@/lib/signupModules';
 
 interface Props {
   locale: Locale;
@@ -61,8 +62,8 @@ const META_INDEX = 1;
  * every row label below is already translated.
  *   free[0] / growth[0] / enterprise[0]  = the seat counts -> one text row
  *   free[1..3]                           = in every plan
- *   growth[2..6]                         = added in Growth
- *   enterprise[2..6]                     = added in Enterprise
+ *   growth[2..]                          = added in Growth
+ *   enterprise[2..]                      = added in Enterprise
  * free[4] ("No credit card needed") is a plan trait, not a feature, and is
  * already said in the note under the cards.
  * ------------------------------------------------------------------------ */
@@ -91,19 +92,23 @@ const groups: { label: string; rows: Row[] }[] = [
   },
   {
     label: t('pricing.compareGroupAdded', { plan: growth.name }),
-    rows: pick(growth.features, [2, 3, 4, 5, 6]).map(
+    rows: growth.features.slice(2).map(
       (label): Row => ({ kind: 'tick', label, on: [false, true, true] })
     ),
   },
   {
     label: t('pricing.compareGroupAdded', { plan: enterprise.name }),
-    rows: pick(enterprise.features, [2, 3, 4, 5, 6]).map(
+    rows: enterprise.features.slice(2).map(
       (label): Row => ({ kind: 'tick', label, on: [false, false, true] })
     ),
   },
 ].filter((g) => g.rows.length > 0);
 
 const lastGroup = groups.length - 1;
+
+/* Some module descriptions exist in English and Arabic only. Another language shows the name and the price, not English. */
+const en = useTranslations('en');
+const ownText = (key: string) => (locale !== 'en' && t(key) === en(key) ? '' : t(key));
 
 /* Column tint. The recommended column is a pale-blue strip inside an electric
    hairline, exactly like its card above.
@@ -476,6 +481,36 @@ const colEdge = (i: number) =>
         }
       </table>
     </div>
+  </div>
+</section>
+
+<!-- ======================================================================
+     EACH MODULE WITH ITS OWN PRICE, and the plans that hold it already
+     =================================================================== -->
+<section class="band band-paper py-16 md:py-24">
+  <div class="container-wide">
+    <h2 class="text-center text-display-sm">{t('pricing.addons.title')}</h2>
+    <p class="mx-auto mt-5 max-w-[60ch] text-center text-lg text-ink-500">{t('pricing.addons.subtitle')}</p>
+    <dl class="mx-auto mt-10 max-w-4xl">
+      {
+        SIGNUP_MODULES.map((m) => (
+          <div class="grid gap-x-8 gap-y-1 border-t border-t-ink-200/50 py-4 md:grid-cols-[1fr_auto]">
+            <dt class="text-lg font-bold text-ink-500">
+              {t(`modules.${m.key}.title`)}
+              <span class="block text-base font-normal">{ownText(`modules.${m.key}.desc`)}</span>
+            </dt>
+            <dd class="md:text-end">
+              <span class="block text-lg font-bold text-electric-500">
+                {t('modules.pricePerMonth', { price: m.price.toFixed(3) })}
+              </span>
+              <span class="block text-sm text-ink-500">
+                {t('pricing.included')}: {IN_GROWTH.includes(m.key) ? `${growth.name}, ` : ''}{enterprise.name}
+              </span>
+            </dd>
+          </div>
+        ))
+      }
+    </dl>
   </div>
 </section>
 

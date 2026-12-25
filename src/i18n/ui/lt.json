@@ -105,20 +105,20 @@
     "estimateNote": "Pagal pasirinktus modulius. Naudotojai apmokestinami atskirai.",
     "startTrial": "Pradėti nemokamai",
     "sales": {
-      "title": "Pardavimai ir CRM",
-      "desc": "Pasiūlymai, sąskaitos, klientų srautas, mokėjimų sekimas ir priminimai."
+      "title": "Pardavimai ir sąskaitos",
+      "desc": "Pasiūlymai, sąskaitos, mokėjimai · 3 naudotojai"
     },
     "inventory": {
       "title": "Atsargos",
       "desc": "Sekite atsargas, vietas ir užsakymo ribas realiuoju laiku."
     },
     "hr": {
-      "title": "Personalas ir darbo užmokestis",
-      "desc": "Lankomumas, atostogos, darbo užmokestis ir darbuotojų portalas."
+      "title": "Personalas",
+      "desc": "Darbuotojų duomenys, sutartys ir atostogos. Darbo užmokestis ir lankomumas yra atskiri moduliai."
     },
     "accounting": {
       "title": "Buhalterinė apskaita",
-      "desc": "Dvejybinis įrašas, banko suderinimas ir PVM deklaracijos."
+      "desc": "Dvejybinis įrašas ir PVM deklaracijos."
     },
     "manufacturing": {
       "title": "Gamyba",
@@ -128,6 +128,17 @@
       "title": "Ataskaitos ir analitika",
       "desc": "Pelno (nuostolių) ataskaita, pinigų srautai, gautinų sumų senėjimas ir savi skydeliai."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Kasa (POS)" },
+    "ecommerce": { "title": "Internetinė parduotuvė" },
+    "loyalty": { "title": "Lojalumas" },
+    "banking": { "title": "Bankas" },
+    "projects": { "title": "Projektai" },
+    "delivery": { "title": "Pristatymas" },
+    "stock_reports": { "title": "Atsargų ataskaitos" },
+    "knowledge_base": { "title": "Žinių bazė" },
+    "surveys": { "title": "Apklausos" },
+    "pdf_designer": { "title": "PDF kūrėjas" },
     "pricePerMonth": "+{{price}} OMR/mėn.",
     "ctaTitle": "Pasiruošę valdyti verslą su Paper & Pen?",
     "ctaSub": "Paruošiama per kelias minutes. Įjunkite reikalingus modulius."
@@ -176,6 +187,7 @@
         "Viskas iš Nemokamo plano",
         "Atsargų modulis",
         "Personalas ir darbo užmokestis",
+        "Gamyba",
         "Daug valiutų",
         "WhatsApp pranešimai",
         "Prioritetinė pagalba"
@@ -190,7 +202,6 @@
         "Neribotas naudotojų skaičius",
         "Viskas iš Growth plano",
         "Apskaita ir banko sinchronizavimas",
-        "Gamyba",
         "Išplėstinė analitika",
         "API prieiga",
         "Asmeninė pagalba"

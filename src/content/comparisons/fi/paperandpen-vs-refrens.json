@@ -28,7 +28,7 @@
     { "feature": "Paikalliset maksut (Paymob)", "values": [true, "Vaihtelee alueittain"] },
     { "feature": "GCC-maiden säädettävä ALV-esiasetus", "values": [true, "Määritettävissä"] },
     { "feature": "OMR / AED / SAR valmiina", "values": [true, "Määritettävissä"] },
-    { "feature": "Varasto, HR ja tuotanto", "values": [true, "Laskutuspainotteinen"] }
+    { "feature": "Varasto, HR ja tuotanto", "values": ["Modulaariset lisäosat", "Laskutuspainotteinen"] }
   ],
   "faqs": [
     { "q": "Onko Paper & Pen hyvä vaihtoehto Refrensille?", "a": "Kyllä, erityisesti Lahden alueen ja arabiankielisille yrityksille. Molemmat alkavat ilmaisina, mutta Paper & Pen lisää aidon arabiankielisen käyttöliittymän, Lahden alueen valuutat valmiina, GCC-maiden säädettävän ALV-esiasetuksen ja Paymob-maksut." },

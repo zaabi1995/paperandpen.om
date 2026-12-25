@@ -28,7 +28,7 @@
     { "feature": "Lokalna plaćanja (Paymob)", "values": [true, "Ovisi o regiji"] },
     { "feature": "Unaprijed postavljen podesivi PDV za GCC", "values": [true, "Podesivo"] },
     { "feature": "Izvorni OMR / AED / SAR", "values": [true, "Podesivo"] },
-    { "feature": "Zalihe, HR i proizvodnja", "values": [true, "Usmjeren na fakturiranje"] }
+    { "feature": "Zalihe, HR i proizvodnja", "values": ["Modularni dodaci", "Usmjeren na fakturiranje"] }
   ],
   "faqs": [
     { "q": "Je li Paper & Pen dobra alternativa za Refrens?", "a": "Da, osobito za tvrtke iz Zaljeva i one koje govore arapski. Oba počinju besplatno, ali Paper & Pen dodaje pravo arapsko sučelje, izvorne valute Zaljeva, unaprijed postavljen podesivi PDV za GCC i plaćanja putem Paymoba." },

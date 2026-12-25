@@ -105,20 +105,20 @@
     "estimateNote": "Com base nos módulos escolhidos. Usuários cobrados à parte.",
     "startTrial": "Comece grátis",
     "sales": {
-      "title": "Vendas e CRM",
-      "desc": "Orçamentos, faturas, funil de clientes, controle de pagamentos e acompanhamentos."
+      "title": "Vendas e Faturamento",
+      "desc": "Orçamentos, faturas, pagamentos · 3 usuários"
     },
     "inventory": {
       "title": "Estoque",
       "desc": "Acompanhe estoque, locais e pontos de reposição em tempo real."
     },
     "hr": {
-      "title": "RH e folha de pagamento",
-      "desc": "Ponto, gestão de férias e ausências, folha de pagamento e portal do funcionário."
+      "title": "RH",
+      "desc": "Fichas dos funcionários, contratos e férias. Folha de pagamento e ponto são módulos à parte."
     },
     "accounting": {
       "title": "Contabilidade",
-      "desc": "Partidas dobradas, conciliação bancária e declarações de IVA."
+      "desc": "Partidas dobradas e declarações de IVA."
     },
     "manufacturing": {
       "title": "Produção",
@@ -128,6 +128,17 @@
       "title": "Relatórios e análises",
       "desc": "DRE, fluxo de caixa, contas a receber por vencimento e painéis personalizados."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Ponto de venda" },
+    "ecommerce": { "title": "Loja online" },
+    "loyalty": { "title": "Fidelidade" },
+    "banking": { "title": "Bancos" },
+    "projects": { "title": "Projetos" },
+    "delivery": { "title": "Entregas" },
+    "stock_reports": { "title": "Relatórios de estoque" },
+    "knowledge_base": { "title": "Base de conhecimento" },
+    "surveys": { "title": "Pesquisas" },
+    "pdf_designer": { "title": "Editor de PDF" },
     "pricePerMonth": "+{{price}} OMR/mês",
     "ctaTitle": "Pronto para gerenciar seu negócio com o Paper & Pen?",
     "ctaSub": "Configure em minutos. Ative os módulos de que você precisa."
@@ -176,6 +187,7 @@
         "Tudo do plano Grátis",
         "Módulo de estoque",
         "RH e folha de pagamento",
+        "Produção",
         "Multimoeda",
         "Notificações por WhatsApp",
         "Suporte prioritário"
@@ -190,7 +202,6 @@
         "Usuários ilimitados",
         "Tudo do plano Growth",
         "Contabilidade e sincronização bancária",
-        "Produção",
         "Análises avançadas",
         "Acesso à API",
         "Suporte dedicado"

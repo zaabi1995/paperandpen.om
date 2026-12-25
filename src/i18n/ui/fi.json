@@ -105,20 +105,20 @@
     "estimateNote": "Perustuu valittuihin moduuleihin. Käyttäjät laskutetaan erikseen.",
     "startTrial": "Aloita ilmaiseksi",
     "sales": {
-      "title": "Myynti ja CRM",
-      "desc": "Tarjoukset, laskut, asiakasputki, maksujen seuranta ja muistutukset."
+      "title": "Myynti ja laskutus",
+      "desc": "Tarjoukset, laskut, maksut · 3 käyttäjää"
     },
     "inventory": {
       "title": "Varasto",
       "desc": "Seuraa saldoja, sijainteja ja tilausrajoja reaaliajassa."
     },
     "hr": {
-      "title": "HR ja palkat",
-      "desc": "Läsnäolo, lomat ja poissaolot, palkanlaskenta ja työntekijäportaali."
+      "title": "HR",
+      "desc": "Työntekijätiedot, sopimukset ja lomat. Palkanlaskenta ja läsnäolo ovat erillisiä moduuleja."
     },
     "accounting": {
       "title": "Kirjanpito",
-      "desc": "Kahdenkertainen kirjanpito, pankkitäsmäytys ja ALV-ilmoitukset."
+      "desc": "Kahdenkertainen kirjanpito ja ALV-ilmoitukset."
     },
     "manufacturing": {
       "title": "Tuotanto",
@@ -128,6 +128,17 @@
       "title": "Raportit ja analytiikka",
       "desc": "Tuloslaskelma, kassavirta, myyntisaamisten ikäjakauma ja omat näkymät."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Kassa (POS)" },
+    "ecommerce": { "title": "Verkkokauppa" },
+    "loyalty": { "title": "Kanta-asiakkuus" },
+    "banking": { "title": "Pankki" },
+    "projects": { "title": "Projektit" },
+    "delivery": { "title": "Toimitukset" },
+    "stock_reports": { "title": "Varastoraportit" },
+    "knowledge_base": { "title": "Tietopankki" },
+    "surveys": { "title": "Kyselyt" },
+    "pdf_designer": { "title": "PDF-suunnittelija" },
     "pricePerMonth": "+{{price}} OMR/kk",
     "ctaTitle": "Valmiina pyörittämään yritystäsi Paper & Penillä?",
     "ctaSub": "Käyttöön minuuteissa. Ota käyttöön tarvitsemasi moduulit."
@@ -176,6 +187,7 @@
         "Kaikki Ilmaisen paketin ominaisuudet",
         "Varastomoduuli",
         "HR ja palkat",
+        "Tuotanto",
         "Monivaluuttaisuus",
         "WhatsApp-ilmoitukset",
         "Etusijatuki"
@@ -190,7 +202,6 @@
         "Rajaton määrä käyttäjiä",
         "Kaikki Growth-paketin ominaisuudet",
         "Kirjanpito ja pankkiyhteys",
-        "Tuotanto",
         "Edistynyt analytiikka",
         "API-pääsy",
         "Oma tukihenkilö"

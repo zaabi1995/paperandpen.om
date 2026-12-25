@@ -23,6 +23,9 @@ const ICONS: Record<string, string> = {
   accounting: 'M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z',
   manufacturing: 'M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z',
   reports: 'M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z',
+  banking: 'M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z',
+  crm: 'M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z',
+  pos: 'M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z',
 };
 
 // Prices: the backend default until GET /api/pnp-billing/signup/modules answers.
@@ -34,6 +37,9 @@ const MODULES: ModuleDef[] = [
   { key: 'accounting', price: PRICE.accounting, included: false, icon: ICONS.accounting },
   { key: 'manufacturing', price: PRICE.manufacturing, included: false, icon: ICONS.manufacturing },
   { key: 'reports', price: PRICE.reports, included: false, icon: ICONS.reports },
+  { key: 'banking', price: PRICE.banking, included: false, icon: ICONS.banking },
+  { key: 'crm', price: PRICE.crm, included: false, icon: ICONS.crm },
+  { key: 'pos', price: PRICE.pos, included: false, icon: ICONS.pos },
 ];
 
 export default function ModulePicker({ strings, signupBase }: Props) {

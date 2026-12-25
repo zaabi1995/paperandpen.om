@@ -105,20 +105,20 @@
     "estimateNote": "Según los módulos elegidos. Los usuarios se facturan aparte.",
     "startTrial": "Empieza gratis",
     "sales": {
-      "title": "Ventas y CRM",
-      "desc": "Cotizaciones, facturas, embudo de clientes, control de cobros y seguimientos."
+      "title": "Ventas y Facturación",
+      "desc": "Cotizaciones, facturas, pagos · 3 usuarios"
     },
     "inventory": {
       "title": "Inventario",
       "desc": "Controla el stock, las ubicaciones y los niveles de reposición en tiempo real."
     },
     "hr": {
-      "title": "RR. HH. y nóminas",
-      "desc": "Asistencia, gestión de ausencias, nóminas y portal del empleado."
+      "title": "RR. HH.",
+      "desc": "Fichas de empleados, contratos y ausencias. Las nóminas y la asistencia son módulos aparte."
     },
     "accounting": {
       "title": "Contabilidad",
-      "desc": "Contabilidad por partida doble, conciliación bancaria y declaraciones de IVA."
+      "desc": "Contabilidad por partida doble y declaraciones de IVA."
     },
     "manufacturing": {
       "title": "Fabricación",
@@ -128,6 +128,17 @@
       "title": "Informes y análisis",
       "desc": "Pérdidas y ganancias, flujo de caja, antigüedad de saldos y paneles a medida."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Punto de venta" },
+    "ecommerce": { "title": "Tienda en línea" },
+    "loyalty": { "title": "Fidelización" },
+    "banking": { "title": "Bancos" },
+    "projects": { "title": "Proyectos" },
+    "delivery": { "title": "Entregas" },
+    "stock_reports": { "title": "Informes de inventario" },
+    "knowledge_base": { "title": "Base de conocimiento" },
+    "surveys": { "title": "Encuestas" },
+    "pdf_designer": { "title": "Diseñador de PDF" },
     "pricePerMonth": "+{{price}} OMR/mes",
     "ctaTitle": "¿Listo para gestionar tu negocio con Paper & Pen?",
     "ctaSub": "Configúralo en minutos. Activa los módulos que necesites."
@@ -176,6 +187,7 @@
         "Todo lo del plan Gratis",
         "Módulo de inventario",
         "RR. HH. y nóminas",
+        "Fabricación",
         "Multimoneda",
         "Notificaciones por WhatsApp",
         "Soporte prioritario"
@@ -190,7 +202,6 @@
         "Usuarios ilimitados",
         "Todo lo del plan Growth",
         "Contabilidad y sincronización bancaria",
-        "Fabricación",
         "Análisis avanzados",
         "Acceso a la API",
         "Soporte dedicado"

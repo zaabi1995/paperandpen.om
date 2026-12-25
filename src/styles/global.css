@@ -962,16 +962,20 @@
   .no-print {
     display: none !important;
   }
-  body.printing-doc * {
-    visibility: hidden;
+  /* Everything outside the document goes. "visibility: hidden" kept its space: a receipt came out on six pages, five of them empty. */
+  body.printing-doc *:not(:has(.print-area), .print-area, .print-area *) {
+    display: none !important;
   }
-  body.printing-doc .print-area,
-  body.printing-doc .print-area * {
-    visibility: visible;
+  html:has(body.printing-doc),
+  body.printing-doc,
+  body.printing-doc *:has(.print-area) {
+    display: block !important;
+    background: #fff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: 0 !important;
   }
   body.printing-doc .print-area {
-    position: absolute;
-    inset: 0;
     margin: 0;
     box-shadow: none !important;
     border: 0 !important;

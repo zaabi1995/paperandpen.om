@@ -105,20 +105,20 @@
     "estimateNote": "Põhineb valitud moodulitel. Kasutajad arveldatakse eraldi.",
     "startTrial": "Alusta tasuta",
     "sales": {
-      "title": "Müük ja CRM",
-      "desc": "Pakkumised, arved, kliendivoog, maksete jälgimine ja meeldetuletused."
+      "title": "Müük ja arveldamine",
+      "desc": "Pakkumised, arved, maksed · 3 kasutajat"
     },
     "inventory": {
       "title": "Ladu",
       "desc": "Jälgi laoseisu, asukohti ja tellimispiire reaalajas."
     },
     "hr": {
-      "title": "Personal ja palgad",
-      "desc": "Tööaeg, puhkused, palgaarvestus ja töötajaportaal."
+      "title": "Personal",
+      "desc": "Töötajate andmed, lepingud ja puhkused. Palgaarvestus ja tööaeg on eraldi moodulid."
     },
     "accounting": {
       "title": "Raamatupidamine",
-      "desc": "Kahekordne kirjendamine, pangakonto võrdlus ja käibedeklaratsioonid."
+      "desc": "Kahekordne kirjendamine ja käibedeklaratsioonid."
     },
     "manufacturing": {
       "title": "Tootmine",
@@ -128,6 +128,17 @@
       "title": "Aruanded ja analüütika",
       "desc": "Kasumiaruanne, rahavood, nõuete vanuseline jaotus ja oma töölauad."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Kassa (POS)" },
+    "ecommerce": { "title": "Veebipood" },
+    "loyalty": { "title": "Püsikliendid" },
+    "banking": { "title": "Pangandus" },
+    "projects": { "title": "Projektid" },
+    "delivery": { "title": "Tarne" },
+    "stock_reports": { "title": "Laoaruanded" },
+    "knowledge_base": { "title": "Teadmusbaas" },
+    "surveys": { "title": "Küsitlused" },
+    "pdf_designer": { "title": "PDF-i kujundaja" },
     "pricePerMonth": "+{{price}} OMR/kuus",
     "ctaTitle": "Valmis juhtima oma äri Paper & Peniga?",
     "ctaSub": "Seadista mõne minutiga. Lülita sisse moodulid, mida vajad."
@@ -176,6 +187,7 @@
         "Kõik, mis on paketis Tasuta",
         "Laomoodul",
         "Personal ja palgad",
+        "Tootmine",
         "Mitu valuutat",
         "WhatsAppi teavitused",
         "Eelistatud tugi"
@@ -190,7 +202,6 @@
         "Piiramatu arv kasutajaid",
         "Kõik, mis on paketis Growth",
         "Raamatupidamine ja pangaühendus",
-        "Tootmine",
         "Täiustatud analüütika",
         "API-ligipääs",
         "Pühendatud tugi"

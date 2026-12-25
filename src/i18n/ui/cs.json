@@ -105,20 +105,20 @@
     "estimateNote": "Podle vybraných modulů. Uživatelé se účtují zvlášť.",
     "startTrial": "Začít zdarma",
     "sales": {
-      "title": "Prodej a CRM",
-      "desc": "Nabídky, faktury, obchodní případy, sledování plateb a připomínky."
+      "title": "Prodej a fakturace",
+      "desc": "Nabídky, faktury, platby · 3 uživatelé"
     },
     "inventory": {
       "title": "Sklad",
       "desc": "Zásoby, umístění a minimální stavy v reálném čase."
     },
     "hr": {
-      "title": "HR a mzdy",
-      "desc": "Docházka, dovolené, mzdy a zaměstnanecký portál."
+      "title": "HR",
+      "desc": "Údaje o zaměstnancích, smlouvy a dovolené. Mzdy a docházka jsou samostatné moduly."
     },
     "accounting": {
       "title": "Účetnictví",
-      "desc": "Podvojné účetnictví, párování s bankou a přiznání k DPH."
+      "desc": "Podvojné účetnictví a přiznání k DPH."
     },
     "manufacturing": {
       "title": "Výroba",
@@ -128,6 +128,17 @@
       "title": "Přehledy a analýzy",
       "desc": "Výsledovka, peněžní toky, stáří pohledávek a vlastní dashboardy."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Pokladna (POS)" },
+    "ecommerce": { "title": "Internetový obchod" },
+    "loyalty": { "title": "Věrnostní program" },
+    "banking": { "title": "Bankovnictví" },
+    "projects": { "title": "Projekty" },
+    "delivery": { "title": "Doručování" },
+    "stock_reports": { "title": "Skladové sestavy" },
+    "knowledge_base": { "title": "Znalostní báze" },
+    "surveys": { "title": "Průzkumy" },
+    "pdf_designer": { "title": "Návrhář PDF" },
     "pricePerMonth": "+{{price}} OMR/měs.",
     "ctaTitle": "Jste připraveni vést firmu v Paper & Pen?",
     "ctaSub": "Nastavení za pár minut. Zapněte jen moduly, které potřebujete."
@@ -176,6 +187,7 @@
         "Vše z tarifu Zdarma",
         "Modul skladu",
         "HR a mzdy",
+        "Výroba",
         "Více měn",
         "Oznámení přes WhatsApp",
         "Přednostní podpora"
@@ -190,7 +202,6 @@
         "Neomezeně uživatelů",
         "Vše z tarifu Growth",
         "Účetnictví a propojení s bankou",
-        "Výroba",
         "Pokročilé analýzy",
         "Přístup k API",
         "Vyhrazená podpora"

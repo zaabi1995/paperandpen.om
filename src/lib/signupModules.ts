@@ -6,10 +6,17 @@ import snapshot from './signupModules.snapshot.json' with { type: 'json' };
  * code the API adds later (car_care) stays off the form until the site has its
  * words.
  */
+// The customer portal is part of the free plan (PLAN_MODULES in the ERP), so nobody is asked to buy it here.
 export const MODULE_ORDER = [
   'inventory', 'accounting', 'hr', 'manufacturing', 'reports', 'crm', 'pos', 'ecommerce',
-  'loyalty', 'portal', 'banking', 'projects', 'delivery', 'stock_reports', 'knowledge_base',
+  'loyalty', 'banking', 'projects', 'delivery', 'stock_reports', 'knowledge_base',
   'surveys', 'pdf_designer',
+];
+
+/** Growth holds these too, Enterprise holds all of them (PLAN_MODULES in the ERP, read on 25 December 2026). */
+export const IN_GROWTH = [
+  'inventory', 'hr', 'manufacturing', 'reports', 'crm', 'pos', 'loyalty', 'projects', 'delivery',
+  'stock_reports', 'knowledge_base', 'surveys',
 ];
 
 type PricedModule = { code: string; priceOMR: number };

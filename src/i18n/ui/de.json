@@ -105,20 +105,20 @@
     "estimateNote": "Basierend auf den gewählten Modulen. Benutzer werden separat berechnet.",
     "startTrial": "Kostenlos starten",
     "sales": {
-      "title": "Vertrieb & CRM",
-      "desc": "Angebote, Rechnungen, Kunden-Pipeline, Zahlungsverfolgung und Nachfassen."
+      "title": "Vertrieb & Rechnungen",
+      "desc": "Angebote, Rechnungen, Zahlungen · 3 Benutzer"
     },
     "inventory": {
       "title": "Lager",
       "desc": "Bestände, Lagerorte und Meldebestände in Echtzeit verfolgen."
     },
     "hr": {
-      "title": "Personal & Lohn",
-      "desc": "Anwesenheit, Urlaubsverwaltung, Lohnabrechnung und Mitarbeiterportal."
+      "title": "Personal",
+      "desc": "Mitarbeiterdaten, Verträge und Urlaub. Lohnabrechnung und Anwesenheit sind eigene Module."
     },
     "accounting": {
       "title": "Buchhaltung",
-      "desc": "Doppelte Buchführung, Bankabgleich und MwSt.-Erklärungen."
+      "desc": "Doppelte Buchführung und MwSt.-Erklärungen."
     },
     "manufacturing": {
       "title": "Fertigung",
@@ -128,6 +128,17 @@
       "title": "Berichte & Analysen",
       "desc": "GuV, Cashflow, offene Forderungen nach Alter und eigene Dashboards."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Kasse (POS)" },
+    "ecommerce": { "title": "Onlineshop" },
+    "loyalty": { "title": "Kundenbindung" },
+    "banking": { "title": "Bank" },
+    "projects": { "title": "Projekte" },
+    "delivery": { "title": "Lieferung" },
+    "stock_reports": { "title": "Lagerberichte" },
+    "knowledge_base": { "title": "Wissensdatenbank" },
+    "surveys": { "title": "Umfragen" },
+    "pdf_designer": { "title": "PDF-Designer" },
     "pricePerMonth": "+{{price}} OMR/Monat",
     "ctaTitle": "Bereit, Ihr Unternehmen mit Paper & Pen zu führen?",
     "ctaSub": "In wenigen Minuten eingerichtet. Schalten Sie die Module zu, die Sie brauchen."
@@ -176,6 +187,7 @@
         "Alles aus Kostenlos",
         "Lagermodul",
         "Personal & Lohn",
+        "Fertigung",
         "Mehrere Währungen",
         "WhatsApp-Benachrichtigungen",
         "Bevorzugter Support"
@@ -190,7 +202,6 @@
         "Unbegrenzte Benutzer",
         "Alles aus Growth",
         "Buchhaltung & Bankanbindung",
-        "Fertigung",
         "Erweiterte Analysen",
         "API-Zugang",
         "Persönlicher Support"

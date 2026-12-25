@@ -105,20 +105,20 @@
     "estimateNote": "Selon les modules choisis. Les utilisateurs sont facturés à part.",
     "startTrial": "Commencer gratuitement",
     "sales": {
-      "title": "Ventes et CRM",
-      "desc": "Devis, factures, pipeline clients, suivi des paiements et relances."
+      "title": "Ventes et Facturation",
+      "desc": "Devis, factures, paiements · 3 utilisateurs"
     },
     "inventory": {
       "title": "Stocks",
       "desc": "Suivez les stocks, les emplacements et les seuils de réapprovisionnement en temps réel."
     },
     "hr": {
-      "title": "RH et paie",
-      "desc": "Présences, gestion des congés, paie et portail salarié."
+      "title": "RH",
+      "desc": "Fiches des salariés, contrats et congés. La paie et les présences sont des modules à part."
     },
     "accounting": {
       "title": "Comptabilité",
-      "desc": "Comptabilité en partie double, rapprochement bancaire et déclarations de TVA."
+      "desc": "Comptabilité en partie double et déclarations de TVA."
     },
     "manufacturing": {
       "title": "Production",
@@ -128,6 +128,17 @@
       "title": "Rapports et analyses",
       "desc": "Compte de résultat, trésorerie, balance âgée et tableaux de bord sur mesure."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Point de vente" },
+    "ecommerce": { "title": "Boutique en ligne" },
+    "loyalty": { "title": "Fidélité" },
+    "banking": { "title": "Banque" },
+    "projects": { "title": "Projets" },
+    "delivery": { "title": "Livraison" },
+    "stock_reports": { "title": "Rapports de stock" },
+    "knowledge_base": { "title": "Base de connaissances" },
+    "surveys": { "title": "Sondages" },
+    "pdf_designer": { "title": "Concepteur PDF" },
     "pricePerMonth": "+{{price}} OMR/mois",
     "ctaTitle": "Prêt à gérer votre entreprise avec Paper & Pen ?",
     "ctaSub": "Opérationnel en quelques minutes. Activez les modules dont vous avez besoin."
@@ -176,6 +187,7 @@
         "Tout ce qu'inclut Gratuit",
         "Module de stocks",
         "RH et paie",
+        "Production",
         "Multidevise",
         "Notifications WhatsApp",
         "Support prioritaire"
@@ -190,7 +202,6 @@
         "Utilisateurs illimités",
         "Tout ce qu'inclut Growth",
         "Comptabilité et synchronisation bancaire",
-        "Production",
         "Analyses avancées",
         "Accès API",
         "Support dédié"

@@ -105,20 +105,20 @@
     "estimateNote": "Podľa vybraných modulov. Používatelia sa účtujú zvlášť.",
     "startTrial": "Začať zadarmo",
     "sales": {
-      "title": "Predaj a CRM",
-      "desc": "Ponuky, faktúry, obchodné príležitosti, sledovanie platieb a pripomienky."
+      "title": "Predaj a fakturácia",
+      "desc": "Ponuky, faktúry, platby · 3 používatelia"
     },
     "inventory": {
       "title": "Sklad",
       "desc": "Zásoby, umiestnenia a minimálne stavy v reálnom čase."
     },
     "hr": {
-      "title": "HR a mzdy",
-      "desc": "Dochádzka, dovolenky, mzdy a zamestnanecký portál."
+      "title": "HR",
+      "desc": "Údaje o zamestnancoch, zmluvy a dovolenky. Mzdy a dochádzka sú samostatné moduly."
     },
     "accounting": {
       "title": "Účtovníctvo",
-      "desc": "Podvojné účtovníctvo, párovanie s bankou a priznania k DPH."
+      "desc": "Podvojné účtovníctvo a priznania k DPH."
     },
     "manufacturing": {
       "title": "Výroba",
@@ -128,6 +128,17 @@
       "title": "Prehľady a analýzy",
       "desc": "Výkaz ziskov a strát, peňažné toky, vek pohľadávok a vlastné dashboardy."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Pokladňa (POS)" },
+    "ecommerce": { "title": "Internetový obchod" },
+    "loyalty": { "title": "Vernostný program" },
+    "banking": { "title": "Bankovníctvo" },
+    "projects": { "title": "Projekty" },
+    "delivery": { "title": "Doručovanie" },
+    "stock_reports": { "title": "Skladové zostavy" },
+    "knowledge_base": { "title": "Znalostná báza" },
+    "surveys": { "title": "Prieskumy" },
+    "pdf_designer": { "title": "Návrhár PDF" },
     "pricePerMonth": "+{{price}} OMR/mes.",
     "ctaTitle": "Ste pripravení viesť firmu v Paper & Pen?",
     "ctaSub": "Nastavenie za pár minút. Zapnite len moduly, ktoré potrebujete."
@@ -176,6 +187,7 @@
         "Všetko z balíka Zadarmo",
         "Modul skladu",
         "HR a mzdy",
+        "Výroba",
         "Viac mien",
         "Upozornenia cez WhatsApp",
         "Prednostná podpora"
@@ -190,7 +202,6 @@
         "Neobmedzene používateľov",
         "Všetko z balíka Growth",
         "Účtovníctvo a prepojenie s bankou",
-        "Výroba",
         "Pokročilé analýzy",
         "Prístup k API",
         "Vyhradená podpora"

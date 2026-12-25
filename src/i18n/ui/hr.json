@@ -105,20 +105,20 @@
     "estimateNote": "Prema odabranim modulima. Korisnici se naplaćuju zasebno.",
     "startTrial": "Počnite besplatno",
     "sales": {
-      "title": "Prodaja i CRM",
-      "desc": "Ponude, računi, prodajni lijevak, praćenje plaćanja i podsjetnici."
+      "title": "Prodaja i fakturiranje",
+      "desc": "Ponude, računi, plaćanja · 3 korisnika"
     },
     "inventory": {
       "title": "Zalihe",
       "desc": "Pratite stanje, lokacije i razine za ponovnu narudžbu u stvarnom vremenu."
     },
     "hr": {
-      "title": "HR i plaće",
-      "desc": "Evidencija prisutnosti, godišnji odmori, plaće i portal za zaposlenike."
+      "title": "HR",
+      "desc": "Podaci o zaposlenicima, ugovori i godišnji odmori. Plaće i prisutnost zasebni su moduli."
     },
     "accounting": {
       "title": "Računovodstvo",
-      "desc": "Dvojno knjigovodstvo, usklađivanje s bankom i PDV prijave."
+      "desc": "Dvojno knjigovodstvo i PDV prijave."
     },
     "manufacturing": {
       "title": "Proizvodnja",
@@ -128,6 +128,17 @@
       "title": "Izvješća i analitika",
       "desc": "Račun dobiti i gubitka, novčani tok, dospjela potraživanja i prilagođene nadzorne ploče."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Blagajna (POS)" },
+    "ecommerce": { "title": "Internetska trgovina" },
+    "loyalty": { "title": "Program vjernosti" },
+    "banking": { "title": "Bankarstvo" },
+    "projects": { "title": "Projekti" },
+    "delivery": { "title": "Dostava" },
+    "stock_reports": { "title": "Izvještaji o zalihama" },
+    "knowledge_base": { "title": "Baza znanja" },
+    "surveys": { "title": "Ankete" },
+    "pdf_designer": { "title": "PDF dizajner" },
     "pricePerMonth": "+{{price}} OMR/mj.",
     "ctaTitle": "Spremni voditi poslovanje u Paper & Pen?",
     "ctaSub": "Postavite sve za nekoliko minuta. Uključite module koji vam trebaju."
@@ -176,6 +187,7 @@
         "Sve iz paketa Besplatno",
         "Modul zaliha",
         "HR i plaće",
+        "Proizvodnja",
         "Više valuta",
         "WhatsApp obavijesti",
         "Prioritetna podrška"
@@ -190,7 +202,6 @@
         "Neograničen broj korisnika",
         "Sve iz paketa Growth",
         "Računovodstvo i sinkronizacija s bankom",
-        "Proizvodnja",
         "Napredna analitika",
         "Pristup API-ju",
         "Namjenska podrška"

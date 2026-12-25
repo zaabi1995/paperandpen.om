@@ -105,20 +105,20 @@
     "estimateNote": "Aprēķināts pēc izvēlētajiem moduļiem. Lietotāji tiek apmaksāti atsevišķi.",
     "startTrial": "Sākt bez maksas",
     "sales": {
-      "title": "Pārdošana un CRM",
-      "desc": "Piedāvājumi, rēķini, klientu plūsma, maksājumu uzskaite un atgādinājumi."
+      "title": "Pārdošana un rēķini",
+      "desc": "Piedāvājumi, rēķini, maksājumi · 3 lietotāji"
     },
     "inventory": {
       "title": "Noliktava",
       "desc": "Seko krājumiem, atrašanās vietām un pasūtīšanas līmeņiem reāllaikā."
     },
     "hr": {
-      "title": "Personāls un algas",
-      "desc": "Darba laika uzskaite, atvaļinājumi, algas un darbinieku portāls."
+      "title": "Personāls",
+      "desc": "Darbinieku dati, līgumi un atvaļinājumi. Algas un darba laika uzskaite ir atsevišķi moduļi."
     },
     "accounting": {
       "title": "Grāmatvedība",
-      "desc": "Divkāršā ieraksta virsgrāmata, bankas saskaņošana un PVN deklarācijas."
+      "desc": "Divkāršā ieraksta virsgrāmata un PVN deklarācijas."
     },
     "manufacturing": {
       "title": "Ražošana",
@@ -128,6 +128,17 @@
       "title": "Atskaites un analītika",
       "desc": "Peļņas vai zaudējumu aprēķins, naudas plūsma, debitoru novecošana un savi paneļi."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Kase (POS)" },
+    "ecommerce": { "title": "Interneta veikals" },
+    "loyalty": { "title": "Lojalitāte" },
+    "banking": { "title": "Banka" },
+    "projects": { "title": "Projekti" },
+    "delivery": { "title": "Piegāde" },
+    "stock_reports": { "title": "Krājumu atskaites" },
+    "knowledge_base": { "title": "Zināšanu bāze" },
+    "surveys": { "title": "Aptaujas" },
+    "pdf_designer": { "title": "PDF veidotājs" },
     "pricePerMonth": "+{{price}} OMR/mēn.",
     "ctaTitle": "Gatavs vadīt savu uzņēmumu ar Paper & Pen?",
     "ctaSub": "Iestatīšana dažās minūtēs. Ieslēdz vajadzīgos moduļus."
@@ -176,6 +187,7 @@
         "Viss no Bezmaksas plāna",
         "Noliktavas modulis",
         "Personāls un algas",
+        "Ražošana",
         "Vairākas valūtas",
         "WhatsApp paziņojumi",
         "Prioritārs atbalsts"
@@ -190,7 +202,6 @@
         "Neierobežots lietotāju skaits",
         "Viss no Growth plāna",
         "Grāmatvedība un bankas sinhronizācija",
-        "Ražošana",
         "Padziļināta analītika",
         "API piekļuve",
         "Personīgs atbalsts"

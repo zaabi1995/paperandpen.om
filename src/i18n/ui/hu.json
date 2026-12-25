@@ -105,20 +105,20 @@
     "estimateNote": "A kiválasztott modulok alapján. A felhasználókat külön számlázzuk.",
     "startTrial": "Kezdje ingyen",
     "sales": {
-      "title": "Értékesítés és CRM",
-      "desc": "Árajánlatok, számlák, ügyfél-folyamat, fizetéskövetés és emlékeztetők."
+      "title": "Értékesítés és Számlázás",
+      "desc": "Árajánlatok, számlák, fizetések · 3 felhasználó"
     },
     "inventory": {
       "title": "Készlet",
       "desc": "Készlet, raktárhelyek és újrarendelési szintek valós idejű követése."
     },
     "hr": {
-      "title": "HR és bérszámfejtés",
-      "desc": "Jelenlét, szabadságkezelés, bérszámfejtés és munkavállalói portál."
+      "title": "HR",
+      "desc": "Munkavállalói adatok, szerződések és szabadságok. A bérszámfejtés és a jelenlét külön modul."
     },
     "accounting": {
       "title": "Könyvelés",
-      "desc": "Kettős könyvvitel, banki egyeztetés és ÁFA-bevallások."
+      "desc": "Kettős könyvvitel és ÁFA-bevallások."
     },
     "manufacturing": {
       "title": "Gyártás",
@@ -128,6 +128,17 @@
       "title": "Jelentések és elemzések",
       "desc": "Eredménykimutatás, cash flow, kintlévőségek korosítása és egyedi irányítópultok."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Pénztár (POS)" },
+    "ecommerce": { "title": "Webáruház" },
+    "loyalty": { "title": "Hűségprogram" },
+    "banking": { "title": "Bank" },
+    "projects": { "title": "Projektek" },
+    "delivery": { "title": "Kiszállítás" },
+    "stock_reports": { "title": "Készletjelentések" },
+    "knowledge_base": { "title": "Tudásbázis" },
+    "surveys": { "title": "Felmérések" },
+    "pdf_designer": { "title": "PDF-tervező" },
     "pricePerMonth": "+{{price}} OMR/hó",
     "ctaTitle": "Készen áll, hogy a Paper & Pen segítségével vezesse a vállalkozását?",
     "ctaSub": "Percek alatt beállítható. Kapcsolja be a szükséges modulokat."
@@ -176,6 +187,7 @@
         "Minden, ami az Ingyenesben",
         "Készletmodul",
         "HR és bérszámfejtés",
+        "Gyártás",
         "Több pénznem",
         "WhatsApp-értesítések",
         "Elsőbbségi támogatás"
@@ -190,7 +202,6 @@
         "Korlátlan felhasználó",
         "Minden, ami a Growth csomagban",
         "Könyvelés és banki szinkronizálás",
-        "Gyártás",
         "Fejlett elemzések",
         "API-hozzáférés",
         "Dedikált támogatás"

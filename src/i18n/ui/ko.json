@@ -105,20 +105,20 @@
     "estimateNote": "선택한 모듈 기준입니다. 사용자 요금은 별도로 청구됩니다.",
     "startTrial": "무료로 시작하기",
     "sales": {
-      "title": "영업 및 CRM",
-      "desc": "견적서, 인보이스, 고객 파이프라인, 결제 추적, 후속 관리."
+      "title": "영업 및 인보이스",
+      "desc": "견적서, 인보이스, 결제 · 3명"
     },
     "inventory": {
       "title": "재고",
       "desc": "재고, 보관 위치, 재주문 수준을 실시간으로 추적합니다."
     },
     "hr": {
-      "title": "인사 및 급여",
-      "desc": "근태, 휴가 관리, 급여, 직원 포털."
+      "title": "인사",
+      "desc": "직원 기록, 계약, 휴가. 급여와 근태는 별도 모듈입니다."
     },
     "accounting": {
       "title": "회계",
-      "desc": "복식부기 원장, 은행 대사, 부가가치세 신고."
+      "desc": "복식부기 원장과 부가가치세 신고."
     },
     "manufacturing": {
       "title": "생산 관리",
@@ -128,6 +128,17 @@
       "title": "보고서 및 분석",
       "desc": "손익계산서, 현금흐름, 매출채권 연령 분석, 맞춤 대시보드."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "POS" },
+    "ecommerce": { "title": "온라인 스토어" },
+    "loyalty": { "title": "고객 적립" },
+    "banking": { "title": "은행" },
+    "projects": { "title": "프로젝트" },
+    "delivery": { "title": "배송" },
+    "stock_reports": { "title": "재고 보고서" },
+    "knowledge_base": { "title": "지식 베이스" },
+    "surveys": { "title": "설문조사" },
+    "pdf_designer": { "title": "PDF 디자이너" },
     "pricePerMonth": "+{{price}} OMR/월",
     "ctaTitle": "Paper & Pen으로 사업을 운영할 준비가 되셨나요?",
     "ctaSub": "몇 분이면 설정이 끝납니다. 필요한 모듈만 켜세요."
@@ -176,6 +187,7 @@
         "무료 요금제의 모든 기능",
         "재고 모듈",
         "인사 및 급여",
+        "생산 관리",
         "다중 통화",
         "WhatsApp 알림",
         "우선 지원"
@@ -190,7 +202,6 @@
         "사용자 무제한",
         "Growth 요금제의 모든 기능",
         "회계 및 은행 연동",
-        "생산 관리",
         "고급 분석",
         "API 접근",
         "전담 지원"

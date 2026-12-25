@@ -105,20 +105,20 @@
     "estimateNote": "Basert på valgte moduler. Brukere faktureres separat.",
     "startTrial": "Kom i gang gratis",
     "sales": {
-      "title": "Salg og CRM",
-      "desc": "Tilbud, fakturaer, kundepipeline, betalingsoppfølging og påminnelser."
+      "title": "Salg og fakturering",
+      "desc": "Tilbud, fakturaer, betalinger · 3 brukere"
     },
     "inventory": {
       "title": "Lager",
       "desc": "Følg lagerbeholdning, lagersteder og bestillingspunkter i sanntid."
     },
     "hr": {
-      "title": "HR og lønn",
-      "desc": "Fremmøte, fraværsstyring, lønn og ansattportal."
+      "title": "HR",
+      "desc": "Ansattdata, kontrakter og fravær. Lønn og fremmøte er egne moduler."
     },
     "accounting": {
       "title": "Regnskap",
-      "desc": "Dobbelt bokføring, bankavstemming og MVA-meldinger."
+      "desc": "Dobbelt bokføring og MVA-meldinger."
     },
     "manufacturing": {
       "title": "Produksjon",
@@ -128,6 +128,17 @@
       "title": "Rapporter og analyse",
       "desc": "Resultatregnskap, kontantstrøm, aldersfordelte kundefordringer og egne dashbord."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Kasse (POS)" },
+    "ecommerce": { "title": "Nettbutikk" },
+    "loyalty": { "title": "Lojalitet" },
+    "banking": { "title": "Bank" },
+    "projects": { "title": "Prosjekter" },
+    "delivery": { "title": "Levering" },
+    "stock_reports": { "title": "Lagerrapporter" },
+    "knowledge_base": { "title": "Kunnskapsbase" },
+    "surveys": { "title": "Undersøkelser" },
+    "pdf_designer": { "title": "PDF-designer" },
     "pricePerMonth": "+{{price}} OMR/mnd",
     "ctaTitle": "Klar til å drive bedriften din med Paper & Pen?",
     "ctaSub": "I gang på få minutter. Slå på modulene du trenger."
@@ -176,6 +187,7 @@
         "Alt i Gratis",
         "Lagermodul",
         "HR og lønn",
+        "Produksjon",
         "Flere valutaer",
         "WhatsApp-varsler",
         "Prioritert støtte"
@@ -190,7 +202,6 @@
         "Ubegrenset antall brukere",
         "Alt i Growth",
         "Regnskap og banksynk",
-        "Produksjon",
         "Avansert analyse",
         "API-tilgang",
         "Dedikert støtte"

@@ -105,20 +105,20 @@
     "estimateNote": "按所选模块计算。用户另行计费。",
     "startTrial": "免费开始",
     "sales": {
-      "title": "销售与 CRM",
-      "desc": "报价、发票、客户管道、收款跟踪和跟进。"
+      "title": "销售与开票",
+      "desc": "报价、发票、收款 · 3 位用户"
     },
     "inventory": {
       "title": "库存",
       "desc": "实时跟踪库存、库位和补货水平。"
     },
     "hr": {
-      "title": "人事与薪资",
-      "desc": "考勤、请假管理、薪资和员工门户。"
+      "title": "人事",
+      "desc": "员工资料、合同和请假。薪资和考勤是单独的模块。"
     },
     "accounting": {
       "title": "会计",
-      "desc": "复式记账总账、银行对账和增值税申报。"
+      "desc": "复式记账总账和增值税申报。"
     },
     "manufacturing": {
       "title": "生产制造",
@@ -128,6 +128,17 @@
       "title": "报表与分析",
       "desc": "损益表、现金流、应收账龄和自定义仪表板。"
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "销售点 (POS)" },
+    "ecommerce": { "title": "网上商店" },
+    "loyalty": { "title": "会员忠诚度" },
+    "banking": { "title": "银行" },
+    "projects": { "title": "项目" },
+    "delivery": { "title": "配送" },
+    "stock_reports": { "title": "库存报表" },
+    "knowledge_base": { "title": "知识库" },
+    "surveys": { "title": "问卷调查" },
+    "pdf_designer": { "title": "PDF 设计工具" },
     "pricePerMonth": "+{{price}} OMR/月",
     "ctaTitle": "准备好用 Paper & Pen 经营您的业务了吗？",
     "ctaSub": "几分钟即可完成设置。按需开启模块。"
@@ -176,6 +187,7 @@
         "包含免费版全部功能",
         "库存模块",
         "人事与薪资",
+        "生产制造",
         "多币种",
         "WhatsApp 通知",
         "优先支持"
@@ -190,7 +202,6 @@
         "不限用户数",
         "包含 Growth 全部功能",
         "会计与银行同步",
-        "生产制造",
         "高级分析",
         "API 访问",
         "专属支持"

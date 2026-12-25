@@ -105,20 +105,20 @@
     "estimateNote": "Dựa trên các mô-đun đã chọn. Người dùng tính phí riêng.",
     "startTrial": "Bắt đầu miễn phí",
     "sales": {
-      "title": "Bán hàng và CRM",
-      "desc": "Báo giá, hóa đơn, quy trình khách hàng, theo dõi thanh toán và chăm sóc."
+      "title": "Bán hàng và hóa đơn",
+      "desc": "Báo giá, hóa đơn, thanh toán · 3 người dùng"
     },
     "inventory": {
       "title": "Kho hàng",
       "desc": "Theo dõi tồn kho, vị trí và mức đặt hàng lại theo thời gian thực."
     },
     "hr": {
-      "title": "Nhân sự và tiền lương",
-      "desc": "Chấm công, quản lý nghỉ phép, tính lương và cổng thông tin nhân viên."
+      "title": "Nhân sự",
+      "desc": "Hồ sơ nhân viên, hợp đồng và nghỉ phép. Tính lương và chấm công là các mô-đun riêng."
     },
     "accounting": {
       "title": "Kế toán",
-      "desc": "Sổ cái kép, đối chiếu ngân hàng và khai thuế GTGT."
+      "desc": "Sổ cái kép và khai thuế GTGT."
     },
     "manufacturing": {
       "title": "Sản xuất",
@@ -128,6 +128,17 @@
       "title": "Báo cáo và phân tích",
       "desc": "Lãi lỗ, dòng tiền, tuổi nợ phải thu và bảng điều khiển tùy chỉnh."
     },
+    "crm": { "title": "CRM" },
+    "pos": { "title": "Bán hàng tại quầy (POS)" },
+    "ecommerce": { "title": "Cửa hàng trực tuyến" },
+    "loyalty": { "title": "Khách hàng thân thiết" },
+    "banking": { "title": "Ngân hàng" },
+    "projects": { "title": "Dự án" },
+    "delivery": { "title": "Giao hàng" },
+    "stock_reports": { "title": "Báo cáo tồn kho" },
+    "knowledge_base": { "title": "Kho kiến thức" },
+    "surveys": { "title": "Khảo sát" },
+    "pdf_designer": { "title": "Trình thiết kế PDF" },
     "pricePerMonth": "+{{price}} OMR/tháng",
     "ctaTitle": "Sẵn sàng vận hành doanh nghiệp với Paper & Pen?",
     "ctaSub": "Thiết lập trong vài phút. Bật các mô-đun bạn cần."
@@ -176,6 +187,7 @@
         "Mọi tính năng của gói Miễn phí",
         "Mô-đun kho hàng",
         "Nhân sự và tiền lương",
+        "Sản xuất",
         "Đa tiền tệ",
         "Thông báo WhatsApp",
         "Hỗ trợ ưu tiên"
@@ -190,7 +202,6 @@
         "Không giới hạn người dùng",
         "Mọi tính năng của gói Growth",
         "Kế toán và đồng bộ ngân hàng",
-        "Sản xuất",
         "Phân tích nâng cao",
         "Truy cập API",
         "Hỗ trợ riêng"
