@@ -85,7 +85,7 @@ const sections = {
   electric full pill hard right. Nothing else on the bar competes with it.
 */}
 <header id="site-header" class="sticky top-0 z-50 bg-paper">
-  <nav class="max-w-7xl mx-auto px-6 xl:px-10 h-[76px] lg:h-[92px] flex items-center justify-between gap-6 lg:gap-3 xl:gap-6">
+  <nav class="max-w-7xl mx-auto px-6 xl:px-10 h-[76px] lg:h-[92px] flex items-center justify-between gap-3 xl:gap-6">
     {/*
       The wordmark. Was `/logo.svg`: an illustrated four-colour shield in a
       mid-blue (#3c7bbe) that exists nowhere in the token system, locked up with
@@ -405,9 +405,19 @@ const sections = {
   .nv-cta:active {
     @apply bg-electric-700;
   }
+  /* On a phone a long label takes a second line. With one line only, the menu
+     button left the screen in 29 of the 52 languages. One line keeps its 39px. */
   .nv-cta-sm {
-    @apply px-4 py-3;
+    @apply whitespace-normal px-4 py-[10.5px] text-center;
     font-size: 0.9375rem;
+    line-height: 1.2;
+  }
+  @media (max-width: 380px) {
+    .nv-cta-sm { @apply px-3; }
+  }
+  /* The narrowest phones: the bar at the foot of the page has the same button. */
+  @media (max-width: 345px) {
+    .nv-cta-sm { display: none; }
   }
 
   /* --------------------------------------------------------------------- */
