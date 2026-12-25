@@ -89,12 +89,23 @@ const COPY = {
       ['Send the first invoice', 'Choose the customer, add the lines and download the PDF.'],
       ['Add accounting', 'Turn the module on when you want the books and the VAT return.'],
     ],
-    compareTitle: 'Compare before you choose',
-    compareBody: 'If your accountant already works in another program, ask them first: that program can be the better choice for you. These pages put Paper & Pen next to four others.',
-    compare: [['/compare/paperandpen-vs-zoho', 'Zoho Books'], ['/compare/paperandpen-vs-wafeq', 'Wafeq'], ['/compare/paperandpen-vs-quickbooks', 'QuickBooks'], ['/compare/paperandpen-vs-odoo', 'Odoo']],
+    compareTitle: 'Accounting software in Oman, compared by price',
+    compareBody: 'Three programs that publish a price for Oman, read on the price page of each maker on 25 December 2026. We make Paper & Pen. If your accountant already works in another program, ask them first: that program can be the better choice for you.',
+    compareCols: ['Program', 'Free plan', 'First plan with a VAT return'],
+    compareRows: [
+      ['Paper & Pen', 'Yes: VAT invoices for 3 users', `OMR ${P.accounting} a month, 3 users`],
+      ['Zoho Books', 'Yes: 1 user and an accountant, without VAT', '$18 a month (about OMR 6.920), 3 users'],
+      ['Wafeq', 'No, a free trial only', 'OMR 12.000 a month, 2 users, for businesses without VAT registration. The next plan: OMR 15.000, 5 users'],
+    ],
+    compareNote: 'These are the prices when you pay month by month. One US dollar is about OMR 0.385, and Zoho Books adds local tax.',
+    compareSource: 'Read them yourself:',
+    compareSources: [['https://www.zoho.com/om/books/pricing/', 'Zoho Books prices in Oman'], ['https://www.wafeq.com/en-om/pricing', 'Wafeq prices in Oman']],
+    compareMore: 'More detail:',
+    compare: [['/compare/best-free-invoicing-software-oman', 'All three, line by line'], ['/compare/paperandpen-vs-zoho', 'Zoho Books'], ['/compare/paperandpen-vs-wafeq', 'Wafeq'], ['/compare/paperandpen-vs-quickbooks', 'QuickBooks'], ['/compare/paperandpen-vs-odoo', 'Odoo']],
     faqTitle: 'Questions from business owners',
     faqEyebrow: 'Before you start',
     faqs: [
+      ['What is the best accounting software in Oman?', `It depends on your work. If you only send VAT invoices, Paper & Pen is free for up to 3 users. If you also want your VAT return in the program, the price a month starts at $18 with Zoho Books (about OMR 6.920), OMR ${P.accounting} with Paper & Pen and OMR 12.000 with Wafeq, read on 25 December 2026. If your accountant already works in one of them, start with that one.`],
       ['What does the tax invoice show?', 'The title Tax Invoice in Arabic and English, your VAT number (VATIN), an invoice number that runs in order, the amount before VAT, the 5% VAT and the total in OMR with 3 decimals.'],
       ['Does it prepare my VAT return?', 'Yes, with the accounting module. It adds up the VAT on your sales and the VAT on your purchases for the period. You or your accountant check the figures and file the return on the Tax Authority portal.'],
       ['Is it ready for Fawtara?', 'It builds the e-invoice in the PINT OM format and checks it against the official Oman rules. You also need an accredited service provider, who sends the e-invoice to your buyer and to the Tax Authority. The e-invoice screens come with the accounting module.'],
@@ -169,12 +180,23 @@ const COPY = {
       ['أرسل أول فاتورة', 'اختر العميل وأضف البنود ونزّل ملف PDF.'],
       ['أضف المحاسبة', 'فعّل الوحدة عندما تريد الدفاتر والإقرار الضريبي.'],
     ],
-    compareTitle: 'قارن قبل أن تختار',
-    compareBody: 'إذا كان محاسبك يعمل على برنامج آخر، فاسأله أولاً، فقد يكون ذلك البرنامج أنسب لك. تضع هذه الصفحات Paper & Pen بجانب أربعة برامج أخرى.',
-    compare: [['/compare/paperandpen-vs-zoho', 'Zoho Books'], ['/compare/paperandpen-vs-wafeq', 'وافق (Wafeq)'], ['/compare/paperandpen-vs-quickbooks', 'QuickBooks'], ['/compare/paperandpen-vs-odoo', 'Odoo']],
+    compareTitle: 'مقارنة أسعار برامج المحاسبة في عُمان',
+    compareBody: 'ثلاثة برامج تنشر سعراً لعُمان، قرأناه في صفحة الأسعار لدى كل شركة في 25 ديسمبر 2026. نحن من يصنع Paper & Pen. إذا كان محاسبك يعمل على برنامج آخر، فاسأله أولاً، فقد يكون ذلك البرنامج أنسب لك.',
+    compareCols: ['البرنامج', 'الخطة المجانية', 'أول خطة فيها الإقرار الضريبي'],
+    compareRows: [
+      ['Paper & Pen', 'نعم: فواتير ضريبية لثلاثة مستخدمين', `${P.accounting} ر.ع. في الشهر، 3 مستخدمين`],
+      ['Zoho Books', 'نعم: مستخدم واحد ومحاسب، من دون الضريبة', '18 دولاراً في الشهر (نحو 6.920 ر.ع.)، 3 مستخدمين'],
+      ['وافق (Wafeq)', 'لا، فترة تجريبية فقط', '12.000 ر.ع. في الشهر، مستخدمان، للمنشآت غير المسجلة في الضريبة. والباقة التالية 15.000 ر.ع.، 5 مستخدمين'],
+    ],
+    compareNote: 'هذه أسعار الدفع شهراً بشهر. الدولار الأمريكي يساوي نحو 0.385 ر.ع.، ويضيف Zoho Books الضريبة المحلية إلى أسعاره.',
+    compareSource: 'اقرأ الأسعار بنفسك:',
+    compareSources: [['https://www.zoho.com/om/books/pricing/', 'أسعار Zoho Books في عُمان'], ['https://www.wafeq.com/en-om/pricing', 'أسعار وافق في عُمان']],
+    compareMore: 'تفاصيل أكثر:',
+    compare: [['/compare/best-free-invoicing-software-oman', 'البرامج الثلاثة سطراً بسطر'], ['/compare/paperandpen-vs-zoho', 'Zoho Books'], ['/compare/paperandpen-vs-wafeq', 'وافق (Wafeq)'], ['/compare/paperandpen-vs-quickbooks', 'QuickBooks'], ['/compare/paperandpen-vs-odoo', 'Odoo']],
     faqTitle: 'أسئلة أصحاب الأعمال',
     faqEyebrow: 'قبل أن تبدأ',
     faqs: [
+      ['ما أفضل برنامج محاسبة في عُمان؟', `يعتمد ذلك على عملك. إذا كنت ترسل الفواتير الضريبية فقط، فبرنامج Paper & Pen مجاني حتى 3 مستخدمين. وإذا أردت الإقرار الضريبي في البرنامج نفسه، فيبدأ السعر في الشهر من 18 دولاراً لدى Zoho Books (نحو 6.920 ر.ع.)، ومن ${P.accounting} ر.ع. لدى Paper & Pen، ومن 12.000 ر.ع. لدى وافق (Wafeq)، كما قرأناه في 25 ديسمبر 2026. وإذا كان محاسبك يعمل على أحدها، فابدأ به.`],
       ['ماذا تعرض الفاتورة الضريبية؟', 'عنوان «فاتورة ضريبية» بالعربية والإنجليزية، ورقمك الضريبي (VATIN)، ورقم فاتورة متسلسل، والمبلغ قبل الضريبة، وضريبة 5%، والإجمالي بالريال العُماني بثلاث خانات عشرية.'],
       ['هل يجهّز الإقرار الضريبي؟', 'نعم، مع وحدة المحاسبة. يجمع البرنامج الضريبة على مبيعاتك والضريبة على مشترياتك في الفترة. وتراجع أنت أو محاسبك الأرقام وتقدّم الإقرار في بوابة جهاز الضرائب.'],
       ['هل هو جاهز لنظام فوترة؟', 'ينشئ البرنامج الفاتورة الإلكترونية بصيغة PINT OM ويتحقق منها وفق القواعد العُمانية الرسمية. وتحتاج أيضاً إلى مزود خدمة معتمد يرسل الفاتورة إلى المشتري وإلى جهاز الضرائب. وتأتي شاشات الفوترة الإلكترونية مع وحدة المحاسبة.'],
@@ -290,6 +312,38 @@ const jsonld = [graph(appNode, faqPage(faqs), breadcrumbList([{ name: home, url:
     </div>
   </section>
 
+  <section class="band band-tint" id="compare">
+    <div class="container-wide">
+      <h2 class="max-w-3xl font-display text-display-sm text-ink-500">{c.compareTitle}</h2>
+      <p class="mt-5 max-w-3xl text-lg leading-relaxed text-ink-500">{c.compareBody}</p>
+      <table class="mt-10 w-full border-collapse text-start text-ink-500">
+        <thead>
+          <tr class="border-b-2 border-ink-500">
+            {c.compareCols.map((col, i) => <th scope="col" class:list={['py-3 text-start align-bottom text-sm font-bold', i < 2 && 'pe-4']}>{col}</th>)}
+          </tr>
+        </thead>
+        <tbody>
+          {c.compareRows.map(([program, free, vat]) => (
+            <tr class="border-b border-ink-200">
+              <th scope="row" class="py-4 pe-4 text-start align-top text-base font-bold leading-relaxed">{program}</th>
+              <td class="py-4 pe-4 align-top text-base leading-relaxed">{free}</td>
+              <td class="py-4 align-top text-base leading-relaxed">{vat}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p class="mt-6 max-w-3xl text-base leading-relaxed text-ink-500">{c.compareNote}</p>
+      <p class="mt-3 max-w-3xl text-base leading-relaxed text-ink-500">
+        {c.compareSource}{' '}
+        {c.compareSources.map(([href, label], i) => <>{i > 0 && (isAr ? '، ' : ', ')}<a href={href} target="_blank" rel="nofollow noopener" class="font-bold underline decoration-2 underline-offset-4 hover:text-electric-600">{label}</a></>)}
+      </p>
+      <p class="mt-3 max-w-3xl text-base leading-relaxed text-ink-500">
+        {c.compareMore}{' '}
+        {c.compare.map(([href, label], i) => <>{i > 0 && (isAr ? '، ' : ', ')}<a href={lp(href)} class="font-bold underline decoration-2 underline-offset-4 hover:text-electric-600">{label}</a></>)}
+      </p>
+    </div>
+  </section>
+
   <section class="band band-peri">
     <div class="container-wide">
       <h2 class="max-w-3xl font-display text-display-sm text-ink-500">{c.vatTitle}</h2>
@@ -325,11 +379,6 @@ const jsonld = [graph(appNode, faqPage(faqs), breadcrumbList([{ name: home, url:
           </li>
         ))}
       </ol>
-      <h2 class="mt-16 font-display text-display-sm text-ink-500">{c.compareTitle}</h2>
-      <p class="lede mt-6 text-ink-500">{c.compareBody}</p>
-      <ul class="mt-6 flex flex-wrap gap-x-8 gap-y-3">
-        {c.compare.map(([href, label]) => <li><a href={lp(href)} class="font-bold text-ink-500 underline decoration-2 underline-offset-4 hover:text-electric-600">{label}</a></li>)}
-      </ul>
     </div>
   </section>
 
