@@ -1,4 +1,5 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect, useRef } from 'react';
+import { readDraft, keepDraft, clearDraft } from '@/lib/docDraft';
 
 type DocType = 'invoice' | 'quotation' | 'estimate' | 'proforma' | 'receipt' | 'credit-note' | 'purchase-order' | 'delivery-note';
 
@@ -24,6 +25,10 @@ interface Strings {
   clientName: string;
   signupCta: string;
   signupHref: string;
+  signupFree: string; // after print: what is free
+  signupLanguages: string; // after print: the five languages the app works in
+  signupStart: string;
+  clear: string;
   showVat: boolean;
   payMethod?: string; // receipt only
   payMethods?: string[];
@@ -56,6 +61,28 @@ export default function DocumentBuilder({ strings, docType }: { strings: Strings
   const [vatEnabled, setVatEnabled] = useState(strings.showVat);
   const [vatRate, setVatRate] = useState(5);
   const [lines, setLines] = useState<Line[]>([{ desc: '', qty: 1, rate: 0 }]);
+  const [printed, setPrinted] = useState(false);
+
+  // After the first render only: the page's own HTML holds the empty form.
+  useEffect(() => {
+    const d = readDraft(docType);
+    if (d.company) setCompany(d.company);
+    if (d.client) setClient(d.client);
+    if (d.docNo) setDocNo(d.docNo);
+    if (d.date) setDate(d.date);
+    if (d.notes) setNotes(d.notes);
+    if (d.paidBy) setPaidBy(d.paidBy);
+    if (d.currency) setCurrency(d.currency);
+    if (d.vatEnabled !== undefined) setVatEnabled(d.vatEnabled);
+    if (d.vatRate !== undefined) setVatRate(d.vatRate);
+    if (d.lines?.length) setLines(d.lines);
+  }, [docType]);
+
+  const opened = useRef(false);
+  useEffect(() => {
+    if (!opened.current) { opened.current = true; return; } // nothing is typed yet
+    keepDraft({ type: docType, company, client, docNo, date, notes, paidBy, currency, vatEnabled, vatRate, lines });
+  }, [docType, company, client, docNo, date, notes, paidBy, currency, vatEnabled, vatRate, lines]);
 
   const decimals = CURRENCIES.find((c) => c.code === currency)?.decimals ?? 2;
   const fmt = (n: number) => n.toLocaleString('en-US', { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
@@ -73,6 +100,12 @@ export default function DocumentBuilder({ strings, docType }: { strings: Strings
     document.body.classList.add('printing-doc');
     window.print();
     setTimeout(() => document.body.classList.remove('printing-doc'), 500);
+    setPrinted(true);
+  };
+
+  const doClear = () => {
+    clearDraft();
+    window.location.reload();
   };
 
   return (
@@ -150,7 +183,20 @@ export default function DocumentBuilder({ strings, docType }: { strings: Strings
         <button type="button" onClick={doPrint} className="w-full px-5 py-3 bg-ink-500 text-cream-50 font-semibold rounded-xl hover:bg-ink-700 transition-colors">
           {strings.print}
         </button>
-        <a href={strings.signupHref} className="block text-center text-sm text-copper-500 font-medium hover:text-copper-600">{strings.signupCta} →</a>
+        <button type="button" onClick={doClear} className="block mx-auto text-sm text-ink-400 underline underline-offset-4 hover:text-ink-500">
+          {strings.clear}
+        </button>
+        <div role="status">
+          {printed && (
+            <div className="rounded-xl border border-cream-200 bg-white p-5">
+              <p className="font-semibold text-ink-500">{strings.signupCta}</p>
+              <p className="mt-2 text-sm text-ink-500">{strings.signupFree}</p>
+              <p className="mt-2 text-sm text-ink-500">{strings.signupLanguages}</p>
+              <a href={strings.signupHref} className="btn-primary mt-4 inline-flex">{strings.signupStart}</a>
+            </div>
+          )}
+        </div>
+        {!printed && <a href={strings.signupHref} className="block text-center text-sm text-copper-500 font-medium hover:text-copper-600">{strings.signupCta} →</a>}
       </div>
 
       {/* Live preview / printable document */}

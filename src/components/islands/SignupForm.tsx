@@ -7,6 +7,7 @@ import {
   normalizeSubdomainCandidate,
 } from '@/lib/api';
 import { useTranslations, type Locale } from '@/i18n';
+import { readDraft } from '@/lib/docDraft';
 import { firstTouchPayload } from '@/lib/firstTouch';
 import { PHONE_PREFIX, normalizePhone, phoneProblem } from '@/lib/phone';
 import { SIGNUP_MODULES, parseTemplate, withLivePrices } from '@/lib/signupModules';
@@ -109,7 +110,10 @@ export default function SignupForm({ locale }: { locale: Locale }) {
 
   useEffect(() => {
     const p = new URLSearchParams(window.location.search);
-    setForm((f) => ({ ...f, subdomain: sanitizeInitial(p.get('subdomain') || '') }));
+    /* The company name typed into a free tool in this tab. Never from the URL:
+       it can be the name of a person. */
+    const companyName = readDraft('').company || '';
+    setForm((f) => ({ ...f, companyName, subdomain: sanitizeInitial(p.get('subdomain') || companyName) }));
     setSelected(parseModules(p.get('modules')));
     setTemplate(parseTemplate(p.get('template')));
     fetchSignupModules().then((live) => {
@@ -196,6 +200,8 @@ export default function SignupForm({ locale }: { locale: Locale }) {
         ...(template ? { template } : {}),
         // Where this visitor first came from (BHD-664). Absent when unknown.
         firstTouch: firstTouchPayload(),
+        // The language of this page: the answers of the ERP come in it, and the row keeps it (PP7).
+        language: locale,
       });
       if (!data?.success) {
         setError(data.message || t('signup.errors.generic'));

@@ -41,6 +41,7 @@ const builderStrings = {
   addLine: t('tool.addLine'), subtotal: t('tool.subtotal'), vat: t('tool.vat'), total: t('tool.total'),
   notes: t('tool.notes'), currency: t('tool.currency'), applyVat: t('tool.applyVat'), print: t('tool.print'), yourCompany: t('tool.yourCompany'),
   clientName: t('tool.clientName'), signupCta: t('tool.signupCta'), signupHref: lp('/signup'),
+  signupFree: t('pricing.base.desc'), signupLanguages: t('languages.sub'), signupStart: t('nav.startFree'), clear: t('tool.clear'),
   showVat: data.toolType !== 'delivery-note' && data.toolType !== 'purchase-order' ? true : false,
   ...(data.toolType === 'receipt' && { payMethod: t('tool.payMethod'), payMethods: tRaw(locale, 'tool.payMethods') }),
 };

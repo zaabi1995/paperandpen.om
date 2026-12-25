@@ -6,7 +6,8 @@
  * localStorage. Later visits never overwrite it, so a visitor who first came
  * from an Instagram ad and returns a week later by typing the address still
  * counts as Instagram. The signup / enquiry form sends it with the request and
- * the ERP stores it on the row (utmSource, utmCampaign, referrerHost).
+ * the ERP stores it on the row (utmSource, utmCampaign, referrerHost,
+ * landingPath: the first page they saw, without its query).
  *
  * First party only: nothing here leaves the browser except inside the form
  * the visitor chooses to send. No storage (private mode, blocked) = no
@@ -46,6 +47,6 @@ export function firstTouchPayload() {
   const t = captureFirstTouch();
   if (!t) return undefined;
   const out = {};
-  for (const k of ['utm_source', 'utm_campaign', 'referrer_host']) if (t[k]) out[k] = t[k];
+  for (const k of ['utm_source', 'utm_campaign', 'referrer_host', 'landing_path']) if (t[k]) out[k] = t[k];
   return Object.keys(out).length ? out : undefined;
 }
