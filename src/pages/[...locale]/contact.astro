@@ -1,4 +1,5 @@
 ---
+import { whatsappLink } from '@/lib/whatsapp';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumbs from '@/components/blocks/Breadcrumbs.astro';
 import UtilityLinks from '@/components/blocks/UtilityLinks.astro';
@@ -19,7 +20,7 @@ const jsonld = [graph(organization(), breadcrumbList(crumbs, locale))];
       <h1 class="font-display text-4xl lg:text-5xl font-bold text-ink-500 mb-5">{t('pages.contact.title')}</h1>
       <p class="text-ink-500/65 text-lg leading-relaxed mb-10">{t('pages.contact.lead')}</p>
       <div class="flex flex-col sm:flex-row gap-3 justify-center">
-        <a href="https://api.whatsapp.com/send?phone=96891161761" target="_blank" rel="noopener noreferrer" class="btn-copper">{t('pages.contact.whatsapp')}</a>
+        <a href={whatsappLink(locale)} target="_blank" rel="noopener noreferrer" class="btn-copper">{t('pages.contact.whatsapp')}</a>
       </div>
       <p class="text-sm text-ink-400 mt-6">{t('pages.contact.hours')}</p>
       <form method="post" action="/api/contact" data-contact data-sent={t('pages.contact.sent')} data-failed={t('signup.errors.generic')} class="mt-10 grid gap-4 rounded-2xl border border-paper-300 bg-white p-6 text-start">

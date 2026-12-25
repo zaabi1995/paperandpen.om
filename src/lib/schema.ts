@@ -16,10 +16,10 @@ export function organization() {
     url: `${SITE}/`,
     logo: `${SITE}/logo.svg`,
     // r372 / ledger llm20-13. schema.org telephone is a MACHINE field: keep it
-    // E.164 ('+96891161761'), the form every other property publishes, so a
+    // E.164 ('+96891117795'), the form every other property publishes, so a
     // consumer comparing schema strings reads one BHD line as one. The human
-    // render is '+968 9116 1761' (Footer.astro) -- a display surface, not this one.
-    telephone: '+96891161761',
+    // render is '+968 9111 7795' (Footer.astro) -- a display surface, not this one.
+    telephone: '+96891117795',
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'Muscat',
@@ -28,8 +28,8 @@ export function organization() {
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'customer support',
-      telephone: '+96891161761',
-      url: 'https://api.whatsapp.com/send?phone=96891161761',
+      telephone: '+96891117795',
+      url: 'https://api.whatsapp.com/send?phone=96891117795',
     },
     // Keep the parent edge typed but reference-only. Re-stating its name,
     // legalName, or URL here could conflict with the entity bhd.om publishes.
